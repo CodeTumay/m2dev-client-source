@@ -2,87 +2,6 @@
 11902	Szmoking	Fekete férfi öltöny, amit esküvőn hordanak.
 11903	Menyasszonyi ruha	Egy különleges ruha, amit a nők esküvőjükön hordanak.
 11904	Menyasszonyi ruha	Egy különleges ruha, amit a nők esküvőjükön hordanak.
-18000	Textil öv+0	
-18001	Textil öv+1	
-18002	Textil öv+2	
-18003	Textil öv+3	
-18004	Textil öv+4	
-18005	Textil öv+5	
-18006	Textil öv+6	
-18007	Textil öv+7	
-18008	Textil öv+8	
-18009	Textil öv+9	
-18010	Bőröv+0	
-18011	Bőröv+1	
-18012	Bőröv+2	
-18013	Bőröv+3	
-18014	Bőröv+4	
-18015	Bőröv+5	
-18016	Bőröv+6	
-18017	Bőröv+7	
-18018	Bőröv+8	
-18019	Bőröv+9	
-18020	Pompázatos öv+0	
-18021	Pompázatos öv+1	
-18022	Pompázatos öv+2	
-18023	Pompázatos öv+3	
-18024	Pompázatos öv+4	
-18025	Pompázatos öv+5	
-18026	Pompázatos öv+6	
-18027	Pompázatos öv+7	
-18028	Pompázatos öv+8	
-18029	Pompázatos öv+9	
-18030	Bölcsesség öve+0	
-18031	Bölcsesség öve+1	
-18032	Bölcsesség öve+2	
-18033	Bölcsesség öve+3	
-18034	Bölcsesség öve+4	
-18035	Bölcsesség öve+5	
-18036	Bölcsesség öve+6	
-18037	Bölcsesség öve+7	
-18038	Bölcsesség öve+8	
-18039	Bölcsesség öve+9	
-18040	Királyi öv+0	
-18041	Királyi öv+1	
-18042	Királyi öv+2	
-18043	Királyi öv+3	
-18044	Királyi öv+4	
-18045	Királyi öv+5	
-18046	Királyi öv+6	
-18047	Királyi öv+7	
-18048	Királyi öv+8	
-18049	Királyi öv+9	
-18050	Árnyéköv+0	
-18051	Árnyéköv+1	
-18052	Árnyéköv+2	
-18053	Árnyéköv+3	
-18054	Árnyéköv+4	
-18055	Árnyéköv+5	
-18056	Árnyéköv+6	
-18057	Árnyéköv+7	
-18058	Árnyéköv+8	
-18059	Árnyéköv+9	
-18060	Rúnaöv+0	
-18061	Rúnaöv+1	
-18062	Rúnaöv+2	
-18063	Rúnaöv+3	
-18064	Rúnaöv+4	
-18065	Rúnaöv+5	
-18066	Rúnaöv+6	
-18067	Rúnaöv+7	
-18068	Rúnaöv+8	
-18069	Rúnaöv+9	
-18070	Nagy medve-öv+0	
-18071	Nagy medve-öv+1	
-18072	Nagy medve-öv+2	
-18073	Nagy medve-öv+3	
-18074	Nagy medve-öv+4	
-18075	Nagy medve-öv+5	
-18076	Nagy medve-öv+6	
-18077	Nagy medve-öv+7	
-18078	Nagy medve-öv+8	
-18079	Nagy medve-öv+9	
-18900	Tűzvörös kő	Megerősíti öved bónuszait.
 22000	Vissza a városba	Ez a tekercs lehetővé teszi számodra, hogy visszateleportáld magad a városba.
 22010	Visszaszállító tekercs	A tekercs visszaszállít arra a helyre, amelyet legutoljára megjelöltél.
 25040	Áldástekercs	Csökkenti a tárgy megsemmisülésének kockázatát, amennyiben a feljavítás nem sikerül. Ennek a mentésnek az ára, hogy a minőség 1 ponttal romlik.
@@ -377,7 +296,6 @@
 30324	Pók-kulcs	A Bárónő Fészkének bejáratát nyitja. Különösen törékeny, 24 óra elteltével szétmállik. Csak a csoportvezető használhatja.
 30325	Pók-kulcs	A Bárónő Fészkének bejáratát nyitja. 24 óra elteltével szétmállik. Csak a csoportvezető használhatja.
 30326	Pók-királynő mérge	A Pók-kulcs előállításához a Pók-királynő váladéka szükséges.
-30327	Pók-síp	E hangszer dallama előcsalja a Pók-bárónőt.
 30329	Arany fogaskerék	Indítsd be Isfet emlékkövének rejtett mechanizmusát.
 30330	Maat kő	Az Igazság Istennőjeként Maat igyekszik rendet teremteni a káoszban.
 30331	Fagy-kulcs	A kulcs jéghideg és hozzáférést biztosít Nemere őrtornyának harmadik szintjéhez. Csak Sámánok használhatják.
@@ -2219,7 +2137,6 @@
 76016	Áldástekercs	Csökkenti a tárgy megsemmisülésének kockázatát, amennyiben a feljavítás nem sikerül. Ennek a mentésnek az ára, hogy a minőség 1 ponttal romlik. Nem adható át.
 76017	Támadó ital +10	Megnöveli a támadósebességedet 30 percre 10%-kal. Nem adható át.
 76018	Támadó ital+15	Megnöveli a támadósebességedet 30 percre 15%-kal. Nem adható át.
-76019	Belépési engedély	Ha átadod ezt az engedélyt az illetékes őrnek, beléphetsz a pók kazamata egy további szintjére és a Vörös sárkány-erődbe is. Nem adható át.
 76020	Kutatói Elixír	Növeli azoknak a kutatási tárgyaknak a minőségét, amiket összegyűjtöttél, ezzel emelve az esélyét annak, hogy elfogadottak lesznek. Nem adható át.
 76021	Nap Elixír (Kicsi)	Automatikusan újratölti a TP-d. 100.000 TP-t tartalmaz. Nem adható át.
 76022	Nap Elixír (Közepes)	Automatikusan újratölti a TP-d. 3.000.000 TP-t tartalmaz. Nem adható át.

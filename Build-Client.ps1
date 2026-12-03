@@ -44,6 +44,8 @@ $alchemyScripts = @(
     'assets/root/uidragonsoul.py',
     'assets/root/dragon_soul_refine_settings.py',
     'assets/uiscript/uiscript/expandedtaskbar.py',
+    'assets/uiscript/uiscript/beltinventorywindow.py',
+    'assets/locale/locale/common/map/metin2_map_spiderdungeon_03_point.txt',
     'assets/uiscript/uiscript/dragonsoulwindow.py',
     'assets/uiscript/uiscript/dragonsoulrefinewindow.py'
 )
@@ -63,9 +65,16 @@ foreach ($pack in $filteredPacks) {
     $itemIcons = Join-Path $packRoot 'icon/item'
     if (Test-Path -LiteralPath $itemIcons -PathType Container) {
         Get-ChildItem -LiteralPath $itemIcons -File | Where-Object {
-            $_.BaseName -match '^(27998|30270|50252|5025[5-9]|50260|515(0[1-9]|[1-9][0-9])|516([0-3][0-9]|4[0-6])|10000[0-2]|100[1-5]00|1[1-6][0-4][0-4][0-9]{2})$'
+            $_.BaseName -match '^(27998|30270|50252|5025[5-9]|50260|515(0[1-9]|[1-9][0-9])|516([0-3][0-9]|4[0-6])|10000[0-2]|100[1-5]00|1[1-6][0-4][0-4][0-9]{2}|180[0-8][0-9]|18900|30327|76019)$'
         } | ForEach-Object { Remove-Item -LiteralPath $_.FullName }
     }
+}
+$retiredMap = Join-Path $runtime 'assets/metin2_patch_sd/metin2_map_spiderdungeon_03'
+if (Test-Path -LiteralPath $retiredMap -PathType Container) {
+    $resolvedMap = (Resolve-Path -LiteralPath $retiredMap).Path
+    $assetRoot = (Resolve-Path -LiteralPath (Join-Path $runtime 'assets/metin2_patch_sd')).Path
+    if ($resolvedMap -ne (Join-Path $assetRoot 'metin2_map_spiderdungeon_03')) { throw 'Unexpected Spider Dungeon map path.' }
+    Get-ChildItem -LiteralPath $resolvedMap -Recurse -File | ForEach-Object { Remove-Item -LiteralPath $_.FullName }
 }
 $runtimeConfig = Join-Path $runtime 'config'
 New-Item -ItemType Directory -Force $runtimeConfig | Out-Null

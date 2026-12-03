@@ -2,87 +2,6 @@
 11902	Smoking	Ein schwarzer Anzug, den man bei der Hochzeit trägt.
 11903	Brautkleid	Ein besonderes Kleid, das eine Frau bei ihrer Hochzeit trägt.
 11904	Brautkleid	Ein besonderes Kleid, das eine Frau bei ihrer Hochzeit trägt.
-18000	Leinengürtel+0	
-18001	Leinengürtel+1	
-18002	Leinengürtel+2	
-18003	Leinengürtel+3	
-18004	Leinengürtel+4	
-18005	Leinengürtel+5	
-18006	Leinengürtel+6	
-18007	Leinengürtel+7	
-18008	Leinengürtel+8	
-18009	Leinengürtel+9	
-18010	Ledergürtel+0	
-18011	Ledergürtel+1	
-18012	Ledergürtel+2	
-18013	Ledergürtel+3	
-18014	Ledergürtel+4	
-18015	Ledergürtel+5	
-18016	Ledergürtel+6	
-18017	Ledergürtel+7	
-18018	Ledergürtel+8	
-18019	Ledergürtel+9	
-18020	Prunkvoller Gürtel+0	
-18021	Prunkvoller Gürtel+1	
-18022	Prunkvoller Gürtel+2	
-18023	Prunkvoller Gürtel+3	
-18024	Prunkvoller Gürtel+4	
-18025	Prunkvoller Gürtel+5	
-18026	Prunkvoller Gürtel+6	
-18027	Prunkvoller Gürtel+7	
-18028	Prunkvoller Gürtel+8	
-18029	Prunkvoller Gürtel+9	
-18030	Gürtel der Weisheit+0	
-18031	Gürtel der Weisheit+1	
-18032	Gürtel der Weisheit+2	
-18033	Gürtel der Weisheit+3	
-18034	Gürtel der Weisheit+4	
-18035	Gürtel der Weisheit+5	
-18036	Gürtel der Weisheit+6	
-18037	Gürtel der Weisheit+7	
-18038	Gürtel der Weisheit+8	
-18039	Gürtel der Weisheit+9	
-18040	Königsgürtel+0	
-18041	Königsgürtel+1	
-18042	Königsgürtel+2	
-18043	Königsgürtel+3	
-18044	Königsgürtel+4	
-18045	Königsgürtel+5	
-18046	Königsgürtel+6	
-18047	Königsgürtel+7	
-18048	Königsgürtel+8	
-18049	Königsgürtel+9	
-18050	Schattengürtel+0	
-18051	Schattengürtel+1	
-18052	Schattengürtel+2	
-18053	Schattengürtel+3	
-18054	Schattengürtel+4	
-18055	Schattengürtel+5	
-18056	Schattengürtel+6	
-18057	Schattengürtel+7	
-18058	Schattengürtel+8	
-18059	Schattengürtel+9	
-18060	Runengürtel+0	
-18061	Runengürtel+1	
-18062	Runengürtel+2	
-18063	Runengürtel+3	
-18064	Runengürtel+4	
-18065	Runengürtel+5	
-18066	Runengürtel+6	
-18067	Runengürtel+7	
-18068	Runengürtel+8	
-18069	Runengürtel+9	
-18070	Großer Bären-Gürtel+0	
-18071	Großer Bären-Gürtel+1	
-18072	Großer Bären-Gürtel+2	
-18073	Großer Bären-Gürtel+3	
-18074	Großer Bären-Gürtel+4	
-18075	Großer Bären-Gürtel+5	
-18076	Großer Bären-Gürtel+6	
-18077	Großer Bären-Gürtel+7	
-18078	Großer Bären-Gürtel+8	
-18079	Großer Bären-Gürtel+9	
-18900	Rotflammenstein	Verstärkt die Boni deines Gürtels.
 22000	Schriftrolle Stadt	Die Schriftrolle ermöglicht es dir, dich zurück in die Stadt zu teleportieren.
 22010	Schriftrolle des Ortes	Die Schriftrolle ermöglicht dir den Rücktransport zu dem Ort, den du dir zuletzt gemerkt hast.
 25040	Segensschriftrolle	Beseitigt das Risiko, einen Gegenstand zu zerstören, wenn seine Verbesserung fehlschlägt. In diesem Fall wird lediglich seine Qualität um 1 verringert.
@@ -377,7 +296,6 @@
 30324	Arachnidenschlüssel	Öffnet den Zugang zur Bruthöhle der Baroness. Äußerst brüchig, zerfällt nach 24 Stunden. Kann nur vom Gruppenanführer verwendet werden.
 30325	Arachnidenschlüssel	Öffnet den Zugang zur Bruthöhle der Baroness. Zerfällt nach 24 Stunden. Kann nur vom Gruppenanführer verwendet werden.
 30326	Gift der Spinnenkönigin	Das Sekret der Königinnenspinne wird zur Herstellung des Arachnidenschlüssels benötigt.
-30327	Arachnidenflöte	Das Lied dieses Instruments lockt die Spinnenbaroness an.
 30329	Goldenes Zahnrad	Löst den verborgenen Mechanismus in der Stele der Isfet aus.
 30330	Stein der Maat	Maat sorgt als Göttin der Gerechtigkeit für Ordnung im Chaos.
 30331	Frostschlüssel	Der Schlüssel ist so kalt wie Eis und öffnet den Zugang zum dritten Stock von Nemeres Warte. Kann nur von Schamanen benutzt werden.
@@ -2219,7 +2137,6 @@
 76016	Segensschriftrolle	Beseitigt das Risiko, einen Gegenstand zu zerstören, wenn seine Verbesserung fehlschlägt. In diesem Fall wird lediglich seine Qualität um 1 verringert. Nicht handelbar.
 76017	Trank des Angriffs +10	Erhöht deine Angriffsgeschwindigkeit für 30 Minuten um 10%. Nicht handelbar.
 76018	Trank des Angriffs +15	Erhöht deine Angriffsgeschwindigkeit 30 Minuten lang um 15%. Nicht handelbar.
-76019	Passierschein	Du darfst eine weitere Ebene des Spinnendungeons sowie die Rotdrachenfestung betreten, wenn du diesen Passierschein dem zuständigen Wächter vorlegst. Nicht handelbar.
 76020	Elixier des Forschers	Steigert die Qualität gesammelter Forschungsobjekte und damit auch ihre Annahmewahrscheinlichkeit. Nicht handelbar.
 76021	Elixier der Sonne (K)	Füllt deine TP automatisch auf. Enthält 100.000 TP. Nicht handelbar.
 76022	Elixier der Sonne (M)	Füllt deine TP automatisch auf. Enthält 3.000.000 TP. Nicht handelbar.

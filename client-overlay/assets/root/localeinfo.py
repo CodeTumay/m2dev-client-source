@@ -306,7 +306,6 @@ def _RebuildDerivedData():
 		'metin2_map_monkeydungeon_03': 			MAP_MONKEY_DUNGEON3,
 		'metin2_map_spiderdungeon': 			MAP_SPIDER,
 		'metin2_map_spiderdungeon_02': 			MAP_SPIDERDUNGEON_02,
-		'metin2_map_spiderdungeon_03': 			MAP_SPIDERDUNGEON_03,
 		'metin2_map_deviltower1': 				MAP_DEVILTOWER1,
 		'metin2_map_devilsCatacomb': 			MAP_DEVILCATACOMB,
 		'metin2_map_guild_01': 					MAP_GUILD_01,

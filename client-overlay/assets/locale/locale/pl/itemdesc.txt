@@ -2,87 +2,6 @@
 11902	Smoking	Elegancki garnitur - w sam raz na ślub.
 11903	Suknia Ślubna	Specjalna suknia używana przez kobiety podczas ślubu.
 11904	Suknia Ślubna	Specjalna suknia używana przez kobiety podczas ślubu.
-18000	Pas Lniany+0	
-18001	Pas Lniany+1	
-18002	Pas Lniany+2	
-18003	Pas Lniany+3	
-18004	Pas Lniany+4	
-18005	Pas Lniany+5	
-18006	Pas Lniany+6	
-18007	Pas Lniany+7	
-18008	Pas Lniany+8	
-18009	Pas Lniany+9	
-18010	Pas Skórzany+0	
-18011	Pas Skórzany+1	
-18012	Pas Skórzany+2	
-18013	Pas Skórzany+3	
-18014	Pas Skórzany+4	
-18015	Pas Skórzany+5	
-18016	Pas Skórzany+6	
-18017	Pas Skórzany+7	
-18018	Pas Skórzany+8	
-18019	Pas Skórzany+9	
-18020	Pas Przepychu+0	
-18021	Pas Przepychu+1	
-18022	Pas Przepychu+2	
-18023	Pas Przepychu+3	
-18024	Pas Przepychu+4	
-18025	Pas Przepychu+5	
-18026	Pas Przepychu+6	
-18027	Pas Przepychu+7	
-18028	Pas Przepychu+8	
-18029	Pas Przepychu+9	
-18030	Pas Mądrości+0	
-18031	Pas Mądrości+1	
-18032	Pas Mądrości+2	
-18033	Pas Mądrości+3	
-18034	Pas Mądrości+4	
-18035	Pas Mądrości+5	
-18036	Pas Mądrości+6	
-18037	Pas Mądrości+7	
-18038	Pas Mądrości+8	
-18039	Pas Mądrości+9	
-18040	Pas Króla+0	
-18041	Pas Króla+1	
-18042	Pas Króla+2	
-18043	Pas Króla+3	
-18044	Pas Króla+4	
-18045	Pas Króla+5	
-18046	Pas Króla+6	
-18047	Pas Króla+7	
-18048	Pas Króla+8	
-18049	Pas Króla+9	
-18050	Pas Mroku+0	
-18051	Pas Mroku+1	
-18052	Pas Mroku+2	
-18053	Pas Mroku+3	
-18054	Pas Mroku+4	
-18055	Pas Mroku+5	
-18056	Pas Mroku+6	
-18057	Pas Mroku+7	
-18058	Pas Mroku+8	
-18059	Pas Mroku+9	
-18060	Pas Runiczny+0	
-18061	Pas Runiczny+1	
-18062	Pas Runiczny+2	
-18063	Pas Runiczny+3	
-18064	Pas Runiczny+4	
-18065	Pas Runiczny+5	
-18066	Pas Runiczny+6	
-18067	Pas Runiczny+7	
-18068	Pas Runiczny+8	
-18069	Pas Runiczny+9	
-18070	Pas Niedźwiedzi+0	
-18071	Pas Niedźwiedzi+1	
-18072	Pas Niedźwiedzi+2	
-18073	Pas Niedźwiedzi+3	
-18074	Pas Niedźwiedzi+4	
-18075	Pas Niedźwiedzi+5	
-18076	Pas Niedźwiedzi+6	
-18077	Pas Niedźwiedzi+7	
-18078	Pas Niedźwiedzi+8	
-18079	Pas Niedźwiedzi+9	
-18900	Kamień Czerw. Płomienia	Zwiększa bonusy twojego pasa.
 21100		
 21101		
 21102		
@@ -423,7 +342,6 @@
 30324	Pajęczy Klucz	Otwiera wrota do kryjówki Baronówny Pająków. Jest bardzo delikatny i łamie się po 24 godzinach. Może zostać użyty wyłącznie przez przywódcę grupy.
 30325	Pajęczy Klucz	Otwiera wrota do kryjówki Baronówny. Łamie się po 24 godzinach. Może zostać użyty wyłącznie przez przywódcę grupy.
 30326	Jad Królowej Pająków	Ta wydzielina Królowej Pająków potrzebna jest to craftingu Pajęczego Klucza.
-30327	Pajęczy Flet	Melodia tego instrumentu zwabia Baronównę Pająków.
 30329	Złota Zębatka	Aktywuje mechanizm ukryty w Steli Isfet.
 30330	Kamień Maat	Maat jest boginią sprawiedliwości i czuwa nad ładem i chaosem.
 30331	Mroźny Klucz	Klucz jest zimny jak lód. Otwiera dostęp na trzecie piętro Strażnicy Nemere. Mogą go użyć tylko Szamani.
@@ -2434,7 +2352,6 @@
 76016	Zwój Błogosławieństwa	Usuwa ryzyko zniszczenia przedmiotu podczas jego ulepszania. Jeżeli ulepszanie się nie powiedzie, to jakość przedmiotu jest redukowana o 1 poziom. Przedmiot niezdatny do handlu.
 76017	Mikstura Ataku +10	Zwiększa Twoją Szybkość Ataku o 10% na okres 30 minut. Niezdatna do handlu.
 76018	Mikstura Ataku +15	Zwiększa Twoją Szybkość Ataku o 15% na okres 30 minut. Niezdatna do handlu.
-76019	Przepustka	Bilet ten umożliwia dostanie się na nowy poziom w Lochu Pająków, jak również w Twierdzy Czerwonego Smoka. Wystarczy pokazać go odpowiedniemu strażnikowi. Przedmiot ten jest niezdatny do handlu.
 76020	Eliksir Poszukiwacza	Poprawia jakość przedmiotów przeznaczonych do badań, co powoduje zwiększenie szansy na ich przyjęcie. Przedmiot ten jest niezdatny do handlu.
 76021	Eliksir Słońca (M)	Automatycznie regeneruje Twoje PŻ. Zawiera 100.000 PŻ. Przedmiot ten jest niezdatny do handlu.
 76022	Eliksir Słońca (Ś)	Automatycznie regeneruje Twoje PŻ. Zawiera 3.000.000 PŻ. Przedmiot ten jest niezdatny do handlu.

@@ -76,8 +76,6 @@ class Controls:
             (widget.Show if self.shown else widget.Hide)()
         self.inventory.SetSize(self.inventory.GetWidth(),self.closed_height+offset)
         self.board.SetSize(self.inventory.GetWidth(),self.closed_height+offset)
-        if self.inventory.wndBelt:
-            self.inventory.wndBelt.AdjustPositionAndSize()
 
     def Confirm(self,action,label):
         self.CloseDialog()

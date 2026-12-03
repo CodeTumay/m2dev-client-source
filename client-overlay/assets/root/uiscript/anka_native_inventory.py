@@ -65,6 +65,13 @@ window = {
 					(
 
 						{
+							"name" : "EquipmentBacking",
+							"type" : "bar",
+							"style" : ("not_pick",),
+							"x" : 40, "y" : 108, "width" : 35, "height" : 36,
+							"color" : 0xff1a170f,
+						},
+						{
 							"name" : "EquipmentSlot",
 							"type" : "slot",
 
@@ -91,22 +98,7 @@ window = {
 										## »ő ąÝÁö2
 										# {"index":item.EQUIPMENT_RING2, "x":75, "y":106, "width":32, "height":32},
 										## »ő ş§Ć®
-										{"index":item.EQUIPMENT_BELT, "x":39, "y":106, "width":32, "height":32},
 									),
-						},
-						## Item Shop
-						{
-							"name" : "ItemShopButton",
-							"type" : "button",
-
-							"x" : 114,
-							"y" : 107,
-
-							"tooltip_text" : "Nesne Market" if uiScriptLocale.LOCALE_UISCRIPT_PATH.lower().find("/tr/") >= 0 else "Item Shop",
-
-							"default_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_01.tga",
-							"over_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_02.tga",
-							"down_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_03.tga",
 						},
 						## MallButton
 						{
@@ -116,7 +108,7 @@ window = {
 							"x" : 118,
 							"y" : 148,
 
-							"tooltip_text" : "Market Teslimati" if uiScriptLocale.LOCALE_UISCRIPT_PATH.lower().find("/tr/") >= 0 else "Item Shop Delivery",
+							"tooltip_text" : "Teslimat Deposu" if uiScriptLocale.LOCALE_UISCRIPT_PATH.lower().find("/tr/") >= 0 else "Delivery Storage",
 
 							"default_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_01.tga",
 							"over_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_02.tga",

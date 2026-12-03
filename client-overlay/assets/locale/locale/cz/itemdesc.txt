@@ -2,87 +2,6 @@
 11902	Smoking	Elegantní mužský oblek, který se nosí na svatbu.
 11903	Svatební šaty	Šaty, které nosí nevěsta na svatbu.
 11904	Svatební šaty	Šaty, které nosí nevěsta na svatbu.
-18000	Lněný opasek +0	
-18001	Lněný opasek +1	
-18002	Lněný opasek +2	
-18003	Lněný opasek +3	
-18004	Lněný opasek +4	
-18005	Lněný opasek +5	
-18006	Lněný opasek +6	
-18007	Lněný opasek +7	
-18008	Lněný opasek +8	
-18009	Lněný opasek +9	
-18010	Kožený opasek +0	
-18011	Kožený opasek +1	
-18012	Kožený opasek +2	
-18013	Kožený opasek +3	
-18014	Kožený opasek +4	
-18015	Kožený opasek +5	
-18016	Kožený opasek +6	
-18017	Kožený opasek +7	
-18018	Kožený opasek +8	
-18019	Kožený opasek +9	
-18020	Velkolepý opasek +0	
-18021	Velkolepý opasek +1	
-18022	Velkolepý opasek +2	
-18023	Velkolepý opasek +3	
-18024	Velkolepý opasek +4	
-18025	Velkolepý opasek +5	
-18026	Velkolepý opasek +6	
-18027	Velkolepý opasek +7	
-18028	Velkolepý opasek +8	
-18029	Velkolepý opasek +9	
-18030	Opasek moudrosti +0	
-18031	Opasek moudrosti +1	
-18032	Opasek moudrosti +2	
-18033	Opasek moudrosti +3	
-18034	Opasek moudrosti +4	
-18035	Opasek moudrosti +5	
-18036	Opasek moudrosti +6	
-18037	Opasek moudrosti +7	
-18038	Opasek moudrosti +8	
-18039	Opasek moudrosti +9	
-18040	Královský opasek +0	
-18041	Královský opasek +1	
-18042	Královský opasek +2	
-18043	Královský opasek +3	
-18044	Královský opasek +4	
-18045	Královský opasek +5	
-18046	Královský opasek +6	
-18047	Královský opasek +7	
-18048	Královský opasek +8	
-18049	Královský opasek +9	
-18050	Opasek stínů +0	
-18051	Opasek stínů +1	
-18052	Opasek stínů +2	
-18053	Opasek stínů +3	
-18054	Opasek stínů +4	
-18055	Opasek stínů +5	
-18056	Opasek stínů +6	
-18057	Opasek stínů +7	
-18058	Opasek stínů +8	
-18059	Opasek stínů +9	
-18060	Runový opasek +0	
-18061	Runový opasek +1	
-18062	Runový opasek +2	
-18063	Runový opasek +3	
-18064	Runový opasek +4	
-18065	Runový opasek +5	
-18066	Runový opasek +6	
-18067	Runový opasek +7	
-18068	Runový opasek +8	
-18069	Runový opasek +9	
-18070	Medvědí opasek +0	
-18071	Medvědí opasek +1	
-18072	Medvědí opasek +2	
-18073	Medvědí opasek +3	
-18074	Medvědí opasek +4	
-18075	Medvědí opasek +5	
-18076	Medvědí opasek +6	
-18077	Medvědí opasek +7	
-18078	Medvědí opasek +8	
-18079	Medvědí opasek +9	
-18900	Kámen Rudého plamene	Zlepšuje bonusy tvého opasku.
 21100		
 21101		
 21102		
@@ -423,7 +342,6 @@
 30324	Pavoučí klíč	Otevírá bránu do líhně pavoučí baronky. Extrémně křehký a po 24 hodinách se rozpadne. Pouze velitel skupiny jej smí použít.
 30325	Pavoučí klíč	Otevírá bránu do líhně pavoučí baronky. Rozpadne se po 24 hodinách. Pouze velitel skupiny jej smí použít.
 30326	Jed pavoučí královny	Tento výměšek pavoučí královny je nutný pro výrobu pavoučího klíče.
-30327	Pavoučí píšťalka	Melodie z tohoto nástroje přiláká pavoučí baronku.
 30329	Zlaté ozubené kolo	Spouští skrytý mechanismus v náhrobku Isfet.
 30330	Kámen Maat	Maat, bohyně spravedlnosti, podporuje řád proti chaosu.
 30331	Mrazivý klíč	Tento klíč je chladný jako led a umožňuje přístup do třetího podlaží Nemerovy strážní věže. Mohou jej použít pouze šamani.
@@ -2434,7 +2352,6 @@
 76016	Požehnaný pergamen	Odstraní riziko, že se předmět při zlepšování rozbije. V tomto případě se sníží jeho kvalita o 1. S předmětem nelze obchodovat.
 76017	Lektvar útoku +10	Zvýší rychlost útoku na 30 minut o 10 %. S předmětem nelze obchodovat.
 76018	Lektvar útoku +15	Zvýší tvojí rychlost útoku na 30 minut o 15 %. S předmětem nelze obchodovat.
-76019	Propustka	Můžeš vstoupit na další úroveň pavoučího podzemí nebo do Pevnosti Červeného draka, když ukážeš tuto propustku příslušnému strážci. S předmětem nelze obchodovat.
 76020	Výzkumníkův elixír	Zvyšuje kvalitu zkoumaných věcí, které máte nasbírat, čímž zvyšuje šanci, že budou akceptovány. S předmětem nelze obchodovat.
 76021	Elixír Slunce (M)	Automaticky doplní tvoje ZB. Obsahuje 100.000 ZB. S předmětem nelze obchodovat.
 76022	Elixír Slunce (S)	Automaticky doplní tvoje ZB. Obsahuje 3.000.000 ZB. S předmětem nelze obchodovat.

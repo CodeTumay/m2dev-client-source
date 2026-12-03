@@ -2,87 +2,6 @@
 11902	Smoking	En elegant smoking som en mand kan bære til et bryllup.
 11903	Brudekjole	En flot kjole der bæres til bryllup.
 11904	Brudekjole	En flot kjole der bæres til bryllup.
-18000	Hør bælte +0	
-18001	Hør bælte +1	
-18002	Hør bælte +2	
-18003	Hør bælte +3	
-18004	Hør bælte +4	
-18005	Hør bælte +5	
-18006	Hør bælte +6	
-18007	Hør bælte +7	
-18008	Hør bælte +8	
-18009	Hør bælte +9	
-18010	Læder bælte +0	
-18011	Læder bælte +1	
-18012	Læder bælte +2	
-18013	Læder bælte +3	
-18014	Læder bælte +4	
-18015	Læder bælte +5	
-18016	Læder bælte +6	
-18017	Læder bælte +7	
-18018	Læder bælte +8	
-18019	Læder bælte +9	
-18020	Storslået bælte +0	
-18021	Storslået bælte +1	
-18022	Storslået bælte +2	
-18023	Storslået bælte +3	
-18024	Storslået bælte +4	
-18025	Storslået bælte +5	
-18026	Storslået bælte +6	
-18027	Storslået bælte +7	
-18028	Storslået bælte +8	
-18029	Storslået bælte +9	
-18030	Visdommens bælte +0	
-18031	Visdommens bælte +1	
-18032	Visdommens bælte +2	
-18033	Visdommens bælte +3	
-18034	Visdommens bælte +4	
-18035	Visdommens bælte +5	
-18036	Visdommens bælte +6	
-18037	Visdommens bælte +7	
-18038	Visdommens bælte +8	
-18039	Visdommens bælte +9	
-18040	Kongens bælte +0	
-18041	Kongens bælte +1	
-18042	Kongens bælte +2	
-18043	Kongens bælte +3	
-18044	Kongens bælte +4	
-18045	Kongens bælte +5	
-18046	Kongens bælte +6	
-18047	Kongens bælte +7	
-18048	Kongens bælte +8	
-18049	Kongens bælte +9	
-18050	Skygge bælte +0	
-18051	Skygge bælte +1	
-18052	Skygge bælte +2	
-18053	Skygge bælte +3	
-18054	Skygge bælte +4	
-18055	Skygge bælte +5	
-18056	Skygge bælte +6	
-18057	Skygge bælte +7	
-18058	Skygge bælte +8	
-18059	Skygge bælte +9	
-18060	Rune bælte +0	
-18061	Rune bælte +1	
-18062	Rune bælte +2	
-18063	Rune bælte +3	
-18064	Rune bælte +4	
-18065	Rune bælte +5	
-18066	Rune bælte +6	
-18067	Rune bælte +7	
-18068	Rune bælte +8	
-18069	Rune bælte +9	
-18070	Karlsvognens bælte +0	
-18071	Karlsvognens bælte +1	
-18072	Karlsvognens bælte +2	
-18073	Karlsvognens bælte +3	
-18074	Karlsvognens bælte +4	
-18075	Karlsvognens bælte +5	
-18076	Karlsvognens bælte +6	
-18077	Karlsvognens bælte +7	
-18078	Karlsvognens bælte +8	
-18079	Karlsvognens bælte +9	
-18900	Rød flamme sten	Forbedrer dit bæltes bonusser.
 21100		
 21101		
 21102		
@@ -423,7 +342,6 @@
 30324	Spindlernes Nøgle	Åbner porten til baronessens Yngel-hule. Yderst skrøbelig, den opløses efter 24 timer. Kan kun bruges af gruppeledere.
 30325	Spindlernes Nøgle	Åbner porten til Baronessens Yngle-grotte. Opløses efter 24 timer. Kan kun bruges af gruppe ledere.
 30326	Edderkop-Dronnings Gift	Sekretet fra Edderkoppe dronningen er nødvendigt til fremstillingen af Spindlernes Nøgle.
-30327	Spindlernes Fløjte	Dette instruments sang lokker Edderkoppe-baronessen frem.
 30329	Gyldent tandhjul	Trigger den skjulte mekanisme i Isfet stål.
 30330	Maat sten	Som gudinden af retfædighed, Maat stræber efter orden blandt kaos.
 30331	Frost nøgle	Denne nøgle er kold, som is, og giver adgang til 3. sal af Nemeres vagttårn. Kan kun blive brugt af Shamaner.
@@ -2434,7 +2352,6 @@
 76016	Velsignelses dokument	Eliminere risikoen for at en genstand går i stykker når en forbedring fejler. I stedet for ødelæggelsen falder kvaliteten med 1. Ikke omsættelig.
 76017	Angrebs eliksir +10	Forøg din angrebs hastighed med 10% i 30 minutter. Ikke omsættelig.
 76018	Angrebs eliksir +15	Forøger din angrebs hastighed med 15% i 30 minutter. Ikke omsættelig.
-76019	Passage dokument	Hvis du viser dette passage dokument til vagten, vil du være i stand til at komme ind til en yderligere egn af ederkoppe-grotten, samt den røde drages fort. Ikke omsættelig.
 76020	Forskerens eliksir	Øger kvaliteten af de samlede forskningsobjekter og dermed også deres accepterings-sandsynlighed. Ikke omsættelig.
 76021	Sol Eliksir (L)	Fylder automatisk din HP. Indeholder 100.000 HP. Ikke omsættelig.
 76022	Sol Eliksir (M)	Fylder automatisk din HP. Indeholder 3,000,000 HP. Ikke omsættelig.

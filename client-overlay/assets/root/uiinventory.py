@@ -99,179 +99,23 @@ class CostumeWindow(ui.ScriptWindow):
 
 		self.wndEquip.RefreshSlot()
 		
-class BeltInventoryWindow(ui.ScriptWindow):
-
-	def __init__(self, wndInventory):
-		import exception
-		
-		if not app.ENABLE_NEW_EQUIPMENT_SYSTEM:			
-			exception.Abort("What do you do?")
-			return
-
-		if not wndInventory:
-			exception.Abort("wndInventory parameter must be set to InventoryWindow")
-			return						
-			 	 
-		ui.ScriptWindow.__init__(self)
-
-		self.AddFlag("float")
-
-		self.isLoaded = 0
-		self.wndInventory = wndInventory
-		
-		self.wndBeltInventoryLayer = None
-		self.wndBeltInventorySlot = None
-		self.expandBtn = None
-		self.minBtn = None
-
-		self.__LoadWindow()
-
-	def __del__(self):
-		ui.ScriptWindow.__del__(self)
-
-	def Show(self, openBeltSlot = False):
-		self.__LoadWindow()
-		self.RefreshSlot()
-
-		ui.ScriptWindow.Show(self)
-		
-		if openBeltSlot:
-			self.OpenInventory()
-		else:
-			self.CloseInventory()
-
-	def Close(self):
-		self.Hide()
-
-	def Destroy(self):
-		self.Hide()
-		self.ClearDictionary()
-		self.wndBeltInventoryLayer = None
-		self.wndBeltInventorySlot = None
-		self.expandBtn = None
-		self.minBtn = None
-		self.wndInventory = None
-
-	def IsOpeningInventory(self):
-		return self.wndBeltInventoryLayer.IsShow()
-		
-	def OpenInventory(self):
-		self.wndBeltInventoryLayer.Show()
-		self.expandBtn.Hide()
-
-		if app.IsRTL() == 0:
-			self.AdjustPositionAndSize()
-
-	def CloseInventory(self):
-		self.wndBeltInventoryLayer.Hide()
-		self.expandBtn.Show()
-
-		if app.IsRTL() == 0:
-			self.AdjustPositionAndSize()
-
-	## Calculate and return BASE position based on current inventory position. Hard-coded numbers are unavoidable.
-	def GetBasePosition(self):
-		x, y = self.wndInventory.GetGlobalPosition()
-		return x - 148, y + 241
-		
-	def AdjustPositionAndSize(self):
-		bx, by = self.GetBasePosition()
-		
-		if self.IsOpeningInventory():			
-			self.SetPosition(bx, by)
-			self.SetSize(self.ORIGINAL_WIDTH, self.GetHeight())
-			
-		else:
-			self.SetPosition(bx + 138, by)
-			self.SetSize(10, self.GetHeight())
-
-	def __LoadWindow(self):
-		if self.isLoaded == 1:
-			return
-
-		self.isLoaded = 1
-
-		try:
-			pyScrLoader = ui.PythonScriptLoader()
-			pyScrLoader.LoadScriptFile(self, "UIScript/BeltInventoryWindow.py")
-		except:
-			import exception
-			exception.Abort("CostumeWindow.LoadWindow.LoadObject")
-
-		try:
-			self.ORIGINAL_WIDTH = self.GetWidth()
-			wndBeltInventorySlot = self.GetChild("BeltInventorySlot")
-			self.wndBeltInventoryLayer = self.GetChild("BeltInventoryLayer")
-			self.expandBtn = self.GetChild("ExpandBtn")
-			self.minBtn = self.GetChild("MinimizeBtn")
-			
-			self.expandBtn.SetEvent(ui.__mem_func__(self.OpenInventory))
-			self.minBtn.SetEvent(ui.__mem_func__(self.CloseInventory))
-
-			if app.IsRTL() :
-				self.expandBtn.SetPosition(self.expandBtn.GetWidth() - 2, 15)
-				self.wndBeltInventoryLayer.SetPosition(self.wndBeltInventoryLayer.GetWidth() - 5, 0)
-				self.minBtn.SetPosition(self.minBtn.GetWidth() + 3, 15)
-
-			for i in range(item.BELT_INVENTORY_SLOT_COUNT):
-				slotNumber = item.BELT_INVENTORY_SLOT_START + i
-				wndBeltInventorySlot.SetCoverButton(slotNumber,	"d:/ymir work/ui/game/quest/slot_button_01.sub",\
-											"d:/ymir work/ui/game/quest/slot_button_01.sub",\
-											"d:/ymir work/ui/game/quest/slot_button_01.sub",\
-											"d:/ymir work/ui/game/belt_inventory/slot_disabled.tga", False, False)
-			
-		except:
-			import exception
-			exception.Abort("CostumeWindow.LoadWindow.BindObject")
-
-		## Equipment
-		wndBeltInventorySlot.SetOverInItemEvent(ui.__mem_func__(self.wndInventory.OverInItem))
-		wndBeltInventorySlot.SetOverOutItemEvent(ui.__mem_func__(self.wndInventory.OverOutItem))
-		wndBeltInventorySlot.SetUnselectItemSlotEvent(ui.__mem_func__(self.wndInventory.UseItemSlot))
-		wndBeltInventorySlot.SetUseSlotEvent(ui.__mem_func__(self.wndInventory.UseItemSlot))						
-		wndBeltInventorySlot.SetSelectEmptySlotEvent(ui.__mem_func__(self.wndInventory.SelectEmptySlot))
-		wndBeltInventorySlot.SetSelectItemSlotEvent(ui.__mem_func__(self.wndInventory.SelectItemSlot))
-
-		self.wndBeltInventorySlot = wndBeltInventorySlot
-
-	def RefreshSlot(self):
-		getItemVNum=player.GetItemIndex
-		
-		for i in range(item.BELT_INVENTORY_SLOT_COUNT):
-			slotNumber = item.BELT_INVENTORY_SLOT_START + i
-			self.wndBeltInventorySlot.SetItemSlot(slotNumber, getItemVNum(slotNumber), player.GetItemCount(slotNumber))
-			self.wndBeltInventorySlot.SetAlwaysRenderCoverButton(slotNumber, True)
-			
-			avail = "0"
-			
-			if player.IsAvailableBeltInventoryCell(slotNumber):
-				self.wndBeltInventorySlot.EnableCoverButton(slotNumber)				
-			else:
-				self.wndBeltInventorySlot.DisableCoverButton(slotNumber)				
-
-		self.wndBeltInventorySlot.RefreshSlot()
-
-		
 class InventoryWindow(ui.ScriptWindow):
 
-	USE_TYPE_TUPLE = ("USE_CLEAN_SOCKET", "USE_CHANGE_ATTRIBUTE", "USE_ADD_ATTRIBUTE", "USE_ADD_ATTRIBUTE2", "USE_ADD_ACCESSORY_SOCKET", "USE_PUT_INTO_ACCESSORY_SOCKET", "USE_PUT_INTO_BELT_SOCKET", "USE_PUT_INTO_RING_SOCKET")
+	USE_TYPE_TUPLE = ("USE_CLEAN_SOCKET", "USE_CHANGE_ATTRIBUTE", "USE_ADD_ATTRIBUTE", "USE_ADD_ATTRIBUTE2", "USE_ADD_ACCESSORY_SOCKET", "USE_PUT_INTO_ACCESSORY_SOCKET", "USE_PUT_INTO_RING_SOCKET")
 
 	questionDialog = None
 	tooltipItem = None
 	wndCostume = None
-	wndBelt = None
 	dlgPickMoney = None
 	
 	sellingSlotNumber = -1
 	isLoaded = 0
 	isOpenedCostumeWindowWhenClosingInventory = 0		# Whether costume window was open when closing inventory
-	isOpenedBeltWindowWhenClosingInventory = 0		# Whether belt inventory was open when closing inventory
 
 	def __init__(self):
 		self.isDestroyed = False
 		ui.ScriptWindow.__init__(self)
 
-		self.isOpenedBeltWindowWhenClosingInventory = 0		# Whether belt inventory was open when closing inventory
 
 		self.__LoadWindow()
 
@@ -289,9 +133,6 @@ class InventoryWindow(ui.ScriptWindow):
 		if self.isOpenedCostumeWindowWhenClosingInventory and self.wndCostume:
 			self.wndCostume.Show() 
 
-		# If belt inventory was open when closing inventory, open it again.
-		if self.wndBelt:
-			self.wndBelt.Show(self.isOpenedBeltWindowWhenClosingInventory)
 
 	def BindInterfaceClass(self, interface):
 		self.interface = interface
@@ -317,7 +158,6 @@ class InventoryWindow(ui.ScriptWindow):
 			self.wndMoney = self.GetChild("Money")
 			self.wndMoneySlot = self.GetChild("Money_Slot")
 			self.mallButton = self.GetChild2("MallButton")
-			self.ItemShopButton = self.GetChild2("ItemShopButton")
 			self.costumeButton = self.GetChild2("CostumeButton")
 			
 			self.inventoryTab = [self.GetChild("Inventory_Tab_%02d" % (page+1)) for page in range(player.INVENTORY_PAGE_COUNT)]
@@ -331,12 +171,6 @@ class InventoryWindow(ui.ScriptWindow):
 				self.costumeButton.Destroy()
 				self.costumeButton = 0
 
-			# Belt Inventory Window
-			self.wndBelt = None
-			
-			if app.ENABLE_NEW_EQUIPMENT_SYSTEM:
-				self.wndBelt = BeltInventoryWindow(self)
-			
 		except:
 			import exception
 			exception.Abort("InventoryWindow.LoadWindow.BindObject")
@@ -393,8 +227,6 @@ class InventoryWindow(ui.ScriptWindow):
 		if self.mallButton:
 			self.mallButton.SetEvent(ui.__mem_func__(self.ClickMallButton))
 
-		if self.ItemShopButton:
-			self.ItemShopButton.SetEvent(ui.__mem_func__(self.ClickItemShopButton))
 		
 		# Costume Button
 		if self.costumeButton:
@@ -440,7 +272,6 @@ class InventoryWindow(ui.ScriptWindow):
 		self.wndMoneySlot = 0
 		self.questionDialog = None
 		self.mallButton = None
-		self.ItemShopButton = None
 		self.costumeButton = None
 		self.interface = None
 
@@ -448,9 +279,6 @@ class InventoryWindow(ui.ScriptWindow):
 			self.wndCostume.Destroy()
 			self.wndCostume = 0
 			
-		if self.wndBelt:
-			self.wndBelt.Destroy()
-			self.wndBelt = None
 			
 		self.inventoryTab = []
 		self.equipmentTab = []
@@ -467,9 +295,6 @@ class InventoryWindow(ui.ScriptWindow):
 			self.isOpenedCostumeWindowWhenClosingInventory = self.wndCostume.IsShow()			# Was costume window open when inventory was closed?
 			self.wndCostume.Close()
  
-		if self.wndBelt:
-			self.isOpenedBeltWindowWhenClosingInventory = self.wndBelt.IsOpeningInventory()		# Was belt inventory open when inventory was closed?
-			self.wndBelt.Close()
   
 		if self.dlgPickMoney:
 			self.dlgPickMoney.Close()
@@ -496,9 +321,6 @@ class InventoryWindow(ui.ScriptWindow):
 	def ClickMallButton(self):
 		print("click_mall_button")
 		net.SendChatPacket("/click_mall")
-
-	def ClickItemShopButton(self):
-		net.SendChatPacket("/in_game_mall")
 
 	def ClickCostumeButton(self):
 		print("Click Costume Button")
@@ -544,7 +366,7 @@ class InventoryWindow(ui.ScriptWindow):
 		mouseModule.mouseController.AttachObject(self, player.SLOT_TYPE_INVENTORY, itemSlotIndex, selectedItemVNum, count)
 
 	def __InventoryLocalSlotPosToGlobalSlotPos(self, local):
-		if player.IsEquipmentSlot(local) or player.IsCostumeSlot(local) or (app.ENABLE_NEW_EQUIPMENT_SYSTEM and player.IsBeltInventorySlot(local)):
+		if player.IsEquipmentSlot(local) or player.IsCostumeSlot(local):
 			return local
 
 		return self.inventoryPageIndex*player.INVENTORY_PAGE_SIZE + local
@@ -598,8 +420,6 @@ class InventoryWindow(ui.ScriptWindow):
 		else:
 			self.wndItem.RefreshSlot()
 
-		if self.wndBelt:
-			self.wndBelt.RefreshSlot()
 
 	def RefreshEquipSlotWindow(self):
 		getItemVNum=player.GetItemIndex
@@ -613,13 +433,11 @@ class InventoryWindow(ui.ScriptWindow):
 			setItemVNum(slotNumber, getItemVNum(slotNumber), itemCount)
 
 		if app.ENABLE_NEW_EQUIPMENT_SYSTEM:
-			for i in range(player.NEW_EQUIPMENT_SLOT_COUNT):
-				slotNumber = player.NEW_EQUIPMENT_SLOT_START + i
+			for slotNumber in (item.EQUIPMENT_RING1, item.EQUIPMENT_RING2):
 				itemCount = getItemCount(slotNumber)
 				if itemCount <= 1:
 					itemCount = 0
 				setItemVNum(slotNumber, getItemVNum(slotNumber), itemCount)
-				print(("ENABLE_NEW_EQUIPMENT_SYSTEM", slotNumber, itemCount, getItemVNum(slotNumber)))
 				
 
 
@@ -1187,8 +1005,6 @@ class InventoryWindow(ui.ScriptWindow):
 		if None != self.tooltipItem:
 			self.tooltipItem.SetTop()
 
-		if self.wndBelt:
-			self.wndBelt.SetTop()
 
 	def OnPressEscapeKey(self):
 		self.Close()
@@ -1265,9 +1081,3 @@ class InventoryWindow(ui.ScriptWindow):
 		if app.ENABLE_DRAGON_SOUL_SYSTEM:
 			self.wndDragonSoulRefine = wndDragonSoulRefine
 			
-	def OnMoveWindow(self, x, y):
-#		print "Inventory Global Pos : ", self.GetGlobalPosition()
-		if self.wndBelt:
-#			print "Belt Global Pos : ", self.wndBelt.GetGlobalPosition()
-			self.wndBelt.AdjustPositionAndSize()
-						

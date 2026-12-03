@@ -1,3 +1,5 @@
 icon
 metin2_patch_ds
 metin2_patch_dss_box
+metin2_patch_sd
+metin2_patch_w21_etc

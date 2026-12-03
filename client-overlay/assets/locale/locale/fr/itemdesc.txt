@@ -2,87 +2,6 @@
 11902	Smoking	Un costume noir pour un homme se rendant à un mariage.
 11903	Robe de mariée	Une robe extraordinaire pour une femme se rendant à un mariage.
 11904	Robe de mariée	Une robe extraordinaire pour une femme se rendant à un mariage.
-18000	Ceinture en lin+0	
-18001	Ceinture en lin+1	
-18002	Ceinture en lin+2	
-18003	Ceinture en lin+3	
-18004	Ceinture en lin+4	
-18005	Ceinture en lin+5	
-18006	Ceinture en lin+6	
-18007	Ceinture en lin+7	
-18008	Ceinture en lin+8	
-18009	Ceinture en lin+9	
-18010	Ceinture en cuir+0	
-18011	Ceinture en cuir+1	
-18012	Ceinture en cuir+2	
-18013	Ceinture en cuir+3	
-18014	Ceinture en cuir+4	
-18015	Ceinture en cuir+5	
-18016	Ceinture en cuir+6	
-18017	Ceinture en cuir+7	
-18018	Ceinture en cuir+8	
-18019	Ceinture en cuir+9	
-18020	Ceinture d'apparat+0	
-18021	Ceinture d'apparat+1	
-18022	Ceinture d'apparat+2	
-18023	Ceinture d'apparat+3	
-18024	Ceinture d'apparat+4	
-18025	Ceinture d'apparat+5	
-18026	Ceinture d'apparat+6	
-18027	Ceinture d'apparat+7	
-18028	Ceinture d'apparat+8	
-18029	Ceinture d'apparat+9	
-18030	Ceinture de sagesse+0	
-18031	Ceinture de sagesse+1	
-18032	Ceinture de sagesse+2	
-18033	Ceinture de sagesse+3	
-18034	Ceinture de sagesse+4	
-18035	Ceinture de sagesse+5	
-18036	Ceinture de sagesse+6	
-18037	Ceinture de sagesse+7	
-18038	Ceinture de sagesse+8	
-18039	Ceinture de sagesse+9	
-18040	Ceinture royale+0	
-18041	Ceinture royale+1	
-18042	Ceinture royale+2	
-18043	Ceinture royale+3	
-18044	Ceinture royale+4	
-18045	Ceinture royale+5	
-18046	Ceinture royale+6	
-18047	Ceinture royale+7	
-18048	Ceinture royale+8	
-18049	Ceinture royale+9	
-18050	Ceinture ténébreuse+0	
-18051	Ceinture ténébreuse+1	
-18052	Ceinture ténébreuse+2	
-18053	Ceinture ténébreuse+3	
-18054	Ceinture ténébreuse+4	
-18055	Ceinture ténébreuse+5	
-18056	Ceinture ténébreuse+6	
-18057	Ceinture ténébreuse+7	
-18058	Ceinture ténébreuse+8	
-18059	Ceinture ténébreuse+9	
-18060	Ceinture runique+0	
-18061	Ceinture runique+1	
-18062	Ceinture runique+2	
-18063	Ceinture runique+3	
-18064	Ceinture runique+4	
-18065	Ceinture runique+5	
-18066	Ceinture runique+6	
-18067	Ceinture runique+7	
-18068	Ceinture runique+8	
-18069	Ceinture runique+9	
-18070	Ceinture Grande Ourse+0	
-18071	Ceinture Grande Ourse+1	
-18072	Ceinture Grande Ourse+2	
-18073	Ceinture Grande Ourse+3	
-18074	Ceinture Grande Ourse+4	
-18075	Ceinture Grande Ourse+5	
-18076	Ceinture Grande Ourse+6	
-18077	Ceinture Grande Ourse+7	
-18078	Ceinture Grande Ourse+8	
-18079	Ceinture Grande Ourse+9	
-18900	Pierre à flammes rouges	Renforce les bonus de votre ceinture.
 22000	Parchemin de Ville	Le parchemin vous permet de retourner à la ville.
 22010	Parchemin Retour	Le Parchemin de Retour vous permet de marquer d'un drapeau une place spécifique et d'y retourner plus tard.
 25040	Parchemin de Bénédiction	Écarte le risque qu'un objet soit détruit si son amélioration échoue. Dans ce cas, la qualité de l'objet sera réduite de 1.
@@ -377,7 +296,6 @@
 30324	Clé des araignées	Ouvre la porte de la caverne du nid de la baronne. Très fragile, se désagrège au bout de 24 heures. Ne peut être utilisée que par un chef de groupe.
 30325	Clé des araignées	Ouvre la porte vers la caverne du nid de la baronne. Se désagrège au bout de 24 heures. Ne peut être utilisée que par le chef de groupe.
 30326	Poison de reine Araignée	La sécrétion de la reine Araignée est nécessaire pour la fabrication de la clé des araignées.
-30327	Flûte de l'araignée	Le son de cet instrument attire la baronne araignée.
 30329	Pignon doré	Déclenchez le mécanisme dissimulé dans la stèle de l'Isfet.
 30330	Pierre de Maât	En tant que déesse de la justice, Maât remet de l'ordre dans le chaos.
 30500	Pointe à graver - rubis	Outil de raffinage pour votre arme.
@@ -2054,7 +1972,6 @@
 76016	Parchemin de Bénédiction	Écarte le risque qu'un objet soit détruit si son amélioration échoue. Dans ce cas, la qualité de l'objet sera réduite de 1. Ne peut être vendu.
 76017	Potion d'attaque +10	Augmente votre vitesse d'attaque de 10 % durant 30 minutes. Ne peut être vendue.
 76018	Potion d'attaque +15	Augmente votre vitesse d'attaque de 15 % durant 30 minutes. Ne peut être vendue.
-76019	Ticket	Remettez ce ticket au gardien pour pouvoir pénétrer à l'étage suivant du Donjon aux araignées et de la Forteresse du dragon rouge. Ne peut être vendu.
 76020	Élixir du chercheur	Améliore la qualité des objets de recherche que vous avez collectés, augmentant ainsi la probabilité qu'ils soient acceptés. Ne peut être vendu.
 76021	Élixir du soleil (p)	Régénère automatiquement vos PV. Contient 100 000 PV. Ne peut être vendu.
 76022	Élixir du soleil (m)	Régénère automatiquement vos PV. Contient 3 000 000 PV. Ne peut être vendu.

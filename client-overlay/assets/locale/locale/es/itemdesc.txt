@@ -2,87 +2,6 @@
 11902	Esmoquin	Un traje elegante para llevar en una boda.
 11903	Vestido de Boda	Un vestido especial de mujer para llevar en su boda.
 11904	Vestido de Boda	Un vestido especial de mujer para llevar en su boda.
-18000	Cinto de lino +0	
-18001	Cinto de lino +1	
-18002	Cinto de lino +2	
-18003	Cinto de lino +3	
-18004	Cinto de lino +4	
-18005	Cinto de lino +5	
-18006	Cinto de lino +6	
-18007	Cinto de lino +7	
-18008	Cinto de lino +8	
-18009	Cinto de lino +9	
-18010	Cinto de cuero +0	
-18011	Cinto de cuero +1	
-18012	Cinto de cuero +2	
-18013	Cinto de cuero +3	
-18014	Cinto de cuero +4	
-18015	Cinto de cuero +5	
-18016	Cinto de cuero +6	
-18017	Cinto de cuero +7	
-18018	Cinto de cuero +8	
-18019	Cinto de cuero +9	
-18020	Cinto elegante +0	
-18021	Cinto elegante +1	
-18022	Cinto elegante +2	
-18023	Cinto elegante +3	
-18024	Cinto elegante +4	
-18025	Cinto elegante +5	
-18026	Cinto elegante +6	
-18027	Cinto elegante +7	
-18028	Cinto elegante +8	
-18029	Cinto elegante +9	
-18030	Cinto de sabiduría +0	
-18031	Cinto de sabiduría +1	
-18032	Cinto de sabiduría +2	
-18033	Cinto de sabiduría +3	
-18034	Cinto de sabiduría +4	
-18035	Cinto de sabiduría +5	
-18036	Cinto de sabiduría +6	
-18037	Cinto de sabiduría +7	
-18038	Cinto de sabiduría +8	
-18039	Cinto de sabiduría +9	
-18040	Cinto real +0	
-18041	Cinto real +1	
-18042	Cinto real +2	
-18043	Cinto real +3	
-18044	Cinto real +4	
-18045	Cinto real +5	
-18046	Cinto real +6	
-18047	Cinto real +7	
-18048	Cinto real +8	
-18049	Cinto real +9	
-18050	Cinto sombrío +0	
-18051	Cinto sombrío +1	
-18052	Cinto sombrío +2	
-18053	Cinto sombrío +3	
-18054	Cinto sombrío +4	
-18055	Cinto sombrío +5	
-18056	Cinto sombrío +6	
-18057	Cinto sombrío +7	
-18058	Cinto sombrío +8	
-18059	Cinto sombrío +9	
-18060	Cinto rúnico +0	
-18061	Cinto rúnico +1	
-18062	Cinto rúnico +2	
-18063	Cinto rúnico +3	
-18064	Cinto rúnico +4	
-18065	Cinto rúnico +5	
-18066	Cinto rúnico +6	
-18067	Cinto rúnico +7	
-18068	Cinto rúnico +8	
-18069	Cinto rúnico +9	
-18070	Cinto de la Osa Mayor +0	
-18071	Cinto de la Osa Mayor +1	
-18072	Cinto de la Osa Mayor +2	
-18073	Cinto de la Osa Mayor +3	
-18074	Cinto de la Osa Mayor +4	
-18075	Cinto de la Osa Mayor +5	
-18076	Cinto de la Osa Mayor +6	
-18077	Cinto de la Osa Mayor +7	
-18078	Cinto de la Osa Mayor +8	
-18079	Cinto de la Osa Mayor +9	
-18900	Piedra roja en llamas	Refuerza las bonificaciones de tu cinturón.
 21100		
 21101		
 21102		
@@ -423,7 +342,6 @@
 30324	Llave Arácnida	Abre la puerta al cubil de la Baronesa Araña. Es extremadamente frágil y se desintegra tras 24 horas. Solamente la puede utilizar el líder del grupo.
 30325	Llave Arácnida	Abre la puerta al cubil de la Baronesa Araña. Se desintegra tras 24 horas. Solamente la puede utilizar el líder del grupo.
 30326	Veneno de la Reina Araña	Para fabricar la Llave Arácnida se necesitan secreciones de la Reina Araña.
-30327	Silbato Arácnido	La música de este instrumento atrae a la Baronesa Araña.
 30329	Engranaje dorado	Activad el mecanismo oculto en la Estela de Isfet.
 30330	Piedra de Maat	Como diosa de la justicia, Maat se encarga de poner orden en el caos.
 30331	Llave de escarcha	La llave está fría como el hielo y abre el tercer piso de la Torre de vigilancia de Nemere. Solo la pueden utilizar los Chamanes.
@@ -2434,7 +2352,6 @@
 76016	Pergamino Bendición	Elimina el riesgo de destruir un objeto si la mejora falla. El coste de esto es que la calidad es reducida en 1 punto. Objeto del Baúl de Nivel, no comerciable.
 76017	Poción de Ataque +10	Incrementa tu velocidad de ataque en un 10% durante 30 minutos. No comerciable.
 76018	Poción de Ataque +15	Incrementa tu velocidad de ataque en un 15% durante 30 minutos. No comerciable.
-76019	Tique de entrada	Si le muestras este Tique de entrada al respectivo guardián, podrás acceder al siguiente piso de la Mazmorra de las Arañas así como a la Fortaleza del Dragón Rojo. No comerciable.
 76020	Elixir del Investigador	Mejora la calidad de los objetos de investigación que has recogido, por consiguiente incrementa la probabilidad de que sean aceptados. No comerciable.
 76021	Elixir del Sol (P)	Rellena automáticamente tus HP. Contiene 100 000 HP. No comerciable.
 76022	Elixir del Sol (M)	Rellena automáticamente tus HP. Contiene 3 000 000 HP. No comerciable.
