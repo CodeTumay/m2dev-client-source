@@ -42,6 +42,7 @@ target_link_libraries(UserInterface
 	dmoguids
 	ddraw
 	version
+	advapi32
 	Dbghelp
 )
 

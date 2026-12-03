@@ -201,6 +201,9 @@ class LoginWindow(ui.ScriptWindow):
 			dbg.TraceError("SelectCharacterWindow.Open - __LoadScript Error")
 			return
 
+		from saved_accounts import SavedAccounts
+		self.savedAccounts = SavedAccounts(self)
+
 		screenWidth, screenHeight = wndMgr.GetScreenWidth(), wndMgr.GetScreenHeight()
 		for name in ("bg1", "bg2"):
 			panel = self.GetChild(name)
@@ -261,9 +264,16 @@ class LoginWindow(ui.ScriptWindow):
 				self.__RefreshServerList()
 				self.__OpenServerBoard()
 
+		self.savedAccounts.Place(self.loginBoard)
+		if self.loginBoard.IsShow() and not app.loggined and not self.stream.isAutoLogin:
+			self.savedAccounts.Show()
 		app.ShowCursor()
 
 	def Close(self):
+
+		if getattr(self, "savedAccounts", None):
+			self.savedAccounts.Destroy()
+			self.savedAccounts = None
 
 		if self.connectingDialog:
 			self.connectingDialog.Close()
@@ -870,6 +880,7 @@ class LoginWindow(ui.ScriptWindow):
 		self.serverBoard.Show()
 		self.connectBoard.Hide()
 		self.loginBoard.Hide()
+		self.savedAccounts.Hide()
 
 		if self.virtualKeyboard:
 			self.virtualKeyboard.Hide()
@@ -894,9 +905,13 @@ class LoginWindow(ui.ScriptWindow):
 			self.Connect(self.id, self.pwd)
 			self.connectBoard.Hide()
 			self.loginBoard.Hide()
+			self.savedAccounts.Hide()
 		elif not self.stream.isAutoLogin:
 			self.connectBoard.Show()
 			self.loginBoard.Show()
+			self.savedAccounts.Show()
+		else:
+			self.savedAccounts.Hide()
 
 		## if users have the login infomation, then don't initialize.2005.9 haho
 		if self.idEditLine == None:

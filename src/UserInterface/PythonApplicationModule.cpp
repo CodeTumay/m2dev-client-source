@@ -7,11 +7,122 @@
 
 #include <stb_image.h>
 #include <utf8.h>
+#include <wincred.h>
+#include <memory>
+#include <string_view>
 
 extern D3DXCOLOR g_fSpecularColor;
 extern BOOL bVisibleNotice = true;
 extern BOOL bTestServerFlag = FALSE;
 extern int TWOHANDED_WEWAPON_ATT_SPEED_DECREASE_VALUE = 0;
+
+namespace
+{
+	constexpr wchar_t AccountPrefix[] = L"Aervyron.Game.Account.";
+
+	std::wstring SavedAccountTarget(std::string_view login)
+	{
+		if (login.empty() || login.size() > 30)
+			return {};
+		std::wstring target(AccountPrefix);
+		for (unsigned char c : login)
+		{
+			if (c >= 'A' && c <= 'Z')
+				c += 'a' - 'A';
+			if (!((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '_' || c == '-' || c == '.' || c == '@'))
+				return {};
+			target.push_back(c);
+		}
+		return target;
+	}
+
+	PyObject* appSaveGameAccount(PyObject*, PyObject* args)
+	{
+		const char* login;
+		const char* password;
+		if (!PyArg_ParseTuple(args, "ss", &login, &password))
+			return nullptr;
+
+		auto target = SavedAccountTarget(login);
+		const auto length = strlen(password);
+		if (target.empty() || length == 0 || length > 16)
+			return PyBool_FromLong(false);
+
+		CREDENTIALW credential{};
+		credential.Type = CRED_TYPE_GENERIC;
+		credential.TargetName = target.data();
+		credential.CredentialBlob = reinterpret_cast<LPBYTE>(const_cast<char*>(password));
+		credential.CredentialBlobSize = static_cast<DWORD>(length);
+		credential.Persist = CRED_PERSIST_LOCAL_MACHINE;
+		return PyBool_FromLong(CredWriteW(&credential, 0));
+	}
+
+	PyObject* appListSavedGameAccounts(PyObject*, PyObject*)
+	{
+		DWORD count = 0;
+		PCREDENTIALW* credentials = nullptr;
+		const std::wstring filter = std::wstring(AccountPrefix) + L"*";
+		if (!CredEnumerateW(filter.c_str(), 0, &count, &credentials))
+			return PyList_New(0);
+
+		const std::unique_ptr<PCREDENTIALW, decltype(&CredFree)> entries(credentials, CredFree);
+		PyObject* accounts = PyList_New(0);
+		if (!accounts)
+			return nullptr;
+
+		for (DWORD i = 0; i < count; ++i)
+		{
+			CREDENTIALW& credential = *credentials[i];
+			if (credential.CredentialBlob && credential.CredentialBlobSize)
+				SecureZeroMemory(credential.CredentialBlob, credential.CredentialBlobSize);
+			if (credential.Type != CRED_TYPE_GENERIC || !credential.TargetName)
+				continue;
+
+			const std::wstring_view target(credential.TargetName);
+			constexpr size_t prefixLength = std::wstring_view(AccountPrefix).size();
+			if (target.size() <= prefixLength || target.compare(0, prefixLength, AccountPrefix) != 0)
+				continue;
+			PyObject* login = PyUnicode_FromWideChar(target.data() + prefixLength, target.size() - prefixLength);
+			const int result = login ? PyList_Append(accounts, login) : -1;
+			Py_XDECREF(login);
+			if (result < 0)
+			{
+				Py_DECREF(accounts);
+				return nullptr;
+			}
+		}
+		return accounts;
+	}
+
+	PyObject* appReadSavedGamePassword(PyObject*, PyObject* args)
+	{
+		const char* login;
+		if (!PyArg_ParseTuple(args, "s", &login))
+			return nullptr;
+		const auto target = SavedAccountTarget(login);
+		PCREDENTIALW credential = nullptr;
+		if (target.empty() || !CredReadW(target.c_str(), CRED_TYPE_GENERIC, 0, &credential))
+			return Py_BuildNone();
+
+		const std::unique_ptr<CREDENTIALW, decltype(&CredFree)> entry(credential, CredFree);
+		const DWORD size = credential->CredentialBlobSize;
+		LPBYTE data = credential->CredentialBlob;
+		if (!data || !size)
+			return Py_BuildNone();
+		PyObject* password = size <= 16 ? PyUnicode_DecodeUTF8(reinterpret_cast<const char*>(data), size, nullptr) : Py_BuildNone();
+		SecureZeroMemory(data, size);
+		return password;
+	}
+
+	PyObject* appDeleteSavedGameAccount(PyObject*, PyObject* args)
+	{
+		const char* login;
+		if (!PyArg_ParseTuple(args, "s", &login))
+			return nullptr;
+		const auto target = SavedAccountTarget(login);
+		return PyBool_FromLong(!target.empty() && CredDeleteW(target.c_str(), CRED_TYPE_GENERIC, 0));
+	}
+}
 
 PyObject* appShowWebPage(PyObject* poSelf, PyObject* poArgs)
 {
@@ -1173,6 +1284,10 @@ void initapp()
 {
 	static PyMethodDef s_methods[] =
 	{
+		{ "SaveGameAccount", appSaveGameAccount, METH_VARARGS },
+		{ "ListSavedGameAccounts", appListSavedGameAccounts, METH_NOARGS },
+		{ "ReadSavedGamePassword", appReadSavedGamePassword, METH_VARARGS },
+		{ "DeleteSavedGameAccount", appDeleteSavedGameAccount, METH_VARARGS },
 		// TEXTTAIL_LIVINGTIME_CONTROL
 		{ "SetTextTailLivingTime",		appSetTextTailLivingTime,		METH_VARARGS },
 		// END_OF_TEXTTAIL_LIVINGTIME_CONTROL
