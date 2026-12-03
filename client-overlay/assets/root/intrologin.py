@@ -201,6 +201,22 @@ class LoginWindow(ui.ScriptWindow):
 			dbg.TraceError("SelectCharacterWindow.Open - __LoadScript Error")
 			return
 
+		screenWidth, screenHeight = wndMgr.GetScreenWidth(), wndMgr.GetScreenHeight()
+		for name in ("bg1", "bg2"):
+			panel = self.GetChild(name)
+			panel.LoadImage("d:/ymir work/ui/intro/login/aervyron_login.sub")
+			panel.SetScale(screenWidth / 1024.0, screenHeight / 768.0)
+		self.brandTitle = ui.TextLine()
+		self.brandTitle.SetParent(self)
+		self.brandTitle.SetHorizontalAlignCenter()
+		self.brandTitle.SetPosition(screenWidth // 2, max(30, screenHeight // 9))
+		self.brandTitle.SetFontName("Georgia:%db" % min(58, max(32, screenHeight // 16)))
+		self.brandTitle.SetPackedFontColor(0xFFE7CC91)
+		self.brandTitle.SetOutline()
+		self.brandTitle.SetText(serverInfo.SERVER_NAME.upper())
+		self.brandTitle.AddFlag("not_pick")
+		self.brandTitle.Show()
+
 		# Changed .xml -> .py because pack.Get does not allow .xml extension
 		self.__LoadLoginInfo("loginInfo.py")
 		

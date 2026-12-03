@@ -8,11 +8,21 @@ using System.IO;
 using System.Net;
 using System.Net.Sockets;
 using System.Net.WebSockets;
+using System.Reflection;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Web.Script.Serialization;
+
+[assembly: AssemblyTitle("Aervyron Launcher")]
+[assembly: AssemblyProduct("Aervyron")]
+[assembly: AssemblyDescription("Aervyron oyun başlatıcısı")]
+
+static class GameBrand
+{
+    public const string Name = "Aervyron";
+}
 
 sealed class GameBridge : IDisposable
 {
@@ -29,7 +39,7 @@ sealed class GameBridge : IDisposable
     {
         ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
         var req=(HttpWebRequest)WebRequest.Create("https://oyun.droopshipping.com.tr/healthz");
-        req.UserAgent="M2DevLauncher/1.0";req.Timeout=15000;req.ReadWriteTimeout=15000;req.Proxy=null;
+        req.UserAgent="AervyronLauncher/1.0";req.Timeout=15000;req.ReadWriteTimeout=15000;req.Proxy=null;
         using(var response=await req.GetResponseAsync())
         using(var reader=new StreamReader(response.GetResponseStream()))
         {
@@ -115,29 +125,62 @@ sealed class GameBridge : IDisposable
 sealed class LauncherForm : Form
 {
     readonly Label status=new Label();readonly Button retry=new Button();readonly string[] args;
-    readonly Button play=new Button(); readonly ComboBox languages=new ComboBox(); readonly CheckBox windowed=new CheckBox();
+    readonly Button play=new Button();readonly Button settings=new Button();
+    readonly Form settingsDialog=new Form();
+    readonly ComboBox languages=new ComboBox(); readonly CheckBox windowed=new CheckBox();
     readonly ComboBox resolutions=new ComboBox();
     readonly Dictionary<string,NumericUpDown> numeric=new Dictionary<string,NumericUpDown>(StringComparer.OrdinalIgnoreCase);
     readonly Dictionary<string,CheckBox> toggles=new Dictionary<string,CheckBox>(StringComparer.OrdinalIgnoreCase);
     readonly Panel advanced=new Panel();
     static readonly string[] localeIds={"tr","en","de","fr","es","it","pl","pt","br","ru","ro","nl","cz","dk","gr","hu","ae"};
     static readonly string[] localeNames={"Türkçe","English","Deutsch","Français","Español","Italiano","Polski","Português","Português (Brasil)","Русский","Română","Nederlands","Čeština","Dansk","Ελληνικά","Magyar","العربية"};
-    GameBridge bridge;Process game;bool closing, updating, updateRetry;string readyFile;
+    GameBridge bridge;Process game;bool closing, updating, starting, updateRetry;string readyFile;
     public LauncherForm(string[] args)
     {
-        this.args=args;Text="M2Dev — Oyun Başlatıcı";ClientSize=new Size(500,454);FormBorderStyle=FormBorderStyle.FixedDialog;
+        this.args=args;Text=GameBrand.Name;ClientSize=new Size(430,149);FormBorderStyle=FormBorderStyle.FixedDialog;
         MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;Font=new Font("Segoe UI",10);
-        var title=new Label {Text="M2Dev",Font=new Font("Segoe UI",20,FontStyle.Bold),Location=new Point(24,15),AutoSize=true};
-        status.SetBounds(24,65,430,45);status.Text="Oyun dosyaları kontrol ediliyor…";
-        Controls.Add(new Label{Text="Oyun dili",Location=new Point(25,112),AutoSize=true});
-        Controls.Add(new Label{Text="Çözünürlük",Location=new Point(252,112),AutoSize=true});
-        languages.DropDownStyle=ComboBoxStyle.DropDownList;languages.Items.AddRange(localeNames);languages.SetBounds(24,136,205,26);
+        Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+        var title=new Label {Text="AERVYRON",Font=new Font("Georgia",22,FontStyle.Bold),Location=new Point(59,14),AutoSize=true};
+        var emblem=new PictureBox { Image=Icon.ToBitmap(),SizeMode=PictureBoxSizeMode.CenterImage };
+        emblem.SetBounds(17,14,34,40);
+        status.SetBounds(19,59,392,39);status.Text="Oyun dosyaları kontrol ediliyor…";
+        retry.SetBounds(19,102,113,31);retry.Text="Yeniden dene";retry.Visible=false;retry.Click+=async delegate { if (updateRetry) await CheckUpdates(); else await Start(); };
+        settings.SetBounds(185,102,84,31);settings.Text="Ayarlar";settings.Enabled=false;settings.Click+=delegate { OpenSettings(); };
+        play.SetBounds(278,102,133,31);play.Text="Oyunu başlat";play.Enabled=false;play.Click+=async delegate { await Start(); };
+        Controls.AddRange(new Control[]{emblem,title,status,retry,settings,play});
+        AcceptButton=play;
+        BuildSettingsDialog();
+        Shown+=async delegate {
+            if(Array.IndexOf(args,"--transport-only")>=0) await Start();
+            else await CheckUpdates();
+        };
+        FormClosing+=delegate(object sender,FormClosingEventArgs e) {
+            if(updating || starting) { e.Cancel=true;return; }
+            if(game!=null && !game.HasExited && !closing) { e.Cancel=true;WindowState=FormWindowState.Minimized;return; }
+            if(bridge!=null)bridge.Dispose();
+        };
+        FormClosed+=delegate { settingsDialog.Dispose(); };
+        for(int i=0;i<args.Length-1;i++)if(args[i]=="--ready-file")readyFile=Path.GetFullPath(args[i+1]);
+    }
+
+    void BuildSettingsDialog()
+    {
+        settingsDialog.Text="Ayarlar";
+        settingsDialog.ClientSize=new Size(474,371);
+        settingsDialog.Font=Font;
+        settingsDialog.Icon=Icon;
+        settingsDialog.StartPosition=FormStartPosition.CenterParent;
+        settingsDialog.FormBorderStyle=FormBorderStyle.FixedDialog;
+        settingsDialog.MaximizeBox=false;
+        settingsDialog.MinimizeBox=false;
+        settingsDialog.ShowInTaskbar=false;
+        settingsDialog.Controls.Add(new Label{Text="Oyun dili",Location=new Point(16,14),AutoSize=true});
+        settingsDialog.Controls.Add(new Label{Text="Çözünürlük",Location=new Point(246,14),AutoSize=true});
+        languages.DropDownStyle=ComboBoxStyle.DropDownList;languages.Items.AddRange(localeNames);languages.SetBounds(16,39,210,26);
         resolutions.DropDownStyle=ComboBoxStyle.DropDownList;resolutions.Items.AddRange(new object[]{"800 x 600","1024 x 768","1280 x 720","1280 x 800","1366 x 768","1600 x 900","1920 x 1080","2560 x 1440"});
-        resolutions.SetBounds(251,136,205,26);
-        windowed.SetBounds(24,175,220,24);windowed.Text="Pencere modu";
-        retry.SetBounds(195,409,133,32);retry.Text="Yeniden dene";retry.Visible=false;retry.Click+=async delegate { if (updateRetry) await CheckUpdates(); else await Start(); };
-        play.SetBounds(345,409,130,32);play.Text="Oyunu başlat";play.Click+=async delegate { await Start(); };
-        advanced.SetBounds(24,204,452,192);advanced.AutoScroll=true;advanced.BorderStyle=BorderStyle.FixedSingle;
+        resolutions.SetBounds(246,39,210,26);
+        windowed.SetBounds(16,78,220,24);windowed.Text="Pencere modu";
+        advanced.SetBounds(16,115,440,199);advanced.AutoScroll=true;advanced.BorderStyle=BorderStyle.FixedSingle;
         AddNumber("BPP","Renk derinliği",16,32,32,0,16);
         AddNumber("FREQUENCY","Yenileme hızı (Hz)",0,360,60,0,1);
         AddNumber("GAMMA","Parlaklık",0,4,1,0,1);
@@ -157,36 +200,43 @@ sealed class LauncherForm : Form
         AddToggle("ALWAYS_VIEW_NAME","Karakter adlarını göster",true);
         AddToggle("SHOW_DAMAGE","Hasar sayılarını göster",true);
         AddToggle("SHOW_SALESTEXT","Pazar tabelalarını göster",true);
-        Controls.AddRange(new Control[]{title,status,retry,play,languages,resolutions,windowed,advanced});
-        ReadSettings();
-        Shown+=async delegate {
-            if(Array.IndexOf(args,"--transport-only")>=0) await Start();
-            else await CheckUpdates();
-        };
-        FormClosing+=delegate(object sender,FormClosingEventArgs e) {
-            if(updating) { e.Cancel=true;return; }
-            if(game!=null && !game.HasExited && !closing) { e.Cancel=true;WindowState=FormWindowState.Minimized;return; }
-            if(bridge!=null)bridge.Dispose();
-        };
-        for(int i=0;i<args.Length-1;i++)if(args[i]=="--ready-file")readyFile=Path.GetFullPath(args[i+1]);
+        var cancel=new Button{Text="İptal",DialogResult=DialogResult.Cancel};
+        var save=new Button{Text="Kaydet",DialogResult=DialogResult.OK};
+        cancel.SetBounds(272,328,84,30);
+        save.SetBounds(365,328,91,30);
+        settingsDialog.CancelButton=cancel;
+        settingsDialog.AcceptButton=save;
+        settingsDialog.Controls.AddRange(new Control[]{languages,resolutions,windowed,advanced,cancel,save});
+    }
+
+    void OpenSettings()
+    {
+        try
+        {
+            ReadSettings();
+            if(settingsDialog.ShowDialog(this)==DialogResult.OK) WriteSettings();
+        }
+        catch (Exception ex) { MessageBox.Show(this,ex.Message,"Ayarlar",MessageBoxButtons.OK,MessageBoxIcon.Warning); }
     }
     void AddNumber(string key,string caption,decimal min,decimal max,decimal value,int digits,decimal step)
     {
         int y=8+(numeric.Count+toggles.Count)*27;
         var label=new Label{Text=caption,Location=new Point(9,y+3),AutoSize=true};
-        var control=new NumericUpDown{Minimum=min,Maximum=max,Value=value,DecimalPlaces=digits,Increment=step};
+        var control=new NumericUpDown{Minimum=min,Maximum=max,Value=value,Tag=value,DecimalPlaces=digits,Increment=step};
         control.SetBounds(332,y,91,24);
         numeric.Add(key,control);advanced.Controls.Add(label);advanced.Controls.Add(control);
     }
     void AddToggle(string key,string caption,bool enabled)
     {
         int y=8+(numeric.Count+toggles.Count)*27;
-        var control=new CheckBox{Text=caption,Checked=enabled};control.SetBounds(9,y,395,22);
+        var control=new CheckBox{Text=caption,Checked=enabled,Tag=enabled};control.SetBounds(9,y,395,22);
         toggles.Add(key,control);advanced.Controls.Add(control);
     }
     string Config(string name) { return Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"config",name); }
     void ReadSettings()
     {
+        foreach(var control in numeric.Values) control.Value=(decimal)control.Tag;
+        foreach(var control in toggles.Values) control.Checked=(bool)control.Tag;
         var locale=Config("locale.cfg");
         var selected=File.Exists(locale)?File.ReadAllText(locale).Trim():"tr";
         int index=Array.IndexOf(localeIds,selected);
@@ -244,19 +294,22 @@ sealed class LauncherForm : Form
     }
     async Task CheckUpdates()
     {
+        if(updating || starting || game!=null)return;
         updating=true;
         play.Enabled=false;
+        settings.Enabled=false;
         retry.Visible=false;
         string root=AppDomain.CurrentDomain.BaseDirectory;
         bool restart=false, recoverable=true;
         var patch=new PatchWindow();
         try
         {
-            patch.Show(this);
+            Hide();
+            patch.Show();
             ClientUpdater.Recover(root);
             restart=await ClientUpdater.Run(root,patch);
             updateRetry=false;
-            SetStatus(restart ? "Başlatıcı yeniden açılıyor…" : "Oyun hazır. Dil ve ekran ayarlarını seçebilirsin.");
+            SetStatus(restart ? "Başlatıcı yeniden açılıyor…" : "Oyun hazır.");
         }
         catch (Exception e)
         {
@@ -276,26 +329,53 @@ sealed class LauncherForm : Form
         }
         if (restart) { closing=true;Close();return; }
         play.Enabled=recoverable && File.Exists(Path.Combine(root,"Metin2_Release.exe"));
+        settings.Enabled=true;
+        Show();
+        Activate();
+        play.Select();
     }
     async Task Start()
     {
-        retry.Visible=false;play.Enabled=false;SetStatus("Sunucuya bağlanılıyor…");
+        if(updating || starting || game!=null)return;
+        starting=true;
+        updateRetry=false;
+        retry.Visible=false;play.Enabled=false;settings.Enabled=false;SetStatus("Sunucuya bağlanılıyor…");
         try
         {
+            bool transportOnly=Array.IndexOf(args,"--transport-only")>=0;
+            string root=AppDomain.CurrentDomain.BaseDirectory;string exe=Path.Combine(root,"Metin2_Release.exe");
+            if(!transportOnly && !File.Exists(exe))throw new FileNotFoundException("Oyun dosyası bulunamadı.");
             if(bridge!=null)bridge.Dispose();bridge=new GameBridge(SetStatus);await bridge.Start();
             if(readyFile!=null)File.WriteAllText(readyFile,"{\"ready\":true,\"protocol\":\"m2dev-tcp-v1\"}");
-            if(Array.IndexOf(args,"--transport-only")>=0){SetStatus("Bağlantı hazır. Tanılama modu çalışıyor.");return;}
-            WriteSettings();
-            string root=AppDomain.CurrentDomain.BaseDirectory;string exe=Path.Combine(root,"Metin2_Release.exe");
-            if(!File.Exists(exe))throw new FileNotFoundException("Metin2_Release.exe bulunamadı. Paketi tamamen çıkarın.");
+            if(transportOnly){SetStatus("Bağlantı hazır. Tanılama modu çalışıyor.");return;}
+            ReadSettings();WriteSettings();
             game=new Process {StartInfo=new ProcessStartInfo(exe){WorkingDirectory=root,UseShellExecute=false},EnableRaisingEvents=true};
-            game.Exited+=delegate {if(!IsDisposed)BeginInvoke(new Action(delegate {closing=true;Close();}));};
+            var launched=game;
+            launched.Exited+=delegate { if(!IsDisposed)BeginInvoke(new Action(() => GameExited(launched))); };
             game.Start();SetStatus("Oyun açıldı. Oyun açıkken bağlantı çalışmaya devam eder.");WindowState=FormWindowState.Minimized;
         }
         catch(Exception ex)
         {
-            if(bridge!=null)bridge.Dispose();SetStatus("Oyun başlatılamadı: "+ex.Message);retry.Visible=true;play.Enabled=true;
+            if(game!=null){game.Dispose();game=null;}
+            if(bridge!=null){bridge.Dispose();bridge=null;}
+            SetStatus("Oyun başlatılamadı. "+ex.Message);retry.Visible=true;play.Enabled=true;settings.Enabled=true;
         }
+        finally { starting=false; }
+    }
+
+    void GameExited(Process launched)
+    {
+        if(game!=launched)return;
+        int code=launched.ExitCode;
+        game=null;
+        launched.Dispose();
+        if(bridge!=null){bridge.Dispose();bridge=null;}
+        WindowState=FormWindowState.Normal;
+        Activate();
+        play.Enabled=true;
+        settings.Enabled=true;
+        retry.Visible=code!=0;
+        SetStatus(code==0 ? "Oyun hazır." : "Oyun kapandı. Windows çıkış kodu " + code + ".");
     }
 }
 
@@ -312,7 +392,7 @@ static class Program
         bool created;
         using(var mutex=new Mutex(true,"Local\\Droopshipping.M2Dev.Launcher",out created))
         {
-            if(!created){MessageBox.Show("Başlatıcı zaten açık.","M2Dev");return;}
+            if(!created){MessageBox.Show("Başlatıcı zaten açık.",GameBrand.Name);return;}
             Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);Application.Run(new LauncherForm(args));
             mutex.ReleaseMutex();
         }

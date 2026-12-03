@@ -24,11 +24,12 @@ sealed class PatchWindow : Form
 
     public PatchWindow()
     {
-        Text = "M2Dev Güncelleme";
+        Text = GameBrand.Name + " Güncelleme";
+        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         ClientSize = new Size(423, 312);
         Font = new Font("Tahoma", 9);
         FormBorderStyle = FormBorderStyle.FixedDialog;
-        StartPosition = FormStartPosition.CenterParent;
+        StartPosition = FormStartPosition.CenterScreen;
         MaximizeBox = false;
         MinimizeBox = false;
         var label = new Label { Text = "İstemci güncelleme günlüğü", AutoSize = true };
@@ -250,7 +251,7 @@ static class ClientUpdater
         using (var http = new HttpClient(handler))
         {
             http.Timeout = TimeSpan.FromSeconds(30);
-            http.DefaultRequestHeaders.UserAgent.ParseAdd("M2DevLauncher/2.0");
+            http.DefaultRequestHeaders.UserAgent.ParseAdd("AervyronLauncher/2.0");
             Manifest manifest;
             using (var metadataDeadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
             {
@@ -354,6 +355,6 @@ static class ClientUpdater
             try { Process.Start(new ProcessStartInfo(launcher) { WorkingDirectory = root, UseShellExecute = false }).Dispose(); }
             catch { File.Replace(backup, launcher, null); throw; }
         }
-        catch (Exception e) { MessageBox.Show(e.Message, "M2Dev Güncelleme"); }
+        catch (Exception e) { MessageBox.Show(e.Message, GameBrand.Name + " Güncelleme"); }
     }
 }

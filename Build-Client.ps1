@@ -76,6 +76,7 @@ Copy-Item -LiteralPath (Join-Path $directX 'LICENSE.txt'),(Join-Path $directX 'N
 $csc = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
 Invoke-Checked $csc @('/nologo','/target:winexe','/codepage:65001','/reference:System.Web.Extensions.dll',
     '/reference:System.Windows.Forms.dll','/reference:System.Drawing.dll','/reference:System.Net.Http.dll',
+    ('/win32icon:' + (Join-Path $PSScriptRoot 'src/UserInterface/metin2.ico')),
     ('/out:' + (Join-Path $runtime 'Launcher.exe')),(Join-Path $PSScriptRoot 'launcher/Launcher.cs'),
     (Join-Path $PSScriptRoot 'launcher/ClientUpdater.cs'))
 

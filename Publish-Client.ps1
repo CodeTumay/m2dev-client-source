@@ -40,7 +40,7 @@ if (!$assetsBase) { throw 'Could not identify the base game assets.' }
 $nativeInputs = Get-SourceFingerprint @('src','vendor','extern','buildtool','CMakeLists.txt')
 $packingInputs = Get-SourceFingerprint @('src/PackMaker','src/PackLib','vendor','CMakeLists.txt')
 $paths = [ordered]@{
-    'Launcher.exe' = Get-SourceFingerprint @('launcher')
+    'Launcher.exe' = Get-SourceFingerprint @('launcher','src/UserInterface/metin2.ico')
     'Metin2_Release.exe' = $nativeInputs
     'D3DCompiler_43.dll' = ''
     'D3DX9_43.dll' = ''
@@ -83,7 +83,7 @@ if ($RequireCurrentMain) {
     if ($tip -ne $Commit) { Write-Host 'Newer main revision queued; skipping this build.'; exit 0 }
 }
 if (!($release | Where-Object tagName -eq $tag)) {
-    & gh release create $tag --repo $Repository --target $Commit --title "M2Dev istemci $($Commit.Substring(0,8))" --draft `
+    & gh release create $tag --repo $Repository --target $Commit --title "Aervyron $($Commit.Substring(0,8))" --draft `
         --notes 'Mevcut istemci klasörü için otomatik güncelleme. Eski başlatıcı kullanıyorsanız ekli Launcher.exe dosyasını oyun klasörüne bir defa kopyalayın.'
     if ($LASTEXITCODE -ne 0) { throw 'Could not create GitHub release draft.' }
 }

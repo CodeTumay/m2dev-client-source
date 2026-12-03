@@ -1,7 +1,7 @@
 # m2dev-client/assets/root/serverinfo.py
 # Start the WebSocket transport helper before launching the game.
 # All five listeners must bind to 127.0.0.1 on the player's computer.
-SERVER_NAME = "M2Dev"
+SERVER_NAME = "Aervyron"
 SERVER_IP = "127.0.0.1"
 CH1_NAME = "CH1"
 PORT_1 = 11011

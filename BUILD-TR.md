@@ -1,4 +1,4 @@
-# Windows istemcisini derle ve oyuna gir
+# Aervyron Windows istemcisini derle ve oyuna gir
 
 Gerekenler Windows x64, Git, CMake ve Visual Studio 2022 veya Build Tools 2022. Visual Studio Installer'dan **Desktop development with C++**, MSVC v143 x64/x86 ve Windows 10 veya 11 SDK bileşenlerini kur. Launcher Windows'un .NET Framework 4.x C# derleyicisini kullanır.
 
@@ -11,7 +11,7 @@ Start-Process .\.build\game\Launcher.exe
 
 İlk derleme temel M2Dev varlıklarını ve Microsoft DirectX paketini indirir. Oyun motorunu, PackMaker'ı, launcher'ı ve oyun paketlerini üretir. Kaynak ve derleme klasörleri için en az 10 GB boş alan ayır. Uzun dosya yolları sorun çıkarırsa depoyu `C:\src` gibi kısa bir dizine klonla ve `-BuildDirectory C:\m2dev-build` kullan.
 
-Launcher'da dil ve görüntü ayarlarını seç, **Oyunu başlat** düğmesine bas ve oyun hesabınla giriş yap. Oyun hesabın yoksa sunucu yöneticisinden hesap iste. Bağlantı otomatik olarak `oyun.droopshipping.com.tr` üzerinden kurulur. Launcher oyun boyunca açık kalır.
+Gerekirse launcher'da **Ayarlar** düğmesinden dil ve görüntü tercihlerini seç. **Oyunu başlat** düğmesine basıp Aervyron hesabınla giriş yap. Bağlantı otomatik olarak `oyun.droopshipping.com.tr` üzerinden kurulur. Launcher oyun boyunca açık kalır.
 
 Yeniden derlemeden önce oyunu kapat. Sonraki derlemeler `.build/game` içerisindeki `metin2.cfg` ve `locale.cfg` tercihlerini korur.
 

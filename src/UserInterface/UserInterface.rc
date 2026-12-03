@@ -134,12 +134,12 @@ BEGIN
         BLOCK "040904B0"
         BEGIN
             VALUE "CompanyName", "Ymir Entertainment"
-            VALUE "FileDescription", "Metin2Client"
+            VALUE "FileDescription", "Aervyron Game Client"
             VALUE "FileVersion",  VER_FILE_VERSION_STR "\0"
             VALUE "InternalName", "Metin2Client"
             VALUE "LegalCopyright", "Copyright (C) 2011"
-            VALUE "OriginalFilename", "Metin2Client.exe"
-            VALUE "ProductName", "Metin2Client"
+            VALUE "OriginalFilename", "Metin2_Release.exe"
+            VALUE "ProductName", "Aervyron"
             VALUE "ProductVersion", "1, 0, 0, 1"
         END
     END
