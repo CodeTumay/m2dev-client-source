@@ -17,12 +17,14 @@ g_isBuildingPrivateShop = False
 g_itemPriceDict={}
 
 g_privateShopAdvertisementBoardDict={}
+OFFLINE_SHOP_VNUMS = (30000, 30001)
 
 def Clear():
 	global g_itemPriceDict
 	global g_isBuildingPrivateShop
 	g_itemPriceDict={}
 	g_isBuildingPrivateShop = False
+	ClearADBoards()
 
 def IsPrivateShopItemPriceList():
 	global g_itemPriceDict
@@ -49,25 +51,48 @@ def GetPrivateShopItemPrice(itemVNum):
 	except KeyError:
 		return 0
 		
-def UpdateADBoard():	
-	for key in list(g_privateShopAdvertisementBoardDict.keys()):
-		g_privateShopAdvertisementBoardDict[key].Show()
-		
+def IsOfflineShop(vid):
+	return bool(vid) and chr.HasInstance(vid) and chr.GetVirtualNumber(vid) in OFFLINE_SHOP_VNUMS
+
+def GetADBoardTitle(vid):
+	board = g_privateShopAdvertisementBoardDict.get(vid)
+	return board.title if board and IsOfflineShop(vid) else None
+
+def UpdateADBoard():
+	show_signs = systemSetting.IsShowSalesText()
+	for vid, board in list(g_privateShopAdvertisementBoardDict.items()):
+		if not chr.HasInstance(vid):
+			board.Hide()
+		elif not IsOfflineShop(vid):
+			DeleteADBoard(vid)
+		elif show_signs:
+			board.UpdatePosition()
+		else:
+			board.Hide()
+
 def DeleteADBoard(vid):
-	if vid not in g_privateShopAdvertisementBoardDict:
+	board = g_privateShopAdvertisementBoardDict.pop(vid, None)
+	if board:
+		board.Hide()
+
+def ClearADBoards():
+	for board in g_privateShopAdvertisementBoardDict.values():
+		board.Hide()
+	g_privateShopAdvertisementBoardDict.clear()
+
+def OpenADBoard(vid, title):
+	DeleteADBoard(vid)
+	if chr.HasInstance(vid) and not IsOfflineShop(vid):
 		return
-			
-	del g_privateShopAdvertisementBoardDict[vid]
-		
+	board = PrivateShopAdvertisementBoard()
+	board.Open(vid, title)
+
 
 class PrivateShopAdvertisementBoard(ui.ThinBoard):
 	def __init__(self):
 		ui.ThinBoard.__init__(self, "UI_BOTTOM")
 		self.vid = None
 		self.__MakeTextLine()
-
-	def __del__(self):
-		ui.ThinBoard.__del__(self)
 
 	def __MakeTextLine(self):
 		self.textLine = ui.TextLine()
@@ -80,38 +105,28 @@ class PrivateShopAdvertisementBoard(ui.ThinBoard):
 
 	def Open(self, vid, text):
 		self.vid = vid
+		self.title = text
 
 		self.textLine.SetText(text)
 		self.textLine.UpdateRect()
 		self.SetSize(len(text)*6 + 10*2, 20)
-		self.Show() 
-				
+		self.Hide()
 		g_privateShopAdvertisementBoardDict[vid] = self
 		
 	def OnMouseLeftButtonUp(self):
-		if not self.vid:
+		if not IsOfflineShop(self.vid):
 			return
 		net.SendOnClickPacket(self.vid)
 		
 		return True
 		
-	def OnUpdate(self):
-		if not self.vid:
+	def UpdatePosition(self):
+		x, y = chr.GetProjectPosition(self.vid, 220)
+		if (x, y) == (-100, -100):
+			self.Hide()
 			return
-
-		if systemSetting.IsShowSalesText():
-			self.Show()
-			x, y = chr.GetProjectPosition(self.vid, 220)
-			self.SetPosition(x - self.GetWidth()/2, y - self.GetHeight()/2)
-		
-		else:
-			for key in list(g_privateShopAdvertisementBoardDict.keys()):
-				if  player.GetMainCharacterIndex() == key:  # When the private shop is visible and closed, the player's own shop ID changes.
-					g_privateShopAdvertisementBoardDict[key].Show() 	
-					x, y = chr.GetProjectPosition(player.GetMainCharacterIndex(), 220)
-					g_privateShopAdvertisementBoardDict[key].SetPosition(x - self.GetWidth()/2, y - self.GetHeight()/2)
-				else:
-					g_privateShopAdvertisementBoardDict[key].Hide()
+		self.SetPosition(x - self.GetWidth() // 2, y - self.GetHeight() // 2)
+		self.Show()
 
 class PrivateShopBuilder(ui.ScriptWindow):
 

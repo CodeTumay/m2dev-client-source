@@ -82,7 +82,6 @@ class Interface(object):
 		self.listGMName = {}
 		self.wndQuestWindow = {}
 		self.wndQuestWindowNewKey = 0
-		self.privateShopAdvertisementBoardDict = {}
 		self.guildScoreBoardDict = {}
 		self.equipmentDialogDict = {}
 		event.SetInterfaceWindow(self)
@@ -306,7 +305,6 @@ class Interface(object):
 		self.questButtonList = []
 		self.whisperButtonList = []
 		self.whisperDialogDict = {}
-		self.privateShopAdvertisementBoardDict = {}
 
 		self.wndMessenger.InitializeHandler()
 
@@ -351,6 +349,7 @@ class Interface(object):
 	################################
 
 	def Close(self):
+		uiPrivateShopBuilder.ClearADBoards()
 		if self.dlgWhisperWithoutTarget:
 			self.dlgWhisperWithoutTarget.Destroy()
 			del self.dlgWhisperWithoutTarget
@@ -519,7 +518,6 @@ class Interface(object):
 		self.questButtonList = []
 		self.whisperButtonList = []
 		self.whisperDialogDict = {}
-		self.privateShopAdvertisementBoardDict = {}
 		self.guildScoreBoardDict = {}
 		self.equipmentDialogDict = {}
 
@@ -1239,18 +1237,9 @@ class Interface(object):
 		return True
 
 	def AppearPrivateShop(self, vid, text):
-
-		board = uiPrivateShopBuilder.PrivateShopAdvertisementBoard()
-		board.Open(vid, text)
-
-		self.privateShopAdvertisementBoardDict[vid] = board
+		uiPrivateShopBuilder.OpenADBoard(vid, text)
 
 	def DisappearPrivateShop(self, vid):
-
-		if vid not in self.privateShopAdvertisementBoardDict:
-			return
-
-		del self.privateShopAdvertisementBoardDict[vid]
 		uiPrivateShopBuilder.DeleteADBoard(vid)
 
 	#####################################################################################

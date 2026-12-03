@@ -836,7 +836,7 @@ class GameWindow(ui.ScriptWindow):
 
 	## TargetBoard
 	def SetPCTargetBoard(self, vid, name):
-		self.targetBoard.Open(vid, getattr(self,"villageShopTitles",{}).get(vid,name))
+		self.targetBoard.Open(vid, uiPrivateShopBuilder.GetADBoardTitle(vid) or name)
 		
 		if app.IsPressed(app.DIK_LCONTROL):
 			
@@ -1502,6 +1502,7 @@ class GameWindow(ui.ScriptWindow):
 
 	def OnUpdate(self):	
 		app.UpdateGame()
+		uiPrivateShopBuilder.UpdateADBoard()
 		window = getattr(self, "classicSuite", None)
 		if window and window.dungeon:
 			window.dungeon.PollAlarms()
@@ -2403,18 +2404,9 @@ class GameWindow(ui.ScriptWindow):
 		self.interface.OpenPrivateShopInputNameDialog()
 
 	def BINARY_PrivateShop_Appear(self, vid, text):
-		if not hasattr(self,"villageShopTitles"):
-			self.villageShopTitles={}
-		self.villageShopTitles[vid]=text
-		if chr.HasInstance(vid):
-			chr.SelectInstance(vid)
-			if chr.GetRace() in (30000,30001):
-				chr.SetNameString(text)
-			chr.SelectInstance(player.GetMainCharacterIndex())
 		self.interface.AppearPrivateShop(vid, text)
 
 	def BINARY_PrivateShop_Disappear(self, vid):
-		getattr(self,"villageShopTitles",{}).pop(vid,None)
 		self.interface.DisappearPrivateShop(vid)
 
 	## DayMode
