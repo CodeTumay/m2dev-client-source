@@ -1,0 +1,359 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Net;
+using System.Net.Http;
+using System.Security.Cryptography;
+using System.Text.RegularExpressions;
+using System.Threading;
+using System.Threading.Tasks;
+using System.Web.Script.Serialization;
+using System.Windows.Forms;
+
+sealed class PatchWindow : Form
+{
+    readonly ListBox log = new ListBox();
+    readonly Label detail = new Label();
+    readonly ProgressBar progress = new ProgressBar();
+    readonly Button cancel = new Button();
+    public readonly CancellationTokenSource Stop = new CancellationTokenSource();
+    bool completed;
+
+    public PatchWindow()
+    {
+        Text = "M2Dev Güncelleme";
+        ClientSize = new Size(423, 312);
+        Font = new Font("Tahoma", 9);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        StartPosition = FormStartPosition.CenterParent;
+        MaximizeBox = false;
+        MinimizeBox = false;
+        var label = new Label { Text = "İstemci güncelleme günlüğü", AutoSize = true };
+        label.SetBounds(13, 13, 0, 0);
+        log.SetBounds(13, 35, 396, 174);
+        log.HorizontalScrollbar = true;
+        detail.SetBounds(13, 221, 396, 20);
+        detail.AutoEllipsis = true;
+        progress.SetBounds(13, 245, 396, 18);
+        progress.Style = ProgressBarStyle.Blocks;
+        cancel.Text = "İptal";
+        cancel.SetBounds(325, 274, 84, 26);
+        cancel.Click += delegate { Stop.Cancel(); cancel.Enabled = false; };
+        FormClosing += delegate(object sender, FormClosingEventArgs e) {
+            if (!completed) { e.Cancel = true; Stop.Cancel(); cancel.Enabled = false; }
+        };
+        Controls.AddRange(new Control[] { label, log, detail, progress, cancel });
+    }
+
+    public void Say(string message)
+    {
+        log.Items.Add(message);
+        log.TopIndex = log.Items.Count - 1;
+    }
+
+    public void Progress(string name, long bytes, long total)
+    {
+        progress.Value = total == 0 ? 0 : (int)(bytes * 100 / total);
+        detail.Text = string.Format("{0}  •  {1:N1} / {2:N1} MB", name, bytes / 1048576.0, total / 1048576.0);
+    }
+
+    public void Finish() { completed = true; Close(); Stop.Dispose(); }
+}
+
+static class ClientUpdater
+{
+    const string Releases = "https://github.com/CodeTumay/m2dev-client-source/releases/";
+    const string WorkName = ".m2dev-patch";
+    const long MaxFileBytes = 200L * 1024 * 1024;
+    const long MaxManifestBytes = 256 * 1024;
+    const RegexOptions IgnoreCase = RegexOptions.IgnoreCase | RegexOptions.CultureInvariant;
+    static readonly JavaScriptSerializer Json = new JavaScriptSerializer { MaxJsonLength = (int)MaxManifestBytes };
+
+    public sealed class Entry
+    {
+        public string path { get; set; }
+        public string asset { get; set; }
+        public string tag { get; set; }
+        public string sha256 { get; set; }
+        public long size { get; set; }
+    }
+
+    public sealed class Manifest
+    {
+        public int schema { get; set; }
+        public string version { get; set; }
+        public Entry[] files { get; set; }
+    }
+
+    public sealed class JournalEntry
+    {
+        public string path { get; set; }
+        public bool original { get; set; }
+    }
+
+    static bool ValidPath(string path)
+    {
+        return path == "Launcher.exe" || path == "Metin2_Release.exe" || path == "D3DCompiler_43.dll" || path == "D3DX9_43.dll"
+            || (path != null && Regex.IsMatch(path, @"\Apack/[a-z0-9_-]{1,80}\.pck\z", IgnoreCase));
+    }
+
+    static bool ValidTag(string tag)
+    {
+        return tag != null && Regex.IsMatch(tag, @"\Aclient-[a-z0-9-]{1,80}\z", RegexOptions.CultureInvariant);
+    }
+
+    static string AssetName(string path, string hash)
+    {
+        return path.Replace('/', '-') + "-" + hash.Substring(0, 16);
+    }
+
+    static string Work(string root) { return Path.Combine(root, WorkName); }
+
+    static string SafePath(string root, string path)
+    {
+        var current = root;
+        foreach (string part in path.Split('/'))
+        {
+            current = Path.Combine(current, part);
+            try
+            {
+                if ((File.GetAttributes(current) & FileAttributes.ReparsePoint) != 0)
+                    throw new IOException("Güncelleme dizininde bağlantı bulundu: " + part);
+            }
+            catch (FileNotFoundException) { }
+            catch (DirectoryNotFoundException) { }
+        }
+        return current;
+    }
+
+    static string Key(string path) { return path.Replace('/', '-'); }
+    static string Data(string work, string path) { return SafePath(work, Key(path) + ".new"); }
+    static string Backup(string work, string path) { return SafePath(work, Key(path) + ".old"); }
+
+    static bool Matches(string file, Entry entry)
+    {
+        var info = new FileInfo(file);
+        if (!info.Exists || info.Length != entry.size) return false;
+        using (var stream = File.OpenRead(file))
+        using (var hash = SHA256.Create())
+            return string.Equals(BitConverter.ToString(hash.ComputeHash(stream)).Replace("-", ""), entry.sha256, StringComparison.OrdinalIgnoreCase);
+    }
+
+    static void WriteJson(string file, object data)
+    {
+        var pending = SafePath(Path.GetDirectoryName(file), Path.GetFileName(file) + ".tmp");
+        using (var stream = File.Create(pending))
+        {
+            var bytes = System.Text.Encoding.UTF8.GetBytes(Json.Serialize(data));
+            stream.Write(bytes, 0, bytes.Length);
+            stream.Flush(true);
+        }
+        if (File.Exists(file)) File.Replace(pending, file, null);
+        else File.Move(pending, file);
+    }
+
+    public static void Recover(string root)
+    {
+        var work = SafePath(root, WorkName);
+        var journal = SafePath(work, "journal.json");
+        if (!File.Exists(journal)) return;
+        var previous = Json.Deserialize<JournalEntry[]>(File.ReadAllText(journal));
+        if (previous == null || previous.Any(entry => entry == null || !ValidPath(entry.path) || entry.path == "Launcher.exe"))
+            throw new IOException("Güncelleme kurtarma kaydı geçersiz.");
+        foreach (var entry in previous.Reverse())
+        {
+            var dest = SafePath(root, entry.path);
+            var backup = Backup(work, entry.path);
+            if (entry.original && File.Exists(backup))
+            {
+                if (File.Exists(dest)) File.Replace(backup, dest, null);
+                else File.Move(backup, dest);
+            }
+            else if (!entry.original) File.Delete(dest);
+        }
+        File.Delete(journal);
+    }
+
+    static bool TrustedDownload(Uri url)
+    {
+        if (url.Scheme != "https" || !url.IsDefaultPort || url.UserInfo.Length != 0) return false;
+        return url.Host == "github.com" || url.Host == "release-assets.githubusercontent.com"
+            || url.Host == "objects.githubusercontent.com" || url.Host == "github-releases.githubusercontent.com";
+    }
+
+    static async Task<HttpResponseMessage> Download(HttpClient client, Uri url, CancellationToken cancel)
+    {
+        for (int i = 0; i < 6; i++)
+        {
+            if (!TrustedDownload(url)) throw new IOException("Güncelleme adresi doğrulanamadı.");
+            var reply = await client.GetAsync(url, HttpCompletionOption.ResponseHeadersRead, cancel);
+            int status = (int)reply.StatusCode;
+            if (status >= 300 && status < 400 && reply.Headers.Location != null)
+            {
+                url = new Uri(url, reply.Headers.Location);
+                reply.Dispose();
+                continue;
+            }
+            if (reply.IsSuccessStatusCode) return reply;
+            reply.Dispose();
+            throw new IOException("GitHub yanıtı: HTTP " + status);
+        }
+        throw new IOException("GitHub çok fazla yönlendirme döndürdü.");
+    }
+
+    static async Task CopyDownload(HttpContent content, Stream to, long limit, Action<long> progress, CancellationToken cancel)
+    {
+        int count;
+        long total = 0;
+        byte[] buffer = new byte[65536];
+        using (var from = await content.ReadAsStreamAsync())
+        {
+            while ((count = await from.ReadAsync(buffer, 0, buffer.Length, cancel)) > 0)
+            {
+                total += count;
+                if (total > limit) throw new IOException("Güncelleme dosyası beklenenden büyük.");
+                await to.WriteAsync(buffer, 0, count, cancel);
+                if (progress != null) progress(total);
+            }
+        }
+    }
+
+    static Manifest Parse(string text)
+    {
+        var manifest = Json.Deserialize<Manifest>(text);
+        if (manifest == null || manifest.schema != 1 || !ValidTag(manifest.version) || manifest.files == null || manifest.files.Length > 120)
+            throw new IOException("GitHub sürüm listesi geçersiz.");
+        var paths = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var f in manifest.files)
+        {
+            if (f == null || !ValidPath(f.path) || !paths.Add(f.path) || !ValidTag(f.tag) || f.sha256 == null
+                || !Regex.IsMatch(f.sha256, @"\A[a-f0-9]{64}\z") || f.asset != AssetName(f.path, f.sha256)
+                || f.size <= 0 || f.size > MaxFileBytes)
+                throw new IOException("GitHub dosya tanımı geçersiz.");
+        }
+        if (!paths.Contains("Launcher.exe") || !paths.Contains("Metin2_Release.exe") || !paths.Contains("pack/root.pck"))
+            throw new IOException("GitHub sürüm listesi eksik.");
+        return manifest;
+    }
+
+    public static async Task<bool> Run(string root, PatchWindow window)
+    {
+        var work = SafePath(root, WorkName);
+        Directory.CreateDirectory(work);
+        var stop = window.Stop.Token;
+        window.Say("GitHub sürümü kontrol ediliyor…");
+        ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
+        using (var handler = new HttpClientHandler { AllowAutoRedirect = false, UseCookies = false, UseDefaultCredentials = false })
+        using (var http = new HttpClient(handler))
+        {
+            http.Timeout = TimeSpan.FromSeconds(30);
+            http.DefaultRequestHeaders.UserAgent.ParseAdd("M2DevLauncher/2.0");
+            Manifest manifest;
+            using (var metadataDeadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
+            {
+                metadataDeadline.CancelAfter(TimeSpan.FromSeconds(30));
+                using (var response = await Download(http, new Uri(Releases + "latest/download/client-update.json"), metadataDeadline.Token))
+                using (var buffer = new MemoryStream())
+                {
+                    await CopyDownload(response.Content, buffer, MaxManifestBytes, null, metadataDeadline.Token);
+                    manifest = Parse(System.Text.Encoding.UTF8.GetString(buffer.ToArray()));
+                }
+            }
+            window.Say("Sürüm: " + manifest.version);
+            var changed = await Task.Run(() => manifest.files.Where(f => !Matches(SafePath(root, f.path), f)).ToArray(), stop);
+            var launcher = changed.FirstOrDefault(f => f.path == "Launcher.exe");
+            // Install the launcher first, so new protocol support is active before game files are applied.
+            if (launcher != null) changed = new[] { launcher };
+            foreach (var file in changed)
+            {
+                stop.ThrowIfCancellationRequested();
+                string dest = Data(work, file.path);
+                if (await Task.Run(() => Matches(dest, file), stop)) continue;
+                window.Say("İndiriliyor: " + file.path);
+                using (var deadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
+                {
+                    deadline.CancelAfter(TimeSpan.FromMinutes(10));
+                    using (var response = await Download(http, new Uri(Releases + "download/" + file.tag + "/" + file.asset), deadline.Token))
+                    using (var stream = new FileStream(dest, FileMode.Create, FileAccess.Write, FileShare.None, 65536, true))
+                        await CopyDownload(response.Content, stream, file.size, count => window.Progress(file.path, count, file.size), deadline.Token);
+                }
+                if (!await Task.Run(() => Matches(dest, file), stop))
+                {
+                    File.Delete(dest);
+                    throw new IOException("SHA-256 doğrulaması başarısız: " + file.path);
+                }
+            }
+            stop.ThrowIfCancellationRequested();
+            if (launcher != null)
+            {
+                var helper = SafePath(work, "restart-" + Guid.NewGuid().ToString("N") + ".exe");
+                File.Copy(Application.ExecutablePath, helper);
+                string ticket = SafePath(work, "launcher.json");
+                WriteJson(ticket, launcher);
+                Process.Start(new ProcessStartInfo(helper, "--replace-launcher " + Process.GetCurrentProcess().Id) {
+                    UseShellExecute = false, WorkingDirectory = root
+                }).Dispose();
+                return true;
+            }
+            if (changed.Length != 0) Apply(root, work, changed);
+            return false;
+        }
+    }
+
+    static void Apply(string root, string work, Entry[] files)
+    {
+        var journal = SafePath(work, "journal.json");
+        var entries = files.Select(f => new JournalEntry { path = f.path, original = File.Exists(SafePath(root, f.path)) }).ToArray();
+        foreach (var file in entries) File.Delete(Backup(work, file.path));
+        WriteJson(journal, entries);
+        try
+        {
+            foreach (var entry in entries)
+            {
+                var target = SafePath(root, entry.path);
+                Directory.CreateDirectory(Path.GetDirectoryName(target));
+                if (entry.original) File.Replace(Data(work, entry.path), target, Backup(work, entry.path));
+                else File.Move(Data(work, entry.path), target);
+            }
+            File.Delete(journal);
+        }
+        catch { Recover(root); throw; }
+        foreach (var entry in entries)
+        {
+            try { File.Delete(Backup(work, entry.path)); }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
+        }
+    }
+
+    public static void ReplaceLauncher(int pid)
+    {
+        string helper = Application.ExecutablePath;
+        string work = Path.GetDirectoryName(helper);
+        if (Path.GetFileName(work) != WorkName || !Regex.IsMatch(Path.GetFileName(helper), @"\Arestart-[a-f0-9]{32}\.exe\z")) return;
+        string root = Directory.GetParent(work).FullName;
+        string launcher = SafePath(root, "Launcher.exe");
+        try
+        {
+            try
+            {
+                using (var parent = Process.GetProcessById(pid))
+                    if (!parent.WaitForExit(20000)) throw new IOException("Başlatıcı kapanmadı.");
+            }
+            catch (ArgumentException) { }
+            var ticket = SafePath(work, "launcher.json");
+            var entry = Json.Deserialize<Entry>(File.ReadAllText(ticket));
+            string next = Data(work, "Launcher.exe");
+            if (entry == null || entry.path != "Launcher.exe" || !Matches(next, entry)) throw new IOException("Yeni başlatıcı doğrulanamadı.");
+            string backup = Backup(work, "Launcher.exe");
+            File.Delete(backup);
+            File.Replace(next, launcher, backup);
+            try { Process.Start(new ProcessStartInfo(launcher) { WorkingDirectory = root, UseShellExecute = false }).Dispose(); }
+            catch { File.Replace(backup, launcher, null); throw; }
+        }
+        catch (Exception e) { MessageBox.Show(e.Message, "M2Dev Güncelleme"); }
+    }
+}

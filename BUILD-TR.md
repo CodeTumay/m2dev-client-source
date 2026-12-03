@@ -15,6 +15,12 @@ Launcher'da dil ve görüntü ayarlarını seç, **Oyunu başlat** düğmesine b
 
 Yeniden derlemeden önce oyunu kapat. Sonraki derlemeler `.build/game` içerisindeki `metin2.cfg` ve `locale.cfg` tercihlerini korur.
 
+## Otomatik güncelleme
+
+İstemcin kuruluysa [son GitHub sürümünün Launcher.exe dosyasını](https://github.com/CodeTumay/m2dev-client-source/releases/latest/download/Launcher.exe) bir kez mevcut oyun klasöründeki dosyanın yerine kopyala. Sonraki açılışlarda launcher eksik veya değişmiş oyun dosyalarını kendi indirir. Dil, çözünürlük ve yerel oyun ayarları korunur.
+
+`main` dalına gönderilen değişiklikler GitHub Actions tarafından derlenir. Derleme ve dosya yükleme tamamlandığında yeni sürüm yayımlanır. Güncellemeleri oyuncuya ulaştırmak için kaynak koddan yeniden derleme gerekmez. Yayın, başlatıcıyı, oyun yürütülebilir dosyasını, DirectX DLL'lerini ve `client-overlay/assets` altındaki güncellenen paketleri yönetir. İlk tam kurulum için temel M2Dev oyun dosyaları gereklidir.
+
 ## Kullanılan kaynaklar
 
 - Motor [M2Dev Client Source](https://github.com/d1str4ught/m2dev-client-src/tree/a7555110828182f20d0a0306aac0552142cf0039) üzerine kuruludur.

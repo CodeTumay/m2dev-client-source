@@ -4,6 +4,14 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: m2dev-client-release
+  cancel-in-progress: false
 
 jobs:
   win:
@@ -13,12 +21,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         
-      - name: Build project
-        id: build_project
+      - name: Build game and launcher
         shell: pwsh
-        working-directory: ${{ github.workspace }}
+        run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build
+
+      - name: Publish client update files
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          cmake -S . -B D:/m2dev-native -G "Visual Studio 17 2022" -A x64
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          cmake --build D:/m2dev-native --config Release --target UserInterface PackMaker --parallel 4
-          exit $LASTEXITCODE
+          ./Publish-Client.ps1 -Runtime D:/m2dev-build/game -Repository '${{ github.repository }}' -Commit '${{ github.sha }}' -RequireCurrentMain

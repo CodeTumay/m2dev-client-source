@@ -122,7 +122,7 @@ sealed class LauncherForm : Form
     readonly Panel advanced=new Panel();
     static readonly string[] localeIds={"tr","en","de","fr","es","it","pl","pt","br","ru","ro","nl","cz","dk","gr","hu","ae"};
     static readonly string[] localeNames={"Türkçe","English","Deutsch","Français","Español","Italiano","Polski","Português","Português (Brasil)","Русский","Română","Nederlands","Čeština","Dansk","Ελληνικά","Magyar","العربية"};
-    GameBridge bridge;Process game;bool closing;string readyFile;
+    GameBridge bridge;Process game;bool closing, updating, updateRetry;string readyFile;
     public LauncherForm(string[] args)
     {
         this.args=args;Text="M2Dev — Oyun Başlatıcı";ClientSize=new Size(500,454);FormBorderStyle=FormBorderStyle.FixedDialog;
@@ -135,7 +135,7 @@ sealed class LauncherForm : Form
         resolutions.DropDownStyle=ComboBoxStyle.DropDownList;resolutions.Items.AddRange(new object[]{"800 x 600","1024 x 768","1280 x 720","1280 x 800","1366 x 768","1600 x 900","1920 x 1080","2560 x 1440"});
         resolutions.SetBounds(251,136,205,26);
         windowed.SetBounds(24,175,220,24);windowed.Text="Pencere modu";
-        retry.SetBounds(195,409,133,32);retry.Text="Yeniden dene";retry.Visible=false;retry.Click+=async delegate { await Start(); };
+        retry.SetBounds(195,409,133,32);retry.Text="Yeniden dene";retry.Visible=false;retry.Click+=async delegate { if (updateRetry) await CheckUpdates(); else await Start(); };
         play.SetBounds(345,409,130,32);play.Text="Oyunu başlat";play.Click+=async delegate { await Start(); };
         advanced.SetBounds(24,204,452,192);advanced.AutoScroll=true;advanced.BorderStyle=BorderStyle.FixedSingle;
         AddNumber("BPP","Renk derinliği",16,32,32,0,16);
@@ -161,9 +161,10 @@ sealed class LauncherForm : Form
         ReadSettings();
         Shown+=async delegate {
             if(Array.IndexOf(args,"--transport-only")>=0) await Start();
-            else SetStatus(File.Exists(Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"Metin2_Release.exe")) ? "Oyun hazır. Dil ve ekran ayarlarını seçebilirsin." : "Oyun dosyası bulunamadı.");
+            else await CheckUpdates();
         };
         FormClosing+=delegate(object sender,FormClosingEventArgs e) {
+            if(updating) { e.Cancel=true;return; }
             if(game!=null && !game.HasExited && !closing) { e.Cancel=true;WindowState=FormWindowState.Minimized;return; }
             if(bridge!=null)bridge.Dispose();
         };
@@ -241,6 +242,41 @@ sealed class LauncherForm : Form
         status.Text=text;
         try { File.AppendAllText(Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"launcher.log"),DateTime.Now.ToString("s")+" "+text+Environment.NewLine,Encoding.UTF8); } catch { }
     }
+    async Task CheckUpdates()
+    {
+        updating=true;
+        play.Enabled=false;
+        retry.Visible=false;
+        string root=AppDomain.CurrentDomain.BaseDirectory;
+        bool restart=false, recoverable=true;
+        var patch=new PatchWindow();
+        try
+        {
+            patch.Show(this);
+            ClientUpdater.Recover(root);
+            restart=await ClientUpdater.Run(root,patch);
+            updateRetry=false;
+            SetStatus("Oyun hazır. Dil ve ekran ayarlarını seçebilirsin.");
+        }
+        catch (Exception e)
+        {
+            try { ClientUpdater.Recover(root); }
+            catch { recoverable=false; }
+            updateRetry=true;
+            retry.Visible=true;
+            retry.Text="Yeniden dene";
+            SetStatus(recoverable
+                ? (patch.Stop.IsCancellationRequested ? "Güncelleme iptal edildi." : "Güncelleme alınamadı. " + e.Message)
+                : "Oyun dosyaları geri yüklenemedi. Güncellemeyi yeniden dene.");
+        }
+        finally
+        {
+            patch.Finish();
+            updating=false;
+        }
+        if (restart) { closing=true;Close();return; }
+        play.Enabled=recoverable && File.Exists(Path.Combine(root,"Metin2_Release.exe"));
+    }
     async Task Start()
     {
         retry.Visible=false;play.Enabled=false;SetStatus("Sunucuya bağlanılıyor…");
@@ -267,6 +303,12 @@ static class Program
 {
     [STAThread] static void Main(string[] args)
     {
+        int parent;
+        if (args.Length==2 && args[0]=="--replace-launcher" && int.TryParse(args[1],out parent))
+        {
+            ClientUpdater.ReplaceLauncher(parent);
+            return;
+        }
         bool created;
         using(var mutex=new Mutex(true,"Local\\Droopshipping.M2Dev.Launcher",out created))
         {
