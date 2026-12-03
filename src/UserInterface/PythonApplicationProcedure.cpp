@@ -47,6 +47,13 @@ void CPythonApplication::__MinimizeFullScreenWindow(HWND hWnd, DWORD dwWidth, DW
 
 LRESULT CPythonApplication::WindowProcedure(HWND hWnd, UINT uiMsg, WPARAM wParam, LPARAM lParam)
 {
+	static const UINT updateExit = RegisterWindowMessageW(L"Aervyron.Launcher.UpdateExit");
+	if (updateExit != 0 && uiMsg == updateExit)
+	{
+		Exit();
+		return 0;
+	}
+
 	const int c_DoubleClickTime = 300;
 	const int c_DoubleClickBox = 5;
 	static int s_xDownPosition = 0;

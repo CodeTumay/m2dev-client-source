@@ -240,7 +240,50 @@ static class ClientUpdater
         return manifest;
     }
 
-    public static async Task<bool> Run(string root, PatchWindow window)
+    static HttpClient CreateClient(HttpClientHandler handler)
+    {
+        var http = new HttpClient(handler);
+        http.Timeout = TimeSpan.FromSeconds(30);
+        http.DefaultRequestHeaders.UserAgent.ParseAdd("AervyronLauncher/2.0");
+        http.DefaultRequestHeaders.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
+        return http;
+    }
+
+    static async Task<Manifest> FetchManifest(HttpClient http, CancellationToken stop)
+    {
+        using (var deadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
+        {
+            deadline.CancelAfter(TimeSpan.FromSeconds(30));
+            using (var response = await Download(http, new Uri(Releases + "latest/download/client-update.json"), deadline.Token))
+            using (var buffer = new MemoryStream())
+            {
+                await CopyDownload(response.Content, buffer, MaxManifestBytes, null, deadline.Token);
+                return Parse(System.Text.Encoding.UTF8.GetString(buffer.ToArray()));
+            }
+        }
+    }
+
+    public static async Task<Manifest> LatestManifest()
+    {
+        ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
+        using (var handler = new HttpClientHandler { AllowAutoRedirect = false, UseCookies = false, UseDefaultCredentials = false })
+        using (var http = CreateClient(handler))
+            return await FetchManifest(http, CancellationToken.None);
+    }
+
+    public static bool RequiresUpdate(string root, Manifest installed, Manifest latest)
+    {
+        if (installed == null)
+            return latest.files.Any(file => !Matches(SafePath(root, file.path), file));
+
+        var previous = installed.files.ToDictionary(file => file.path, StringComparer.OrdinalIgnoreCase);
+        return latest.files.Any(file => {
+            Entry known;
+            return !previous.TryGetValue(file.path, out known) || known.sha256 != file.sha256 || known.size != file.size;
+        });
+    }
+
+    public static async Task<bool> Run(string root, PatchWindow window, Action<Manifest> ready = null)
     {
         var work = SafePath(root, WorkName);
         Directory.CreateDirectory(work);
@@ -248,21 +291,9 @@ static class ClientUpdater
         window.Say("GitHub sürümü kontrol ediliyor…");
         ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
         using (var handler = new HttpClientHandler { AllowAutoRedirect = false, UseCookies = false, UseDefaultCredentials = false })
-        using (var http = new HttpClient(handler))
+        using (var http = CreateClient(handler))
         {
-            http.Timeout = TimeSpan.FromSeconds(30);
-            http.DefaultRequestHeaders.UserAgent.ParseAdd("AervyronLauncher/2.0");
-            Manifest manifest;
-            using (var metadataDeadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
-            {
-                metadataDeadline.CancelAfter(TimeSpan.FromSeconds(30));
-                using (var response = await Download(http, new Uri(Releases + "latest/download/client-update.json"), metadataDeadline.Token))
-                using (var buffer = new MemoryStream())
-                {
-                    await CopyDownload(response.Content, buffer, MaxManifestBytes, null, metadataDeadline.Token);
-                    manifest = Parse(System.Text.Encoding.UTF8.GetString(buffer.ToArray()));
-                }
-            }
+            var manifest = await FetchManifest(http, stop);
             window.Say("Sürüm: " + manifest.version);
             var changed = await Task.Run(() => manifest.files.Where(f => !Matches(SafePath(root, f.path), f)).ToArray(), stop);
             var launcher = changed.FirstOrDefault(f => f.path == "Launcher.exe");
@@ -300,6 +331,7 @@ static class ClientUpdater
                 return true;
             }
             if (changed.Length != 0) Apply(root, work, changed);
+            if (ready != null) ready(manifest);
             return false;
         }
     }
