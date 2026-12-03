@@ -357,7 +357,7 @@ sealed class LauncherForm : Form
         string width="1024",height="768";
         windowed.Checked=true;
         gameIme.Checked=true;
-        frequency.Text="60";
+        frequency.SelectedItem="60";
         string config=ReadConfigPath();
         if(File.Exists(config))foreach(var line in File.ReadAllLines(config))
         {
@@ -377,7 +377,12 @@ sealed class LauncherForm : Form
                     break;
                 case "FREQUENCY":
                     int hz;
-                    if(int.TryParse(fields[1],out hz))frequency.Text=Math.Max(0,Math.Min(360,hz)).ToString(CultureInfo.InvariantCulture);
+                    if(int.TryParse(fields[1],out hz))
+                    {
+                        string rate=Math.Max(0,Math.Min(360,hz)).ToString(CultureInfo.InvariantCulture);
+                        if(!frequency.Items.Contains(rate))frequency.Items.Add(rate);
+                        frequency.SelectedItem=rate;
+                    }
                     break;
             }
             NumericUpDown number; CheckBox toggle; ComboBox choice; Tuple<CheckBox,TrackBar> sound; decimal value;
