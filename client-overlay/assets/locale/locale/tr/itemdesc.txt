@@ -2629,3 +2629,4 @@
 90012	Kontrplak	Lonca binaları için inşaat malzemesi
 90013		
 89999	Ticaret Camı	Sağ tıklayarak açık oyuncu pazarlarında eşya ara ve satın al. Kullanımda tükenmez.
+39120	Ünvan Muskası	Takıldığında azami HP +2.550 verir.

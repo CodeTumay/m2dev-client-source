@@ -2407,3 +2407,4 @@
 90012	Plywood	Building Material for the Guild Building
 90013		
 89999	Market Lens	Right-click to find and buy items from active player shops. Reusable.
+39120	Title Amulet	Grants +2,550 maximum HP while equipped.
