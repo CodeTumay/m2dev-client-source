@@ -27,6 +27,8 @@ class CPythonTextTail : public CSingleton<CPythonTextTail>
 			DWORD							dwVirtualID;
 
 			float							x, y, z;
+			float							fNameLineLeft;
+			bool							bNameLineArranged;
 			float							fDistanceFromPlayer;
 			D3DXCOLOR						Color;
 			BOOL							bNameFlag;		// 이름도 함께 켤것인지의 플래그
@@ -80,6 +82,7 @@ class CPythonTextTail : public CSingleton<CPythonTextTail>
 		void SelectItemName(DWORD dwVirtualID);
 
 		bool GetTextTailPosition(DWORD dwVID, float* px, float* py, float* pz);
+		bool GetNameLinePosition(DWORD vid, float& left, float& baseline) const;
 		bool IsChatTextTail(DWORD dwVID);
 
 		void EnablePKTitle(BOOL bFlag);

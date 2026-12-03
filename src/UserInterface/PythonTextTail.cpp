@@ -252,6 +252,8 @@ void CPythonTextTail::ArrangeTextTail()
 		// It can be set for RTL - Name [Title] [Level] by adding the required check.
 		cursor = TextTailBiDi(pTextTail->pTitleTextInstance, cursor, nameY, pTextTail->z, fxAdd, EPlaceDir::Left);
 		cursor = TextTailBiDi(pTextTail->pLevelTextInstance, cursor, nameY, pTextTail->z, fxAdd, EPlaceDir::Left);
+		pTextTail->fNameLineLeft = cursor;
+		pTextTail->bNameLineArranged = true;
 
 		pTextTail->pTextInstance->SetColor(pTextTail->Color.r, pTextTail->Color.g, pTextTail->Color.b);
 		pTextTail->pTextInstance->SetPosition(nameX, nameY, pTextTail->z);
@@ -344,10 +346,24 @@ void CPythonTextTail::RenderTextTailName(TTextTail * pTextTail)
 
 void CPythonTextTail::HideAllTextTail()
 {
+	for (auto* tail : m_CharacterTextTailList)
+		tail->bNameLineArranged = false;
+
 	// NOTE : Show All을 해준뒤 Hide All을 해주지 않으면 문제 발생 가능성 있음
 	//        디자인 자체가 그렇게 깔끔하게 되지 않았음 - [levites]
 	m_CharacterTextTailList.clear();
 	m_ItemTextTailList.clear();
+}
+
+bool CPythonTextTail::GetNameLinePosition(DWORD vid, float& left, float& baseline) const
+{
+	const auto it = m_CharacterTextTailMap.find(vid);
+	if (it == m_CharacterTextTailMap.end() || !it->second->bNameLineArranged)
+		return false;
+
+	left = it->second->fNameLineLeft;
+	baseline = floorf(it->second->y + 0.5f);
+	return true;
 }
 
 void CPythonTextTail::UpdateDistance(const TPixelPosition & c_rCenterPosition, TTextTail * pTextTail)
@@ -751,6 +767,8 @@ CPythonTextTail::TTextTail * CPythonTextTail::RegisterTextTail(DWORD dwVirtualID
 	pTextTail->x = -100.0f;
 	pTextTail->y = -100.0f;
 	pTextTail->z = 0.0f;
+	pTextTail->fNameLineLeft = 0.0f;
+	pTextTail->bNameLineArranged = false;
 	pTextTail->pMarkInstance = NULL;
 	pTextTail->pGuildNameTextInstance = NULL;
 	pTextTail->pTitleTextInstance = NULL;

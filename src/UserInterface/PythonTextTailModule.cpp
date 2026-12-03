@@ -64,6 +64,19 @@ PyObject * textTailGetPosition(PyObject * poSelf, PyObject * poArgs)
 	return Py_BuildValue("fff", x, y, z);
 }
 
+PyObject* textTailGetNameLinePosition(PyObject*, PyObject* args)
+{
+	int vid;
+	if (!PyTuple_GetInteger(args, 0, &vid))
+		return Py_BuildException();
+
+	float left, baseline;
+	if (!CPythonTextTail::Instance().GetNameLinePosition(vid, left, baseline))
+		return Py_BuildNone();
+
+	return Py_BuildValue("ff", left, baseline);
+}
+
 PyObject * textTailIsChat(PyObject * poSelf, PyObject * poArgs)
 {
 	int VirtualID;
@@ -211,6 +224,7 @@ void initTextTail()
 		{ "ShowItemTextTail",			textTailShowItemTextTail,			METH_VARARGS },
 
 		{ "GetPosition",				textTailGetPosition,				METH_VARARGS },
+		{ "GetNameLinePosition",		textTailGetNameLinePosition,		METH_VARARGS },
 		{ "IsChat",						textTailIsChat,						METH_VARARGS },
 
 		{ "ArrangeTextTail",			textTailArrangeTextTail,			METH_VARARGS },

@@ -1502,8 +1502,6 @@ class GameWindow(ui.ScriptWindow):
 
 	def OnUpdate(self):	
 		app.UpdateGame()
-		if getattr(self, "classicPlayerFlags", None):
-			self.classicPlayerFlags.Update()
 		window = getattr(self, "classicSuite", None)
 		if window and window.dungeon:
 			window.dungeon.PollAlarms()
@@ -1604,6 +1602,8 @@ class GameWindow(ui.ScriptWindow):
 		grp.SetInterfaceRenderState()
 
 		textTail.Render()
+		if getattr(self, "classicPlayerFlags", None):
+			self.classicPlayerFlags.Update()
 		textTail.HideAllTextTail()
 
 	def OnPressEscapeKey(self):
