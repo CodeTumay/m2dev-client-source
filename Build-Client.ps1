@@ -31,8 +31,8 @@ if (!(Test-Path -LiteralPath (Join-Path $runtime '.git'))) {
     Invoke-Checked 'git' @('init',$runtime)
     Invoke-Checked 'git' @('-C',$runtime,'remote','add','origin',$AssetRepository)
 }
-$checkedOut = & git -C $runtime rev-parse --verify HEAD 2>$null
-if ($LASTEXITCODE -ne 0 -or $checkedOut -ne $assetCommit) {
+$checkedOut = (Get-Content -LiteralPath (Join-Path $runtime '.git/HEAD') -Raw).Trim()
+if ($checkedOut -ne $assetCommit) {
     Invoke-Checked 'git' @('-C',$runtime,'fetch','--depth','1','origin',$assetCommit)
     Invoke-Checked 'git' @('-C',$runtime,'checkout','--detach',$assetCommit)
 }
