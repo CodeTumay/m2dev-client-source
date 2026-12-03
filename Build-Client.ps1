@@ -79,11 +79,29 @@ Invoke-Checked $csc @('/nologo','/target:winexe','/codepage:65001','/reference:S
 
 $packDirectory = Join-Path $runtime 'pack'
 New-Item -ItemType Directory -Force $packDirectory | Out-Null
-Push-Location (Join-Path $runtime 'assets')
+$assets = Join-Path $runtime 'assets'
+$packer = Join-Path $assets 'PackMaker.exe'
+$pending = [System.Collections.Generic.Queue[object]]::new()
+function Wait-Pack {
+    $entry = $pending.Dequeue()
+    $entry.Process.WaitForExit()
+    if ($entry.Process.ExitCode -ne 0) { throw "PackMaker failed for $($entry.Name)." }
+    $entry.Process.Dispose()
+}
 try {
-    foreach ($directory in Get-ChildItem -Directory | Where-Object Name -ne 'zz_ignore_old') {
-        Invoke-Checked '.\PackMaker.exe' @('--input',$directory.Name,'--output',$packDirectory)
+    foreach ($directory in Get-ChildItem -LiteralPath $assets -Directory | Where-Object Name -ne 'zz_ignore_old') {
+        $arguments = @('--input',('"' + $directory.Name + '"'),'--output',('"' + $packDirectory + '"'))
+        $process = Start-Process -FilePath $packer -ArgumentList $arguments -WorkingDirectory $assets -WindowStyle Hidden -PassThru
+        $pending.Enqueue(@{Name=$directory.Name;Process=$process})
+        if ($pending.Count -ge $Jobs) { Wait-Pack }
     }
-} finally { Pop-Location }
+    while ($pending.Count -gt 0) { Wait-Pack }
+} finally {
+    while ($pending.Count -gt 0) {
+        $process = $pending.Dequeue().Process
+        if (!$process.HasExited) { $process.Kill(); $process.WaitForExit() }
+        $process.Dispose()
+    }
+}
 
 Write-Host "Build complete. Start $(Join-Path $runtime 'Launcher.exe') and sign in with your game account."
