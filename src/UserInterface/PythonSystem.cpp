@@ -407,8 +407,8 @@ bool CPythonSystem::LoadConfig()
 
 	while (fgets(buf, 256, fp))
 	{
-		if (sscanf(buf, " %s %s\n", command, value) == EOF)
-			break;
+		if (sscanf(buf, " %255s %255s", command, value) != 2)
+			continue;
 
 		if (!stricmp(command, "WIDTH"))
 			m_Config.width		= atoi(value);

@@ -1625,7 +1625,17 @@ bool CPythonNetworkStream::RecvQuestInfoPacket()
 		return false;
 	}
 
-	if (!Peek(QuestInfo.length))
+	// Some server versions copy the header before adding the optional fields
+	// to its length. Do not consume a partial quest packet on a fragmented stream.
+	uint16_t expectedLength = sizeof(TPacketGCQuestInfo);
+	if (QuestInfo.flag & QUEST_SEND_IS_BEGIN) expectedLength += 1;
+	if (QuestInfo.flag & QUEST_SEND_TITLE) expectedLength += 31;
+	if (QuestInfo.flag & QUEST_SEND_CLOCK_NAME) expectedLength += 17;
+	if (QuestInfo.flag & QUEST_SEND_CLOCK_VALUE) expectedLength += 4;
+	if (QuestInfo.flag & QUEST_SEND_COUNTER_NAME) expectedLength += 17;
+	if (QuestInfo.flag & QUEST_SEND_COUNTER_VALUE) expectedLength += 4;
+	if (QuestInfo.flag & QUEST_SEND_ICON_FILE) expectedLength += 25;
+	if (!Peek(std::max<uint16_t>(QuestInfo.length, expectedLength)))
 	{
 		Tracen("Recv Quest Info Packet Error #2");
 		return false;
@@ -4023,7 +4033,7 @@ bool CPythonNetworkStream::SendClientVersionPacket()
 	strncpy(kVersionPacket.filename, filename.c_str(), sizeof(kVersionPacket.filename) - 1);
 	kVersionPacket.filename[sizeof(kVersionPacket.filename) - 1] = '\0';
 
-	snprintf(kVersionPacket.timestamp, sizeof(kVersionPacket.timestamp), "%u", 1215955205u);
+	snprintf(kVersionPacket.timestamp, sizeof(kVersionPacket.timestamp), "%u", 1215955206u);
 
 	if (!Send(sizeof(kVersionPacket), &kVersionPacket))
 		Tracef("SendClientReportPacket Error");

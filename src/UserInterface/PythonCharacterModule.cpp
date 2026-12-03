@@ -1,6 +1,7 @@
 #include "StdAfx.h"
 #include "PythonCharacterManager.h"
 #include "PythonNonPlayer.h"
+#include "BiologistPreview.inc"
 
 PyObject * chrRaceToJob(PyObject * poSelf, PyObject * poArgs)
 {
@@ -1225,6 +1226,8 @@ void initchr()
 {
 	static PyMethodDef s_methods[] =
 	{
+		{ "CreateBiologistPreview", CreateBiologistPreview, METH_NOARGS },
+		{ "DrawBiologistPreview", DrawBiologistPreview, METH_VARARGS },
 		{ "DismountHorse",				chrDismountHorse,					METH_VARARGS },
 		{ "MountHorse",					chrMountHorse,						METH_VARARGS },
 

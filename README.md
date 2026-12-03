@@ -1,6 +1,6 @@
 # M2Dev Client Source
 
-[![build](https://github.com/d1str4ught/m2dev-client-src/actions/workflows/main.yml/badge.svg)](https://github.com/d1str4ught/m2dev-client-src/actions/workflows/main.yml)
+Bu depo, `oyun.droopshipping.com.tr` sunucusuna bağlanan Windows istemcisini ve launcher kaynaklarını içerir. [Derleme ve oyuna giriş adımları](BUILD-TR.md).
 
 This repository contains the source code necessary to compile the game client executable.
 

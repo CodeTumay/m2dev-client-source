@@ -1,0 +1,87 @@
+[CmdletBinding()]
+param(
+    [string]$BuildDirectory = (Join-Path $PSScriptRoot '.build'),
+    [string]$CMake = 'cmake',
+    [string]$VisualStudioInstance,
+    [string]$AssetRepository = 'https://github.com/d1str4ught/m2dev-client.git',
+    [string]$DirectXPackage,
+    [ValidateRange(1,16)][int]$Jobs = 4
+)
+
+$ErrorActionPreference = 'Stop'
+$assetCommit = 'ecef2dcdb89f5d0344677b2902ad175809b70f52'
+$buildRoot = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($BuildDirectory)
+$native = Join-Path $buildRoot 'native'
+$runtime = Join-Path $buildRoot 'game'
+$directX = Join-Path $buildRoot 'directx'
+
+function Invoke-Checked {
+    param([string]$Program,[string[]]$Arguments)
+    & $Program @Arguments
+    if ($LASTEXITCODE -ne 0) { throw "$Program exited with code $LASTEXITCODE." }
+}
+
+New-Item -ItemType Directory -Force $buildRoot | Out-Null
+$configure = @('-S', $PSScriptRoot, '-B', $native, '-G', 'Visual Studio 17 2022', '-A', 'x64')
+if ($VisualStudioInstance) { $configure += '-DCMAKE_GENERATOR_INSTANCE=' + $VisualStudioInstance }
+Invoke-Checked $CMake $configure
+Invoke-Checked $CMake @('--build',$native,'--config','Release','--target','UserInterface','PackMaker','--parallel',"$Jobs")
+
+if (!(Test-Path -LiteralPath (Join-Path $runtime '.git'))) {
+    Invoke-Checked 'git' @('init',$runtime)
+    Invoke-Checked 'git' @('-C',$runtime,'remote','add','origin',$AssetRepository)
+}
+$checkedOut = & git -C $runtime rev-parse --verify HEAD 2>$null
+if ($LASTEXITCODE -ne 0 -or $checkedOut -ne $assetCommit) {
+    Invoke-Checked 'git' @('-C',$runtime,'fetch','--depth','1','origin',$assetCommit)
+    Invoke-Checked 'git' @('-C',$runtime,'checkout','--detach',$assetCommit)
+}
+
+$overlay = Join-Path $PSScriptRoot 'client-overlay'
+Copy-Item -Path (Join-Path $overlay 'assets/*') -Destination (Join-Path $runtime 'assets') -Recurse -Force
+$runtimeConfig = Join-Path $runtime 'config'
+New-Item -ItemType Directory -Force $runtimeConfig | Out-Null
+foreach ($name in @('metin2.cfg','locale.cfg')) {
+    if (!(Test-Path -LiteralPath (Join-Path $runtimeConfig '.m2dev-configured'))) {
+        Copy-Item -LiteralPath (Join-Path $overlay ('config/' + $name)) -Destination (Join-Path $runtimeConfig $name) -Force
+    }
+}
+New-Item -ItemType File -Force (Join-Path $runtimeConfig '.m2dev-configured') | Out-Null
+$release = Join-Path $native 'bin/Release'
+Copy-Item -LiteralPath (Join-Path $release 'Metin2_Release.exe') -Destination $runtime -Force
+Copy-Item -LiteralPath (Join-Path $release 'PackMaker.exe') -Destination (Join-Path $runtime 'assets/PackMaker.exe') -Force
+
+if (!(Test-Path -LiteralPath (Join-Path $directX 'build/native/release/bin/x64/D3DX9_43.dll'))) {
+    $archive = Join-Path $buildRoot 'Microsoft.DXSDK.D3DX.9.29.952.8.zip'
+    if ($DirectXPackage) {
+        Copy-Item -LiteralPath $DirectXPackage -Destination $archive -Force
+    } elseif (!(Test-Path -LiteralPath $archive)) {
+        Invoke-WebRequest -UseBasicParsing -Uri 'https://api.nuget.org/v3-flatcontainer/microsoft.dxsdk.d3dx/9.29.952.8/microsoft.dxsdk.d3dx.9.29.952.8.nupkg' -OutFile $archive
+    }
+    Expand-Archive -LiteralPath $archive -DestinationPath $directX -Force
+}
+foreach ($name in @('D3DCompiler_43.dll','D3DX9_43.dll')) {
+    $file = Join-Path $directX ('build/native/release/bin/x64/' + $name)
+    $signature = Get-AuthenticodeSignature -FilePath $file
+    if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch 'Microsoft Corporation') {
+        throw "Microsoft signature verification failed for $name."
+    }
+    Copy-Item -LiteralPath $file -Destination $runtime -Force
+}
+$notices = Join-Path $runtime 'licenses/DirectX'
+New-Item -ItemType Directory -Force $notices | Out-Null
+Copy-Item -LiteralPath (Join-Path $directX 'LICENSE.txt'),(Join-Path $directX 'NOTICE.md') -Destination $notices -Force
+
+$csc = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
+Invoke-Checked $csc @('/nologo','/target:winexe','/codepage:65001','/reference:System.Web.Extensions.dll',
+    '/reference:System.Windows.Forms.dll','/reference:System.Drawing.dll',('/out:' + (Join-Path $runtime 'Launcher.exe')),
+    (Join-Path $PSScriptRoot 'launcher/Launcher.cs'))
+
+Push-Location (Join-Path $runtime 'assets')
+try {
+    foreach ($directory in Get-ChildItem -Directory | Where-Object Name -ne 'zz_ignore_old') {
+        Invoke-Checked '.\PackMaker.exe' @('--input',$directory.Name,'--output','../pack')
+    }
+} finally { Pop-Location }
+
+Write-Host "Build complete. Start $(Join-Path $runtime 'Launcher.exe') and sign in with your game account."

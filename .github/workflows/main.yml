@@ -1,4 +1,4 @@
-name: build
+name: Windows client build
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
 jobs:
   win:
     name: "Windows Build"
-    runs-on: windows-latest
+    runs-on: windows-2022
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -18,18 +18,7 @@ jobs:
         shell: pwsh
         working-directory: ${{ github.workspace }}
         run: |
-          mkdir build
-          cd build
-          cmake ..
-          cmake --build . --config RelWithDebInfo
-
-      - name: Collect outputs
-        run: |
-          mkdir _output
-          cp build/bin/* _output
-
-      - name: Upload
-        uses: actions/upload-artifact@v4
-        with:
-          name: output_win
-          path: _output
+          cmake -S . -B D:/m2dev-native -G "Visual Studio 17 2022" -A x64
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cmake --build D:/m2dev-native --config Release --target UserInterface PackMaker --parallel 4
+          exit $LASTEXITCODE
