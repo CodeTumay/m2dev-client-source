@@ -77,10 +77,12 @@ Invoke-Checked $csc @('/nologo','/target:winexe','/codepage:65001','/reference:S
     '/reference:System.Windows.Forms.dll','/reference:System.Drawing.dll',('/out:' + (Join-Path $runtime 'Launcher.exe')),
     (Join-Path $PSScriptRoot 'launcher/Launcher.cs'))
 
+$packDirectory = Join-Path $runtime 'pack'
+New-Item -ItemType Directory -Force $packDirectory | Out-Null
 Push-Location (Join-Path $runtime 'assets')
 try {
     foreach ($directory in Get-ChildItem -Directory | Where-Object Name -ne 'zz_ignore_old') {
-        Invoke-Checked '.\PackMaker.exe' @('--input',$directory.Name,'--output','../pack')
+        Invoke-Checked '.\PackMaker.exe' @('--input',$directory.Name,'--output',$packDirectory)
     }
 } finally { Pop-Location }
 
