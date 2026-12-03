@@ -223,6 +223,11 @@ class GameWindow(ui.ScriptWindow):
 		
 	def Close(self):
 		self.Hide()
+		self.RequestDropItem(False)
+		if self.interface:
+			self.interface.HideAllWindows()
+		constInfo.SET_ITEM_QUESTION_DIALOG_STATUS(0)
+
 		if getattr(self, "classicPlayerFlags", None):
 			self.classicPlayerFlags.Clear()
 			self.classicPlayerFlags = None
@@ -273,10 +278,6 @@ class GameWindow(ui.ScriptWindow):
 		self.guildWarQuestionDialog = None
 		self.messengerAddFriendQuestion = None
 
-		# UNKNOWN_UPDATE
-		self.itemDropQuestionDialog = None
-		# END_OF_UNKNOWN_UPDATE
-
 		# QUEST_CONFIRM
 		self.confirmDialog = None
 		# END_OF_QUEST_CONFIRM
@@ -306,7 +307,6 @@ class GameWindow(ui.ScriptWindow):
 			self.targetBoard = None
 	
 		if self.interface:
-			self.interface.HideAllWindows()
 			self.interface.Close()
 			self.interface=None
 

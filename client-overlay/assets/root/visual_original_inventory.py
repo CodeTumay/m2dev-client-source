@@ -11,9 +11,12 @@ ART = 'd:/ymir work/ui/game/inventory/manage/'
 
 
 class SearchLine(ui.EditLine):
+    changed = None
+
     def OnIMEUpdate(self):
         super().OnIMEUpdate()
-        self.changed()
+        if self.changed:
+            self.changed()
 
 
 class Controls:
@@ -87,7 +90,20 @@ class Controls:
     def CloseDialog(self):
         if self.dialog:
             self.dialog.Close()
+            self.dialog.SetAcceptEvent(None)
+            self.dialog.SetCancelEvent(None)
             self.dialog=None
+
+    def Destroy(self):
+        self.CloseDialog()
+        self.search.KillFocus()
+        self.search.changed=None
+        self.search.SetEscapeEvent(None)
+        for button in (self.settings,self.sort,self.stack):
+            button.SetEvent(None)
+        self.moved.clear()
+        self.board=None
+        self.inventory=None
 
     def Send(self,action):
         self.CloseDialog()

@@ -53,6 +53,12 @@ class CostumeWindow(ui.ScriptWindow):
 	def Close(self):
 		self.Hide()
 
+	def Destroy(self):
+		self.Hide()
+		self.ClearDictionary()
+		self.wndEquip = None
+		self.wndInventory = None
+
 	def __LoadWindow(self):
 		if self.isLoaded == 1:
 			return
@@ -136,6 +142,15 @@ class BeltInventoryWindow(ui.ScriptWindow):
 
 	def Close(self):
 		self.Hide()
+
+	def Destroy(self):
+		self.Hide()
+		self.ClearDictionary()
+		self.wndBeltInventoryLayer = None
+		self.wndBeltInventorySlot = None
+		self.expandBtn = None
+		self.minBtn = None
+		self.wndInventory = None
 
 	def IsOpeningInventory(self):
 		return self.wndBeltInventoryLayer.IsShow()
@@ -253,6 +268,7 @@ class InventoryWindow(ui.ScriptWindow):
 	isOpenedBeltWindowWhenClosingInventory = 0		# Whether belt inventory was open when closing inventory
 
 	def __init__(self):
+		self.isDestroyed = False
 		ui.ScriptWindow.__init__(self)
 
 		self.isOpenedBeltWindowWhenClosingInventory = 0		# Whether belt inventory was open when closing inventory
@@ -263,6 +279,8 @@ class InventoryWindow(ui.ScriptWindow):
 		ui.ScriptWindow.__del__(self)
 
 	def Show(self):
+		if self.isDestroyed:
+			return
 		self.__LoadWindow()
 
 		ui.ScriptWindow.Show(self)
@@ -356,11 +374,11 @@ class InventoryWindow(ui.ScriptWindow):
 		self.wndMoneySlot.SetEvent(ui.__mem_func__(self.OpenPickMoneyDialog))
 
 		for page, tab in enumerate(self.inventoryTab):
-			tab.SetEvent(self.SetInventoryPage, page)
+			tab.SetEvent(ui.__mem_func__(self.SetInventoryPage), page)
 		self.inventoryTab[0].Down()
 
-		self.equipmentTab[0].SetEvent(lambda arg=0: self.SetEquipmentPage(arg))
-		self.equipmentTab[1].SetEvent(lambda arg=1: self.SetEquipmentPage(arg))
+		for page, tab in enumerate(self.equipmentTab):
+			tab.SetEvent(ui.__mem_func__(self.SetEquipmentPage), page)
 		self.equipmentTab[0].Down()
 		self.equipmentTab[0].Hide()
 		self.equipmentTab[1].Hide()
@@ -393,26 +411,37 @@ class InventoryWindow(ui.ScriptWindow):
 		self.RefreshStatus()
 
 	def Destroy(self):
+		if self.isDestroyed:
+			return
+		self.isDestroyed = True
+		self.Hide()
+
+		if self.originalManage:
+			self.originalManage.Destroy()
+			self.originalManage = None
+
 		self.ClearDictionary()
 
 		self.dlgPickMoney.Destroy()
 		self.dlgPickMoney = 0
 
+		self.refineDialog.Hide()
 		self.refineDialog.Destroy()
 		self.refineDialog = 0
 
+		self.attachMetinDialog.Hide()
 		self.attachMetinDialog.Destroy()
 		self.attachMetinDialog = 0
 
 		self.tooltipItem = None
 		self.wndItem = 0
 		self.wndEquip = 0
-		self.dlgPickMoney = 0
 		self.wndMoney = 0
 		self.wndMoneySlot = 0
 		self.questionDialog = None
 		self.mallButton = None
 		self.ItemShopButton = None
+		self.costumeButton = None
 		self.interface = None
 
 		if self.wndCostume:
@@ -427,9 +456,10 @@ class InventoryWindow(ui.ScriptWindow):
 		self.equipmentTab = []
 
 	def Hide(self):
-		if constInfo.GET_ITEM_QUESTION_DIALOG_STATUS():
+		if self.questionDialog:
 			self.OnCloseQuestionDialog()
-			return
+		if getattr(self, "originalManage", None):
+			self.originalManage.CloseDialog()
 		if None != self.tooltipItem:
 			self.tooltipItem.HideToolTip()
 
@@ -439,7 +469,6 @@ class InventoryWindow(ui.ScriptWindow):
  
 		if self.wndBelt:
 			self.isOpenedBeltWindowWhenClosingInventory = self.wndBelt.IsOpeningInventory()		# Was belt inventory open when inventory was closed?
-			print(("Is Opening Belt Inven?? ", self.isOpenedBeltWindowWhenClosingInventory))
 			self.wndBelt.Close()
   
 		if self.dlgPickMoney:
@@ -450,7 +479,6 @@ class InventoryWindow(ui.ScriptWindow):
 	
 	def Close(self):
 		if getattr(self, "originalManage", None):
-			self.originalManage.CloseDialog()
 			self.originalManage.Clear()
 		self.Hide()
 
