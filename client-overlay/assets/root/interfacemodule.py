@@ -10,7 +10,6 @@ import player
 import uiTaskBar
 import uiCharacter
 import uiInventory
-import uiDragonSoul
 import uiChat
 import uiMessenger
 import guild
@@ -132,11 +131,7 @@ class Interface(object):
 		self.wndTaskBar.SetToggleButtonEvent(uiTaskBar.TaskBar.BUTTON_MESSENGER, ui.__mem_func__(self.ToggleMessenger))
 		self.wndTaskBar.SetToggleButtonEvent(uiTaskBar.TaskBar.BUTTON_SYSTEM, ui.__mem_func__(self.ToggleSystemDialog))
 		if uiTaskBar.TaskBar.IS_EXPANDED:
-			self.wndTaskBar.SetToggleButtonEvent(uiTaskBar.TaskBar.BUTTON_EXPAND, ui.__mem_func__(self.ToggleExpandedButton))
-			self.wndExpandedTaskBar = uiTaskBar.ExpandedTaskBar()
-			self.wndExpandedTaskBar.LoadWindow()
-			self.wndExpandedTaskBar.SetToggleButtonEvent(uiTaskBar.ExpandedTaskBar.BUTTON_DRAGON_SOUL, ui.__mem_func__(self.ToggleDragonSoulWindow))
-
+			self.wndTaskBar.GetChild("ExpandButton").Hide()
 		else:
 			self.wndTaskBar.SetToggleButtonEvent(uiTaskBar.TaskBar.BUTTON_CHAT, ui.__mem_func__(self.ToggleChat))
 		
@@ -994,7 +989,6 @@ class Interface(object):
 
 	def DragonSoulGiveQuilification(self):
 		self.DRAGON_SOUL_IS_QUALIFIED = True
-		self.wndExpandedTaskBar.SetToolTipText(uiTaskBar.ExpandedTaskBar.BUTTON_DRAGON_SOUL, uiScriptLocale.TASKBAR_DRAGON_SOUL)
 
 	def ToggleDragonSoulWindow(self):
 		if False == player.IsObserverMode():
@@ -1687,10 +1681,6 @@ class Interface(object):
 
 	def EmptyFunction(self):
 		pass
-
-	def UseDSSButtonEffect(self, enable):
-		if self.wndInventory:
-			self.wndInventory.UseDSSButtonEffect(enable)
 
 if __name__ == "__main__":
 

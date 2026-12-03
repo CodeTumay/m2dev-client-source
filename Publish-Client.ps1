@@ -45,10 +45,13 @@ $paths = [ordered]@{
     'D3DCompiler_43.dll' = ''
     'D3DX9_43.dll' = ''
 }
-foreach ($folder in Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'client-overlay/assets') -Directory) {
-    $name = $folder.Name
+$overlayPacks = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'client-overlay/assets') -Directory | Select-Object -ExpandProperty Name)
+$filteredPacks = @(Get-Content -LiteralPath (Join-Path $PSScriptRoot 'client-overlay/filtered-packs.txt'))
+$filterSource = Get-SourceFingerprint @('Build-Client.ps1','client-overlay/filtered-packs.txt')
+foreach ($name in ($overlayPacks + $filteredPacks | Sort-Object -Unique)) {
     if ($name -notmatch '^[a-zA-Z0-9_-]{1,80}$') { throw "Invalid game pack name: $name" }
-    $tree = Get-SourceFingerprint @("client-overlay/assets/$name")
+    $tree = if ($name -in $overlayPacks) { Get-SourceFingerprint @("client-overlay/assets/$name") } else { '' }
+    if ($name -in $filteredPacks -or $name -in @('root','uiscript')) { $tree += "/$filterSource" }
     $paths["pack/$name.pck"] = "$assetsBase/$packingInputs/$tree"
 }
 if (!$paths.Contains('pack/root.pck')) { throw 'The game script pack is missing.' }

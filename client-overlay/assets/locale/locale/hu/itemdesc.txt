@@ -1,11 +1,3 @@
-100000	Idő Elixír (Kicsi)	Újratölti a Sárkánykő időtartamát.
-100001	Idő Elixír (Közepes)	Újratölti a Sárkánykő időtartamát.
-100002	Idő Elixír (Nagy)	Újratölti a Sárkánykő időtartamát.
-100100	Sárkány-fogó	Hasznos eszköz, mely megnöveli a Sárkánykő-eltávolítás sikerességi esélyét.
-100200	Időfogó	Megállítja a Sárkánykő lejárati idejét.
-100300	Zöld sárkány-bab	A mágikus bab megnöveli Sárkányköved szintjét. A megerősítő eljárás sikertelen is lehet.
-100400	Kék sárkány-bab	A mágikus bab megnöveli az esélyét annak, hogy sikeresen fejleszd egy szinttel a Sárkánykövet.
-100500	Rózsaszín sárkány-bab	A Sárkánykő egy szinttel történő fejlesztésének sikerességi esélye 10%-kal magasabb.
 11901	Szmoking	Fekete férfi öltöny, amit esküvőn hordanak.
 11902	Szmoking	Fekete férfi öltöny, amit esküvőn hordanak.
 11903	Menyasszonyi ruha	Egy különleges ruha, amit a nők esküvőjükön hordanak.
@@ -181,7 +173,6 @@
 27995	Üres üveg	Üres, de sértetlen üveg palack.
 27996	Méregpalack	Halálos mérget tartalmazó palack.
 27997	Életerő Márvány	Egy gömb, amely visszaállít néhány TP-t.
-27998	Alkímia Erszény	Egy alkimista erszénye. Az alkímia titka van benne?
 27999	Szellemkő Táska	Táska szellemkövekkel. Olyan köveket tartalmazhat, amik tárgyak feljavításához használhatóak.
 29001	Fésűkagyló	Az egyik legnagyobb és legfinomabb kagyló. Egy fésűformájú külseje van.
 29002	Kék fésűkagyló	A gyöngyrétege ennek a kagylónak számtalan egymásbaolvadó kék színben fénylik.
@@ -372,7 +363,6 @@
 30267	Medál darab (3)	A Hős medáljának harmadik darabja.
 30268	Medál darab (4)	A Hős medáljának negyedik darabja.
 30269	Medál darab (5)	A Hős medáljának ötödik darabja.
-30270	Sárkánykő-szilánk	Szilánk egy ritka sárkánykőből
 30311	Lélekkristály-kulcs	A finoman kidolgozott kulcs egy kék Lélekkristállyal nyitja meg a 2. emelet ajtaját az Ördög Katakombájában.
 30312	Grimaszoló totem	Ez a fából készült jel a belevésett grimasszal szolgál kulcsként az Ördög Katakombájának 6. szintjéhez.
 30315		
@@ -1363,15 +1353,8 @@
 50215	Halloween Láda	Egy láda, kísérteties tökfejjel az oldalán. Vihogásnak hangzó nyikorgással nyílik a fedele és kiderül, mit rejt a belseje.
 50216	Forralt bor	Egy borból és fűszerekből készült forró ital, mely +10% sebességet, +5% támadást és +10% tapasztalatot ad 30 percen át.
 50249	Diadal ládája	A láda egy véletlenszerű tárgyat tartalmaz valamennyi Olimpikon számára.
-50252	Cor Draconis	A megkristályosodott sárkányszív hordozza magában a lelket, a Sárkánykövet.
 50253		
 50254	Sötétség ládája	A súlyos láda feltehetően a Sötét Nemzet elfeledett kincseit tartalmazza.
-50255	Cor Draconis (Nyers)	A megkristályosodott sárkányszív hordozza magában a lelket, a Sárkánykövet.
-50256	Cor Draconis (Metszett)	A megkristályosodott sárkányszív hordozza magában a lelket, a Sárkánykövet.
-50257	Cor Draconis (Ritka)	A megkristályosodott sárkányszív hordozza magában a lelket, a Sárkánykövet.
-50258	Cor Draconis (Antik)	A megkristályosodott sárkányszív hordozza magában a lelket, a Sárkánykövet.
-50259	Cor Draconis (Legendás)	A megkristályosodott sárkányszív hordozza magában a lelket, a Sárkánykövet.
-50260	Cor Draconis (Nyers)	A megkristályosodott sárkányszív hordozza magában a lelket, a Sárkánykövet.
 50263		
 50264		
 50265	Arany focilabda	A labda kerek és aranyból van.
@@ -1531,152 +1514,6 @@
 50910	Hwal-víz recept	Leírja a víz pontos készítését Gango-gyökér léből, Tue gombából és Szederfából.
 51001	Energia-töredék	Egy Energia-kristály töredéke. 30 darab összeolvasztható egy kristállyá.
 51002	Energia-kristály	A kristály megnöveli bónuszaidat két órára.
-51501	Cor Draconis (Nyers)	A kristály sárkányszív egy véletlenszerű Sárkánykövet tartalmaz a nyers osztályból.
-51502	Cor Draconis (Nyers)	A kristály sárkányszív egy véletlenszerű Sárkánykövet tartalmaz a nyers osztályból.
-51503	Cor Draconis (Normál)	Kristály sárkányszív. Rang: normál. Egy nyerstől metszettig terjedő osztályú matt sárkánykövet tartalmaz.
-51504	Cor Draconis (nemes)	Kristály sárkányszív. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú matt sárkánykövet tartalmaz.
-51505	Cor Draconis (értékes)	Kristály sárkányszív. Rang: értékes. Egy nyerstől antikig terjedő osztályú matt sárkánykövet tartalmaz.
-51506	Cor Draconis (titokzatos)	Kristály sárkányszív. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú matt sárkánykövet tartalmaz.
-51507	Cor Draconis (metszett)	A kristály sárkányszív egy véletlenszerű Sárkánykövet tartalmaz a metszett osztályból.
-51508	Cor Draconis (ritka)	A kristály sárkányszív egy véletlenszerű Sárkánykövet tartalmaz a ritka osztályból.
-51509	Cor Draconis (antik)	A kristály sárkányszív egy véletlenszerű Sárkánykövet tartalmaz az antik osztályból.
-51510	Cor Draconis (legendás)	A kristály sárkányszív egy véletlenszerű Sárkánykövet tartalmaz a legendás osztályból.
-51511	Cor Diamas	Fehér Cor Draconis. Egy véletlenszerű Sárkánygyémántot tartalmaz.
-51512	Cor Rubinum	Piros Cor Draconis. Egy véletlenszerű Sárkányrubint tartalmaz.
-51513	Cor Jadeit	Zöld Cor Draconis. Egy véletlenszerű Sárkányjádét tartalmaz.
-51514	Cor Saphirum	Kék Cor Draconis. Egy véletlenszerű Sárkányzafírt tartalmaz.
-51515	Cor Granatum	Narancssárga Cor Draconis. Egy véletlenszerű Sárkánygránátot tartalmaz.
-51516	Cor Atrum	Fekete Cor Draconis. Egy véletlenszerű Sárkányónixot tartalmaz.
-51517	Cor Diamas (normál)	Fehér Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51518	Cor Rubinum (normál)	Piros Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú matt Sárkányrubint tartalmaz.
-51519	Cor Jadeit (normál)	Zöld Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú matt Sárkányjádét tartalmaz.
-51520	Cor Saphirum (normál)	Kék Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51521	Cor Granatum (normál)	Narancssárga Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51522	Cor Atrum (normál)	Fekete Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú matt Sárkányónixot tartalmaz.
-51523	Cor Diamas (nemes)	Fehér Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51524	Cor Rubinum (nemes)	Piros Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú matt Sárkányrubint tartalmaz.
-51525	Cor Jadeit (nemes)	Zöld Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú matt Sárkányjádét tartalmaz.
-51526	Cor Saphirum (nemes)	Kék Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51527	Cor Granatum (nemes)	Narancssárga Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51528	Cor Atrum (nemes)	Fekete Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú matt Sárkányónixot tartalmaz.
-51529	Cor Diamas (értékes)	Fehér Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51530	Cor Rubinum (értékes)	Piros Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú matt Sárkányrubint tartalmaz.
-51531	Cor Jadeit (értékes)	Zöld Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú matt Sárkányjádét tartalmaz.
-51532	Cor Saphirum (értékes)	Kék Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51533	Cor Granatum (értékes)	Narancssárga Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51534	Cor Atrum (értékes)	Fekete Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú matt Sárkányónixot tartalmaz.
-51535	Cor Diamas (hibátlan)	Fehér Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51536	Cor Rubinum (hibátlan)	Piros Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú matt Sárkányrubint tartalmaz.
-51537	Cor Jadeit (hibátlan)	Zöld Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú matt Sárkányjádét tartalmaz.
-51538	Cor Saphirum (hibátlan)	Kék Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51539	Cor Granatum (hibátlan)	Narancssárga Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51540	Cor Atrum (hibátlan)	Fekete Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú matt Sárkányónixot tartalmaz.
-51541	Cor Draconis (fénylő)	Kristály sárkányszív. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú matt Sárkánykövet tartalmaz.
-51542	Cor Diamas (fénylő)	Fehér Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51543	Cor Rubinum (fénylő)	Piros Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú matt Sárkányrubint tartalmaz.
-51544	Cor Jadeit (fénylő)	Zöld Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú matt Sárkányjádét tartalmaz.
-51545	Cor Saphirum (fénylő)	Kék Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51546	Cor Granatum (fénylő)	Narancssárga Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51547	Cor Atrum (fénylő)	Fekete Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú matt Sárkányónixot tartalmaz.
-51548	Cor Draconis (hibátlan)	Kristály sárkányszív. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú matt Sárkánykövet tartalmaz.
-51549	Cor Draconis (örök)	Kristály sárkányszív. Rang: örök. Egy metszettől antikig terjedő osztályú matt Sárkánykövet tartalmaz.
-51550	Cor Diamas (örök)	Fehér Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51551	Cor Rubinum (örök)	Piros Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú matt Sárkányrubint tartalmaz.
-51552	Cor Jadeit (örök)	Zöld Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú matt Sárkányjádét tartalmaz.
-51553	Cor Saphirum (örök)	Kék Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51554	Cor Granatum (örök)	Narancssárga Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51555	Cor Atrum (örök)	Fekete Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú matt Sárkányónixot tartalmaz.
-51556	Cor Diamas (titokzatos)	Fehér Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51557	Cor Rubinum (titokzatos)	Piros Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú matt Sárkányrubint tartalmaz.
-51558	Cor Jadeit (titokzatos)	Zöld Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú matt Sárkányjádét tartalmaz.
-51559	Cor Saphirum (titokzatos)	Kék Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51560	Cor Granatum (titokzatos)	Narancssárga Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51561	Cor Atrum (titokzatos)	Fekete Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú matt Sárkányónixot tartalmaz.
-51562	Cor Draconis (epikus)	Kristály sárkányszív. Rang: epikus. Egy ritkától antikig terjedő osztályú matt Sárkánykövet tartalmaz.
-51563	Cor Diamas (epikus)	Fehér Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51564	Cor Rubinum (epikus)	Piros Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú matt Sárkányrubint tartalmaz.
-51565	Cor Jadeit (epikus)	Zöld Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú matt Sárkányjádét tartalmaz.
-51566	Cor Saphirum (epikus)	Kék Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51567	Cor Granatum (epikus)	Narancssárga Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú matt Sárkánygránátot tartalmaz.
-51568	Cor Atrum (epikus)	Fekete Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú matt Sárkányónixot tartalmaz.
-51569	Cor Draconis (isteni)	Kristály sárkányszív. Rang: isteni. Egy ritkától legendásig terjedő osztályú matt Sárkánykövet tartalmaz.
-51570	Cor Diamas (isteni)	Fehér Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú matt Sárkánygyémántot tartalmaz.
-51571	Cor Rubinum (isteni)	Piros Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú matt Sárkányrubint tartalmaz.
-51572	Cor Jadeit (isteni)	Zöld Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú matt Sárkányjádét tartalmaz.
-51573	Cor Saphirum (isteni)	Kék Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú matt Sárkányzafírt tartalmaz.
-51574	Cor Granatum (isteni)	Narancssárga Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú matt Sárkánygránitot tartalmaz.
-51575	Cor Atrum (isteni)	Fekete Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú matt Sárkányónixot tartalmaz.
-51576	Cor Draconis+ (normál)	Erőteljes Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51577	Cor Diamas+ (normál)	Erőteljes Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51578	Cor Rubinum+ (normál)	Erőteljes Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51579	Cor Jadeit+ (normál)	Erőteljes Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51580	Cor Saphirum+ (normál)	Erőteljes Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51581	Cor Granatum+ (normál)	Erőteljes Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51582	Cor Atrum+ (normál)	Erőteljes Cor Draconis. Rang: normál. Egy nyerstől metszettig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51583	Cor Draconis+ (nemes)	Erőteljes Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51584	Cor Diamas+ (nemes)	Erőteljes Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51585	Cor Rubinum+ (nemes)	Erőteljes Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51586	Cor Jadeit+ (nemes)	Erőteljes Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51587	Cor Saphirum+ (nemes)	Erőteljes Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51588	Cor Granatum+ (nemes)	Erőteljes Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51589	Cor Atrum+ (nemes)	Erőteljes Cor Draconis. Rang: nemes. Egy nyerstől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51590	Cor Draconis+ (értékes)	Erőteljes Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51591	Cor Diamas+ (értékes)	Erőteljes Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51592	Cor Rubinum+ (értékes)	Erőteljes Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51593	Cor Jadeit+ (értékes)	Erőteljes Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51594	Cor Saphirum+ (értékes)	Erőteljes Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51595	Cor Granatum+ (értékes)	Erőteljes Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51596	Cor Atrum+ (értékes)	Erőteljes Cor Draconis. Rang: értékes. Egy nyerstől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51597	Cor Draconis+ (hibátlan)	Erőteljes Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51598	Cor Diamas+ (hibátlan)	Erőteljes Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51599	Cor Rubinum+ (hibátlan)	Erőteljes Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51600	Cor Jadeit+ (hibátlan)	Erőteljes Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51601	Cor Saphirum+ (hibátlan)	Erőteljes Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51602	Cor Granatum+ (hibátlan)	Erőteljes Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51603	Cor Atrum+ (hibátlan)	Erőteljes Cor Draconis. Rang: hibátlan. Egy nyerstől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51604	Cor Draconis+ (fénylő)	Erőteljes Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51605	Cor Diamas+ (fénylő)	Erőteljes Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51606	Cor Rubinum+ (fénylő)	Erőteljes Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51607	Cor Jadeit+ (fénylő)	Erőteljes Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51608	Cor Saphirum+ (fénylő)	Erőteljes Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51609	Cor Granatum+ (fénylő)	Erőteljes Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51610	Cor Atrum+ (fénylő)	Erőteljes Cor Draconis. Rang: fénylő. Egy metszettől ritkáig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51611	Cor Draconis+ (örök)	Erőteljes Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51612	Cor Diamas+ (örök)	Erőteljes Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51613	Cor Rubinum+ (örök)	Erőteljes Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51614	Cor Jadeit+ (örök)	Erőteljes Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51615	Cor Saphirum+ (örök)	Erőteljes Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51616	Cor Granatum+ (örök)	Erőteljes Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51617	Cor Atrum+ (örök)	Erőteljes Cor Draconis. Rang: örök. Egy metszettől antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51618	Cor Draconis+ (titokz.)	Erőteljes Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51619	Cor Diamas+ (titokzatos)	Erőteljes Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51620	Cor Rubinum+ (titokz.)	Erőteljes Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51621	Cor Jadeit+ (titokzatos)	Erőteljes Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51622	Cor Saphirum+ (titokz.)	Erőteljes Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51623	Cor Granatum+ (titokz.)	Erőteljes Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51624	Cor Atrum+ (titokzatos)	Erőteljes Cor Draconis. Rang: titokzatos. Egy metszettől legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51625	Cor Draconis+ (epikus)	Erőteljes Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51626	Cor Diamas+ (epikus)	Erőteljes Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51627	Cor Rubinum+ (epikus)	Erőteljes Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51628	Cor Jadeit+ (epikus)	Erőteljes Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51629	Cor Saphirum+ (epikus)	Erőteljes Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51630	Cor Granatum+ (epikus)	Erőteljes Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51631	Cor Atrum+ (epikus)	Erőteljes Cor Draconis. Rang: epikus. Egy ritkától antikig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51632	Cor Draconis+ (isteni)	Erőteljes Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánykövet tartalmaz.
-51633	Cor Diamas+ (isteni)	Erőteljes Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygyémántot tartalmaz.
-51634	Cor Rubinum+ (isteni)	Erőteljes Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányrubint tartalmaz.
-51635	Cor Jadeit+ (isteni)	Erőteljes Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányjádét tartalmaz.
-51636	Cor Saphirum+ (isteni)	Erőteljes Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányzafírt tartalmaz.
-51637	Cor Granatum+ (isteni)	Erőteljes Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkánygránátot tartalmaz.
-51638	Cor Atrum+ (isteni)	Erőteljes Cor Draconis. Rang: isteni. Egy ritkától legendásig terjedő osztályú véletlenszerű tisztasági minőségű Sárkányónixot tartalmaz.
-51639	Sárkányláda	Az azúrkék láda tizenegy normál Cor Draconist tartalmaz.
-51640	Sárkányláda+	Az azúrkék láda tizenegy erőteljes, "normál" rangú Cor Draconist, valamint egy Zöld sárkány-babot tartalmaz.
-51641	Sárkányláda+ (színes)	Az azúrkék láda egy erőteljes Cor Draconist tartalmaz a "normál" rang minden színében, valamint egy Zöld sárkány-babot.
-51642	Sárkányláda (színes)	Az azúrkék láda egy normál Cor Draconist tartalmaz minden színben, valamint egy Zöld sárkány-babot.
-51643	Nemes sárkányláda	Az azúrkék láda tizenegy nemes Cor Draconist tartalmaz.
-51644	Nemes sárkányláda+	Az azúrkék láda tizenegy "nemes" rangú erőteljes Cor Draconist, valamint egy Zöld sárkány-babot tartalmaz.
-51645	Nemes s.láda+ (színes)	Az azúrkék láda egy erőteljes Cor Draconist tartalmaz a "nemes" rang minden színében, valamint egy Zöld sárkány-babot.
-51646	Nemes s.láda (színes)	Az azúrkék láda egy nemes Cor Draconist tartalmaz minden színben, valamint egy Zöld sárkány-babot.
 52001	Fiatal vadkan (pecsét)	A pecsét megidézi Fiatal vadkanod. Harci képzés után lovasának legfeljebb 5% szörnyek elleni erőt biztosít.
 52002	Fiatal vadkan (pecsét)	A pecsét megidézi Fiatal vadkanod. Harci képzés után megnöveli legfeljebb 5%-kal a megszerezhető tapasztalat mennyiségét.
 52003	Fiatal vadkan (pecsét)	A pecsét megidézi Fiatal vadkanod. Harci képzés után megnöveli lovasa TP-jét legfeljebb 500-zal.

@@ -299,7 +299,7 @@ class InventoryWindow(ui.ScriptWindow):
 			self.wndMoney = self.GetChild("Money")
 			self.wndMoneySlot = self.GetChild("Money_Slot")
 			self.mallButton = self.GetChild2("MallButton")
-			self.DSSButton = self.GetChild2("DSSButton")
+			self.ItemShopButton = self.GetChild2("ItemShopButton")
 			self.costumeButton = self.GetChild2("CostumeButton")
 			
 			self.inventoryTab = [self.GetChild("Inventory_Tab_%02d" % (page+1)) for page in range(player.INVENTORY_PAGE_COUNT)]
@@ -375,8 +375,8 @@ class InventoryWindow(ui.ScriptWindow):
 		if self.mallButton:
 			self.mallButton.SetEvent(ui.__mem_func__(self.ClickMallButton))
 
-		if self.DSSButton:
-			self.DSSButton.SetEvent(ui.__mem_func__(self.ClickDSSButton)) 
+		if self.ItemShopButton:
+			self.ItemShopButton.SetEvent(ui.__mem_func__(self.ClickItemShopButton))
 		
 		# Costume Button
 		if self.costumeButton:
@@ -412,8 +412,7 @@ class InventoryWindow(ui.ScriptWindow):
 		self.wndMoneySlot = 0
 		self.questionDialog = None
 		self.mallButton = None
-		self.DSSButton = None
-		self.DSSButtonEffect = None
+		self.ItemShopButton = None
 		self.interface = None
 
 		if self.wndCostume:
@@ -470,29 +469,8 @@ class InventoryWindow(ui.ScriptWindow):
 		print("click_mall_button")
 		net.SendChatPacket("/click_mall")
 
-	# DSSButton
-	def ClickDSSButton(self):
-		print("click_dss_button")
-		self.interface.ToggleDragonSoulWindow()
-
-	def UseDSSButtonEffect(self, enable):
-		if self.DSSButton:
-			DSSButtonEffect = ui.SlotWindow()
-			DSSButtonEffect.AddFlag("attach")
-			DSSButtonEffect.SetParent(self.DSSButton)
-			DSSButtonEffect.SetPosition(3.2, 0)
-
-			DSSButtonEffect.AppendSlot(0, 0, 0, 32, 32)
-			DSSButtonEffect.SetRenderSlot(0)
-			DSSButtonEffect.RefreshSlot()
-
-			if enable == True:
-				DSSButtonEffect.ActivateSlot(0)
-				DSSButtonEffect.Show()
-			else:
-				DSSButtonEffect.DeactivateSlot(0)
-				DSSButtonEffect.Hide()
-			self.DSSButtonEffect = DSSButtonEffect
+	def ClickItemShopButton(self):
+		net.SendChatPacket("/in_game_mall")
 
 	def ClickCostumeButton(self):
 		print("Click Costume Button")

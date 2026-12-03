@@ -1,11 +1,3 @@
-100000	Eliksir Czasu (M)	Napełnia czas trwania Smoczego Kamienia.
-100001	Eliksir Czasu (Ś)	Napełnia czas trwania Smoczego Kamienia.
-100002	Eliksir Czasu (D)	Napełnia czas trwania Smoczego Kamienia.
-100100	Smocze Cęgi	To przydatne narzędzie zwiększa szanse na sukces podczas usuwania Smoczego Kamienia.
-100200	Cęgi Czasu	Wysysa czas trwania ze Smoczego Kamienia.
-100300	Zielona Smocza Fasola	Ta magiczna fasola zwiększa poziom Smoczego Kamienia. Zabieg ten może się jednak zakończyć niepowodzeniem.
-100400	Niebieska Smocza Fasola	Ta magiczna fasola zwiększa szansę na pomyślne ulepszenie Smoczego Kamienia o jeden poziom.
-100500	Różowa Smocza Fasola	Szansa na pomyślne ulepszenie Smoczego Kamienia o jeden poziom wzrasta o 10%.
 11901	Smoking	Elegancki garnitur - w sam raz na ślub.
 11902	Smoking	Elegancki garnitur - w sam raz na ślub.
 11903	Suknia Ślubna	Specjalna suknia używana przez kobiety podczas ślubu.
@@ -227,7 +219,6 @@
 27995	Pusta Butelka	Pusta butelka.
 27996	Butelka Z Trucizną	Butelka wypełniona trucizną. |Powoduje śmierć.
 27997	Marmur Witalności	Marmur regenerujący trochę Punktów Życia.
-27998	Sakiewka Alchemika	Zniszczony worek, w którym przechowywane były tajemnice Alchemików.
 27999	Sakiewka Kamieni Dusz	Sakiewka do przechowywania Kamieni Dusz.
 29001	Muszla	Jedna z największych i najsmaczniejszych muszli. Posiada grzebień w interesującym kształcie.
 29002	Niebieska Muszla	Masa perłowa tej muszli jest pięknie zabarwiona na kolor niebieski.
@@ -418,7 +409,6 @@
 30267	Część Medalu (3)	Trzeci odłamek medalu bohatera
 30268	Część Medalu (4)	Czwarty odłamek medalu bohatera
 30269	Część Medalu (5)	Piąty odłamek medalu bohatera
-30270	Odłamek Smocz. Kamienia	Fragment tajemniczego Smoczego Kamienia
 30311	Klucz Kryształu Duszy	Ten filigranowy klucz z niebieskim kryształem duszy otwiera wrota do 2. poziomu Diabelskich Katakumb.
 30312	Upiorny Totem	Ta drewniana tabliczka z wyrzeźbionym grymasem służy jako klucz do 6. poziomu Diabelskich Katakumb.
 30315	Chleb	Chleb na przerwanie postu.
@@ -1483,15 +1473,8 @@
 50215	Upiorna Skrzynia	Jest to skrzynia z grawerunkiem upiornego oblicza dyni. Otwórz ją, aby poznać jej cenną zawartość.
 50216	Grzaniec	Gorące wino z przyprawami, które przez 30 minut obdarzy cię następującymi bonusami: +10% szybkości, +5% obrażeń i +10% doświadczenia.
 50249	Skrzynia Triumfu	Skrzynia zawiera losowy przedmiot jako nagrodę dla olimpijczyków.
-50252	Cor Draconis	To kryształowe smocze serce skrywa w sobie duszę, Smoczy Kamień.
 50253		
 50254	Skrzynia Mroku	Ta ciężka skrzynia ukrywa uznane za zaginione bogactwa Mrocznego Narodu.
-50255	Cor Draconis (surowe)	To kryształowe smocze serce skrywa w sobie duszę, Smoczy Kamień.
-50256	Cor Draconis (szlif.)	To kryształowe smocze serce skrywa w sobie duszę, Smoczy Kamień.
-50257	Cor Draconis (rzadkie)	To kryształowe smocze serce skrywa w sobie duszę, Smoczy Kamień.
-50258	Cor Draconis (antyczne)	To kryształowe smocze serce skrywa w sobie duszę, Smoczy Kamień.
-50259	Cor Draconis (legend.)	To kryształowe smocze serce skrywa w sobie duszę, Smoczy Kamień.
-50260	Cor Draconis (surowe)	To kryształowe smocze serce skrywa w sobie duszę, Smoczy Kamień.
 50263	Pergamin Więzi	Umowa ta przywiązuje przedmiot Twojego wyboru do duszy Twojej postaci. Więzy te uniemożliwiają sprzedanie, handlowanie, upuszczenie i zaczarowanie przedmiotu.
 50264	Pergamin Przerwania	Przetnij więzy przedmiotu z twoją duszą.
 50265	Złota Piłka	Nie dość, że okrągła, to na dodatek złota!
@@ -1663,152 +1646,6 @@
 50910	Przepis Na Wodę Hwal	Opisuje jak wytworzyć Wodę z Soku Z Korzenia Gango, Grzyba Tue i Morwy.
 51001	Odłamek Energii	Odłamek kryształu energii - z 30 sztuk można stworzyć kryształ energii.
 51002	Kryształ Energii	Kryształ ten zwiększa twoje bonusy na dwie godziny.
-51501	Cor Draconis (surowe)	Kryształowe smocze serce zawiera losowy Smoczy Kamień klasy surowej.
-51502	Cor Draconis (surowe)	Kryształowe smocze serce zawiera losowy Smoczy Kamień klasy surowej.
-51503	Cor Draconis (zwyczajne)	Kryształowe smocze serce. Ranga: zwyczajna. Zawiera matowy Smoczy Kamień klasy surowej do szlifowanej.
-51504	Cor Draconis (szlachetne)	Kryształowe smocze serce. Ranga: szlachetna. Zawiera matowy Smoczy Kamień klasy surowej do rzadkiej.
-51505	Cor Draconis (drogocenne)	Kryształowe smocze serce. Ranga: drogocenna. Zawiera matowy Smoczy Kamień klasy surowej do antycznej.
-51506	Cor Draconis (mityczne)	Kryształowe smocze serce. Ranga: mityczna. Zawiera matowy Smoczy Kamień klasy szlifowana do legendarna.
-51507	Cor Draconis (szlifowane)	Kryształowe smocze serce zawiera losowy Smoczy Kamień klasy szlifowana.
-51508	Cor Draconis (rzadkie)	Kryształowe smocze serce zawiera losowy Smoczy Kamień klasy rzadka.
-51509	Cor Draconis (antyczne)	Kryształowe smocze serce zawiera losowy Smoczy Kamień klasy antyczna.
-51510	Cor Draconis (legendarne)	Kryształowe smocze serce zawiera losowy Smoczy Kamień klasy legendarna.
-51511	Cor Diamas	Białe Cor Draconis. Zawiera losowy Smoczy Diament.
-51512	Cor Rubinum	Czerwone Cor Draconis. Zawiera losowy Smoczy Rubin.
-51513	Cor Jadeit	Zielone Cor Draconis. Zawiera losowy Smoczy Jadeit.
-51514	Cor Saphirum	Niebieskie Cor Draconis. Zawiera losowy Smoczy Szafir.
-51515	Cor Granatum	Pomarańczowe Cor Draconis. Zawiera losowy Smoczy Granat.
-51516	Cor Atrum	Czarne Cor Draconis. Zawiera losowy Smoczy Onyks.
-51517	Cor Diamas (zwyczajne)	Białe Cor Draconis. Ranga: zwyczajna. Zawiera matowy Smoczy Diament klasy surowej do szlifowanej.
-51518	Cor Rubinum (zwyczajne)	Czerwone Cor Draconis. Ranga: zwyczajna. Zawiera matowy Smoczy Rubin klasy surowej do szlifowanej.
-51519	Cor Jadeit (zwyczajne)	Zielone Cor Draconis. Ranga: zwyczajna. Zawiera matowy Smoczy Jadeit klasy surowej do szlifowanej.
-51520	Cor Saphirum (zwyczajne)	Niebieski Cor Draconis. Ranga: zwyczajna. Zawiera matowy Smoczy Szafir klasy surowej do szlifowanej.
-51521	Cor Granatum (zwyczajne)	Pomarańczowe Cor Draconis. Ranga: zwyczajna. Zawiera matowy Smoczy Granat klasy surowej do szlifowanej.
-51522	Cor Atrum (zwyczajne)	Czarne Cor Draconis. Ranga: zwyczajna. Zawiera matowy Smoczy Onyks klasy surowej do szlifowanej.
-51523	Cor Diamas (szlachetne)	Białe Cor Draconis. Ranga: szlachetna. Zawiera matowy Smoczy Diament klasy surowej do rzadkiej.
-51524	Cor Rubinum (szlachetne)	Czerwone Cor Draconis. Ranga: szlachetna. Zawiera matowy Smoczy Rubin klasy surowej do rzadkiej.
-51525	Cor Jadeit (szlachetne)	Zielone Cor Draconis. Ranga: szlachetna. Zawiera matowy Smoczy Jadeit klasy surowej do rzadkiej.
-51526	Cor Saphirum (szlachetne)	Niebieskie Cor Draconis. Ranga: szlachetna. Zawiera matowy Smoczy Szafir klasy surowej do rzadkiej.
-51527	Cor Granatum (szlachetne)	Pomarańczowe Cor Draconis. Ranga: szlachetna. Zawiera matowy Smoczy Granat klasy surowej do rzadkiej.
-51528	Cor Atrum (szlachetne)	Czarne Cor Draconis. Ranga: szlachetna. Zawiera matowy Smoczy Onyks klasy surowej do rzadkiej.
-51529	Cor Diamas (drogocenne)	Białe Cor Draconis. ranga: drogocenna. Zawiera matowy Smoczy Diament klasy surowej do antycznej.
-51530	Cor Rubinum (drogocenne)	Czerwone Cor Draconis. Ranga: drogocenna. Zawiera matowy Smoczy Rubin klasy surowej do antycznej.
-51531	Cor Jadeit (drogocenne)	Zielone Cor Draconis. Ranga: drogocenna. Zawiera matowy Smoczy Jadeit klasy surowej do antycznej.
-51532	Cor Saphirum (drogocenne)	Niebieskie Cor Draconis. Ranga: drogocenna. Zawiera matowy Smoczy Szafir klasy surowej do antycznej.
-51533	Cor Granatum (drogocenne)	Pomarańczowe Cor Draconis. Ranga: drogocenna. Zawiera matowy Smoczy Granat klasy surowej do antycznej.
-51534	Cor Atrum (drogocenne)	Czarne Cor Draconis. Ranga: drogocenna. Zawiera matowy Smoczy Onyks klasy surowej do antycznej.
-51535	Cor Diamas (nieskaz.)	Białe Cor Draconis. Ranga: nieskazitelna. Zawiera matowy Smoczy Diament klasy surowej do legendarnej.
-51536	Cor Rubinum (nieskaz.)	Czerwone Cor Draconis. Ranga: nieskazitelna. Zawiera matowy Smoczy Rubin klasy surowej do legendarnej.
-51537	Cor Jadeit (nieskaz.)	Zielone Cor Draconis. Ranga: nieskazitelna. Zawiera matowy Smoczy Jadeit klasy surowej do legendarnej.
-51538	Cor Saphirum (nieskaz.)	Niebieskie Cor Draconis. Ranga: nieskazitelna. Zawiera matowy Smoczy Szafir klasy surowej do legendarnej.
-51539	Cor Granatum (nieskaz.)	Pomarańczowe Cor Draconis. Ranga: nieskazitelna. Zawiera matowy Smoczy Granat klasy surowej do legendarnej.
-51540	Cor Atrum (nieskaz.)	Czarne Cor Draconis. Ranga: nieskazitelna. Zawiera matowy Smoczy Onyks klasy surowej do legendarnej.
-51541	Cor Draconis (rozżarzone)	Kryształowe smocze serce. Ranga: rozżarzona. Zawiera matowy Smoczy Kamień klasy szlifowana do rzadka.
-51542	Cor Diamas (rozżarzone)	Białe Cor Draconis. Ranga: rozżarzona. Zawiera matowy Smoczy Diament klasy szlifowana do rzadka.
-51543	Cor Rubinum (rozżarzone)	Czerwone Cor Draconis. Ranga: rozżarzona. Zawiera matowy Smoczy Rubin klasy szlifowana do rzadka.
-51544	Cor Jadeit (rozżarzone)	Zielone Cor Draconis. Ranga: rozżarzona. Zawiera matowy Smoczy Jadeit klasy szlifowana do rzadka.
-51545	Cor Saphirum (rozżarzone)	Niebieskie Cor Draconis. Ranga: rozżarzona. Zawiera matowy Smoczy Szafir klasy szlifowana do rzadka.
-51546	Cor Granatum (rozżarzone)	Pomarańczowe Cor Draconis. Ranga: rozżarzona. Zawiera matowy Smoczy Granat klasy szlifowana do rzadka.
-51547	Cor Atrum (rozżarzone)	Czarne Cor Draconis. Ranga: rozżarzona. Zawiera matowy Smoczy Onyks klasy szlifowana do rzadka.
-51548	Cor Draconis (nieskaz.)	Kryształowe smocze serce. Ranga: nieskazitelna. Zawiera matowy Smoczy Kamień klasy surowej do legendarnej.
-51549	Cor Draconis (wieczne)	Kryształowe smocze serce. Ranga: wieczna. Zawiera matowy Smoczy Kamień klasy szlifowana do antyczna.
-51550	Cor Diamas (wieczne)	Białe Cor Draconis. Ranga: wieczna. Zawiera matowy Smoczy Diament klasy szlifowana do antyczna.
-51551	Cor Rubinum (wieczne)	Czerwone Cor Draconis. Ranga: wieczna. Zawiera matowy Smoczy Rubin klasy szlifowana do antyczna.
-51552	Cor Jadeit (wieczne)	Zielone Cor Draconis. Ranga: zawiera matowy Smoczy Jadeit klasy szlifowana do antyczna.
-51553	Cor Saphirum (wieczne)	Niebieskie Cor Draconis. Ranga: wieczna. Zawiera matowy Smoczy Szafir klasy szlifowana do antyczna.
-51554	Cor Granatum (wieczne)	Pomarańczowe Cor Draconis. Ranga: wieczna. Zawiera matowy Smoczy Granat klasy szlifowana do antyczna.
-51555	Cor Atrum (wieczne)	Czarne Cor Draconis. Ranga: wieczna. Zawiera matowy Smoczy Onyks klasy szlifowana do antyczna.
-51556	Cor Diamas (mityczne)	Białe Cor Draconis. Ranga: mityczna. Zawiera matowy Smoczy Diament klasy szlifowana do legendarna.
-51557	Cor Rubinum (mityczne)	Czerwone Cor Draconis. Ranga: mityczna. Zawiera matowy Smoczy Rubin klasy szlifowana do legendarna.
-51558	Cor Jadeit (mityczne)	Zielone Cor Draconis. Ranga: mityczna. Zawiera matowy Smoczy Jadeit klasy szlifowana do legendarna.
-51559	Cor Saphirum (mityczne)	Niebieskie Cor Draconis. Ranga: mityczna. Zawiera matowy Smoczy Szafir klasy szlifowana do legendarna.
-51560	Cor Granatum (mityczne)	Pomarańczowe Cor Draconis. Ranga: mityczna. Zawiera matowy Smoczy Granat klasy szlifowana do legendarna.
-51561	Cor Atrum (mityczne)	Czarne Cor Draconis. Ranga: mityczna. Zawiera matowy Smoczy Onyks klasy szlifowana do legendarna.
-51562	Cor Draconis (epickie)	Kryształowe smocze serce. Ranga: epicka. Zawiera matowy Smoczy Kamień klasy rzadka do antyczna.
-51563	Cor Diamas (epickie)	Białe Cor Draconis. Ranga: epicka. Zawiera matowy Smoczy Diament klasy rzadka do antyczna.
-51564	Cor Rubinum (epickie)	Czerwone Cor Draconis. Ranga: epicka. Zawiera matowy Smoczy Rubin klasy rzadka do antyczna.
-51565	Cor Jadeit (epickie)	Zielone Cor Draconis. Ranga: epicka. Zawiera matowy Smoczy Jadeit klasy rzadka do antyczna.
-51566	Cor Saphirum (epickie)	Niebieskie Cor Draconis. Ranga: epicka. Zawiera matowy Smoczy Szafir klasy rzadka do antyczna.
-51567	Cor Granatum (epickie)	Pomarańczowe Cor Draconis. Ranga: epicka. Zawiera matowy Smoczy Granat klasy rzadka do antyczna.
-51568	Cor Atrum (epickie)	Czarne Cor Draconis. Ranga: epicka. Zawiera matowy Smoczy Onyks klasy rzadka do antyczna.
-51569	Cor Draconis (boskie)	Kryształowe smocze serce. Ranga: boska. Zawiera matowy Smoczy Kamień klasy rzadka do legendarna.
-51570	Cor Diamas (boskie)	Białe Cor Draconis. Ranga: boska. Zawiera matowy Smoczy Diament klasy rzadka do legendarna.
-51571	Cor Rubinum (boskie)	Czerwone Cor Draconis. Ranga: boska. Zawiera matowy Smoczy Rubin klasy rzadka do legendarna.
-51572	Cor Jadeit (boskie)	Zielone Cor Draconis. Ranga: boska. Zawiera matowy Smoczy Jadeit klasy rzadka do legendarna.
-51573	Cor Saphirum (boskie)	Niebieskie Cor Draconis. Ranga: boska. Zawiera matowy Smoczy Szafir klasy rzadka do legendarna.
-51574	Cor Granatum (boskie)	Pomarańczowe Cor Draconis. Ranga: boska. Zawiera matowy Smoczy Granat klasy rzadka do legendarna.
-51575	Cor Atrum (boskie)	Czarne Cor Draconis. Ranga: boska. Zawiera matowy Smoczy Onyks klasy rzadka do legendarna.
-51576	Cor Draconis+ (zwyczajne)	Potężne Cor Draconis. Ranga: zwyczajna. Zawiera Smoczy Kamień klasy surowa do szlifowana o losowym stopniu jakości.
-51577	Cor Diamas+ (zwyczajne)	Potężne Cor Draconis. Ranga: zwyczajna. Zawiera Smoczy Diament klasy surowej do szlifowanej o losowym stopniu jakości.
-51578	Cor Rubinum+ (zwyczajne)	Potężne Cor Draconis. Ranga: zwyczajna. Zawiera Smoczy Rubin klasy surowej do szlifowanej o losowym stopniu jakości.
-51579	Cor Jadeit+ (zwyczajne)	Potężne Cor Draconis. Ranga: zwyczajna. Zawiera Smoczy Jadeit klasy surowej do szlifowanej o losowym stopniu jakości.
-51580	Cor Saphirum+ (zwyczajne)	Potężne Cor Draconis. Ranga: zwyczajna. Zawiera Smoczy Szafir klasy surowej do szlifowanej o losowym stopniu jakości.
-51581	Cor Granatum+ (zwyczajne)	Potężne Cor Draconis. Ranga: zwyczajna. Zawiera Smoczy Granat klasy surowej do szlifowanej o losowym stopniu jakości.
-51582	Cor Atrum+ (zwyczajne)	Potężne Cor Draconis. Ranga: zwyczajna. Zawiera Smoczy Onyks klasy surowej do szlifowanej o losowym stopniu jakości.
-51583	Cor Draconis+ (szlach.)	Potężne Cor Draconis. Ranga: szlachetna. Zawiera Smoczy Kamień klasy surowej do rzadkiej o losowym stopniu jakości.
-51584	Cor Diamas+ (szlachetne)	Potężne Cor Draconis. Ranga: szlachetna. Zawiera Smoczy Diament klasy surowej do rzadkiej o losowym stopniu jakości.
-51585	Cor Rubinum+ (szlachetne)	Potężne Cor Draconis. Ranga: szlachetna. Zawiera Smoczy Rubin klasy surowej do rzadkiej o losowym stopniu jakości.
-51586	Cor Jadeit+ (szlachetne)	Potężne Cor Draconis. Ranga: szlachetna. Zawiera Smoczy Jadeit klasy surowej do rzadkiej o losowym stopniu jakości.
-51587	Cor Saphirum+ (szlach.)	Potężne Cor Draconis. Ranga: szlachetna. Zawiera Smoczy Szafir klasy surowej do rzadkiej o losowym stopniu jakości.
-51588	Cor Granatum+ (szlach.)	Potężne Cor Draconis. Ranga: szlachetna. Zawiera Smoczy Granat klasy surowej do rzadkiej o losowym stopniu jakości.
-51589	Cor Atrum+ (szlachetne)	Potężne Cor Draconis. Ranga: szlachetna. Zawiera Smoczy Onyks klasy surowej do rzadkiej o losowym stopniu jakości.
-51590	Cor Draconis+ (drogoc.)	Potężne Cor Draconis. Ranga: drogocenna. Zawiera Smoczy Kamień klasy surowej do antycznej o losowym stopniu jakości.
-51591	Cor Diamas+ (drogocenne)	Potężne Cor Draconis. Ranga: drogocenna. Zawiera Smoczy Diament klasy surowej do antycznej o losowym stopniu jakości.
-51592	Cor Rubinum+ (drogocenne)	Potężne Cor Draconis. Ranga: drogocenna. Zawiera Smoczy Rubin klasy surowej do antycznej o losowym stopniu jakości.
-51593	Cor Jadeit+ (drogocenne)	Potężne Cor Draconis. Ranga: drogocenna. Zawiera Smoczy Jadeit klasy surowej do antycznej o losowym stopniu jakości.
-51594	Cor Saphirum+ (drogoc.)	Potężne Cor Draconis. Ranga: drogocenna. Zawiera Smoczy Szafir klasy surowej do antycznej o losowym stopniu jakości.
-51595	Cor Granatum+ (drogoc.)	Potężne Cor Draconis. Ranga: drogocenna. Zawiera Smoczy Granat klasy surowej do antycznej o losowym stopniu jakości.
-51596	Cor Atrum+ (drogocenne)	Potężne Cor Draconis. Ranga: drogocenna. Zawiera Smoczy Onyks klasy surowej do antycznej o losowym stopniu jakości.
-51597	Cor Draconis+ (nieskaz.)	Potężne Cor Draconis. Ranga: nieskazitelna. Zawiera Smoczy Kamień klasy surowej do legendarnej o losowym stopniu jakości.
-51598	Cor Diamas+ (nieskaz.)	Potężne Cor Draconis. Ranga: nieskazitelna. Zawiera Smoczy Diament klasy surowej do legendarnej o losowym stopniu jakości.
-51599	Cor Rubinum+ (nieskaz.)	Potężne Cor Draconis. Ranga: nieskazitelna. Zawiera Smoczy Rubin klasy surowej do legendarnej o losowym stopniu jakości.
-51600	Cor Jadeit+ (nieskaz.)	Potężne Cor Draconis. Ranga: nieskazitelna. Zawiera Smoczy Jadeit klasy surowej do legendarnej o losowym stopniu jakości.
-51601	Cor Saphirum+ (nieskaz.)	Potężne Cor Draconis. Ranga: nieskazitelna. Zawiera Smoczy Szafir klasy surowej do legendarnej o losowym stopniu jakości.
-51602	Cor Granatum+ (nieskaz.)	Potężne Cor Draconis. Ranga: nieskazitelna. Zawiera Smoczy Granat klasy surowej do legendarnej o losowym stopniu jakości.
-51603	Cor Atrum+ (nieskaz.)	Potężne Cor Draconis. Ranga: nieskazitelna. Zawiera Smoczy Onyks klasy surowej do legendarnej o losowym stopniu jakości.
-51604	Cor Draconis+ (rozżarz.)	Potężne Cor Draconis. Ranga: rozżarzona. Zawiera Smoczy Kamień klasy szlifowana do rzadka o losowym stopniu jakości.
-51605	Cor Diamas+ (rozżarzone)	Potężne Cor Draconis. Ranga: rozżarzona. Zawiera Smoczy Diament klasy szlifowana do rzadka o losowym stopniu jakości.
-51606	Cor Rubinum+ (rozżarzone)	Potężne Cor Draconis. Ranga: rozżarzona. Zawiera Smoczy Rubin klasy szlifowana do rzadka o losowym stopniu jakości.
-51607	Cor Jadeit+ (rozżarzone)	Potężne Cor Draconis. Ranga: rozżarzona. Zawiera Smoczy Jadeit klasy szlifowana do rzadka o losowym stopniu jakości.
-51608	Cor Saphirum+ (rozżarz.)	Potężne Cor Draconis. Ranga: rozżarzona. Zawiera Smoczy Szafir klasy szlifowana do rzadka o losowym stopniu jakości.
-51609	Cor Granatum+ (rozżarz.)	Potężne Cor Draconis. Ranga: rozżarzona. Zawiera Smoczy Granat klasy szlifowana do rzadka o losowym stopniu jakości.
-51610	Cor Atrum+ (rozżarzone)	Potężne Cor Draconis. Ranga: rozżarzona. Zawiera Smoczy Onyks klasy szlifowana do rzadka o losowym stopniu jakości.
-51611	Cor Draconis+ (wieczne)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Kamień klasy szlifowana do antyczna o losowym stopniu jakości.
-51612	Cor Diamas+ (wieczne)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Diament klasy szlifowana do antyczna o losowym stopniu jakości.
-51613	Cor Rubinum+ (wieczne)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Rubin klasy szlifowana do antyczna o losowym stopniu jakości.
-51614	Cor Jadeit+ (wieczne)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Jadeit klasy szlifowana do antyczna o losowym stopniu jakości.
-51615	Cor Saphirum+ (wieczne)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Szafir klasy szlifowana do antyczna o losowym stopniu jakości.
-51616	Cor Granatum+ (wieczne)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Granat klasy szlifowana do antyczna o losowym stopniu jakości.
-51617	Cor Atrum+ (wieczne)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Onyks klasy szlifowana do antyczna o losowym stopniu jakości.
-51618	Cor Draconis+ (mityczne)	Potężne Cor Draconis. Ranga: mityczna. Zawiera Smoczy Kamień klasy szlifowana do legendarna o losowym stopniu jakości.
-51619	Cor Diamas+ (mityczne)	Potężne Cor Draconis. Ranga: mityczna. Zawiera Smoczy Diament klasy szlifowana do legendarna o losowym stopniu jakości.
-51620	Cor Rubinum+ (mityczne)	Potężne Cor Draconis. Ranga: mityczna. Zawiera Smoczy Rubin klasy szlifowana do legendarna o losowym stopniu jakości.
-51621	Cor Jadeit+ (mityczne)	Potężne Cor Draconis. Ranga: mityczna. Zawiera Smoczy Jadeit klasy szlifowana do legendarna o losowym stopniu jakości.
-51622	Cor Saphirum+ (mityczne)	Potężne Cor Draconis. Ranga: mityczna. Zawiera Smoczy Szafir klasy szlifowana do legendarna o losowym stopniu jakości.
-51623	Cor Granatum+ (mityczne)	Potężne Cor Draconis. Ranga: mityczna. Zawiera Smoczy Granat klasy szlifowana do legendarna o losowym stopniu jakości.
-51624	Cor Atrum+ (mityczne)	Potężne Cor Draconis. Ranga: mityczna. Zawiera Smoczy Onyks klasy szlifowana do legendarna o losowym stopniu jakości.
-51625	Cor Draconis+ (epickie)	Potężne Cor Draconis. Ranga: epicka. Zawiera Smoczy Kamień klasy rzadka do antyczna o losowym stopniu jakości.
-51626	Cor Diamas+ (epickie)	Potężne Cor Draconis. Ranga: epicka. Zawiera Smoczy Diament klasy rzadka do antyczna o losowym stopniu jakości.
-51627	Cor Rubinum+ (epickie)	Potężne Cor Draconis. Ranga: epicka. Zawiera Smoczy Rubin klasy rzadka do antyczna o losowym stopniu jakości.
-51628	Cor Jadeit+ (epickie)	Potężne Cor Draconis. Ranga: epicka. Zawiera Smoczy Jadeit klasy rzadka do antyczna o losowym stopniu jakości.
-51629	Cor Saphirum+ (epickie)	Potężne Cor Draconis. Ranga: epicka. Zawiera Smoczy Szafir klasy rzadka do antyczna o losowym stopniu jakości.
-51630	Cor Granatum+ (epickie)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Granat klasy szlifowana do antyczna o losowym stopniu jakości.
-51631	Cor Atrum+ (epickie)	Potężne Cor Draconis. Ranga: wieczna. Zawiera Smoczy Onyks klasy szlifowana do antyczna o losowym stopniu jakości.
-51632	Cor Draconis+ (boskie)	Potężne Cor Draconis. Ranga: boska. Zawiera Smoczy Kamień klasy rzadka do legendarna o losowym stopniu jakości.
-51633	Cor Diamas+ (boskie)	Potężne Cor Draconis. Ranga: boska. Zawiera Smoczy Diament klasy rzadka do legendarna o losowym stopniu jakości.
-51634	Cor Rubinum+ (boskie)	Potężne Cor Draconis. Ranga: boska. Zawiera Smoczy Rubin klasy rzadka do legendarna o losowym stopniu jakości.
-51635	Cor Jadeit+ (boskie)	Potężne Cor Draconis. Ranga: boska. Zawiera Smoczy Jadeit klasy rzadka do legendarna o losowym stopniu jakości.
-51636	Cor Saphirum+ (boskie)	Potężne Cor Draconis. Ranga: boska. Zawiera Smoczy Szafir klasy rzadka do legendarna o losowym stopniu jakości.
-51637	Cor Granatum+ (boskie)	Potężne Cor Draconis. Ranga: boska. Zawiera Smoczy Granat klasy rzadka do legendarna o losowym stopniu jakości.
-51638	Cor Atrum+ (boskie)	Potężne Cor Draconis. Ranga: boska. Zawiera Smoczy Onyks klasy rzadka do legendarna o losowym stopniu jakości.
-51639	Smocza Skrzynia	Lazurowa skrzynia zawiera jedenaście zwyczajnych Cor Draconis.
-51640	Smocza Skrzynia+	Lazurowa skrzynia zawiera jedenaście potężnych Cor Draconis rangi "zwyczajna" oraz Zieloną Smoczą Fasolę.
-51641	Smocza Skrzynia+ (kol.)	Lazurowa skrzynia zawiera potężne Cor Draconis w każdym kolorze rangi "zwyczajna" oraz Zieloną Smoczą Fasolę.
-51642	Smocza Skrzynia (kol.)	Lazurowa skrzynia zawiera zwyczajne Cor Draconis w każdym kolorze oraz Zieloną Smoczą Fasolą.
-51643	Szlach. Smocza Skrzynia	Lazurowa skrzynia zawiera jedenaście szlachetnych Cor Draconis.
-51644	Szlach. Smocza Skrzynia+	Lazurowa skrzynia zawiera jedenaście potężnych Cor Draconis rangi "szlachetna" oraz Zieloną Smoczą Fasolę.
-51645	Szlach.Sm. Skrz.+ (kol.)	Lazurowe skrzynia zawiera potężne Cor Draconis w każdym kolorze rangi "szlachetna" oraz Zieloną Smoczą Fasolę.
-51646	Szlach.Sm. Skrz. (kol.)	Lazurowa skrzynia zawiera szlachetne Cor Draconis w każdym kolorze oraz Zieloną Smoczą Fasolę.
 52001	Młody Dzik (Pieczęć)	Pieczęć ta przywołuje Młodego Dzika, który, po przejściu szkolenia bojowego, nadaje swojemu jeźdźcowi maks. 5% siły w walce z potworami.
 52002	Młody Dzik (Pieczęć)	Pieczęć ta przywołuje Młodego Dzika, który, po przejściu szkolenia bojowego, przynosi swojemu jeźdźcowi maks. 5% dodatkowych PD.
 52003	Młody Dzik (Pieczęć)	Pieczęć ta przywołuje Młodego Dzika, który, po przejściu szkolenia bojowego, podwyższa PŻ swojego jeźdźca o maks. 500.

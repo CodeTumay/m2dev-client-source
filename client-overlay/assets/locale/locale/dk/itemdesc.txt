@@ -1,11 +1,3 @@
-100000	Tids eliksir (S)	Genopfylder varigheden af en drage sten.
-100001	Tids eliksir (M)	Genopfylder varigheden af en drage sten.
-100002	Tids eliksir (L)	Genopfylder varigheden af en drage sten.
-100100	Drage tang	Nyttigt værktøj, der øger chancerne for succes under fjernelse af drage stenen.
-100200	Tang af tid	Suger varigheden fra drage stenen.
-100300	Grøn drage bønne	Denne magiske bønne øger din drage stens niveau med en 10% øget chance. Styrkelses processen kan mislykkes.
-100400	Blå drage bønne	Denne magiske bønne øger din drage stens niveau med et level.
-100500	Pink drage bønne	Chancen for en vellykket forbedring af drage stenen med et level er 10% højere end med en blå drage bønne.
 11901	Smoking	En elegant smoking som en mand kan bære til et bryllup.
 11902	Smoking	En elegant smoking som en mand kan bære til et bryllup.
 11903	Brudekjole	En flot kjole der bæres til bryllup.
@@ -227,7 +219,6 @@
 27995	Tom flaske	En tom flaske.
 27996	Giftflaske	En flaske fyldt med gift. | Forårsager døden.
 27997	Livskrafts kugle	En kugle for at gendanne nogle livspoint (HP).
-27998	Alkymitaske	En Alkymitaske. | Findes her alkymistens hemmelighed?
 27999	Stenånd-taske	En taske til Åndesten. Tasken indeholder evt. sten som kan bruges til at forbedre genstande.
 29001	Jakobsmuslinger	En af de største og mest velsmagende muslinger. Den har en kam formet skal.
 29002	Blå jakobsmuslinger	Den perlemorsagtige overflade glimter i utallige blå nuancer.
@@ -418,7 +409,6 @@
 30267	Medalje Stykke (3)	Tredje fragment af en Helt`s medalje
 30268	Medalje Stykke (4)	Fjerde fragment af en Helt`s medalje
 30269	Medalje Stykke (5)	Femte fragment af en Helt`s medalje
-30270	Delt drage sten	Fragment af en sparsom drage sten
 30311	Sjæle-krystal Nøgle	Den fine detaljerede nøgle med en Blå Sjæle-krystal åbner porten til 2. sal i Djævelens Katakomb.
 30312	Grimasse Totem	Dette træskilt med en grimasse hugget ind i det tjener som en nøgle til 6. sal af Djævelens Katakomb.
 30315	Brød	Brød til efter fasten.
@@ -1483,15 +1473,8 @@
 50215	Halloween Kiste	En kiste med et uhyggeligt græskar ansigt på siden. Med et hvin, der lyder som et fnis, åbner låget og afslører, hvad der er indeni.
 50216	Gløgg	En varm drik fremstillet af vin og krydderier, der giver dig +10% hastighed, +5% skade og +10% exp. for 30 minutter.
 50249	Kiste af triumf	Kisten indeholder en tilfældig genstand som belønning til alle olympiere.
-50252	Cor Draconis	Det krystallinske drage hjerte indeholder sjælen, dragon stenen, indeni sig.
 50253		
 50254	Mørkets kiste	Den tunge kiste skjuler tabte rigdomme fra Mørkes Nation.
-50255	Cor Draconis (uslebet)	Det krystallinske drage hjerte indeholder sjælen, dragon stenen, indeni sig.
-50256	Cor Draconis (slebet)	Det krystallinske drage hjerte indeholder sjælen, dragon stenen, indeni sig.
-50257	Cor Draconis (sjælden)	Det krystallinske drage hjerte indeholder sjælen, dragon stenen, indeni sig.
-50258	Cor Draconis (antik)	Det krystallinske drage hjerte indeholder sjælen, dragon stenen, indeni sig.
-50259	Cor Draconis (mystisk)	Det krystallinske drage hjerte indeholder sjælen, dragon stenen, indeni sig.
-50260	Cor Draconis (uslebet)	Det krystallinske drage hjerte indeholder sjælen, dragon stenen, indeni sig.
 50263	Rulle af bindning	Denne kontrakt binder en karakter efter dit valg til din karakters sjæl. Sjælebundende karakterer kan ikke handles, droppes eller forbedres.
 50264	Rulle af adskillelse	Fjerner en genstand bundet til din sjæl.
 50265	Gylden fodbold	Bolden er rund og gylden.
@@ -1663,152 +1646,6 @@
 50910	Recept til Hwal-vand	Den beskriver den nøjagtige måde at fremstille vand fra gango-rod saft, Tur-svamp og morbær.
 51001	Energi Fragment	Fragmenter fra en Energi Krystal. 30 styks kan smeltes sammen til en krystal.
 51002	Energi Krystal	Denne krystal forøger din bonus i to timer.
-51501	Cor Draconis (uslebet)	Krystal drage hjertet indeholder en tilfældig drage sten fra den uslebne klasse.
-51502	Cor Draconis (uslebet)	Krystal drage hjertet indeholder en tilfældig drage sten fra den uslebne klasse.
-51503	Cor Draconis (normal)	Krystal drage hjertet. Klasse: normal. Indeholder mat drage sten fra klassen uslebbe til slebne.
-51504	Cor Draconis (ædel)	Krystal drage hjertet. Klasse: ædel. Indeholder mat drage sten fra klassen uslebne til sjælden.
-51505	Cor Draconis (værdifuld)	Krystal drage hjertet. Klasse: værdifuld. Indeholder mat drage sten fra klassen uslebne til antik.
-51506	Cor Draconis (gådefuld)	Krystal drage hjertet. Klasse: gådefuld. Indeholder mat drage sten fra klassen uslebne til mystisk.
-51507	Cor Draconis (slebet)	Krystal drage hjertet indeholder en tilfældig drage sten fra den slebne klasse.
-51508	Cor Draconis (sjælden)	Krystal drage hjertet indeholder en tilfældig drage sten fra den sjældne klasse.
-51509	Cor Draconis (antik)	Krystal drage hjertet indeholder en tilfældig drage sten fra antik klassen.
-51510	Cor Draconis (mystisk)	Krystal drage hjertet indeholder en tilfældig drage sten fra den mystiske klasse.
-51511	Cor Diamas	Hvid Cor Draconis. Indeholder en tilfældig drage diamant.
-51512	Cor Rubinum	Rød Cor Draconis. Indeholder en tilfældig drage rubin.
-51513	Cor Jadeit	Grøn Cor Draconis. Indeholder en tilfældig drage jade.
-51514	Cor Saphirum	Blå Cor Draconis. Indeholde en tilfældig drage safir.
-51515	Cor Granatum	Orange Cor Draconis. Indeholder en tilfældig drage granat.
-51516	Cor Atrum	Sort Cor Draconis. Indeholder en tilfældig drage onyx.
-51517	Cor Diamas (normal)	Hvid Cor Draconis. Rang: normal. Indeholden en mat drage diamant fra den uslebne til slebne klasse.
-51518	Cor Rubinum (normal)	Rød Cor Draconis. Rang: normal. Indeholder en mat drage rubin fra den uslebne til slebne klasse.
-51519	Cor Jadeit (normal)	Grøn Cor Draconis. Rang: normal. Indeholder en mat drage jade fra den uslebne til slebne klasse.
-51520	Cor Saphirum (normal)	Blå Cor Draconis. Rang: normal. Indeholder en mat drage safir fra den uslebne til slebne klasse.
-51521	Cor Granatum (normal)	Orange Cor Draconis. Rang: normal. Indeholder en mat drage granat fra den uslebne til slebne klasse.
-51522	Cor Atrum (normal)	Sort Cor Draconis. Rang: normal. Indeholder en mat drage onyx fra den uslebne til slebne klasse.
-51523	Cor Diamas (ædel)	Hvid Cor Draconis. Rang: ædel. Indeholder en mat drage diamant fra den slebne til sjældne klasse.
-51524	Cor Rubinum (ædel)	Rød Cor Draconis. Rang: ædel. Indeholder en mat drage rubin fra den slebne til sjældne klasse.
-51525	Cor Jadeit (ædel)	Grøn Cor Draconis. Rang: ædel. Indeholder en mat drage jade fra den slebne til sjældne klasse.
-51526	Cor Saphirum (ædel)	Blå Cor Draconis. Rang: ædel. Indeholder en mat drage safir fra den slebne til sjældne klasse.
-51527	Cor Granatum (ædel)	Orange Cor Draconis. Rang: ædel. Indeholder en mat granat diamant fra den slebne til sjældne klasse.
-51528	Cor Atrum (ædel)	Sort Cor Draconis. Rang: ædel. Indeholder en mat drage onyx fra den slebne til sjældne klasse.
-51529	Cor Diamas (værdifuld)	Hvid Cor Draconis. Rang: værdifulde. Indeholder en mat drage diamant fra den uslebne til antikke klasse.
-51530	Cor Rubinum (værdifuld)	Rød Cor Draconis. Rang: værdifulde. Indeholder en mat drage rubin fra den uslebne til antikke klasse.
-51531	Cor Jadeit (værdifuld)	Grøn Cor Draconis. Rang: værdifulde. Indeholder en mat drage jade fra den uslebne til antikke klasse.
-51532	Cor Saphirum (værdifuld)	Blå Cor Draconis. Rang: værdifulde. Indeholder en mat drage safir fra den uslebne til antikke klasse.
-51533	Cor Granatum (værdifuld)	Orange Cor Draconis. Rang: værdifulde. Indeholder en mat drage granat fra den uslebne til antikke klasse.
-51534	Cor Atrum (værdifuld)	sort Cor Draconis. Rang: værdifulde. Indeholder en mat drage onyx fra den uslebne til antikke klasse.
-51535	Cor Diamas (fejlfri)	Hvid Cor Draconis. Rang: fejlfri. Indeholder en mat drage diamant fra den uslebne til mystiske klasse.
-51536	Cor Rubinum (fejlfri)	Rød Cor Draconis. Rang: fejlfri. Indeholder en mat drage rubin fra den uslebne til mystiske klasse.
-51537	Cor Jadeit (fejlfri)	Grøn Cor Draconis. Rang: fejlfri. Indeholder en mat drage jade fra den uslebne til mystiske klasse.
-51538	Cor Saphirum (fejlfri)	Blå Cor Draconis. Rang: fejlfri. Indeholder en mat drage safir fra den uslebne til mystiske klasse.
-51539	Cor Granatum (fejlfri)	Orange Cor Draconis. Rang: fejlfri. Indeholder en mat drage granat fra den uslebne til mystiske klasse.
-51540	Cor Atrum (fejlfri)	Sort Cor Draconis. Rang: fejlfri. Indeholder en mat drage onyx fra den uslebne til mystiske klasse.
-51541	Cor Draconis (glødende)	Krystal drage hjertet. Klasse: glødende. Indeholder mat drage sten fra klassen slebne til sjælden.
-51542	Cor Diamas (glødende)	Hvid Cor Draconis. Rang: glødende. Indeholder en mat drage diamant fra klassen slebne til sjælden.
-51543	Cor Rubinum (glødende)	Rød Cor Draconis. Rang: glødende. Indeholder en mat drage rubin fra klassen slebne til sjælden.
-51544	Cor Jadeit (glødende)	Grøn Cor Draconis. Rang: glødende. Indeholder en mat drage jade fra klassen slebne til sjælden.
-51545	Cor Saphirum (glødende)	Blå Cor Draconis. Rang: glødende. Indeholder en mat drage safir fra klassen slebne til sjælden.
-51546	Cor Granatum (glødende)	Orange Cor Draconis. Rang: glødende. Indeholder en mat drage granat fra klassen slebne til sjælden.
-51547	Cor Atrum (glødende)	Sort Cor Draconis. Rang: glødende. Indeholder en mat drage onyx fra klassen slebne til sjælden.
-51548	Cor Draconis (fejlfri)	Krystal drage hjertet. Klasse: fejlfri. Indeholder mat drage sten fra klassen uslebne til mystisk.
-51549	Cor Draconis (evig)	Krystal drage hjertet. Klasse: evig. Indeholder mat drage sten fra klassen slebne til antik.
-51550	Cor Diamas (evig)	Hvid Cor Draconis. Rang: evig. Indeholder en mat drage diamant fra klassen slebne til antik.
-51551	Cor Rubinum (evig)	Rød Cor Draconis. Rang: evig. Indeholder en mat drage rubin fra klassen slebne til antik.
-51552	Cor Jadeit (evig)	Grøn Cor Draconis. Rang: evig. Indeholder en mat drage jade fra klassen slebne til antik.
-51553	Cor Saphirum (evig)	Blå Cor Draconis. Rang: evig. Indeholder en mat drage safir fra klassen slebne til antik.
-51554	Cor Granatum (evig)	Orange Cor Draconis. Rang: evig. Indeholder en mat drage granat fra klassen slebne til antik.
-51555	Cor Atrum (evig)	Sort Cor Draconis. Rang: evig. Indeholder en mat drage onyx fra klassen slebne til antik.
-51556	Cor Diamas (mystisk)	Hvid Cor Draconis. Rang: gådefuld. Indeholder en mat drage diamant fra klassen slebne til mystisk.
-51557	Cor Rubinum (mystisk)	Rød Cor Draconis. Rang: gådefuld. Indeholder en mat drage rubin fra klassen slebne til mystisk.
-51558	Cor Jadeit (mystisk)	Grøn Cor Draconis. Rang: gådefuld. Indeholder en mat drage jade fra klassen slebne til mystisk.
-51559	Cor Saphirum (mystisk)	Blå Cor Draconis. Rang: gådefuld. Indeholder en mat drage safir fra klassen slebne til mystisk.
-51560	Cor Granatum (mystisk)	Orange Cor Draconis. Rang: gådefuld. Indeholder en mat drage granat fra klassen slebne til mystisk.
-51561	Cor Atrum (mystisk)	Sort Cor Draconis. Rang: gådefuld. Indeholder en mat drage onyx fra klassen slebne til mystisk.
-51562	Cor Draconis (episk)	Krystal drage hjertet. Klasse: episk. Indeholder mat drage sten fra klassen sjælden til antik.
-51563	Cor Diamas (episk)	Hvid Cor Draconis. Rang: episk. Indeholder en mat drage diamant fra klassen sjælden til mystisk.
-51564	Cor Rubinum (episk)	Rød Cor Draconis. Rang: episk. Indeholder en mat drage rubin fra klassen sjælden til mystisk.
-51565	Cor Jadeit (episk)	Grøn Cor Draconis. Rang: episk. Indeholder en mat drage jade fra klassen sjælden til mystisk.
-51566	Cor Saphirum (episk)	Blå Cor Draconis. Rang: episk. Indeholder en mat drage safir fra klassen sjælden til mystisk.
-51567	Cor Granatum (episk)	Orange Cor Draconis. Rang: episk. Indeholder en mat drage granat fra klassen sjælden til mystisk.
-51568	Cor Atrum (episk)	Sort Cor Draconis. Rang: episk. Indeholder en mat drage onyx fra klassen sjælden til mystisk.
-51569	Cor Draconis (gud.lig)	Krystal drage hjertet. Klasse: guddommelig. Indeholder mat drage sten fra klassen sjældne til mystisk.
-51570	Cor Diamas (guddommelig)	Hvid Cor Draconis. Rang: guddommelig. Indeholder en mat drage diamant fra klassen sjælden til mystisk.
-51571	Cor Rubinum (guddommelig)	Rød Cor Draconis. Rang: guddommelig. Indeholder en mat drage rubin fra klassen sjælden til mystisk.
-51572	Cor Jadeit (guddommelig)	Grøn Cor Draconis. Rang: guddommelig. Indeholder en mat drage jade fra klassen sjælden til mystisk.
-51573	Cor Saphirum (gud.lig)	Blå Cor Draconis. Rang: guddommelig. Indeholder en mat drage ¨safir fra klassen sjælden til mystisk.
-51574	Cor Granatum (gud.lig)	Orange Cor Draconis. Rang: guddommelig. Indeholder en mat drage granat fra klassen sjælden til mystisk.
-51575	Cor Atrum (guddommelig)	Sort Cor Draconis. Rang: guddommelig. Indeholder en mat drage onyx fra klassen sjælden til mystisk.
-51576	Cor Draconis+ (normal)	Kraftfuld Cor Draconis: Rang: normal. Indeholder en drage sten fra klassen usleben til sleben med en tilfældig klarhedsgrad.
-51577	Cor Diamas+ (normal)	Kraftfuld Cor Draconis: Rang: normal. Indeholder en drage diamant fra klassen usleben til sleben med en tilfældig klarhedsgrad.
-51578	Cor Rubinum+ (normal)	Kraftfuld Cor Draconis: Rang: normal. Indeholder en drage rubin fra klassen usleben til sleben med en tilfældig klarhedsgrad.
-51579	Cor Jadeit+ (normal)	Kraftfuld Cor Draconis: Rang: normal. Indeholder en drage jade fra klassen usleben til sleben med en tilfældig klarhedsgrad.
-51580	Cor Saphirum+ (normal)	Kraftfuld Cor Draconis: Rang: normal. Indeholder en drage safir fra klassen usleben til sleben med en tilfældig klarhedsgrad.
-51581	Cor Granatum+ (normal)	Kraftfuld Cor Draconis: Rang: normal. Indeholder en drage granat fra klassen usleben til sleben med en tilfældig klarhedsgrad.
-51582	Cor Atrum+ (normal)	Kraftfuld Cor Draconis: Rang: normal. Indeholder en drage onyx fra klassen usleben til sleben med en tilfældig klarhedsgrad.
-51583	Cor Draconis+ (ædel)	Kraftfuld Cor Draconis. Rang:  ædel. Indeholder en drage sten fra klassen usleben til sjælden med en tilfældig klarhedsgrad.
-51584	Cor Diamas+ (ædel)	Kraftfuld Cor Draconis. Rang:  ædel. Indeholder en drage diamant fra klassen usleben til sjælden med en tilfældig klarhedsgrad.
-51585	Cor Rubinum+ (ædel)	Kraftfuld Cor Draconis. Rang: ædel. Indeholder en drage rubin fra klassen usleben til sjælden med en tilfældig klarhedsgrad.
-51586	Cor Jadeit+ (ædel)	Kraftfuld Cor Draconis. Rang: ædel. Indeholder en drage jade fra klassen usleben til sjælden med en tilfældig klarhedsgrad.
-51587	Cor Saphirum+ (ædel)	Kraftfuld Cor Draconis. Rang: ædel. Indeholder en drage safir fra klassen usleben til sjælden med en tilfældig klarhedsgrad.
-51588	Cor Granatum+ (ædel)	Kraftfuld Cor Draconis. Rang: ædel. Indeholder en drage granat fra klassen usleben til sjælden med en tilfældig klarhedsgrad.
-51589	Cor Atrum+ (ædel)	Kraftfuld Cor Draconis. Rang: ædel. Indeholder en drage onyx fra klassen usleben til sjælden med en tilfældig klarhedsgrad.
-51590	Cor Draconis+ (værdifuld)	Kraftfuld Cor Draconis. Rang: værdifuld. Indeholder en drage sten fra klassen usleben til aktik med en tilfældig klarhedsgrad.
-51591	Cor Diamas+ (værdifuld)	Kraftfuld Cor Draconis. Rang: værdifuld. Indeholder en drage diamant fra klassen usleben til antik med en tilfældig klarhedsgrad.
-51592	Cor Rubinum+ (værdifuld)	Kraftfuld Cor Draconis. Rang: værdifuld. Indeholder en drage rubin fra klassen usleben til antik med en tilfældig klarhedsgrad.
-51593	Cor Jadeit+ (værdifuld)	Kraftfuld Cor Draconis. Rang: værdifuld. Indeholder en drage jade fra klassen usleben til antik med en tilfældig klarhedsgrad.
-51594	Cor Saphirum+ (værdifuld)	Kraftfuld Cor Draconis. Rang: værdifuld. Indeholder en drage safir fra klassen usleben til antik med en tilfældig klarhedsgrad.
-51595	Cor Granatum+ (værdifuld)	Kraftfuld Cor Draconis. Rang: værdifuld. Indeholder en drage granat fra klassen usleben til antik med en tilfældig klarhedsgrad.
-51596	Cor Atrum+ (værdifuld)	Kraftfuld Cor Draconis. Rang: værdifuld. Indeholder en drage onyx fra klassen usleben til antik med en tilfældig klarhedsgrad.
-51597	Cor Draconis+ (fejlfri)	Kraftfuld Cor Draconis. Rang: fejlfri. Indeholder en drage sten fra klassen usleben til mystisk med en tilfældig klarhedsgrad.
-51598	Cor Diamas+ (fejlfri)	Kraftfuld Cor Draconis. Rang: fejlfri. Indeholder en drage diamant fra klassen usleben til mystisk med en tilfældig klarhedsgrad.
-51599	Cor Rubinum+ (fejlfri)	Kraftfuld Cor Draconis. Rang: fejlfri. Indeholder en drage rubin fra klassen usleben til mystisk med en tilfældig klarhedsgrad.
-51600	Cor Jadeit+ (fejlfri)	Kraftfuld Cor Draconis. Rang: fejlfri. Indeholder en drage jade fra klassen usleben til mystisk med en tilfældig klarhedsgrad.
-51601	Cor Saphirum+ (fejlfri)	Kraftfuld Cor Draconis. Rang: fejlfri. Indeholder en drage safir fra klassen usleben til mystisk med en tilfældig klarhedsgrad.
-51602	Cor Granatum+ (fejlfri)	Kraftfuld Cor Draconis. Rang: fejlfri. Indeholder en drage granat fra klassen usleben til mystisk med en tilfældig klarhedsgrad.
-51603	Cor Atrum+ (fejlfri)	Kraftfuld Cor Draconis. Rang: fejlfri. Indeholder en drage onyx fra klassen usleben til mystisk med en tilfældig klarhedsgrad.
-51604	Cor Draconis+ (glædende)	Kraftfuld Cor Draconis. Rang: glødende. Indeholder en drage sten fra klassen sleben til sjælden med en tilfældig klarhedsgrad.
-51605	Cor Diamas+ (glødende)	Kraftfuld Cor Draconis. Rang: glødende. Indeholder en drage diamant fra klassen sleben til sjælden med en tilfældig klarhedsgrad.
-51606	Cor Rubinum+ (glødende)	Kraftfuld Cor Draconis. Rang: glødende. Indeholder en drage rubin fra klassen sleben til sjælden med en tilfældig klarhedsgrad.
-51607	Cor Jadeit+ (glødende)	Kraftfuld Cor Draconis. Rang: glødende. Indeholder en drage jade fra klassen sleben til sjælden med en tilfældig klarhedsgrad.
-51608	Cor Saphirum+ (glødende)	Kraftfuld Cor Draconis. Rang: glødende. Indeholder en safir sten fra klassen sleben til sjælden med en tilfældig klarhedsgrad.
-51609	Cor Granatum+ (glødende)	Kraftfuld Cor Draconis. Rang: glødende. Indeholder en drage granat fra klassen sleben til sjælden med en tilfældig klarhedsgrad.
-51610	Cor Atrum+ (glødende)	Kraftfuld Cor Draconis. Rang: glødende. Indeholder en drage onyx fra klassen sleben til sjælden med en tilfældig klarhedsgrad.
-51611	Cor Draconis+ (evig)	Kraftfuld Cor Draconis. Rang: evig. Indeholder en drage sten fra klassen sleben til antik med en tilfældig klarhedsgrad.
-51612	Cor Diamas+ (evig)	Kraftfuld Cor Draconis. Rang: evig. Indeholder en drage diamant fra klassen sleben til antik med en tilfældig klarhedsgrad.
-51613	Cor Rubinum+ (evig)	Kraftfuld Cor Draconis. Rang: evig. Indeholder en drage rubin fra klassen sleben til antik med en tilfældig klarhedsgrad.
-51614	Cor Jadeit+ (evig)	Kraftfuld Cor Draconis. Rang: evig. Indeholder en drage jade fra klassen sleben til antik med en tilfældig klarhedsgrad.
-51615	Cor Saphirum+ (evig)	Kraftfuld Cor Draconis. Rang: evig. Indeholder en drage safir fra klassen sleben til antik med en tilfældig klarhedsgrad.
-51616	Cor Granatum+ (evig)	Kraftfuld Cor Draconis. Rang: evig. Indeholder en drage granat fra klassen sleben til antik med en tilfældig klarhedsgrad.
-51617	Cor Atrum+ (evig)	Kraftfuld Cor Draconis. Rang: evig. Indeholder en drage onyx fra klassen sleben til antik med en tilfældig klarhedsgrad.
-51618	Cor Draconis+ (mystisk)	Kraftfuld Cor Draconis. Rang: gådefuld. Indeholder en drage sten fra klassen sleben til mystisk med en tilfældig klarhedsgrad.
-51619	Cor Diamas+ (mystisk)	Kraftfuld Cor Draconis. Rang: gådefuld. Indeholder en drage diamant fra klassen sleben til mystisk med en tilfældig klarhedsgrad.
-51620	Cor Rubinum+ (mystisk)	Kraftfuld Cor Draconis. Rang: gådefuld. Indeholder en drage rubin fra klassen sleben til mystisk med en tilfældig klarhedsgrad.
-51621	Cor Jadeit+ (mystisk)	Kraftfuld Cor Draconis. Rang: gådefuld. Indeholder en drage jade fra klassen sleben til mystisk med en tilfældig klarhedsgrad.
-51622	Cor Saphirum+ (mystisk)	Kraftfuld Cor Draconis. Rang: gådefuld. Indeholder en drage safir fra klassen sleben til mystisk med en tilfældig klarhedsgrad.
-51623	Cor Granatum+ (mystisk)	Kraftfuld Cor Draconis. Rang: gådefuld. Indeholder en drage granat fra klassen sleben til mystisk med en tilfældig klarhedsgrad.
-51624	Cor Atrum+ (mystisk)	Kraftfuld Cor Draconis. Rang: gådefuld. Indeholder en drage onyx fra klassen sleben til mystisk med en tilfældig klarhedsgrad.
-51625	Cor Draconis+ (episk)	Kraftfuld Cor Draconis. Rang: episk. Indeholder en drage sten fra klassen sjældne til antik med en tilfældig klarhedsgrad.
-51626	Cor Diamas+ (episk)	Kraftfuld Cor Draconis. Rang: episk. Indeholder en drage diamant fra klassen sjældne til antik med en tilfældig klarhedsgrad.
-51627	Cor Rubinum+ (episk)	Kraftfuld Cor Draconis. Rang: episk. Indeholder en drage rubin fra klassen sjældne til antik med en tilfældig klarhedsgrad.
-51628	Cor Jadeit+ (episk)	Kraftfuld Cor Draconis. Rang: episk. Indeholder en drage jade fra klassen sjældne til antik med en tilfældig klarhedsgrad.
-51629	Cor Saphirum+ (episk)	Kraftfuld Cor Draconis. Rang: episk. Indeholder en drage safir fra klassen sjældne til antik med en tilfældig klarhedsgrad.
-51630	Cor Granatum+ (episk)	Kraftfuld Cor Draconis. Rang: episk. Indeholder en drage granat fra klassen sjældne til antik med en tilfældig klarhedsgrad.
-51631	Cor Atrum+ (episk)	Kraftfuld Cor Draconis. Rang: episk. Indeholder en drage onyx fra klassen sjældne til antik med en tilfældig klarhedsgrad.
-51632	Cor Draconis+ (gud.lig)	Kraftfuld Cor Draconis: Rang: guddommelig. Indeholder en drage sten fra klassen sjældne til mystisk med en tilfældig klarhedsgrad.
-51633	Cor Diamas+ (guddommelig)	Kraftfuld Cor Draconis: Rang: guddommelig. Indeholder en drage diamant fra klassen sjældne til mystisk med en tilfældig klarhedsgrad.
-51634	Cor Rubinum+ (gud.lig)	Kraftfuld Cor Draconis: Rang: guddommelig. Indeholder en drage rubin fra klassen sjældne til mystisk med en tilfældig klarhedsgrad.
-51635	Cor Jadeit+ (guddommelig)	Kraftfuld Cor Draconis: Rang: guddommelig. Indeholder en drage jade fra klassen sjældne til mystisk med en tilfældig klarhedsgrad.
-51636	Cor Saphirum+ (gud.lig)	Kraftfuld Cor Draconis: Rang: guddommelig. Indeholder en drage safir fra klassen sjældne til mystisk med en tilfældig klarhedsgrad.
-51637	Cor Granatum+ (gud.lig)	Kraftfuld Cor Draconis: Rang: guddommelig. Indeholder en drage granat fra klassen sjældne til mystisk med en tilfældig klarhedsgrad.
-51638	Cor Atrum+ (guddommelig)	Kraftfuld Cor Draconis: Rang: guddommelig. Indeholder en drage onyx fra klassen sjældne til mystisk med en tilfældig klarhedsgrad.
-51639	Drage kiste	Azur blå kiste indeholder elleve normale Cor Draconis.
-51640	Drage kiste+	Azur blå kiste indeholde elleve kraftfulde Cor Draconis af "normal" rang samt en grøn drage bønne.
-51641	Drage kiste+ (farvet)	Azur blå kiste indeholde en kraftfuld Cor Draconis af hver farve af "normal" rang samt en grøn drage bønne.
-51642	Drage kiste (farvet)	Azur blå kiste indeholde en normal Cor Draconis i hver farve samt en grøn drage bønne.
-51643	Ædel drage kiste	Azur blå kiste indeholder elleve ædle Cor Draconis.
-51644	Ædel drage kiste+	Azur blå kiste indeholder elleve kraftfulde Cor Draconis af "ædel" rang samt en grøn drage bønne.
-51645	Ædel d. kiste+ (farvet)	Azur blå kiste indeholder en kraftfuld Cor Draconis i hver farve af "ædel" rang samt en grøn drage bønne.
-51646	Ædel d. kiste (farvet)	Azur blå kiste indeholder en ædel Cor Draconis i hver farve samt en grøn drage bønne.
 52001	Ung Vildsvin (Segl)	Seglet tilkalder dit Unge Vildsvin. Efter kamp uddannelsen, giver han sin rytter op til 5% styrke mod monstre.
 52002	Ung Vildsvin (Segl)	Seglet tilkalder dit Unge Vildsvin. Efter kamp uddannelsen, øger han indsamling af erfaringer med op til 5%.
 52003	Ung Vildsvin (Segl)	Seglet tilkalder dit Unge Vildsvin. Efter kamp uddannelsen, øger han sin rytters HP med op til 500.

@@ -1,11 +1,3 @@
-100000	Elixir del tiempo (P)	Completa la duración de una Piedra dragón.
-100001	Elixir del tiempo (M)	Completa la duración de una Piedra dragón.
-100002	Elixir del tiempo (G)	Completa la duración de una Piedra dragón.
-100100	Tenaza de dragón	Un herramienta útil que aumenta la probabilidad de éxito al retirar una Piedra dragón.
-100200	Tenaza del tiempo	Extrae la duración de la Piedra dragón.
-100300	Alubia verde del dragón	La Alubia mágica aumenta el nivel de tu Piedra dragón. La mejora puede fallar.
-100400	Alubia azul del dragón	La Alubia mágica aumenta las probabilidades de mejorar con éxito en un nivel la Piedra dragón.
-100500	Alubia rosa del dragón	La probabilidad de mejorar con éxito en un nivel la Piedra dragón aumenta en un 10%.
 11901	Esmoquin	Un traje elegante para llevar en una boda.
 11902	Esmoquin	Un traje elegante para llevar en una boda.
 11903	Vestido de Boda	Un vestido especial de mujer para llevar en su boda.
@@ -227,7 +219,6 @@
 27995	Botella Vacía	Una botella vacía pero intacta, hecha de cristal.
 27996	Botella de Veneno	Una botella con un veneno mortal en su interior.
 27997	Bola de Vitalidad	Una bola que restaura algo de HP.
-27998	Bolsa de Alquimia	Una bolsa hecha de harapos, que mantiene los secretos de la alquimia escondidos de ojos ajenos.
 27999	Bolsa Piedra Espíritu	Una bolsa que guarda Piedras Espíritu.
 29001	Vieira	Uno de los mejillones más grandes y sabrosos. Tiene una concha con forma de peine.
 29002	Vieira Azul	La capa nacarada de esta vieira reluce en una fusión de innumerables tonos azules.
@@ -418,7 +409,6 @@
 30267	Fragmento de Medalla (3)	Tercer fragmento de la Medalla del Héroe
 30268	Fragmento de Medalla (4)	Cuarto fragmento de la Medalla del Héroe
 30269	Fragmento de Medalla (5)	Quinto fragmento de la Medalla del Héroe
-30270	Fragm. de piedra dragón	Fragmento de una Piedra dragón extraordinaria
 30311	Llave Cristal del Alma	Esta llave, labrada con filigranas, abre la puerta al segundo nivel de la Catacumba del Diablo.
 30312	Tótem de la Mueca	Esta tablilla de madera con una mueca tallada sirve de llave para el sexto nivel de la Catacumba del Diablo.
 30315	Pan	Pan para el ayuno.
@@ -1483,15 +1473,8 @@
 50215	Cofre de Halloween	Un cofre marcado con una calabaza en el lateral. Su tapa se abre con un chirrido que parece una risilla malvada.
 50216	Vino Caliente	Una bebida caliente hecha con vino y especias que te proporcionará +10% de velocidad,  +5% de daños y +10% de experiencia durante 30 minutos.
 50249	Baúl del Triunfo	El Baúl contiene un objeto aleatorio como recompensa para todos los olímpicos.
-50252	Cor Draconis	El corazón cristalino del dragón alberga su alma: la Piedra dragón.
 50253		
 50254	Baúl de la Oscuridad	Este pesado baúl guarda las valiosas riquezas de la Nación Oscura, que se creían perdidas.
-50255	Cor Draconis (en bruto)	El corazón cristalino del dragón alberga su alma: la Piedra dragón.
-50256	Cor Draconis (afilado)	El corazón cristalino del dragón alberga su alma: la Piedra dragón.
-50257	Cor Draconis (raro)	El corazón cristalino del dragón alberga su alma: la Piedra dragón.
-50258	Cor Draconis (antiguo)	El corazón cristalino del dragón alberga su alma: la Piedra dragón.
-50259	Cor Draconis (legend.)	El corazón cristalino del dragón alberga su alma: la Piedra dragón.
-50260	Cor Draconis (en bruto)	El corazón cristalino del dragón alberga su alma: la Piedra dragón.
 50263	Pergamino de unión	Con este contrato unes el objeto de tu elección al alma de tu personaje. Mientras el contrato esté en vigor, no podrás comerciar con el objeto, dejarlo caer ni encantarlo.
 50264	Pergamino de separación	Disuelve la unión entre un objeto y tu alma.
 50265	Balón de oro	La pelota es redonda y dorada.
@@ -1663,152 +1646,6 @@
 50910	Receta para Agua Hwal	Describe la cración exacta del agua de Jugo Raíz Gango, Fungicida y Mulberry.
 51001	Fragmento de energía	Fragmento de un Cristal de Energía. Con 30 fragmentos puedes crear un Cristal completo.
 51002	Cristal de Energía	Este Cristal aumenta tus bonos durante dos horas.
-51501	Cor Draconis (en bruto)	El cristalino corazón de dragón contiene una Piedra dragón aleatoria de la clase "en bruto".
-51502	Cor Draconis (en bruto)	El cristalino corazón de dragón contiene una Piedra dragón aleatoria de la clase "en bruto".
-51503	Cor Draconis (normal)	Corazón cristalino de dragón. Rango: normal. Contiene una Piedra dragón mate de la clase "en bruto" a "afilado".
-51504	Cor Draconis (noble)	Corazón cristalino de dragón. Rango: noble. Contiene una Piedra dragón mate de la clase "en bruto" a "raro".
-51505	Cor Draconis (precioso)	Corazón cristalino de dragón. Rango: precioso. Contiene una Piedra dragón mate de la clase "en bruto" a "precioso".
-51506	Cor Draconis (mítico)	Corazón cristalino de dragón. Rango: mítico. Contiene una Piedra dragón mate de la clase "afilado" a "legendario".
-51507	Cor Draconis (afilado)	El cristalino corazón de dragón contiene una Piedra dragón aleatoria de la clase "afilado".
-51508	Cor Draconis (raro)	El cristalino corazón de dragón contiene una Piedra dragón aleatoria de la clase "raro".
-51509	Cor Draconis (antiguo)	El cristalino corazón de dragón contiene una Piedra dragón aleatoria de la clase "antiguo".
-51510	Cor Draconis (legendario)	El cristalino corazón de dragón contiene una Piedra dragón aleatoria de la clase "legendario".
-51511	Cor Diamas	Cor Draconis blanco. Contiene un Diamante de dragón aleatorio.
-51512	Cor Rubinum	Cor Draconis rojo. Contiene un Rubí de dragón aleatorio.
-51513	Cor Jadeit	Cor Draconis verde. Contiene un Jade de dragón aleatorio.
-51514	Cor Saphirum	Cor Draconis azul. Contiene un Zafiro de dragón aleatorio.
-51515	Cor Granatum	Cor Draconis naranja. Contiene un Granate de dragón aleatorio.
-51516	Cor Atrum	Cor Draconis negro. Contiene un Ónice de dragón aleatorio.
-51517	Cor Diamas (normal)	Cor Draconis blanco. Rango: normal. Contiene un Diamante de dragón mate de la clase "en bruto" a "afiilado".
-51518	Cor Rubinum (normal)	Cor Draconis rojo. Rango: normal. Contiene un Rubí de dragón mate de la clase "en bruto" a "afiilado".
-51519	Cor Jadeit (normal)	Cor Draconis verde. Rango: normal. Contiene un Jade de dragón mate de la clase "en bruto" a "afiilado".
-51520	Cor Saphirum (normal)	Cor Draconis azul. Rango: normal. Contiene un Zafiro de dragón mate de la clase "en bruto" a "afiilado".
-51521	Cor Granatum (normal)	Cor Draconis naranja. Rango: normal. Contiene un Granate de dragón mate de la clase "en bruto" a "afiilado".
-51522	Cor Atrum (normal)	Cor Draconis negro. Rango: normal. Contiene un Ónice de dragón mate de la clase "en bruto" a "afiilado".
-51523	Cor Diamas (noble)	Cor Draconis blanco. Rango: noble. Contiene un Diamante de dragón mate de la clase "en bruto" a "raro".
-51524	Cor Rubinum (noble)	Cor Draconis rojo. Rango: noble. Contiene un Rubí de dragón mate de la clase "en bruto" a "raro".
-51525	Cor Jadeit (noble)	Cor Draconis verde. Rango: noble. Contiene un Jade de dragón mate de la clase "en bruto" a "raro".
-51526	Cor Saphirum (noble)	Cor Draconis azul. Rango: noble. Contiene un Zafiro de dragón mate de la clase "en bruto" a "raro".
-51527	Cor Granatum (noble)	Cor Draconis naranja. Rango: noble. Contiene un Granate de dragón mate de la clase "en bruto" a "raro".
-51528	Cor Atrum (noble)	Cor Draconis negro. Rango: noble. Contiene un Ónice de dragón mate de la clase "en bruto" a "raro".
-51529	Cor Diamas (precioso)	Cor Draconis blanco. Rango: precioso. Contiene un Diamante de dragón mate de la clase "en bruto" a "antiguo".
-51530	Cor Rubinum (precioso)	Cor Draconis rojo. Rango: precioso. Contiene un Rubí de dragón mate de la clase "en bruto" a "antiguo".
-51531	Cor Jadeit (precioso)	Cor Draconis verde. Rango: precioso. Contiene un Jade de dragón mate de la clase "en bruto" a "antiguo".
-51532	Cor Saphirum (precioso)	Cor Draconis azul. Rango: precioso. Contiene un Zafiro de dragón mate de la clase "en bruto" a "antiguo".
-51533	Cor Granatum (precioso)	Cor Draconis naranja. Rango: precioso. Contiene un Granate de dragón mate de la clase "en bruto" a "antiguo".
-51534	Cor Atrum (precioso)	Cor Draconis negro. Rango: precioso. Contiene un Ónice de dragón mate de la clase "en bruto" a "antiguo".
-51535	Cor Diamas (impoluto)	Cor Draconis blanco. Rango: impoluto. Contiene un Diamante de dragón mate de la clase "en bruto" a "legendario".
-51536	Cor Rubinum (impoluto)	Cor Draconis rojo. Rango: impoluto. Contiene un Rubí de dragón mate de la clase "en bruto" a "legendario".
-51537	Cor Jadeit (impoluto)	Cor Draconis verde. Rango: impoluto. Contiene un Jade de dragón mate de la clase "en bruto" a "legendario".
-51538	Cor Saphirum (impoluto)	Cor Draconis azul. Rango: impoluto. Contiene un Zafiro de dragón mate de la clase "en bruto" a "legendario".
-51539	Cor Granatum (impoluto)	Cor Draconis naranja. Rango: impoluto. Contiene un Granate de dragón mate de la clase "en bruto" a "legendario".
-51540	Cor Atrum (impoluto)	Cor Draconis negro. Rango: impoluto. Contiene un Ónice de dragón mate de la clase "en bruto" a "legendario".
-51541	Cor Draconis (brillante)	Corazón cristalino de dragón. Rango: brillante. Contiene una Piedra dragón mate de la clase "afilado" a "raro".
-51542	Cor Diamas (brillante)	Cor Draconis blanco. Rango: brillante. Contiene un Diamante de dragón mate de la clase "afilado" a "raro".
-51543	Cor Rubinum (brillante)	Cor Draconis rojo. Rango: brillante. Contiene un Rubí de dragón mate de la clase "afilado" a "raro".
-51544	Cor Jadeit (brillante)	Cor Draconis verde. Rango: brillante. Contiene un Jade de dragón mate de la clase "afilado" a "raro".
-51545	Cor Saphirum (brillante)	Cor Draconis azul. Rango: brillante. Contiene un Zafiro de dragón mate de la clase "afilado" a "raro".
-51546	Cor Granatum (brillante)	Cor Draconis naranja. Rango: brillante. Contiene un Granate de dragón mate de la clase "afilado" a "raro".
-51547	Cor Atrum (brillante)	Cor Draconis negro. Rango: brillante. Contiene un Ónice de dragón mate de la clase "afilado" a "raro".
-51548	Cor Draconis (impoluto)	Corazón cristalino de dragón. Rango: impoluto. Contiene una Piedra dragón mate de la clase "en bruto" a "legendario".
-51549	Cor Draconis (eterno)	Corazón cristalino de dragón. Rango: eterno. Contiene una Piedra dragón mate de la clase "afilado" a "antiguo".
-51550	Cor Diamas (eterno)	Cor Draconis blanco. Rango: eterno. Contiene un Diamante de dragón mate de la clase "afilado" a "antiguo".
-51551	Cor Rubinum (eterno)	Cor Draconis rojo. Rango: eterno. Contiene un Rubí de dragón mate de la clase "afilado" a "antiguo".
-51552	Cor Jadeit (eterno)	Cor Draconis verde. Rango: eterno. Contiene un Jade de dragón mate de la clase "afilado" a "antiguo".
-51553	Cor Saphirum (eterno)	Cor Draconis azul. Rango: eterno. Contiene un Zafiro de dragón mate de la clase "afilado" a "antiguo".
-51554	Cor Granatum (eterno)	Cor Draconis naranja. Rango: eterno. Contiene un Granate de dragón mate de la clase "afilado" a "antiguo".
-51555	Cor Atrum (eterno)	Cor Draconis negro. Rango: eterno. Contiene un Ónice de dragón mate de la clase "afilado" a "antiguo".
-51556	Cor Diamas (mítico)	Cor Draconis blanco. Rango: mítico. Contiene un Diamante de dragón mate de la clase "afilado" a "legendario".
-51557	Cor Rubinum (mítico)	Cor Draconis rojo. Rango: mítico. Contiene un Rubí de dragón mate de la clase "afilado" a "legendario".
-51558	Cor Jadeit (mítico)	Cor Draconis verde. Rango: mítico. Contiene un Jade de dragón mate de la clase "afilado" a "legendario".
-51559	Cor Saphirum (mítico)	Cor Draconis azul. Rango: mítico. Contiene un Zafiro de dragón mate de la clase "afilado" a "legendario".
-51560	Cor Granatum (mítico)	Cor Draconis naranja. Rango: mítico. Contiene un Granate de dragón mate de la clase "afilado" a "legendario".
-51561	Cor Atrum (mítico)	Cor Draconis negro. Rango: mítico. Contiene un Ónice de dragón mate de la clase "afilado" a "legendario".
-51562	Cor Draconis (épico)	Corazón cristalino de dragón. Rango: épico. Contiene una Piedra dragón mate de la clase "raro" a "antiguo".
-51563	Cor Diamas (épico)	Cor Draconis blanco. Rango: épico. Contiene un Diamante de dragón mate de la clase "raro" a "antiguo".
-51564	Cor Rubinum (épico)	Cor Draconis rojo. Rango: épico. Contiene un Rubí de dragón mate de la clase "raro" a "antiguo".
-51565	Cor Jadeit (épico)	Cor Draconis verde. Rango: épico. Contiene un Jade de dragón mate de la clase "raro" a "antiguo".
-51566	Cor Saphirum (épico)	Cor Draconis azul. Rango: épico. Contiene un Zafiro de dragón mate de la clase "raro" a "antiguo".
-51567	Cor Granatum (épico)	Cor Draconis naranja. Rango: épico. Contiene un Granate de dragón mate de la clase "raro" a "antiguo".
-51568	Cor Atrum (épico)	Cor Draconis negro. Rango: épico. Contiene un Ónice de dragón mate de la clase "raro" a "antiguo".
-51569	Cor Draconis (divino)	Corazón cristalino de dragón. Rango: divino. Contiene una Piedra dragón mate de la clase "raro" a "legendario".
-51570	Cor Diamas (divino)	Cor Draconis blanco. Rango: divino. Contiene un Ónice de dragón mate de la clase "raro" a "legendario".
-51571	Cor Rubinum (divino)	Cor Draconis rojo. Rango: divino. Contiene un Rubí de dragón mate de la clase "raro" a "legendario".
-51572	Cor Jadeit (divino)	Cor Draconis verde. Rango: divino. Contiene un Jade de dragón mate de la clase "raro" a "legendario".
-51573	Cor Saphirum (divino)	Cor Draconis azul. Rango: divino. Contiene un Zafiro de dragón mate de la clase "raro" a "legendario".
-51574	Cor Granatum (divino)	Cor Draconis naranja. Rango: divino. Contiene un Granate de dragón mate de la clase "raro" a "legendario".
-51575	Cor Atrum (divino)	Cor Draconis negro. Rango: divino. Contiene un Ónice de dragón mate de la clase "raro" a "legendario".
-51576	Cor Draconis+ (normal)	Cor Draconis poderoso. Rango: normal. Contiene una Piedra de dragón de la clase "en bruto" a "afilado" con un grado de pureza aleatorio.
-51577	Cor Diamas+ (normal)	Cor Draconis poderoso. Rango: normal. Contiene un Diamante de dragón de la clase "en bruto" a "afilado" con un grado de pureza aleatorio.
-51578	Cor Rubinum+ (normal)	Cor Draconis poderoso. Rango: normal. Contiene un Rubí de dragón de la clase "en bruto" a "afilado" con un grado de pureza aleatorio.
-51579	Cor Jadeit+ (normal)	Cor Draconis poderoso. Rango: normal. Contiene un Jade de dragón de la clase "en bruto" a "afilado" con un grado de pureza aleatorio.
-51580	Cor Saphirum+ (normal)	Cor Draconis poderoso. Rango: normal. Contiene un Zafiro de dragón de la clase "en bruto" a "afilado" con un grado de pureza aleatorio.
-51581	Cor Granatum+ (normal)	Cor Draconis poderoso. Rango: normal. Contiene un Granate de dragón de la clase "en bruto" a "afilado" con un grado de pureza aleatorio.
-51582	Cor Atrum+ (normal)	Cor Draconis poderoso. Rango: normal. Contiene un Ónice de dragón de la clase "en bruto" a "afilado" con un grado de pureza aleatorio.
-51583	Cor Draconis+ (noble)	Cor Draconis poderoso. Rango: noble. Contiene una Piedra de dragón de la clase "en bruto" a "raro" con un grado de pureza aleatorio.
-51584	Cor Diamas+ (noble)	Cor Draconis poderoso. Rango: noble. Contiene un Diamante de dragón de la clase "en bruto" a "raro" con un grado de pureza aleatorio.
-51585	Cor Rubinum+ (noble)	Cor Draconis poderoso. Rango: noble. Contiene un Rubí de dragón de la clase "en bruto" a "raro" con un grado de pureza aleatorio.
-51586	Cor Jadeit+ (noble)	Cor Draconis poderoso. Rango: noble. Contiene un Jade de dragón de la clase "en bruto" a "raro" con un grado de pureza aleatorio.
-51587	Cor Saphirum+ (noble)	Cor Draconis poderoso. Rango: noble. Contiene un Zafiro de dragón de la clase "en bruto" a "raro" con un grado de pureza aleatorio.
-51588	Cor Granatum+ (noble)	Cor Draconis poderoso. Rango: noble. Contiene un Granate de dragón de la clase "en bruto" a "raro" con un grado de pureza aleatorio.
-51589	Cor Atrum+ (noble)	Cor Draconis poderoso. Rango: noble. Contiene un Ónice de dragón de la clase "en bruto" a "raro" con un grado de pureza aleatorio.
-51590	Cor Draconis+ (precioso)	Cor Draconis poderoso. Rango: precioso. Contiene una Piedra de dragón de la clase "en bruto" a "antiguo" con un grado de pureza aleatorio.
-51591	Cor Diamas+ (precioso)	Cor Draconis poderoso. Rango: precioso. Contiene un Diamante de dragón de la clase "en bruto" a "antiguo" con un grado de pureza aleatorio.
-51592	Cor Rubinum+ (precioso)	Cor Draconis poderoso. Rango: precioso. Contiene un Rubí de dragón de la clase "en bruto" a "antiguo" con un grado de pureza aleatorio.
-51593	Cor Jadeit+ (precioso)	Cor Draconis poderoso. Rango: precioso. Contiene un Jade de dragón de la clase "en bruto" a "antiguo" con un grado de pureza aleatorio.
-51594	Cor Saphirum+ (precioso)	Cor Draconis poderoso. Rango: precioso. Contiene un Zafiro de dragón de la clase "en bruto" a "antiguo" con un grado de pureza aleatorio.
-51595	Cor Granatum+ (precioso)	Cor Draconis poderoso. Rango: precioso. Contiene un Granate de dragón de la clase "en bruto" a "antiguo" con un grado de pureza aleatorio.
-51596	Cor Atrum+ (precioso)	Cor Draconis poderoso. Rango: precioso. Contiene un Ónice de dragón de la clase "en bruto" a "antiguo" con un grado de pureza aleatorio.
-51597	Cor Draconis+ (impoluto)	Cor Draconis poderoso. Rango: impoluto. Contiene una Piedra de dragón de la clase "en bruto" a "legendario" con un grado de pureza aleatorio.
-51598	Cor Diamas+ (impoluto)	Cor Draconis poderoso. Rango: impoluto. Contiene un Diamante de dragón de la clase "en bruto" a "legendario" con un grado de pureza aleatorio.
-51599	Cor Rubinum+ (impoluto)	Cor Draconis poderoso. Rango: impoluto. Contiene un Rubí de dragón de la clase "en bruto" a "legendario" con un grado de pureza aleatorio.
-51600	Cor Jadeit+ (impoluto)	Cor Draconis poderoso. Rango: impoluto. Contiene un Jade de dragón de la clase "en bruto" a "legendario" con un grado de pureza aleatorio.
-51601	Cor Saphirum+ (impoluto)	Cor Draconis poderoso. Rango: impoluto. Contiene un Zafiro de dragón de la clase "en bruto" a "legendario" con un grado de pureza aleatorio.
-51602	Cor Granatum+ (impoluto)	Cor Draconis poderoso. Rango: impoluto. Contiene un Granate de dragón de la clase "en bruto" a "legendario" con un grado de pureza aleatorio.
-51603	Cor Atrum+ (impoluto)	Cor Draconis poderoso. Rango: impoluto. Contiene un Ónice de dragón de la clase "en bruto" a "legendario" con un grado de pureza aleatorio.
-51604	Cor Draconis+ (brillan.)	Cor Draconis poderoso. Rango: brillante. Contiene una Piedra de dragón de la clase "afilado" a "raro" con un grado de pureza aleatorio.
-51605	Cor Diamas+ (brillante)	Cor Draconis poderoso. Rango: brillante. Contiene un Diamante de dragón de la clase "afilado" a "raro" con un grado de pureza aleatorio.
-51606	Cor Rubinum+ (brillante)	Cor Draconis poderoso. Rango: brillante. Contiene un Rubí de dragón de la clase "afilado" a "raro" con un grado de pureza aleatorio.
-51607	Cor Jadeit+ (brillante)	Cor Draconis poderoso. Rango: brillante. Contiene un Jade de dragón de la clase "afilado" a "raro" con un grado de pureza aleatorio.
-51608	Cor Saphirum+ (brillan.)	Cor Draconis poderoso. Rango: brillante. Contiene un Zafiro de dragón de la clase "afilado" a "raro" con un grado de pureza aleatorio.
-51609	Cor Granatum+ (brillan.)	Cor Draconis poderoso. Rango: brillante. Contiene un Granate de dragón de la clase "afilado" a "raro" con un grado de pureza aleatorio.
-51610	Cor Atrum+ (brillante)	Cor Draconis poderoso. Rango: brillante. Contiene un Ónice de dragón de la clase "afilado" a "raro" con un grado de pureza aleatorio.
-51611	Cor Draconis+ (eterno)	Cor Draconis poderoso. Rango: eterno. Contiene una Piedra de dragón de la clase "afilado" a "antiguo" con un grado de pureza aleatorio.
-51612	Cor Diamas+ (eterno)	Cor Draconis poderoso. Rango: eterno. Contiene un Diamante de dragón de la clase "afilado" a "antiguo" con un grado de pureza aleatorio.
-51613	Cor Rubinum+ (eterno)	Cor Draconis poderoso. Rango: eterno. Contiene un Rubí de dragón de la clase "afilado" a "antiguo" con un grado de pureza aleatorio.
-51614	Cor Jadeit+ (eterno)	Cor Draconis poderoso. Rango: eterno. Contiene un Jade de dragón de la clase "afilado" a "antiguo" con un grado de pureza aleatorio.
-51615	Cor Saphirum+ (eterno)	Cor Draconis poderoso. Rango: eterno. Contiene un Zafiro de dragón de la clase "afilado" a "antiguo" con un grado de pureza aleatorio.
-51616	Cor Granatum+ (eterno)	Cor Draconis poderoso. Rango: eterno. Contiene un Granate de dragón de la clase "afilado" a "antiguo" con un grado de pureza aleatorio.
-51617	Cor Atrum+ (eterno)	Cor Draconis poderoso. Rango: eterno. Contiene un Ónice de dragón de la clase "afilado" a "antiguo" con un grado de pureza aleatorio.
-51618	Cor Draconis+ (mítico)	Cor Draconis poderoso. Rango: mítico. Contiene una Piedra de dragón de la clase "afilado" a "legendario" con un grado de pureza aleatorio.
-51619	Cor Diamas+ (mítico)	Cor Draconis poderoso. Rango: mítico. Contiene un Diamante de dragón de la clase "afilado" a "legendario" con un grado de pureza aleatorio.
-51620	Cor Rubinum+ (mítico)	Cor Draconis poderoso. Rango: mítico. Contiene un Rubí de dragón de la clase "afilado" a "legendario" con un grado de pureza aleatorio.
-51621	Cor Jadeit+ (mítico)	Cor Draconis poderoso. Rango: mítico. Contiene un Jade de dragón de la clase "afilado" a "legendario" con un grado de pureza aleatorio.
-51622	Cor Saphirum+ (mítico)	Cor Draconis poderoso. Rango: mítico. Contiene un Zafiro de dragón de la clase "afilado" a "legendario" con un grado de pureza aleatorio.
-51623	Cor Granatum+ (mítico)	Cor Draconis poderoso. Rango: mítico. Contiene un Granate de dragón de la clase "afilado" a "legendario" con un grado de pureza aleatorio.
-51624	Cor Atrum+ (mítico)	Cor Draconis poderoso. Rango: mítico. Contiene un Ónice de dragón de la clase "afilado" a "legendario" con un grado de pureza aleatorio.
-51625	Cor Draconis+ (épico)	Cor Draconis poderoso. Rango: épico. Contiene una Piedra de dragón de la clase "raro" a "antiguo" con un grado de pureza aleatorio.
-51626	Cor Diamas+ (épico)	Cor Draconis poderoso. Rango: épico. Contiene un Diamante de dragón de la clase "raro" a "antiguo" con un grado de pureza aleatorio.
-51627	Cor Rubinum+ (épico)	Cor Draconis poderoso. Rango: épico. Contiene un Rubí de dragón de la clase "raro" a "antiguo" con un grado de pureza aleatorio.
-51628	Cor Jadeit+ (épico)	Cor Draconis poderoso. Rango: épico. Contiene un Jade de dragón de la clase "raro" a "antiguo" con un grado de pureza aleatorio.
-51629	Cor Saphirum+ (épico)	Cor Draconis poderoso. Rango: épico. Contiene un Zafiro de dragón de la clase "raro" a "antiguo" con un grado de pureza aleatorio.
-51630	Cor Granatum+ (épico)	Cor Draconis poderoso. Rango: épico. Contiene un Granate de dragón de la clase "raro" a "antiguo" con un grado de pureza aleatorio.
-51631	Cor Atrum+ (épico)	Cor Draconis poderoso. Rango: épico. Contiene un Ónice de dragón de la clase "raro" a "antiguo" con un grado de pureza aleatorio.
-51632	Cor Draconis+ (divino)	Cor Draconis poderoso. Rango: divino. Contiene una Piedra de dragón de la clase "raro" a "legendario" con un grado de pureza aleatorio.
-51633	Cor Diamas+ (divino)	Cor Draconis poderoso. Rango: divino. Contiene un Diamante de dragón de la clase "raro" a "legendario" con un grado de pureza aleatorio.
-51634	Cor Rubinum+ (divino)	Cor Draconis poderoso. Rango: divino. Contiene un Rubí de dragón de la clase "raro" a "legendario" con un grado de pureza aleatorio.
-51635	Cor Jadeit+ (divino)	Cor Draconis poderoso. Rango: divino. Contiene un Jade de dragón de la clase "raro" a "legendario" con un grado de pureza aleatorio.
-51636	Cor Saphirum+ (divino)	Cor Draconis poderoso. Rango: divino. Contiene un Zafiro de dragón de la clase "raro" a "legendario" con un grado de pureza aleatorio.
-51637	Cor Granatum+ (divino)	Cor Draconis poderoso. Rango: divino. Contiene un Granate de dragón de la clase "raro" a "legendario" con un grado de pureza aleatorio.
-51638	Cor Atrum+ (divino)	Cor Draconis poderoso. Rango: divino. Contiene un Ónice de dragón de la clase "raro" a "legendario" con un grado de pureza aleatorio.
-51639	Baúl del dragón	Este baúl azur contiene once Cor Draconis normales.
-51640	Baúl del dragón+	Este baúl azur contiene once Cor Draconis poderosos de rango "normal" así como una Alubia verde del dragón.
-51641	Baúl dragón+ (colorido)	Este baúl azur contiene un Cor Draconis poderoso de cada color de rango "normal" así como una Alubia verde del dragón.
-51642	Baúl dragón (colorido)	Este baúl azur contiene un Cor Draconis normal de cada color así como una Alubia verde del dragón.
-51643	Baúl noble del dragón	Este baúl azur contiene once Cor Draconis nobles.
-51644	Baúl noble del dragón+	Este baúl azur contiene once Cor Draconis poderosos de rango "noble" así como una Alubia verde del dragón.
-51645	Baúl noble dragón+ (col.)	Este baúl azur contiene un Cor Draconis poderoso de cada color de rango "noble" así como una Alubia verde del dragón.
-51646	Baúl noble dragón (col.)	Este baúl azur contiene un Cor Draconis noble de cada color así como una Alubia verde del dragón.
 52001	Jabalí Joven (sello)	El sello invoca a tu Jabalí Joven. Tras su entrenamiento en combate le confiere a su jinete hasta un 5% de fuerza contra monstruos.
 52002	Jabalí Joven (sello)	El sello invoca a tu Jabalí Joven. Tras su entrenamiento en combate aumenta la experiencia reunida hasta en un 5%.
 52003	Jabalí Joven (sello)	El sello invoca a tu Jabalí Joven. Tras su entrenamiento en combate aumenta los HP de su jinete hasta en 500.

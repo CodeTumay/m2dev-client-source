@@ -1,11 +1,3 @@
-100000	Elixír času (M)	Znovu doplní zbývající čas Dračího kamene.
-100001	Elixír času (S)	Znovu doplní zbývající čas Dračího kamene.
-100002	Elixír času (V)	Znovu doplní zbývající čas Dračího kamene.
-100100	Dračí kleště	Užitečný nástroj, zvyšující šanci na úspěch při odstraňování Dračího kamene.
-100200	Kleště času	Vysají dobu trvání z Dračího kamene.
-100300	Zelená dračí fazole	Magická fazole zvyšuje úroveň tvého Dračího kamene. Proces zvýšení úrovně může selhat.
-100400	Modrá dračí fazole	Magická fazole zvyšuje šanci úspěšného vylepšení Dračího kamene o jednu úroveň.
-100500	Růžová dračí fazole	Šance na vylepšení Dračího kamene o jednu úroveň je o 10 % vyšší.
 11901	Smoking	Elegantní mužský oblek, který se nosí na svatbu.
 11902	Smoking	Elegantní mužský oblek, který se nosí na svatbu.
 11903	Svatební šaty	Šaty, které nosí nevěsta na svatbu.
@@ -227,7 +219,6 @@
 27995	Prázdná láhev	Prázdná, ale neporušená láhev ze skla.
 27996	Láhev s jedem	Láhev se smrtelným jedem.
 27997	Kulička vitality	Kulička, která ti obnoví několik tvých ZB.
-27998	Taška na alchymii	Obnošená taška, která skrývá tajemství alchymie před zrakem neznámých.
 27999	Taška na kameny duchů	Obsahuje eventuálně kameny, se kterými můžeš zlepšovat tvoje předměty.
 29001	Hřebenatka	Jedna z největších a nechutnějších mušlí. Má hřebenitou slupku.
 29002	Modrá hřebenatka	Její perleťová vrstva této hřebenatky se třpytí v nesčetných, do sebe přetékajících modrých odstínů.
@@ -418,7 +409,6 @@
 30267	Kus medaile (3)	Třetí fragment Medaile hrdiny
 30268	Kus medaile (4)	Čtvrtý fragment Medaile hrdiny
 30269	Kus medaile (5)	Pátý fragment Medaile hrdiny
-30270	Úlomek Dračího kamene	Fragment vzácného Dračího kamene
 30311	Klíč krystalu duše	Mistrovsky vyrobený klíč s Modrým krystalem duše otevírá bránu do druhého patra Ďáblovy katakomby.
 30312	Šklebící se totem	Tato dřevěná značka s vytesaným šklebícím se obličejem slouží jako klíč k bráně do šestého patra Ďáblovy katakomby.
 30315	Chléb	Chléb používaný v době hladu.
@@ -1483,15 +1473,8 @@
 50215	Halloweenská truhla	Truhla s rozšklebenou halloweenskou tváří na straně. Zámek se otevírá se strašidelným skřípěním, ale obsah za chvíli strachu stojí.
 50216	Svařák	Horký nápoj z červeného vína a koření, který ti přidá +10 % rychlosti, +5 % poškození a +10 % zisku zkušenosti na 30 minut.
 50249	Truhla triumfu	Truhla obsahující náhodný předmět jako odměnu pro všechny olympioniky.
-50252	Cor Draconis	Krystalické dračí srdce má v sobě duši - Dračí kámen.
 50253		
 50254	Truhla temnoty	Tato těžká truhla skrývá pravděpodobně již dávno zapomenuté bohatství Temného národa.
-50255	Cor Draconis (surové)	Krystalické dračí srdce má v sobě duši - Dračí kámen.
-50256	Cor Draconis (broušené)	Krystalické dračí srdce má v sobě duši - Dračí kámen.
-50257	Cor Draconis (vzácné)	Krystalické dračí srdce má v sobě duši - Dračí kámen.
-50258	Cor Draconis (starověké)	Krystalické dračí srdce má v sobě duši - Dračí kámen.
-50259	Cor Draconis (legend.)	Krystalické dračí srdce má v sobě duši - Dračí kámen.
-50260	Cor Draconis (surové)	Krystalické dračí srdce má v sobě duši - Dračí kámen.
 50263	Svitek připoutání	Tento obchod připoutá předmět dle tvého výběru k duši tvé postavy. S předměty s duševním poutem nelze obchodovat, nelze je zahodit a nelze je vylepšovat.
 50264	Svitek odpoutání	Odebere z předmětu pouto k tvé duši.
 50265	Zlatý fotbalový míč	Tento míč je kulatý a zlatý.
@@ -1663,152 +1646,6 @@
 50910	Recept na vodu Hwal	Popisuje přesně výrobu vody z gangokořenové šťávy, hub tue a moruše.
 51001	Fragment energie	Fragment z Energetického krystalu. 30 kusů lze rozpustit a vytvořit tak celý krystal.
 51002	Energetický krystal	Krystal zvyšuje tvé bonusy po dobu dvou hodin.
-51501	Cor Draconis (surové)	Křišťálové dračí srdce obsahuje náhodný surový Dračí kámen.
-51502	Cor Draconis (surové)	Křišťálové dračí srdce obsahuje náhodný surový Dračí kámen.
-51503	Cor Draconis (normální)	Křišťálové dračí srdce. Třída: normální. Obsahuje matný Dračí kámen, který může být stupně surový až broušený.
-51504	Cor Draconis (ušlechtilé)	Křišťálové dračí srdce. Třída: ušlechtilé. Obsahuje matný Dračí kámen, který může být stupně surový až vzácný.
-51505	Cor Draconis (skvostné)	Křišťálové dračí srdce. Třída: skvostné. Obsahuje matný Dračí kámen, který může být stupně surový až starověký.
-51506	Cor Draconis (tajemné)	Křišťálové dračí srdce. Třída: tajemné. Obsahuje matný Dračí kámen, který může být stupně broušený až legendární.
-51507	Cor Draconis (broušené)	Křišťálové dračí srdce obsahuje náhodný broušený Dračí kámen.
-51508	Cor Draconis (vzácné)	Křišťálové dračí srdce obsahuje náhodný vzácný Dračí kámen.
-51509	Cor Draconis (starověké)	Křišťálové dračí srdce obsahuje náhodný starověký Dračí kámen.
-51510	Cor Draconis (legendární)	Křišťálové dračí srdce obsahuje náhodný legendární Dračí kámen.
-51511	Cor Diamas	Bílé Cor Draconis. Obsahuje náhodný Dračí diamant.
-51512	Cor Rubinum	Červené Cor Draconis. Obsahuje náhodný Dračí rubín.
-51513	Cor Jadeit	Zelené Cor Draconis. Obsahuje náhodný Dračí nefrit.
-51514	Cor Saphirum	Modré Cor Draconis. Obsahuje náhodný Dračí safír.
-51515	Cor Granatum	Oranžové Cor Draconis. Obsahuje náhodný Dračí granát.
-51516	Cor Atrum	Černé Cor Draconis. Obsahuje náhodný Dračí onyx.
-51517	Cor Diamas (normální)	Bílé Cor Draconis. Třída: normální. Obsahuje matný Dračí diamant, který může být stupně surový až broušený.
-51518	Cor Rubinum (normální)	Červené Cor Draconis. Třída: normální. Obsahuje matný Dračí rubín, který může být stupně surový až broušený.
-51519	Cor Jadeit (normální)	Zelené Cor Draconis. Třída: normální. Obsahuje matný Dračí nefrit, který může být stupně surový až broušený.
-51520	Cor Saphirum (normální)	Modré Cor Draconis. Třída: normální. Obsahuje matný Dračí safír, který může být stupně surový až broušený.
-51521	Cor Granatum (normální)	Oranžové Cor Draconis. Třída: normální. Obsahuje matný Dračí granát, který může být stupně surový až broušený.
-51522	Cor Atrum (normální)	Černé Cor Draconis. Třída: normální. Obsahuje matný Dračí onyx, který může být stupně surový až broušený.
-51523	Cor Diamas (ušlechtilé)	Bílé Cor Draconis. Třída: ušlechtilé. Obsahuje matný Dračí diamant, který může být stupně surový až vzácný.
-51524	Cor Rubinum (ušlechtilé)	Červené Cor Draconis. Třída: ušlechtilé. Obsahuje matný Dračí rubín, který může být stupně surový až vzácný.
-51525	Cor Jadeit (ušlechtilé)	Zelené Cor Draconis. Třída: ušlechtilé. Obsahuje matný Dračí nefrit, který může být stupně surový až vzácný.
-51526	Cor Saphirum (ušlechtilé)	Modré Cor Draconis. Třída: ušlechtilé. Obsahuje matný Dračí safír, který může být stupně surový až vzácný.
-51527	Cor Granatum (ušlechtilé)	Oranžové Cor Draconis. Třída: ušlechtilé. Obsahuje matný Dračí granát, který může být stupně surový až vzácný.
-51528	Cor Atrum (ušlechtilé)	Černé Cor Draconis. Třída: ušlechtilé. Obsahuje matný Dračí onyx, který může být stupně surový až vzácný.
-51529	Cor Diamas (skvostné)	Bílé Cor Draconis. Třída: skvostné. Obsahuje matný Dračí diamant, který může být stupně surový až starověký.
-51530	Cor Rubinum (skvostné)	Červené Cor Draconis. Třída: skvostné. Obsahuje matný Dračí rubín, který může být stupně surový až starověký.
-51531	Cor Jadeit (skvostné)	Zelené Cor Draconis. Třída: skvostné. Obsahuje matný Dračí nefrit, který může být stupně surový až starověký.
-51532	Cor Saphirum (skvostné)	Modré Cor Draconis. Třída: skvostné. Obsahuje matný Dračí safír, který může být stupně surový až starověký.
-51533	Cor Granatum (skvostné)	Oranžové Cor Draconis. Třída: skvostné. Obsahuje matný Dračí granát, který může být stupně surový až starověký.
-51534	Cor Atrum (skvostné)	Černé Cor Draconis. Třída: skvostné. Obsahuje matný Dračí onyx, který může být stupně surový až starověký.
-51535	Cor Diamas (dokonalé)	Bílé Cor Draconis. Třída: dokonalé. Obsahuje matný Dračí diamant, který může být stupně surový až legendární.
-51536	Cor Rubinum (dokonalé)	Červené Cor Draconis. Třída: dokonalé. Obsahuje matný Dračí rubín, který může být stupně surový až legendární.
-51537	Cor Jadeit (dokonalé)	Zelené Cor Draconis. Třída: dokonalé. Obsahuje matný Dračí nefrit, který může být stupně surový až legendární.
-51538	Cor Saphirum (dokonalé)	Modré Cor Draconis. Třída: dokonalé. Obsahuje matný Dračí safír, který může být stupně surový až legendární.
-51539	Cor Granatum (dokonalé)	Oranžové Cor Draconis. Třída: dokonalé. Obsahuje matný Dračí granát, který může být stupně surový až legendární.
-51540	Cor Atrum (dokonalé)	Černé Cor Draconis. Třída: dokonalé. Obsahuje matný Dračí onyx, který může být stupně surový až legendární.
-51541	Cor Draconis (žhnoucí)	Křišťálové dračí srdce. Třída: žhnoucí. Obsahuje matný Dračí kámen, který může být stupně broušený až vzácný.
-51542	Cor Diamas (žhnoucí)	Bílé Cor Draconis. Třída: žhnoucí. Obsahuje matný Dračí diamant, který může být stupně broušený až vzácný.
-51543	Cor Rubinum (žhnoucí)	Červené Cor Draconis. Třída: žhnoucí. Obsahuje matný Dračí rubín, který může být stupně broušený až vzácný.
-51544	Cor Jadeit (žhnoucí)	Zelené Cor Draconis. Třída: žhnoucí. Obsahuje matný Dračí nefrit, který může být stupně broušený až vzácný.
-51545	Cor Saphirum (žhnoucí)	Modré Cor Draconis. Třída: žhnoucí. Obsahuje matný Dračí safír, který může být stupně broušený až vzácný.
-51546	Cor Granatum (žhnoucí)	Oranžové Cor Draconis. Třída: žhnoucí. Obsahuje matný Dračí granát, který může být stupně broušený až vzácný.
-51547	Cor Atrum (žhnoucí)	Černé Cor Draconis. Třída: žhnoucí. Obsahuje matný Dračí onyx, který může být stupně broušený až vzácný.
-51548	Cor Draconis (dokonalé)	Křišťálové dračí srdce. Třída: dokonalé. Obsahuje matný Dračí kámen, který může být stupně surový až legendární.
-51549	Cor Draconis (věčné)	Křišťálové dračí srdce. Třída: věčné. Obsahuje matný Dračí kámen, který může být stupně broušený až starověký.
-51550	Cor Diamas (věčné)	Bílé Cor Draconis. Třída: věčné. Obsahuje matný Dračí diamant, který může být stupně broušený až starověký.
-51551	Cor Rubinum (věčné)	Červené Cor Draconis. Třída: věčné. Obsahuje matný Dračí rubín, který může být stupně broušený až starověký.
-51552	Cor Jadeit (věčné)	Zelené Cor Draconis. Třída: věčné. Obsahuje matný Dračí nefrit, který může být stupně broušený až starověký.
-51553	Cor Saphirum (věčné)	Modré Cor Draconis. Třída: věčné. Obsahuje matný Dračí safír, který může být stupně broušený až starověký.
-51554	Cor Granatum (věčné)	Oranžové Cor Draconis. Třída: věčné. Obsahuje matný Dračí granát, který může být stupně broušený až starověký.
-51555	Cor Atrum (věčné)	Černé Cor Draconis. Třída: věčné. Obsahuje matný Dračí onyx, který může být stupně broušený až starověký.
-51556	Cor Diamas (tajemné)	Bílé Cor Draconis. Třída: tajemné. Obsahuje matný Dračí diamant, který může být stupně broušený až legendární.
-51557	Cor Rubinum (tajemné)	Červené Cor Draconis. Třída: tajemné. Obsahuje matný Dračí rubín, který může být stupně broušený až legendární.
-51558	Cor Jadeit (tajemné)	Zelené Cor Draconis. Třída: tajemné. Obsahuje matný Dračí nefirt, který může být stupně broušený až legendární.
-51559	Cor Saphirum (tajemné)	Modré Cor Draconis. Třída: tajemné. Obsahuje matný Dračí safír, který může být stupně broušený až legendární.
-51560	Cor Granatum (tajemné)	Oranžové Cor Draconis. Třída: tajemné. Obsahuje matný Dračí granát, který může být stupně broušený až legendární.
-51561	Cor Atrum (tajemné)	Černé Cor Draconis. Třída: tajemné. Obsahuje matný Dračí onyx, který může být stupně broušený až legendární.
-51562	Cor Draconis (epické)	Křišťálové dračí srdce. Třída: epické. Obsahuje matný Dračí kámen, který může být stupně vzácný až starověký.
-51563	Cor Diamas (epické)	Bílé Cor Draconis. Třída: epické. Obsahuje matný Dračí diamant, který může být stupně vzácný až starověký.
-51564	Cor Rubinum (epické)	Červené Cor Draconis. Třída: epické. Obsahuje matný Dračí rubín, který může být stupně vzácný až starověký.
-51565	Cor Jadeit (epické)	Zelené Cor Draconis. Třída: epické. Obsahuje matný Dračí nefrit, který může být stupně vzácný až starověký.
-51566	Cor Saphirum (epické)	Modré Cor Draconis. Třída: epické. Obsahuje matný Dračí safír, který může být stupně vzácný až starověký.
-51567	Cor Granatum (epické)	Oranžové Cor Draconis. Třída: epické. Obsahuje matný Dračí granát, který může být stupně vzácný až starověký.
-51568	Cor Atrum (epické)	Černé Cor Draconis. Třída: epické. Obsahuje matný Dračí onyx, který může být stupně vzácný až starověký.
-51569	Cor Draconis (božské)	Křišťálové dračí srdce. Třída: božské. Obsahuje matný Dračí kámen, který může být stupně vzácný až legendární.
-51570	Cor Diamas (božské)	Bílé Cor Draconis. Třída: božské. Obsahuje matný Dračí diamant, který může být stupně vzácný až legendární.
-51571	Cor Rubinum (božské)	Červené Cor Draconis. Třída: božské. Obsahuje matný Dračí rubín, který může být stupně vzácný až legendární.
-51572	Cor Jadeit (božské)	Zelené Cor Draconis. Třída: božské. Obsahuje matný Dračí nefrit, který může být stupně vzácný až legendární.
-51573	Cor Saphirum (božské)	Modré Cor Draconis. Třída: božské. Obsahuje matný Dračí safír, který může být stupně vzácný až legendární.
-51574	Cor Granatum (božské)	Oranžové Cor Draconis. Třída: božské. Obsahuje matný Dračí granát, který může být stupně vzácný až legendární.
-51575	Cor Atrum (božské)	Černé Cor Draconis. Třída: božské. Obsahuje matný Dračí onyx, který může být stupně vzácný až legendární.
-51576	Cor Draconis+ (normální)	Mocné Cor Draconis. Třída: normální. Obsahuje Dračí kámen, který může být stupně surový až broušený s náhodným stupněm čirosti.
-51577	Cor Diamas+ (normální)	Mocné Cor Draconis. Třída: normální. Obsahuje Dračí diamant, který může být stupně surový až broušený s náhodným stupněm čirosti.
-51578	Cor Rubinum+ (normální)	Mocné Cor Draconis. Třída: normální. Obsahuje Dračí rubín, který může být stupně surový až broušený s náhodným stupněm čirosti.
-51579	Cor Jadeit+ (normální)	Mocné Cor Draconis. Třída: normální. Obsahuje Dračí nefrit, který může být stupně surový až broušený s náhodným stupněm čirosti.
-51580	Cor Saphirum+ (normální)	Mocné Cor Draconis. Třída: normální. Obsahuje Dračí safír, který může být stupně surový až broušený s náhodným stupněm čirosti.
-51581	Cor Granatum+ (normální)	Mocné Cor Draconis. Třída: normální. Obsahuje Dračí granát, který může být stupně surový až broušený s náhodným stupněm čirosti.
-51582	Cor Atrum+ (normální)	Mocné Cor Draconis. Třída: normální. Obsahuje Dračí onyx, který může být stupně surový až broušený s náhodným stupněm čirosti.
-51583	Cor Draconis+ (ušlecht.)	Mocné Cor Draconis. Třída: ušlechtilé. Obsahuje Dračí kámen, který může být stupně surový až vzácný s náhodným stupněm čirosti.
-51584	Cor Diamas+ (ušlechtilé)	Mocné Cor Draconis. Třída: ušlechtilé. Obsahuje Dračí diamant, který může být stupně surový až vzácný s náhodným stupněm čirosti.
-51585	Cor Rubinum+ (ušlechtilé)	Mocné Cor Draconis. Třída: ušlechtilé. Obsahuje Dračí rubín, který může být stupně surový až vzácný s náhodným stupněm čirosti.
-51586	Cor Jadeit+ (ušlechtilé)	Mocné Cor Draconis. Třída: ušlechtilé. Obsahuje Dračí nefrit, který může být stupně surový až vzácný s náhodným stupněm čirosti.
-51587	Cor Saphirum+ (ušlecht.)	Mocné Cor Draconis. Třída: ušlechtilé. Obsahuje Dračí safír, který může být stupně surový až vzácný s náhodným stupněm čirosti.
-51588	Cor Granatum+ (ušlecht.)	Mocné Cor Draconis. Třída: ušlechtilé. Obsahuje Dračí granát, který může být stupně surový až vzácný s náhodným stupněm čirosti.
-51589	Cor Atrum+ (ušlechtilé)	Mocné Cor Draconis. Třída: ušlechtilé. Obsahuje Dračí onyx, který může být stupně surový až vzácný s náhodným stupněm čirosti.
-51590	Cor Draconis+ (skvostné)	Mocné Cor Draconis. Třída: skvostné. Obsahuje Dračí kámen, který může být stupně surový až starověký s náhodným stupněm čirosti.
-51591	Cor Diamas+ (skvostné)	Mocné Cor Draconis. Třída: skvostné. Obsahuje Dračí diamant, který může být stupně surový až starověký s náhodným stupněm čirosti.
-51592	Cor Rubinum+ (skvostné)	Mocné Cor Draconis. Třída: skvostné. Obsahuje Dračí rubín, který může být stupně surový až starověký s náhodným stupněm čirosti.
-51593	Cor Jadeit+ (skvostné)	Mocné Cor Draconis. Třída: skvostné. Obsahuje Dračí nefrit, který může být stupně surový až starověký s náhodným stupněm čirosti.
-51594	Cor Saphirum+ (skvostné)	Mocné Cor Draconis. Třída: skvostné. Obsahuje Dračí safír, který může být stupně surový až starověký s náhodným stupněm čirosti.
-51595	Cor Granatum+ (skvostné)	Mocné Cor Draconis. Třída: skvostné. Obsahuje Dračí granát, který může být stupně surový až starověký s náhodným stupněm čirosti.
-51596	Cor Atrum+ (skvostné)	Mocné Cor Draconis. Třída: skvostné. Obsahuje Dračí onyx, který může být stupně surový až starověký s náhodným stupněm čirosti.
-51597	Cor Draconis+ (dokonalé)	Mocné Cor Draconis. Třída: dokonalé. Obsahuje Dračí kámen, který může být stupně surový až legendární s náhodným stupněm čirosti.
-51598	Cor Diamas+ (dokonalé)	Mocné Cor Draconis. Třída: dokonalé. Obsahuje Dračí diamant, který může být stupně surový až legendární s náhodným stupněm čirosti.
-51599	Cor Rubinum+ (dokonalé)	Mocné Cor Draconis. Třída: dokonalé. Obsahuje Dračí rubín, který může být stupně surový až legendární s náhodným stupněm čirosti.
-51600	Cor Jadeit+ (dokonalé)	Mocné Cor Draconis. Třída: dokonalé. Obsahuje Dračí nefrit, který může být stupně surový až legendární s náhodným stupněm čirosti.
-51601	Cor Saphirum+ (dokonalé)	Mocné Cor Draconis. Třída: dokonalé. Obsahuje Dračí safír, který může být stupně surový až legendární s náhodným stupněm čirosti.
-51602	Cor Granatum+ (dokonalé)	Mocné Cor Draconis. Třída: dokonalé. Obsahuje Dračí granát, který může být stupně surový až legendární s náhodným stupněm čirosti.
-51603	Cor Atrum+ (dokonalé)	Mocné Cor Draconis. Třída: dokonalé. Obsahuje Dračí onyx, který může být stupně surový až legendární s náhodným stupněm čirosti.
-51604	Cor Draconis+ (žhnoucí)	Mocné Cor Draconis. Třída: žhnoucí. Obsahuje Dračí kámen, který může být stupně broušený až vzácný s náhodným stupněm čirosti.
-51605	Cor Diamas+ (žhnoucí)	Mocné Cor Draconis. Třída: žhnoucí. Obsahuje Dračí diamant, který může být stupně broušený až vzácný s náhodným stupněm čirosti.
-51606	Cor Rubinum+ (žhnoucí)	Mocné Cor Draconis. Třída: žhnoucí. Obsahuje Dračí rubín, který může být stupně broušený až vzácný s náhodným stupněm čirosti.
-51607	Cor Jadeit+ (žhnoucí)	Mocné Cor Draconis. Třída: žhnoucí. Obsahuje Dračí nefrit, který může být stupně broušený až vzácný s náhodným stupněm čirosti.
-51608	Cor Saphirum+ (žhnoucí)	Mocné Cor Draconis. Třída: žhnoucí. Obsahuje Dračí safír, který může být stupně broušený až vzácný s náhodným stupněm čirosti.
-51609	Cor Granatum+ (žhnoucí)	Mocné Cor Draconis. Třída: žhnoucí. Obsahuje Dračí granát, který může být stupně broušený až vzácný s náhodným stupněm čirosti.
-51610	Cor Atrum+ (žhnoucí)	Mocné Cor Draconis. Třída: žhnoucí. Obsahuje Dračí onyx, který může být stupně broušený až vzácný s náhodným stupněm čirosti.
-51611	Cor Draconis+ (věčné)	Mocné Cor Draconis. Třída: věčné. Obsahuje Dračí kámen, který může být stupně broušený až starověký s náhodným stupněm čirosti.
-51612	Cor Diamas+ (věčné)	Mocné Cor Draconis. Třída: věčné. Obsahuje Dračí diamant, který může být stupně broušený až starověký s náhodným stupněm čirosti.
-51613	Cor Rubinum+ (věčné)	Mocné Cor Draconis. Třída: věčné. Obsahuje Dračí rubín, který může být stupně broušený až starověký s náhodným stupněm čirosti.
-51614	Cor Jadeit+ (věčné)	Mocné Cor Draconis. Třída: věčné. Obsahuje Dračí nefrit, který může být stupně broušený až starověký s náhodným stupněm čirosti.
-51615	Cor Saphirum+ (věčné)	Mocné Cor Draconis. Třída: věčné. Obsahuje Dračí safír, který může být stupně broušený až starověký s náhodným stupněm čirosti.
-51616	Cor Granatum+ (věčné)	Mocné Cor Draconis. Třída: věčné. Obsahuje Dračí granát, který může být stupně broušený až starověký s náhodným stupněm čirosti.
-51617	Cor Atrum+ (věčné)	Mocné Cor Draconis. Třída: věčné. Obsahuje Dračí onyx, který může být stupně broušený až starověký s náhodným stupněm čirosti.
-51618	Cor Draconis+ (tajemné)	Mocné Cor Draconis. Třída: tajemné. Obsahuje Dračí kámen, který může být stupně broušený až legendární s náhodným stupněm čirosti.
-51619	Cor Diamas+ (tajemné)	Mocné Cor Draconis. Třída: tajemné. Obsahuje Dračí diamant, který může být stupně broušený až legendární s náhodným stupněm čirosti.
-51620	Cor Rubinum+ (tajemné)	Mocné Cor Draconis. Třída: tajemné. Obsahuje Dračí rubín, který může být stupně broušený až legendární s náhodným stupněm čirosti.
-51621	Cor Jadeit+ (tajemné)	Mocné Cor Draconis. Třída: tajemné. Obsahuje Dračí nefrit, který může být stupně broušený až legendární s náhodným stupněm čirosti.
-51622	Cor Saphirum+ (tajemné)	Mocné Cor Draconis. Třída: tajemné. Obsahuje Dračí safír, který může být stupně broušený až legendární s náhodným stupněm čirosti.
-51623	Cor Granatum+ (tajemné)	Mocné Cor Draconis. Třída: tajemné. Obsahuje Dračí granát, který může být stupně broušený až legendární s náhodným stupněm čirosti.
-51624	Cor Atrum+ (tajemné)	Mocné Cor Draconis. Třída: tajemné. Obsahuje Dračí onyx, který může být stupně broušený až legendární s náhodným stupněm čirosti.
-51625	Cor Draconis+ (epické)	Mocné Cor Draconis. Třída: epické. Obsahuje Dračí kámen, který může být stupně vzácný až starověký s náhodným stupněm čirosti.
-51626	Cor Diamas+ (epické)	Mocné Cor Draconis. Třída: epické. Obsahuje Dračí diamant, který může být stupně vzácný až starověký s náhodným stupněm čirosti.
-51627	Cor Rubinum+ (epické)	Mocné Cor Draconis. Třída: epické. Obsahuje Dračí rubín, který může být stupně vzácný až starověký s náhodným stupněm čirosti.
-51628	Cor Jadeit+ (epické)	Mocné Cor Draconis. Třída: epické. Obsahuje Dračí nefrit, který může být stupně vzácný až starověký s náhodným stupněm čirosti.
-51629	Cor Saphirum+ (epické)	Mocné Cor Draconis. Třída: epické. Obsahuje Dračí safír, který může být stupně vzácný až starověký s náhodným stupněm čirosti.
-51630	Cor Granatum+ (epické)	Mocné Cor Draconis. Třída: epické. Obsahuje Dračí granát, který může být stupně vzácný až starověký s náhodným stupněm čirosti.
-51631	Cor Atrum+ (epické)	Mocné Cor Draconis. Třída: epické. Obsahuje Dračí onyx, který může být stupně vzácný až starověký s náhodným stupněm čirosti.
-51632	Cor Draconis+ (božské)	Mocné Cor Draconis. Třída: božské. Obsahuje Dračí kámen, který může být stupně vzácný až legendární s náhodným stupněm čirosti.
-51633	Cor Diamas+ (božské)	Mocné Cor Draconis. Třída: božské. Obsahuje Dračí diamant, který může být stupně vzácný až legendární s náhodným stupněm čirosti.
-51634	Cor Rubinum+ (božské)	Mocné Cor Draconis. Třída: božské. Obsahuje Dračí rubín, který může být stupně vzácný až legendární s náhodným stupněm čirosti.
-51635	Cor Jadeit+ (božské)	Mocné Cor Draconis. Třída: božské. Obsahuje Dračí nefrit, který může být stupně vzácný až legendární s náhodným stupněm čirosti.
-51636	Cor Saphirum+ (božské)	Mocné Cor Draconis. Třída: božské. Obsahuje Dračí safír, který může být stupně vzácný až legendární s náhodným stupněm čirosti.
-51637	Cor Granatum+ (božské)	Mocné Cor Draconis. Třída: božské. Obsahuje Dračí granát, který může být stupně vzácný až legendární s náhodným stupněm čirosti.
-51638	Cor Atrum+ (božské)	Mocné Cor Draconis. Třída: božské. Obsahuje Dračí onyx, který může být stupně vzácný až legendární s náhodným stupněm čirosti.
-51639	Dračí truhla	Azurově modrá truhla obsahující jedenáct normálních Cor Draconis.
-51640	Dračí truhla+	Azurově modrá truhla obsahující jedenáct mocných Cor Draconis třídy "normální" a také Zelenou dračí fazoli.
-51641	Dračí truhla+ (vícebar.)	Azurově modrá truhla obsahující mocné Cor Draconis každé barvy třídy "normální" a také Zelenou dračí fazoli.
-51642	Dračí truhla (vícebar.)	Azurově modrá truhla obsahující normální Cor Draconis každé barvy a také Zelenou dračí fazoli.
-51643	Ušlechtilá dračí truhla	Azurově modrá truhla obsahující jedenáct ušlechtilých Cor Draconis.
-51644	Ušlechtilá dračí truhla+	Azurově modrá truhla obsahující jedenáct mocných Cor Draconis třídy "ušlechtilé" a také Zelenou dračí fazoli.
-51645	Ušl. dr. truhla+ (víceb)	Azurově modrá truhla obsahující mocné Cor Draconis každé barvy třídy "ušlechtilé" a také Zelenou dračí fazoli.
-51646	Ušl. dr. truhla (víceb)	Azurově modrá truhla obsahující ušlechtilé Cor Draconis každé barvy a také Zelenou dračí fazoli.
 52001	Mladý divoký kanec (peč)	Pečeť vyvolá Mladého divokého kance. Po bojovém výcviku zvýší až o 5 % sílu svého jezdce proti monstrům.
 52002	Mladý divoký kanec (peč)	Pečeť vyvolá Mladého divokého kance. Po bojovém výcviku zvýší zisk zkušeností svého jezdce až o 5 %.
 52003	Mladý divoký kanec (peč)	Pečeť vyvolá Mladého divokého kance. Po bojovém výcviku zvýší hodnotu života svého jezdce až o 500.

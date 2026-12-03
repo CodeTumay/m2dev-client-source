@@ -1,0 +1,3 @@
+icon
+metin2_patch_ds
+metin2_patch_dss_box

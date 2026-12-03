@@ -1,11 +1,3 @@
-100000	Time Elixir (S)	Refills the duration of a Dragon Stone.
-100001	Time Elixir (M)	Refills the duration of a Dragon Stone.
-100002	Time Elixir (L)	Refills the duration of a Dragon Stone.
-100100	Dragon Tongs	Useful tool that increases the chances of success during Dragon Stone removal.
-100200	Tongs of Time	Sucks the time duration from the Dragon Stone.
-100300	Green Dragon Bean	The magical bean increases your Dragon Stone's level. The strengthening process may fail.
-100400	Blue Dragon Bean	The magical bean increases the chance of a successful improvement of the Dragon Stone by one level.
-100500	Pink Dragon Bean	The chance of a successful improvement of the Dragon Stone by one level is 10% higher.
 11901	Tuxedo	A black suit for a man to wear at a wedding.
 11902	Tuxedo	A black suit for a man to wear at a wedding.
 11903	Wedding Dress	A special dress for a woman to wear at her wedding.
@@ -181,7 +173,6 @@
 27995	Empty Bottle	An empty, but intact bottle made from glass.
 27996	Poison Bottle	A bottle with a deadly poison in it.
 27997	Vitality Marble	A marble that restores some HP.
-27998	Alchemy Pouch	A bag marked by wear and tear, which keeps the secrets of alchemy hidden from the eyes of strangers.
 27999	Spirit Stone Pouch	A pouch that holds Spirit Stones.
 29001	Scallop	One of the largest and tastiest mussels. It has a comb-shaped shell.
 29002	Blue Scallop	The nacre layer of this scallop shimmers in countless merging blue tones.
@@ -372,7 +363,6 @@
 30267	Medal Piece (3)	Third fragment of the Hero's Medal
 30268	Medal Piece (4)	Fourth fragment of the Hero's Medal
 30269	Medal Piece (5)	Fifth fragment of the Hero's Medal
-30270	Dragon Stone Shard	Fragment of a scarce Dragon Stone
 30311	Soul Crystal Key	The delicate detailed key with a Blue Soul Crystal opens the gate to the 2nd floor of the Devil's Catacomb.
 30312	Grimace Totem	This wooden sign with the grimace carved into it serves as a key to the 6th floor of the Devil's Catacomb.
 30315		
@@ -1363,15 +1353,8 @@
 50215	Halloween Chest	A chest with a spooky pumpkin face on the side. With a squeak that sounds like a snigger, the lid opens and reveals what's inside.
 50216	Mulled Wine	A warm drink made from wine and spices that gives you +10% speed, +5% damage and +10% experience for 30 minutes.
 50249	Chest of Triumph	The chest contains a random item as a reward for all Olympians.
-50252	Cor Draconis	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50253		
 50254	Chest of Darkness	The weighty chest conceals the believed to be forgotten riches of the Dark Nation.
-50255	Cor Draconis (Rough)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
-50256	Cor Draconis (Cut)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
-50257	Cor Draconis (Rare)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
-50258	Cor Draconis (Antique)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
-50259	Cor Draconis (Legendary)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
-50260	Cor Draconis (Rough)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50263		
 50264		
 50265	Golden Football	The ball is round and golden.
@@ -1531,152 +1514,6 @@
 50910	Recipe for Hwal Water	It describes the exact manufacture of the water made from Gango Root Juice, Tue Fungi and Mulberry.
 51001	Energy Fragment	Fragment from an Energy Crystal. 30 pieces can be melted into a crystal.
 51002	Energy Crystal	This crystal increases your bonuses for two hours.
-51501	Cor Draconis (Rough)	The crystal dragon heart contains a random Dragon Stone from the rough class.
-51502	Cor Draconis (Rough)	The crystal dragon heart contains a random Dragon Stone from the rough class.
-51503	Cor Draconis (Normal)	Crystal dragon heart. Class: normal. Contains a matt dragon stone of the class rough to cut.
-51504	Cor Draconis (Noble)	Crystal dragon heart. Class: noble. Contains a matt dragon stone of the class rough to rare.
-51505	Cor Draconis (Precious)	Crystal dragon heart. Class: precious. Contains a matt dragon stone of the class rough to antique.
-51506	Cor Draconis (Mystical)	Crystal dragon heart. Class: mystical. Contains a matt dragon stone of the class cut to legendary.
-51507	Cor Draconis (Cut)	The crystal dragon heart contains a random Dragon Stone from the cut class.
-51508	Cor Draconis (Rare)	The crystal dragon heart contains a random Dragon Stone from the rare class.
-51509	Cor Draconis (Antique)	The crystal dragon heart contains a random Dragon Stone from the antique class.
-51510	Cor Draconis (Legendary)	The crystal dragon heart contains a random Dragon Stone from the legendary class.
-51511	Cor Diamas	White Cor Draconis. Contains a random Dragon Diamond.
-51512	Cor Rubinum	Red Cor Draconis. Contains a random Dragon Ruby.
-51513	Cor Jadeit	Green Cor Draconis. Contains a random Dragon Jade.
-51514	Cor Saphirum	Blue Cor Draconis. Contains a random Dragon Sapphire.
-51515	Cor Granatum	Orange Cor Draconis. Contains a random Dragon Garnet.
-51516	Cor Atrum	Black Cor Draconis. Contains a random Dragon Onyx.
-51517	Cor Diamas (Normal)	White Cor Draconis. Rank: normal. Contains a matt Dragon Diamond of the class rough to cut.
-51518	Cor Rubinum (Normal)	Red Cor Draconis. Rank: normal. Contains a matt Dragon Ruby of the class rough to cut.
-51519	Cor Jadeit (Normal)	Green Cor Draconis. Rank: normal. Contains a matt Dragon Jade of the class rough to cut.
-51520	Cor Saphirum (Normal)	Blue Cor Draconis. Rank: normal. Contains a matt Dragon Sapphire of the class rough to cut.
-51521	Cor Granatum (Normal)	Orange Cor Draconis. Rank: normal. Contains a matt Dragon Garnet of the class rough to cut.
-51522	Cor Atrum (Normal)	Black Cor Draconis. Rank: normal. Contains a matt Dragon Onyx of the class rough to cut.
-51523	Cor Diamas (Noble)	White Cor Draconis. Rank: noble. Contains a matt Dragon Diamond of the class rough to rare.
-51524	Cor Rubinum (Noble)	Red Cor Draconis. Rank: noble. Contains a matt Dragon Ruby of the class rough to rare.
-51525	Cor Jadeit (Noble)	Green Cor Draconis. Rank: noble. Contains a matt Dragon Jade of the class rough to rare.
-51526	Cor Saphirum (Noble)	Blue Cor Draconis. Rank: noble. Contains a matt Dragon Sapphire of the class rough to rare.
-51527	Cor Granatum (Noble)	Orange Cor Draconis. Rank: noble. Contains a matt Dragon Garnet of the class rough to rare.
-51528	Cor Atrum (Noble)	Black Cor Draconis. Rank: noble. Contains a matt Dragon Onyx of the class rough to rare.
-51529	Cor Diamas (Precious)	White Cor Draconis. Rank: precious. Contains a matt Dragon Diamond of the class rough to antique.
-51530	Cor Rubinum (Precious)	Red Cor Draconis. Rank: precious. Contains a matt Dragon Ruby of the class rough to antique.
-51531	Cor Jadeit (Precious)	Green Cor Draconis. Rank: precious. Contains a matt Dragon Jade of the class rough to antique.
-51532	Cor Saphirum (Precious)	Blue Cor Draconis. Rank: precious. Contains a matt Dragon Sapphire of the class rough to antique.
-51533	Cor Granatum (Precious)	Orange Cor Draconis. Rank: precious. Contains a matt Dragon Garnet of the class rough to antique.
-51534	Cor Atrum (Precious)	Black Cor Draconis. Rank: precious. Contains a matt Dragon Onyx of the class rough to antique.
-51535	Cor Diamas (Flawless)	White Cor Draconis. Rank: flawless. Contains a matt Dragon Diamond of the class rough to legendary.
-51536	Cor Rubinum (Flawless)	Red Cor Draconis. Rank: flawless. Contains a matt Dragon Ruby of the class rough to legendary.
-51537	Cor Jadeit (Flawless)	Green Cor Draconis. Rank: flawless. Contains a matt Dragon Jade of the class rough to legendary.
-51538	Cor Saphirum (Flawless)	Blue Cor Draconis. Rank: flawless. Contains a matt Dragon Sapphire of the class rough to legendary.
-51539	Cor Granatum (Flawless)	Orange Cor Draconis. Rank: flawless. Contains a matt Dragon Garnet of the class rough to legendary.
-51540	Cor Atrum (Flawless)	Black Cor Draconis. Rank: flawless. Contains a matt Dragon Onyx of the class rough to legendary.
-51541	Cor Draconis (Glowing)	Crystal dragon heart. Rank: glowing. Contains a matt Dragon Stone of the class cut to rare.
-51542	Cor Diamas (Glowing)	White Cor Draconis. Rank: glowing. Contains a matt Dragon Diamond of the class cut to rare.
-51543	Cor Rubinum (Glowing)	Red Cor Draconis. Rank: glowing. Contains a matt Dragon Ruby of the class cut to rare.
-51544	Cor Jadeit (Glowing)	Green Cor Draconis. Rank: glowing. Contains a matt Dragon Jade of the class cut to rare.
-51545	Cor Saphirum (Glowing)	Blue Cor Draconis. Rank: glowing. Contains a matt Dragon Sapphire of the class cut to rare.
-51546	Cor Granatum (Glowing)	Orange Cor Draconis. Rank: glowing. Contains a matt Dragon Garnet of the class cut to rare.
-51547	Cor Atrum (Glowing)	Black Cor Draconis. Rank: glowing. Contains a matt Dragon Onyx of the class cut to rare.
-51548	Cor Draconis (Flawless)	Crystal dragon heart. Rank: flawless. Contains a matt Dragon Stone of the class rough to legendary.
-51549	Cor Draconis (Eternal)	Crystal dragon heart. Rank: eternal. Contains a matt Dragon Stone of the class cut to antique.
-51550	Cor Diamas (Eternal)	White Cor Draconis. Rank: eternal. Contains a matt Dragon Diamond of the class cut to antique.
-51551	Cor Rubinum (Eternal)	Red Cor Draconis. Rank: eternal. Contains a matt Dragon Ruby of the class cut to antique.
-51552	Cor Jadeit (Eternal)	Green Cor Draconis. Rank: eternal. Contains a matt Dragon Jade of the class cut to antique.
-51553	Cor Saphirum (Eternal)	Blue Cor Draconis. Rank: eternal. Contains a matt Dragon Sapphire of the class cut to antique.
-51554	Cor Granatum (Eternal)	Orange Cor Draconis. Rank: eternal. Contains a matt Dragon Garnet of the class cut to antique.
-51555	Cor Atrum (Eternal)	Black Cor Draconis. Rank: eternal. Contains a matt Dragon Onyx of the class cut to antique.
-51556	Cor Diamas (Mystical)	White Cor Draconis. Rank: mystical. Contains a matt Dragon Diamond of the class cut to legendary.
-51557	Cor Rubinum (Mystical)	Red Cor Draconis. Rank: mystical. Contains a matt Dragon Ruby of the class cut to legendary.
-51558	Cor Jadeit (Mystical)	Green Cor Draconis. Rank: mystical. Contains a matt Dragon Jade of the class cut to legendary.
-51559	Cor Saphirum (Mystical)	Blue Cor Draconis. Rank: mystical. Contains a matt Dragon Sapphire of the class cut to legendary.
-51560	Cor Granatum (Mystical)	Orange Cor Draconis. Rank: mystical. Contains a matt Dragon Garnet of the class cut to legendary.
-51561	Cor Atrum (Mystical)	Black Cor Draconis. Rank: mystical. Contains a matt Dragon Onyx of the class cut to legendary.
-51562	Cor Draconis (Epic)	Crystal dragon heart. Rank: epic. Contains a matt Dragon Stone of the class rare to antique.
-51563	Cor Diamas (Epic)	White Cor Draconis. Rank: epic. Contains a matt Dragon Diamond of the class rare to antique.
-51564	Cor Rubinum (Epic)	Red Cor Draconis. Rank: epic. Contains a matt Dragon Ruby of the class rare to antique.
-51565	Cor Jadeit (Epic)	Green Cor Draconis. Rank: epic. Contains a matt Dragon Jade of the class rare to antique.
-51566	Cor Saphirum (Epic)	Blue Cor Draconis. Rank: epic. Contains a matt Dragon Sapphire of the class rare to antique.
-51567	Cor Granatum (Epic)	Orange Cor Draconis. Rank: epic. Contains a matt Dragon Garnet of the class rare to antique.
-51568	Cor Atrum (Epic)	Black Cor Draconis. Rank: epic. Contains a matt Dragon Onyx of the class rare to antique.
-51569	Cor Draconis (Divine)	Crystal dragon heart. Rank: divine. Contains a matt Dragon Stone of the class rare to legendary.
-51570	Cor Diamas (Divine)	White Cor Draconis. Rank: divine. Contains a matt Dragon Diamond of the class rare to legendary.
-51571	Cor Rubinum (Divine)	Red Cor Draconis. Rank: divine. Contains a matt Dragon Ruby of the class rare to legendary.
-51572	Cor Jadeit (Divine)	Green Cor Draconis. Rank: divine. Contains a matt Dragon Jade of the class rare to legendary.
-51573	Cor Saphirum (Divine)	Blue Cor Draconis. Rank: divine. Contains a matt Dragon Sapphire of the class rare to legendary.
-51574	Cor Granatum (Divine)	Orange Cor Draconis. Rank: divine. Contains a matt Dragon Garnet of the class rare to legendary.
-51575	Cor Atrum (Divine)	Black Cor Draconis. Rank: divine. Contains a matt Dragon Onyx of the class rare to legendary.
-51576	Cor Draconis+ (Normal)	Powerful Cor Draconis. Rank: normal. Contains a Dragon Stone of the class rough to cut with a random clarity grade.
-51577	Cor Diamas+ (Normal)	Powerful Cor Draconis. Rank: normal. Contains a Dragon Diamond of the class rough to cut with a random clarity grade.
-51578	Cor Rubinum+ (Normal)	Powerful Cor Draconis. Rank: normal. Contains a Dragon Ruby of the class rough to cut with a random clarity grade.
-51579	Cor Jadeit+ (Normal)	Powerful Cor Draconis. Rank: normal. Contains a Dragon Jade of the class rough to cut with a random clarity grade.
-51580	Cor Saphirum+ (Normal)	Powerful Cor Draconis. Rank: normal. Contains a Dragon Sapphire of the class rough to cut with a random clarity grade.
-51581	Cor Granatum+ (Normal)	Powerful Cor Draconis. Rank: normal. Contains a Dragon Garnet of the class rough to cut with a random clarity grade.
-51582	Cor Atrum+ (Normal)	Powerful Cor Draconis. Rank: normal. Contains a Dragon Onyx of the class rough to cut with a random clarity grade.
-51583	Cor Draconis+ (Noble)	Powerful Cor Draconis. Rank: noble. Contains a Dragon Stone of the class rough to rare with a random clarity grade.
-51584	Cor Diamas+ (Noble)	Powerful Cor Draconis. Rank: noble. Contains a Dragon Diamond of the class rough to rare with a random clarity grade.
-51585	Cor Rubinum+ (Noble)	Powerful Cor Draconis. Rank: noble. Contains a Dragon Ruby of the class rough to rare with a random clarity grade.
-51586	Cor Jadeit+ (Noble)	Powerful Cor Draconis. Rank: noble. Contains a Dragon Jade of the class rough to rare with a random clarity grade.
-51587	Cor Saphirum+ (Noble)	Powerful Cor Draconis. Rank: noble. Contains a Dragon Sapphire of the class rough to rare with a random clarity grade.
-51588	Cor Granatum+ (Noble)	Powerful Cor Draconis. Rank: noble. Contains a Dragon Garnet of the class rough to rare with a random clarity grade.
-51589	Cor Atrum+ (Noble)	Powerful Cor Draconis. Rank: noble. Contains a Dragon Onyx of the class rough to rare with a random clarity grade.
-51590	Cor Draconis+ (Precious)	Powerful Cor Draconis. Rank: precious. Contains a Dragon Stone of the class rough to antique with a random clarity grade.
-51591	Cor Diamas+ (Precious)	Powerful Cor Draconis. Rank: precious. Contains a Dragon Diamond of the class rough to antique with a random clarity grade.
-51592	Cor Rubinum+ (Precious)	Powerful Cor Draconis. Rank: precious. Contains a Dragon Ruby of the class rough to antique with a random clarity grade.
-51593	Cor Jadeit+ (Precious)	Powerful Cor Draconis. Rank: precious. Contains a Dragon Jade of the class rough to antique with a random clarity grade.
-51594	Cor Saphirum+ (Precious)	Powerful Cor Draconis. Rank: precious. Contains a Dragon Sapphire of the class rough to antique with a random clarity grade.
-51595	Cor Granatum+ (Precious)	Powerful Cor Draconis. Rank: precious. Contains a Dragon Garnet of the class rough to antique with a random clarity grade.
-51596	Cor Atrum+ (Precious)	Powerful Cor Draconis. Rank: precious. Contains a Dragon Onyx of the class rough to antique with a random clarity grade.
-51597	Cor Draconis+ (Flawless)	Powerful Cor Draconis. Rank: flawless. Contains a Dragon Stone of the class rough to legendary with a random clarity grade.
-51598	Cor Diamas+ (Flawless)	Powerful Cor Draconis. Rank: flawless. Contains a Dragon Diamond of the class rough to legendary with a random clarity grade.
-51599	Cor Rubinum+ (Flawless)	Powerful Cor Draconis. Rank: flawless. Contains a Dragon Ruby of the class rough to legendary with a random clarity grade.
-51600	Cor Jadeit+ (Flawless)	Powerful Cor Draconis. Rank: flawless. Contains a Dragon Jade of the class rough to legendary with a random clarity grade.
-51601	Cor Saphirum+ (Flawless)	Powerful Cor Draconis. Rank: flawless. Contains a Dragon Sapphire of the class rough to legendary with a random clarity grade.
-51602	Cor Granatum+ (Flawless)	Powerful Cor Draconis. Rank: flawless. Contains a Dragon Garnet of the class rough to legendary with a random clarity grade.
-51603	Cor Atrum+ (Flawless)	Powerful Cor Draconis. Rank: flawless. Contains a Dragon Onyx of the class rough to legendary with a random clarity grade.
-51604	Cor Draconis+ (Glowing)	Powerful Cor Draconis. Rank: glowing. Contains a Dragon Stone of the class cut to rare with a random clarity grade.
-51605	Cor Diamas+ (Glowing)	Powerful Cor Draconis. Rank: glowing. Contains a Dragon Diamond of the class cut to rare with a random clarity grade.
-51606	Cor Rubinum+ (Glowing)	Powerful Cor Draconis. Rank: glowing. Contains a Dragon Ruby of the class cut to rare with a random clarity grade.
-51607	Cor Jadeit+ (Glowing)	Powerful Cor Draconis. Rank: glowing. Contains a Dragon Jade of the class cut to rare with a random clarity grade.
-51608	Cor Saphirum+ (Glowing)	Powerful Cor Draconis. Rank: glowing. Contains a Dragon Sapphire of the class cut to rare with a random clarity grade.
-51609	Cor Granatum+ (Glowing)	Powerful Cor Draconis. Rank: glowing. Contains a Dragon Garnet of the class cut to rare with a random clarity grade.
-51610	Cor Atrum+ (Glowing)	Powerful Cor Draconis. Rank: glowing. Contains a Dragon Onyx of the class cut to rare with a random clarity grade.
-51611	Cor Draconis+ (Eternal)	Powerful Cor Draconis. Rank: eternal. Contains a Dragon Stone of the class cut to antique with a random clarity grade.
-51612	Cor Diamas+ (Eternal)	Powerful Cor Draconis. Rank: eternal. Contains a Dragon Diamond of the class cut to antique with a random clarity grade.
-51613	Cor Rubinum+ (Eternal)	Powerful Cor Draconis. Rank: eternal. Contains a Dragon Ruby of the class cut to antique with a random clarity grade.
-51614	Cor Jadeit+ (Eternal)	Powerful Cor Draconis. Rank: eternal. Contains a Dragon Jade of the class cut to antique with a random clarity grade.
-51615	Cor Saphirum+ (Eternal)	Powerful Cor Draconis. Rank: eternal. Contains a Dragon Sapphire of the class cut to antique with a random clarity grade.
-51616	Cor Granatum+ (Eternal)	Powerful Cor Draconis. Rank: eternal. Contains a Dragon Garnet of the class cut to antique with a random clarity grade.
-51617	Cor Atrum+ (Eternal)	Powerful Cor Draconis. Rank: eternal. Contains a Dragon Onyx of the class cut to antique with a random clarity grade.
-51618	Cor Draconis+ (Mystical)	Powerful Cor Draconis. Rank: mystical. Contains a Dragon Stone of the class cut to legendary with a random clarity grade.
-51619	Cor Diamas+ (Mystical)	Powerful Cor Draconis. Rank: mystical. Contains a Dragon Diamond of the class cut to legendary with a random clarity grade.
-51620	Cor Rubinum+ (Mystical)	Powerful Cor Draconis. Rank: mystical. Contains a Dragon Ruby of the class cut to legendary with a random clarity grade.
-51621	Cor Jadeit+ (Mystical)	Powerful Cor Draconis. Rank: mystical. Contains a Dragon Jade of the class cut to legendary with a random clarity grade.
-51622	Cor Saphirum+ (Mystical)	Powerful Cor Draconis. Rank: mystical. Contains a Dragon Sapphire of the class cut to legendary with a random clarity grade.
-51623	Cor Granatum+ (Mystical)	Powerful Cor Draconis. Rank: mystical. Contains a Dragon Garnet of the class cut to legendary with a random clarity grade.
-51624	Cor Atrum+ (Mystical)	Powerful Cor Draconis. Rank: mystical. Contains a Dragon Onyx of the class cut to legendary with a random clarity grade.
-51625	Cor Draconis+ (Epic)	Powerful Cor Draconis. Rank: epic. Contains a Dragon Stone of the class rare to antique with a random clarity grade.
-51626	Cor Diamas+ (Epic)	Powerful Cor Draconis. Rank: epic. Contains a Dragon Diamond of the class rare to antique with a random clarity grade.
-51627	Cor Rubinum+ (Epic)	Powerful Cor Draconis. Rank: epic. Contains a Dragon Ruby of the class rare to antique with a random clarity grade.
-51628	Cor Jadeit+ (Epic)	Powerful Cor Draconis. Rank: epic. Contains a Dragon Jade of the class rare to antique with a random clarity grade.
-51629	Cor Saphirum+ (Epic)	Powerful Cor Draconis. Rank: epic. Contains a Dragon Sapphire of the class rare to antique with a random clarity grade.
-51630	Cor Granatum+ (Epic)	Powerful Cor Draconis. Rank: epic. Contains a Dragon Garnet of the class rare to antique with a random clarity grade.
-51631	Cor Atrum+ (Epic)	Powerful Cor Draconis. Rank: epic. Contains a Dragon Onyx of the class rare to antique with a random clarity grade.
-51632	Cor Draconis+ (Divine)	Powerful Cor Draconis. Rank: divine. Contains a Dragon Stone of the class rare to legendary with a random clarity grade.
-51633	Cor Diamas+ (Divine)	Powerful Cor Draconis. Rank: divine. Contains a Dragon Diamond of the class rare to legendary with a random clarity grade.
-51634	Cor Rubinum+ (Divine)	Powerful Cor Draconis. Rank: divine. Contains a Dragon Ruby of the class rare to legendary with a random clarity grade.
-51635	Cor Jadeit+ (Divine)	Powerful Cor Draconis. Rank: divine. Contains a Dragon Jade of the class rare to legendary with a random clarity grade.
-51636	Cor Saphirum+ (Divine)	Powerful Cor Draconis. Rank: divine. Contains a Dragon Sapphire of the class rare to legendary with a random clarity grade.
-51637	Cor Granatum+ (Divine)	Powerful Cor Draconis. Rank: divine. Contains a Dragon Garnet of the class rare to legendary with a random clarity grade.
-51638	Cor Atrum+ (Divine)	Powerful Cor Draconis. Rank: divine. Contains a Dragon Onyx of the class rare to legendary with a random clarity grade.
-51639	Dragon Chest	The azure blue chest contains eleven normal Cor Draconis.
-51640	Dragon Chest+	The azure blue chest contains eleven powerful Cor Draconis of the "normal" rank as well as a Green Dragon Bean.
-51641	Dragon Chest+ (Coloured)	The azure blue chest contains a powerful Cor Draconis in every colour of the "normal" rank as well as a Green Dragon Bean.
-51642	Dragon Chest (Coloured)	The azure blue chest contains a normal Cor Draconis in every colour as well as a Green Dragon Bean.
-51643	Noble Dragon Chest	The azure blue chest contains eleven noble Cor Draconis.
-51644	Noble Dragon Chest+	The azure blue chest contains eleven powerful Cor Draconis of the "noble" rank as well as a Green Dragon Bean.
-51645	N. Dragon Cht+(Coloured)	The azure blue chest contains a powerful Cor Draconis in every colour of the "noble" rank as well as a Green Dragon Bean.
-51646	N. Dragon Cht (Coloured)	The azure blue chest contains a noble Cor Draconis in every colour as well as a Green Dragon Bean.
 52001	Young Wild Boar (Seal)	The seal summons your Young Wild Boar. After battle training, he gives his rider up to 5% strength against monsters.
 52002	Young Wild Boar (Seal)	The seal summons your Young Wild Boar. After battle training, he increases the collection of experience by up to 5%.
 52003	Young Wild Boar (Seal)	The seal summons your Young Wild Boar. After battle training, he increases his rider's HP by up to 500.

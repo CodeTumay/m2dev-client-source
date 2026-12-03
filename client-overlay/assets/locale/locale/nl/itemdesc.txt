@@ -1,11 +1,3 @@
-100000	Tijd Elixer (K)	Hervult de duur van een Drakensteen.
-100001	Tijd Elixer (M)	Hervult de duur van een Drakensteen.
-100002	Tijd Elixer (G)	Hervult de duur van een Drakensteen.
-100100	Drakentangen	Een handig voorwerp dat die de kans op succes verhoogd tijdens het verwijderen van de Drakensteen.
-100200	Tangen van Tijd	Zuigt de looptijd uit de Drakensteen.
-100300	Groene Draken Boon	De magische boon verhoogt het level van je Drakensteen. Het verbeteringsproces kan mislukken.
-100400	Blauwe Draken Boon	De magische boon verhoogd de kans op een succesvolle verbetering van je Drakensteen met een level.
-100500	Roze Draken Boon	De kans van een succesvolle verbetering van je Drakensteen met één level is 10% hoger.
 11901	Smoking	Een elegant pak dat een man bij een bruiloft draagt.
 11902	Smoking	Een  elegant pak dat een man bij een bruiloft draagt.
 11903	Bruidsjurk	Een mooi gewaad dat een vrouw bij haar huwelijk draagt.
@@ -227,7 +219,6 @@
 27995	Lege Fles	Een lege fles.
 27996	Gif Fles	Een fles met gif. Het veroorzaakt de dood.
 27997	Levensbol	Een marmer dat wat LP herstelt.
-27998	Alchemisten Buidel	Een buidel voor Alchemisten, die de geheime van alchemie voor vreemde ogen bewaakt.
 27999	Zielen Steen Buidel	Een buidel om Ziel Stenen in te bewaren.
 29001	Jacobsschelp	Eén van de grootste en meest smakelijke schelpen. Het heeft een kam-achtige vorm.
 29002	Blauwe Jacobsschelp	De binnenkant van deze Jacobsschelp glinstert in talloze blauwe kleuren.
@@ -418,7 +409,6 @@
 30267	Medaille Stuk (3)	Derde fragment van de Helden Medaille
 30268	Medaille Stuk (4)	Vierde fragment van de Helden Medaille
 30269	Medaille Stuk (5)	Vijfde fragment van de Helden Medaille
-30270	Drakensteen Scherf	Deel van een schaarse Drakensteen
 30311	Ziel Kristal Sleutel	Deze delicaat gedetallieerde sleutel met een Blauwe Zielen Kristal opent de poort naar de 2e vloer van de Duivel's Catacoben.
 30312	Grimas Totem	Dit houten teken met de grimas er in gegraveerd dient als een sleutel voor de 6e vloer van de Duivel's  Catacomben.
 30315	Brood	Brood om het vasten te breken.
@@ -1483,15 +1473,8 @@
 50215	Halloween Kist	Een kist met een spookachtig pompoen gezicht op de zijkant. Met een piepend geluid opent de deksel en laat de inhoud zien.
 50216	Glühwijn	Een warme drank gemaakt van wijn en kruiden dat je +10% snelheid, +5% schade en +10% ervaring geeft voor 30 minuten.
 50249	Kist der Triomf	De Kist bevat een willekeurig item als beloning voor alle Olympiërs.
-50252	Cor Draconis	Het kristallen drakenhart bevat de ziel, de Drakensteen, binnenin.
 50253		
 50254	Kist van het Duister.	Deze zware kist verbergt de verborgen schatten van het Duistere Volk.
-50255	Cor Draconis (Ruw)	Het kristallen drakenhart bevat de ziel, de Drakensteen, binnenin.
-50256	Cor Draconis (Geslepen)	Het kristallen drakenhart bevat de ziel, de Drakensteen, binnenin.
-50257	Cor Draconis (Zeldzaam)	Het kristallen drakenhart bevat de ziel, de Drakensteen, binnenin.
-50258	Cor Draconis (Antiek)	Het kristallen drakenhart bevat de ziel, de Drakensteen, binnenin.
-50259	Cor Draconis (Legend.)	Het kristallen drakenhart bevat de ziel, de Drakensteen, binnenin.
-50260	Cor Draconis (Ruw)	Het kristallen drakenhart bevat de ziel, de Drakensteen, binnenin.
 50263	Geschrift der Verbinding	Dit contract bindt een voorwerp van jouw keuze aan de ziel van jouw karakter. Zielsgebonden voorwerpen kunnen niet worden geruild, laten vallen of verbeterd.
 50264	Geschrift der Ontbinding	Verwijderd de band van een voorwerp en jouw ziel.
 50265	Gouden Voetbal	De bal is rond en goud
@@ -1663,152 +1646,6 @@
 50910	Recept voor Hwal Water	Het beschrijft de exacte procedure om het water gemaakt van Gango Wortel Sap, Tue Paddestoel en Moerbei.
 51001	Energie Fragment	Fragment uit een Energie Kristal. 30 stuks kunnen worden gesmolten in een kristal.
 51002	Energie Kristal	Dit Kristal verhoogd je bonussen voor twee uren.
-51501	Cor Draconis (Ruw)	Het kristallen drakenhart bevat een willekeurige Drakensteen van de klasse Ruw.
-51502	Cor Draconis (Ruw)	Het kristallen drakenhart bevat een willekeurige Drakensteen van de klasse Ruw.
-51503	Cor Draconis (Normaal)	Kristallen drakenhart. Klasse: Normaal. Bevat een matte Drakensteen van klasse: Ruw tot Geslepen.
-51504	Cor Draconis (Nobel)	Kristallen drakenhart. Klasse: Nobel. Bevat een matte Drakensteen van klasse: Ruw tot Zeldzaam.
-51505	Cor Draconis (Kostbaar)	Kristallen drakenhart. Klasse: Kostbaar. Bevat een matte Drakensteen van klasse: Ruw tot Antiek.
-51506	Cor Draconis (Mystiek)	Kristallen drakenhart. Klasse: Mystiek. Bevat een matte Drakensteen van klasse: Geslepen tot Legendarisch.
-51507	Cor Draconis (Geslepen)	Het kristallen drakenhart bevat een willekeurige Drakensteen van de klasse Geslepen.
-51508	Cor Draconis (Zeldzaam)	Het kristallen drakenhart bevat een willekeurige Drakensteen van de klasse Zeldzaam.
-51509	Cor Draconis (Antiek)	Het kristallen drakenhart bevat een willekeurige Drakensteen van de klasse Antiek.
-51510	Cor Draconis (Legend.)	Het kristallen drakenhart bevat een willekeurige Drakensteen van de klasse Legendarisch.
-51511	Cor Diamas	Witte Cor Draconis. Bevat een willekeurige Drakendiamant.
-51512	Cor Rubinum	Rode Cor Draconis. Bevat een willekeurige Drakenrobijn.
-51513	Cor Jadeit	Groene Cor Draconis. Bevat een willekeurige Drakenjade.
-51514	Cor Saphirum	Blauwe Cor Draconis. Bevat een willekeurige Drakensaffier.
-51515	Cor Granatum	Oranje Cor Draconis. Bevat een willekeurige Drakengranaat.
-51516	Cor Atrum	Zwarte Cor Draconis. Bevat een willekeurige Drakenonyx.
-51517	Cor Diamas (Normaal)	Witte Cor Draconis. Klasse: Normaal. Bevat een matte Drakendiamant van klasse: Ruw tot Geslepen.
-51518	Cor Rubinum (Normaal)	Rode Cor Draconis. Klasse: Normaal. Bevat een matte Drakenrobijn van klasse: Ruw tot Geslepen.
-51519	Cor Jadeit (Normaal)	Groene Cor Draconis. Klasse: Normaal. Bevat een matte Drakenjade van klasse: Ruw tot Geslepen.
-51520	Cor Saphirum (Normaal)	Blauwe Cor Draconis. Klasse: Normaal. Bevat een matte Drakensteen van klasse: Dragon Sapphire tot Ruw.
-51521	Cor Granatum (Normaal)	Oranje Cor Draconis. Klasse: Normaal. Bevat een matte Drakensteen van klasse: Dragon Garnet tot Ruw.
-51522	Cor Atrum (Normaal)	Zwarte Cor Draconis. Klasse: Normaal. Bevat een matte Drakensteen van klasse: Dragon Onyx tot Ruw.
-51523	Cor Diamas (Nobel)	Witte Cor Draconis. Klasse: Nobel. Bevat een matte Drakensteen van klasse: Dragon Diamond tot Ruw.
-51524	Cor Rubinum (Nobel)	Rode Cor Draconis. Klasse: Nobel. Bevat een matte Drakensteen van klasse: Dragon Ruby tot Ruw.
-51525	Cor Jadeit (Nobel)	Groene Cor Draconis. Klasse: Nobel. Bevat een matte Drakensteen van klasse: Dragon Jade tot Ruw.
-51526	Cor Saphirum (Nobel)	Blauwe Cor Draconis. Klasse: Nobel. Bevat een matte Drakensteen van klasse: Dragon Sapphire tot Ruw.
-51527	Cor Granatum (Nobel)	Oranje Cor Draconis. Klasse: Nobel. Bevat een matte Drakensteen van klasse: Dragon Garnet tot Ruw.
-51528	Cor Atrum (Nobel)	Zwarte Cor Draconis. Klasse: Nobel. Bevat een matte Drakensteen van klasse: Dragon Onyx tot Ruw.
-51529	Cor Diamas (Kostbaar)	Witte Cor Draconis. Klasse: Kostbaar. Bevat een matte Drakensteen van klasse: Dragon Diamond tot Ruw.
-51530	Cor Rubinum (Kostbaar)	Rode Cor Draconis. Klasse: Kostbaar. Bevat een matte Drakensteen van klasse: Dragon Ruby tot Ruw.
-51531	Cor Jadeit (Kostbaar)	Groene Cor Draconis. Klasse: Kostbaar. Bevat een matte Drakensteen van klasse: Dragon Jade tot Ruw.
-51532	Cor Saphirum (Kostbaar)	Blauwe Cor Draconis. Klasse: Kostbaar. Bevat een matte Drakensteen van klasse: Dragon Sapphire tot Ruw.
-51533	Cor Granatum (Kostbaar)	Oranje Cor Draconis. Klasse: Kostbaar. Bevat een matte Drakensteen van klasse: Dragon Garnet tot Ruw.
-51534	Cor Atrum (Kostbaar)	Zwarte Cor Draconis. Klasse: Kostbaar. Bevat een matte Drakensteen van klasse: Dragon Onyx tot Ruw.
-51535	Cor Diamas (Foutloos)	Witte Cor Draconis. Klasse: Foutloos. Bevat een matte Drakensteen van klasse: Dragon Diamond tot Ruw.
-51536	Cor Rubinum (Foutloos)	Rode Cor Draconis. Klasse: Foutloos. Bevat een matte Drakensteen van klasse: Dragon Ruby tot Ruw.
-51537	Cor Jadeit (Foutloos)	Groene Cor Draconis. Klasse: Foutloos. Bevat een matte Drakensteen van klasse: Dragon Jade tot Ruw.
-51538	Cor Saphirum (Foutloos)	Blauwe Cor Draconis. Klasse: Foutloos. Bevat een matte Drakensteen van klasse: Dragon Sapphire tot Ruw.
-51539	Cor Granatum (Foutloos)	Oranje Cor Draconis. Klasse: Foutloos. Bevat een matte Drakensteen van klasse: Dragon Garnet tot Ruw.
-51540	Cor Atrum (Foutloos)	Zwarte Cor Draconis. Klasse: Foutloos. Bevat een matte Drakensteen van klasse: Dragon Onyx tot Ruw.
-51541	Cor Draconis (Gloeiend)	Kristallen drakenhart. Rang: Gloeiend. Bevat een matte Drakensteen van klasse: Geslepen tot Zeldzaam.
-51542	Cor Diamas (Gloeiend)	Witte Cor Draconis. Klasse: Gloeiend. Bevat een matte Drakensteen van klasse: Dragon Diamond tot Geslepen.
-51543	Cor Rubinum (Gloeiend)	Rode Cor Draconis. Klasse: Gloeiend. Bevat een matte Drakensteen van klasse: Dragon Ruby tot Geslepen.
-51544	Cor Jadeit (Gloeiend)	Groene Cor Draconis. Klasse: Gloeiend. Bevat een matte Drakensteen van klasse: Dragon Jade tot Geslepen.
-51545	Cor Saphirum (Gloeiend)	Blauwe Cor Draconis. Klasse: Gloeiend. Bevat een matte Drakensteen van klasse: Dragon Sapphire tot Geslepen.
-51546	Cor Granatum (Gloeiend)	Oranje Cor Draconis. Klasse: Gloeiend. Bevat een matte Drakengranaat van klasse: Geslepen tot Zeldzaam.
-51547	Cor Atrum (Gloeiend)	Zwarte Cor Draconis. Klasse: Gloeiend. Bevat een matte Drakenonyx van klasse: Geslepen tot Zeldzaam.
-51548	Cor Draconis (Foutloos)	Kristallen drakenhart. Rang: Foutloos. Bevat een matte Drakensteen van klasse: Ruw tot Legendarisch.
-51549	Cor Draconis (Eeuwig)	Kristallen drakenhart. Rang: Eeuwig. Bevat een matte Drakensteen van klasse: Geslepen tot Antiek.
-51550	Cor Diamas (Eeuwig)	Witte Cor Draconis. Klasse: Eeuwig. Bevat een matte Drakendiamant van klasse: Geslepen tot Antiek.
-51551	Cor Rubinum (Eeuwig)	Rode Cor Draconis. Klasse: Eeuwig. Bevat een matte Drakenrobijn van klasse: Geslepen tot Antiek.
-51552	Cor Jadeit (Eeuwig)	Groene Cor Draconis. Klasse: Eeuwig. Bevat een matte Drakenjade van klasse: Geslepen tot Antiek.
-51553	Cor Saphirum (Eeuwig)	Blauwe Cor Draconis. Klasse: Eeuwig. Bevat een matte Drakensaffier van klasse: Geslepen tot Antiek.
-51554	Cor Granatum (Eeuwig)	Oranje Cor Draconis. Klasse: Eeuwig. Bevat een matte Drakengranaat van klasse: Geslepen tot Antiek.
-51555	Cor Atrum (Eeuwig)	Zwarte Cor Draconis. Klasse: Eeuwig. Bevat een matte Drakenonyx van klasse: Geslepen tot Antiek.
-51556	Cor Diamas (Mystiek)	Witte Cor Draconis. Klasse: Mystiek. Bevat een matte Drakendiamant van klasse: Geslepen tot Legendarisch.
-51557	Cor Rubinum (Mystiek)	Rode Cor Draconis. Klasse: Mystiek. Bevat een matte Drakenrobijn van klasse: Geslepen tot Legendarisch.
-51558	Cor Jadeit (Mystiek)	Groene Cor Draconis. Klasse: Mystiek. Bevat een matte Drakenjade van klasse: Geslepen tot Legendarisch.
-51559	Cor Saphirum (Mystiek)	Blauwe Cor Draconis. Klasse: Mystiek. Bevat een matte Drakensaffier van klasse: Geslepen tot Legendarisch.
-51560	Cor Granatum (Mystiek)	Oranje Cor Draconis. Klasse: Mystiek. Bevat een matte Drakengranaat van klasse: Geslepen tot Legendarisch.
-51561	Cor Atrum (Mystiek)	Zwarte Cor Draconis. Klasse: Mystiek. Bevat een matte Drakenonyx van klasse: Geslepen tot Legendarisch.
-51562	Cor Draconis (Episch)	Kristallen drakenhart. Rang: Episch. Bevat een matte Drakensteen van klasse: Zeldzaam tot Antiek.
-51563	Cor Diamas (Episch)	Witte Cor Draconis. Klasse: Episch. Bevat een matte Drakendiamant van klasse: Zeldzaam tot Antiek.
-51564	Cor Rubinum (Episch)	Rode Cor Draconis. Klasse: Episch. Bevat een matte Drakenrobijn van klasse: Zeldzaam tot Antiek.
-51565	Cor Jadeit (Episch)	Groene Cor Draconis. Klasse: Episch. Bevat een matte Drakenjade van klasse: Zeldzaam tot Antiek.
-51566	Cor Saphirum (Episch)	Blauwe Cor Draconis. Klasse: Episch. Bevat een matte Drakensaffier van klasse: Zeldzaam tot Antiek.
-51567	Cor Granatum (Episch)	Oranje Cor Draconis. Klasse: Episch. Bevat een matte Drakengranaat van klasse: Zeldzaam tot Antiek.
-51568	Cor Atrum (Episch)	Zwarte Cor Draconis. Klasse: Episch. Bevat een matte Drakenonyx van klasse: Zeldzaam tot Antiek.
-51569	Cor Draconis (Goddelijk)	Kristallen drakenhart. Rang: Goddelijk. Bevat een matte Drakensteen van klasse: Zeldzaam tot Legendarisch.
-51570	Cor Diamas (Goddelijk)	Witte Cor Draconis. Klasse: Goddelijk. Bevat een matte Drakendiamant van klasse: Zeldzaam tot Legendarisch.
-51571	Cor Rubinum (Goddelijk)	Rode Cor Draconis. Klasse: Goddelijk. Bevat een matte Drakenrobijn van klasse: Zeldzaam tot Legendarisch.
-51572	Cor Jadeit (Goddelijk)	Groene Cor Draconis. Klasse: Goddelijk. Bevat een matte Drakenjade van klasse: Zeldzaam tot Legendarisch.
-51573	Cor Saphirum (Goddelijk)	Blauwe Cor Draconis. Klasse: Goddelijk. Bevat een matte Drakensaffier van klasse: Zeldzaam tot Legendarisch.
-51574	Cor Granatum (Goddelijk)	Oranje Cor Draconis. Klasse: Goddelijk. Bevat een matte Drakengranaat van klasse: Zeldzaam tot Legendarisch.
-51575	Cor Atrum (Goddelijk)	Zwarte Cor Draconis. Klasse: Goddelijk. Bevat een matte Drakenonyx van klasse: Zeldzaam tot Legendarisch.
-51576	Cor Draconis+ (Normaal)	Krachtige Cor Draconis. Klasse: Normaal. Bevat een Drakensteen van klasse: Ruw tot Geslepen met een willekeurige helderheidsgraad.
-51577	Cor Diamas+ (Normaal)	Krachtige Cor Draconis. Klasse: Normaal. Bevat een Drakendiamant van klasse: Ruw tot Geslepen met een willekeurige helderheidsgraad.
-51578	Cor Rubinum+ (Normaal)	Krachtige Cor Draconis. Klasse: Normaal. Bevat een Drakenrobijn van klasse: Ruw tot Geslepen met een willekeurige helderheidsgraad.
-51579	Cor Jadeit+ (Normaal)	Krachtige Cor Draconis. Klasse: Normaal. Bevat een Drakenjade van klasse: Ruw tot Geslepen met een willekeurige helderheidsgraad.
-51580	Cor Saphirum+ (Normaal)	Krachtige Cor Draconis. Klasse: Normaal. Bevat een Drakensaffier van klasse: Ruw tot Geslepen met een willekeurige helderheidsgraad.
-51581	Cor Granatum+ (Normaal)	Krachtige Cor Draconis. Klasse: Normaal. Bevat een Drakengranaat van klasse: Ruw tot Geslepen met een willekeurige helderheidsgraad.
-51582	Cor Atrum+ (Normaal)	Krachtige Cor Draconis. Klasse: Normaal. Bevat een Drakenonyx van klasse: Ruw tot Geslepen met een willekeurige helderheidsgraad.
-51583	Cor Draconis+ (Nobel)	Krachtige Cor Draconis. Klasse: Nobel. Bevat een Drakensteen van klasse: Ruw tot Zeldzaam met een willekeurige helderheidsgraad.
-51584	Cor Diamas+ (Nobel)	Krachtige Cor Draconis. Klasse: Nobel. Bevat een Drakendiamant van klasse: Ruw tot Zeldzaam met een willekeurige helderheidsgraad.
-51585	Cor Rubinum+ (Nobel)	Krachtige Cor Draconis. Klasse: Nobel. Bevat een Drakenrobijn van klasse: Ruw tot Zeldzaam met een willekeurige helderheidsgraad.
-51586	Cor Jadeit+ (Nobel)	Krachtige Cor Draconis. Klasse: Nobel. Bevat een Drakenjade van klasse: Ruw tot Zeldzaam met een willekeurige helderheidsgraad.
-51587	Cor Saphirum+ (Nobel)	Krachtige Cor Draconis. Klasse: Nobel. Bevat een Drakensaffier van klasse: Ruw tot Zeldzaam met een willekeurige helderheidsgraad.
-51588	Cor Granatum+ (Nobel)	Krachtige Cor Draconis. Klasse: Nobel. Bevat een Drakengranaat van klasse: Ruw tot Zeldzaam met een willekeurige helderheidsgraad.
-51589	Cor Atrum+ (Nobel)	Krachtige Cor Draconis. Klasse: Nobel. Bevat een Drakenonyx van klasse: Ruw tot Zeldzaam met een willekeurige helderheidsgraad.
-51590	Cor Draconis+ (Kostbaar)	Krachtige Cor Draconis. Klasse: Kostbaar. Bevat een Drakensteen van klasse: Ruw tot Antiek met een willekeurige helderheidsgraad.
-51591	Cor Diamas+ (Kostbaar)	Krachtige Cor Draconis. Klasse: Kostbaar. Bevat een Drakendiamant van klasse: Ruw tot Antiek met een willekeurige helderheidsgraad.
-51592	Cor Rubinum+ (Kostbaar)	Krachtige Cor Draconis. Klasse: Kostbaar. Bevat een Drakenrobijn van klasse: Ruw tot Antiek met een willekeurige helderheidsgraad.
-51593	Cor Jadeit+ (Kostbaar)	Krachtige Cor Draconis. Klasse: Kostbaar. Bevat een Drakenjade van klasse: Ruw tot Antiek met een willekeurige helderheidsgraad.
-51594	Cor Saphirum+ (Kostbaar)	Krachtige Cor Draconis. Klasse: Kostbaar. Bevat een Drakensaffier van klasse: Ruw tot Antiek met een willekeurige helderheidsgraad.
-51595	Cor Granatum+ (Kostbaar)	Krachtige Cor Draconis. Klasse: Kostbaar. Bevat een Drakengranaat van klasse: Ruw tot Antiek met een willekeurige helderheidsgraad.
-51596	Cor Atrum+ (Kostbaar)	Krachtige Cor Draconis. Klasse: Kostbaar. Bevat een Drakenonyx van klasse: Ruw tot Antiek met een willekeurige helderheidsgraad.
-51597	Cor Draconis+ (Foutloos)	Krachtige Cor Draconis. Klasse: Foutloos. Bevat een Drakensteen van klasse: Ruw tot Legendarisch met een willekeurige helderheidsgraad.
-51598	Cor Diamas+ (Foutloos)	Krachtige Cor Draconis. Klasse: Foutloos. Bevat een Drakendiamant van klasse: Ruw tot Legendarisch met een willekeurige helderheidsgraad.
-51599	Cor Rubinum+ (Foutloos)	Krachtige Cor Draconis. Klasse: Foutloos. Bevat een Drakenrobijn van klasse: Ruw tot Legendarisch met een willekeurige helderheidsgraad.
-51600	Cor Jadeit+ (Foutloos)	Krachtige Cor Draconis. Klasse: Foutloos. Bevat een Drakenjade van klasse: Ruw tot Legendarisch met een willekeurige helderheidsgraad.
-51601	Cor Saphirum+ (Foutloos)	Krachtige Cor Draconis. Klasse: Foutloos. Bevat een Drakensaffier van klasse: Ruw tot Legendarisch met een willekeurige helderheidsgraad.
-51602	Cor Granatum+ (Foutloos)	Krachtige Cor Draconis. Klasse: Foutloos. Bevat een Drakengranaat van klasse: Ruw tot Legendarisch met een willekeurige helderheidsgraad.
-51603	Cor Atrum+ (Foutloos)	Krachtige Cor Draconis. Klasse: Foutloos. Bevat een Drakenonyx van klasse: Ruw tot Legendarisch met een willekeurige helderheidsgraad.
-51604	Cor Draconis+ (Gloeiend)	Krachtige Cor Draconis. Klasse: Gloeiend. Bevat een Drakensteen van klasse: Geslepen tot Zeldzaam met een willekeurige helderheidsgraad.
-51605	Cor Diamas+ (Gloeiend)	Krachtige Cor Draconis. Klasse: Gloeiend. Bevat een Drakendiamant van klasse: Geslepen tot Zeldzaam met een willekeurige helderheidsgraad.
-51606	Cor Rubinum+ (Gloeiend)	Krachtige Cor Draconis. Klasse: Gloeiend. Bevat een Drakenrobijn van klasse: Geslepen tot Zeldzaam met een willekeurige helderheidsgraad.
-51607	Cor Jadeit+ (Gloeiend)	Krachtige Cor Draconis. Klasse: Gloeiend. Bevat een Drakenjade van klasse: Geslepen tot Zeldzaam met een willekeurige helderheidsgraad.
-51608	Cor Saphirum+ (Gloeiend)	Krachtige Cor Draconis. Klasse: Gloeiend. Bevat een Drakensaffier van klasse: Geslepen tot Zeldzaam met een willekeurige helderheidsgraad.
-51609	Cor Granatum+ (Gloeiend)	Krachtige Cor Draconis. Klasse: Gloeiend. Bevat een Drakengranaat van klasse: Geslepen tot Zeldzaam met een willekeurige helderheidsgraad.
-51610	Cor Atrum+ (Gloeiend)	Krachtige Cor Draconis. Klasse: Gloeiend. Bevat een Drakenonyx van klasse: Geslepen tot Zeldzaam met een willekeurige helderheidsgraad.
-51611	Cor Draconis+ (Eeuwig)	Krachtige Cor Draconis. Klasse: Eeuwig. Bevat een Drakensteen van klasse: Geslepen tot Antiek met een willekeurige helderheidsgraad.
-51612	Cor Diamas+ (Eeuwig)	Krachtige Cor Draconis. Klasse: Eeuwig. Bevat een Drakendiamant van klasse: Geslepen tot Antiek met een willekeurige helderheidsgraad.
-51613	Cor Rubinum+ (Eeuwig)	Krachtige Cor Draconis. Klasse: Eeuwig. Bevat een Drakenrobijn van klasse: Geslepen tot Antiek met een willekeurige helderheidsgraad.
-51614	Cor Jadeit+ (Eeuwig)	Krachtige Cor Draconis. Klasse: Eeuwig. Bevat een Drakenjade van klasse: Geslepen tot Antiek met een willekeurige helderheidsgraad.
-51615	Cor Saphirum+ (Eeuwig)	Krachtige Cor Draconis. Klasse: Eeuwig. Bevat een Drakensaffier van klasse: Geslepen tot Antiek met een willekeurige helderheidsgraad.
-51616	Cor Granatum+ (Eeuwig)	Krachtige Cor Draconis. Klasse: Eeuwig. Bevat een Drakengranaat van klasse: Geslepen tot Antiek met een willekeurige helderheidsgraad.
-51617	Cor Atrum+ (Eeuwig)	Krachtige Cor Draconis. Klasse: Eeuwig. Bevat een Drakenonyx van klasse: Geslepen tot Antiek met een willekeurige helderheidsgraad.
-51618	Cor Draconis+ (Mystiek)	Krachtige Cor Draconis. Klasse: Mystiek. Bevat een Drakensteen van klasse: Geslepen tot Legendarisch met een willekeurige helderheidsgraad.
-51619	Cor Diamas+ (Mystiek)	Krachtige Cor Draconis. Klasse: Mystiek. Bevat een Drakendiamant van klasse: Geslepen tot Legendarisch met een willekeurige helderheidsgraad.
-51620	Cor Rubinum+ (Mystiek)	Krachtige Cor Draconis. Klasse: Mystiek. Bevat een Drakenrobijn van klasse: Geslepen tot Legendarisch met een willekeurige helderheidsgraad.
-51621	Cor Jadeit+ (Mystiek)	Krachtige Cor Draconis. Klasse: Mystiek. Bevat een Drakenjade van klasse: Geslepen tot Legendarisch met een willekeurige helderheidsgraad.
-51622	Cor Saphirum+ (Mystiek)	Krachtige Cor Draconis. Klasse: Mystiek. Bevat een Drakensaffier van klasse: Geslepen tot Legendarisch met een willekeurige helderheidsgraad.
-51623	Cor Granatum+ (Mystiek)	Krachtige Cor Draconis. Klasse: Mystiek. Bevat een Drakengranaat van klasse: Geslepen tot Legendarisch met een willekeurige helderheidsgraad.
-51624	Cor Atrum+ (Mystiek)	Krachtige Cor Draconis. Klasse: Mystiek. Bevat een Drakenonyx van klasse: Geslepen tot Legendarisch met een willekeurige helderheidsgraad.
-51625	Cor Draconis+ (Episch)	Krachtige Cor Draconis. Klasse: Episch. Bevat een Drakensteen van klasse: Zeldzaam tot Antiek met een willekeurige helderheidsgraad.
-51626	Cor Diamas+ (Episch)	Krachtige Cor Draconis. Klasse: Episch. Bevat een Drakendiamant van klasse: Zeldzaam tot Antiek met een willekeurige helderheidsgraad.
-51627	Cor Rubinum+ (Episch)	Krachtige Cor Draconis. Klasse: Episch. Bevat een Drakenrobijn van klasse: Zeldzaam tot Antiek met een willekeurige helderheidsgraad.
-51628	Cor Jadeit+ (Episch)	Krachtige Cor Draconis. Klasse: Episch. Bevat een Drakenjade van klasse: Zeldzaam tot Antiek met een willekeurige helderheidsgraad.
-51629	Cor Saphirum+ (Episch)	Krachtige Cor Draconis. Klasse: Episch. Bevat een Drakensaffier van klasse: Zeldzaam tot Antiek met een willekeurige helderheidsgraad.
-51630	Cor Granatum+ (Episch)	Krachtige Cor Draconis. Klasse: Episch. Bevat een Drakengranaat van klasse: Zeldzaam tot Antiek met een willekeurige helderheidsgraad.
-51631	Cor Atrum+ (Episch)	Krachtige Cor Draconis. Klasse: Episch. Bevat een Drakenonyx van klasse: Zeldzaam tot Antiek met een willekeurige helderheidsgraad.
-51632	Cor Draconis+ (Goddelijk)	Krachtige Cor Draconis. Klasse: Goddelijk. Bevat een Drakensteen van klasse: Zeldzaam tot Legendarisch met een willekeurige helderheidsgraad.
-51633	Cor Diamas+ (Goddelijk)	Krachtige Cor Draconis. Klasse: Goddelijk. Bevat een Drakendiamant van klasse: Zeldzaam tot Legendarisch met een willekeurige helderheidsgraad.
-51634	Cor Rubinum+ (Goddelijk)	Krachtige Cor Draconis. Klasse: Goddelijk. Bevat een Drakenrobijn van klasse: Zeldzaam tot Legendarisch met een willekeurige helderheidsgraad.
-51635	Cor Jadeit+ (Goddelijk)	Krachtige Cor Draconis. Klasse: Goddelijk. Bevat een Drakenjade van klasse: Zeldzaam tot Legendarisch met een willekeurige helderheidsgraad.
-51636	Cor Saphirum+ (Goddelijk)	Krachtige Cor Draconis. Klasse: Goddelijk. Bevat een Drakensaffier van klasse: Zeldzaam tot Legendarisch met een willekeurige helderheidsgraad.
-51637	Cor Granatum+ (Goddelijk)	Krachtige Cor Draconis. Klasse: Goddelijk. Bevat een Drakengranaat van klasse: Zeldzaam tot Legendarisch met een willekeurige helderheidsgraad.
-51638	Cor Atrum+ (Goddelijk)	Krachtige Cor Draconis. Klasse: Goddelijk. Bevat een Drakenonyx van klasse: Zeldzaam tot Legendarisch met een willekeurige helderheidsgraad.
-51639	Draken kist	De azuurblauwe kist bevat 11 normale Cor Draconis.
-51640	Draken kist+	De azuurblauwe kist bevat 11 krachtige Cor Draconis van de "Normaal" rang en een Groene Draken Boon.
-51641	Draken kist+ (gekleurd)	De azuurblauwe kist bevat een krachtige Cor Draconis in elke kleur van de "Normaal" rang en een Groene Draken Boon.
-51642	Draken kist (gekleurd)	De azuurblauwe kist bevat een normale Cor Draconis in elke kleur en een Groene Draken Boon.
-51643	Nobele Draken Kist	De azuurblauwe kist bevat 11 nobele Cor Draconis.
-51644	Nobele Draken kist+	De azuurblauwe kist bevat 11 krachtige Cor Draconis van de "Nobel" rang en een Groene Draken Boon.
-51645	N. Drakenkist+(gekleurd)	De azuurblauwe kist bevat een krachtige Cor Draconis in elke kleur van de "Nobel" rang en een Groene Draken Boon.
-51646	N. Draken kist(gekleurd)	De azuurblauwe kist bevat een nobele Cor Draconis in elke kleur en een Groene Draken Boon.
 52001	Jong Wild Zwijn (zegel)	Het zegel roept jouw Jonge Wilde Zwijn. Na strijd training geeft hij zijn berijder tot 5% kracht tegen monsters.
 52002	Jong Wild Zwijn (zegel)	Het zegel roept jouw Jonge Wilde Zwijn. Na strijd training verhoogt hij de verzameling van ervaring punten tot 5%.
 52003	Jong Wild Zwijn (zegel)	Het zegel roept jouw Jonge Wilde Zwijn. Na strijd training verhoogt hij zijn berijders LP tot max. 500.

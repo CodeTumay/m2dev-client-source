@@ -1,11 +1,3 @@
-100000	Elixir do Tempo (P)	Recupera a duração de uma Pedra do Dragão.
-100001	Elixir do Tempo (M)	Recupera a duração de uma Pedra do Dragão.
-100002	Elixir do Tempo (G)	Recupera a duração de uma Pedra do Dragão.
-100100	Pinças do Dragão	Uma ferramenta útil que aumenta a probabilidade de sucesso durante a remoção de uma Pedra do Dragão.
-100200	Pinças do Tempo	Absorve a duração da Pedra do Dragão.
-100300	Feijão do Dragão Verde	Este mágico feijão aumenta o nível da tua Pedra do Dragão. O processo de fortalecimento pode falhar.
-100400	Feijão do Dragão Azul	Este feijão mágico aumenta a probabilidade de sucesso do melhoramento em um nível da Pedra do Dragão.
-100500	Feijão do Dragão Rosa	A probabilidade de sucesso de melhoramento em um nível de uma Pedra do Dragão é 10% mais alta.
 11901	Fato de Casamento	Um fato elegante para um homem usar num casamento.
 11902	Fato de Casamento	Um fato elegante para um homem usar num casamento.
 11903	Vestido de Casamento	Um vestido especial para uma mulher vestir num casamento.
@@ -227,7 +219,6 @@
 27995	Garrafa Vazia	Uma garrafa vazia, mas intacta, feita de vidro.
 27996	Garrafa de Veneno	Uma garrafa com um veneno mortal no seu interior.
 27997	Esfera da Vitalidade	Uma mármore que restaura algum VD.
-27998	Mala de Alquimista	Uma mala marcada pelo uso que mantém os segredos da alquimia escondidos dos olhos de desconhecidos.
 27999	Mala da Pedra-Espírita	Uma bolsa que guarda Pedras Espíritas.
 29001	Vieira	Uma das maiores e mais saborosas conchas. A parte interior da sua concha parece um pente.
 29002	Vieira Azul	A película de madrepérola desta Vieira brilha em incontáveis tons de azul.
@@ -418,7 +409,6 @@
 30267	Pedaço de Medalha (3)	Terceiro fragmento da Medalha do Herói.
 30268	Pedaço de Medalha (4)	Quarto fragmento da Medalha do Herói.
 30269	Pedaço de Medalha (5)	Quinto fragmento da Medalha do Herói.
-30270	Lasca de Pedra do Dragão	Lasca de uma Pedra do Dragão rara
 30311	Chave de Azurite	Esta delicada chave, com uma pedra de Azurite, abre a passagem para o 2º Andar das Catacumbas do Demónio.
 30312	Totem de Rosto	Este pedaço de madeira com um rosto cravado serve como chave para o 6º Andar das Catacumbas do Demónio.
 30315	Pão	Pão usado para quebrar o jejum.
@@ -1483,15 +1473,8 @@
 50215	Cofre de Halloween	Um Cofre com uma assustadora cara de abóbora num dos lados. Com um rangido semelhante a uma gargalhada maléfica, a tampa abre-se para revelar o seu conteúdo.
 50216	Vinho Quente	Uma bebida feita de vinho e especiarias que te dá +10% Rapidez, +5% Dano e +10% Experiência durante 30 minutos.
 50249	Cofre do Triunfo	Este cofre contém um item aleatório como recompensa para todos os atletas Olímpicos.
-50252	Cor Draconis	O cristalino coração do dragão contém a alma, a Pedra do Dragão, no seu interior.
 50253		
 50254	Cofre das Trevas	Este pesado cofre esconde aquilo que se pensa ser as há muito esquecidas riquezas da Nação das Trevas.
-50255	Cor Draconis (Cru)	O cristalino coração do dragão contém a alma, a Pedra do Dragão, no seu interior.
-50256	Cor Draconis (Talhado)	O cristalino coração do dragão contém a alma, a Pedra do Dragão, no seu interior.
-50257	Cor Draconis (Raro)	O cristalino coração do dragão contém a alma, a Pedra do Dragão, no seu interior.
-50258	Cor Draconis (Antigo)	O cristalino coração do dragão contém a alma, a Pedra do Dragão, no seu interior.
-50259	Cor Draconis (Lendário)	O cristalino coração do dragão contém a alma, a Pedra do Dragão, no seu interior.
-50260	Cor Draconis (Cru)	O cristalino coração do dragão contém a alma, a Pedra do Dragão, no seu interior.
 50263	Pergaminho do Vínculo	Este contrato vincula à alma da tua personagem um item à tua escolha. Itens vinculados não podem ser negociados, atirados para o chão ou encantados.
 50264	Pergaminho do Desvinculo	Remove o vínculo de um item à tua alma.
 50265	Bola de Futebol Dourada	A bola é esférica e dourada.
@@ -1663,152 +1646,6 @@
 50910	Receita de Água Hwal	Descreve exactamente como se processam o Sumo de Raiz de Gango, o Cogumelo Tue e a Amora por forma a obter Água Hwal.
 51001	Fragmento de Energia	Fragmento de um Cristal de Energia. 30 peças podem ser usadas para formar um Cristal.
 51002	Cristal de Energia	Este Cristal aumenta os teus bónus durante 2 horas.
-51501	Cor Draconis (Cru)	O coração de dragão cristalino contém uma Pedra do Dragão aleatória de classe Crua.
-51502	Cor Draconis (Cru)	O coração de dragão cristalino contém uma Pedra do Dragão aleatória de classe Crua.
-51503	Cor Draconis (Normal)	Coração de dragão cristalino. Categoria: Normal. Contém uma Pedra do Dragão Translúcida entre as classes Crua a Talhada.
-51504	Cor Draconis (Nobre)	Coração de dragão cristalino. Categoria: Nobre. Contém uma Pedra do Dragão Translúcida entre as classes Crua a Rara.
-51505	Cor Draconis (Precioso)	Coração de dragão cristalino. Categoria: Precioso. Contém uma Pedra do Dragão Translúcida entre as classes Crua a Antiga.
-51506	Cor Draconis (Místico)	Coração de dragão cristalino. Categoria: Místico. Contém uma Pedra do Dragão Translúcida entre as classes Crua a Lendária.
-51507	Cor Draconis (Talhado)	O coração de dragão cristalino contém uma Pedra do Dragão aleatória de classe Talhada.
-51508	Cor Draconis (Raro)	O coração de dragão cristalino contém uma Pedra do Dragão aleatória de classe Rara.
-51509	Cor Draconis (Antigo)	O coração de dragão cristalino contém uma Pedra do Dragão aleatória de classe Antiga.
-51510	Cor Draconis (Lendário)	O coração de dragão cristalino contém uma Pedra do Dragão aleatória de classe Lendária.
-51511	Cor Diamas	Cor Draconis branco. Contém um Diamante-Dragão aleatório.
-51512	Cor Rubinum	Cor Draconis vermelho. Contém um Rubi-Dragão aleatório.
-51513	Cor Jadeit	Cor Draconis verde. Contém uma Jade-Dragão aleatória.
-51514	Cor Saphirum	Cor Draconis azul. Contém uma Safira-Dragão aleatória.
-51515	Cor Granatum	Cor Draconis laranja. Contém uma Granada-Dragão aleatória.
-51516	Cor Atrum	Cor Draconis preto. Contém uma Ónix-Dragão aleatória.
-51517	Cor Diamas (Normal)	Cor Draconis branco. Categoria: Normal. Contém um Diamante-Dragão Translúcido entre as classes Crua a Talhada.
-51518	Cor Rubinum (Normal)	Cor Draconis vermelho. Categoria: Normal. Contém um Rubi-Dragão Translúcido entre as classes Crua a Talhada.
-51519	Cor Jadeit (Normal)	Cor Draconis verde. Categoria: Normal. Contém uma Jade-Dragão Translúcida entre as classes Crua a Talhada.
-51520	Cor Saphirum (Normal)	Cor Draconis azul. Categoria: Normal. Contém uma Safira-Dragão Translúcida entre as classes Crua a Talhada.
-51521	Cor Granatum (Normal)	Cor Draconis laranja. Categoria: Normal. Contém uma Granada-Dragão Translúcida entre as classes Crua a Talhada.
-51522	Cor Atrum (Normal)	Cor Draconis preto. Categoria: Normal. Contém uma Ónix-Dragão Translúcida entre as classes Crua a Talhada.
-51523	Cor Diamas (Nobre)	Cor Draconis branco. Categoria: Nobre. Contém um Diamante-Dragão Translúcido entre as classes Crua a Rara.
-51524	Cor Rubinum (Nobre)	Cor Draconis vermelho. Categoria: Nobre. Contém um Rubi-Dragão Translúcido entre as classes Crua a Rara.
-51525	Cor Jadeit (Nobre)	Cor Draconis verde. Categoria: Nobre. Contém uma Jade-Dragão Translúcida entre as classes Crua a Rara.
-51526	Cor Saphirum (Nobre)	Cor Draconis azul. Categoria: Nobre. Contém uma Safira-Dragão Translúcida entre as classes Crua a Rara.
-51527	Cor Granatum (Nobre)	Cor Draconis laranja. Categoria: Nobre. Contém uma Granada-Dragão Translúcida entre as classes Crua a Rara.
-51528	Cor Atrum (Nobre)	Cor Draconis preto. Categoria: Nobre. Contém uma Ónix-Dragão Translúcida entre as classes Crua a Rara.
-51529	Cor Diamas (Precioso)	Cor Draconis branco. Categoria: Precioso. Contém um Diamante-Dragão Translúcido entre as classes Crua a Antiga.
-51530	Cor Rubinum (Precioso)	Cor Draconis vermelho. Categoria: Precioso. Contém um Rubi-Dragão Translúcido entre as classes Crua a Antiga.
-51531	Cor Jadeit (Precioso)	Cor Draconis verde. Categoria: Precioso. Contém uma Jade-Dragão Translúcida entre as classes Crua a Antiga.
-51532	Cor Saphirum (Precioso)	Cor Draconis azul. Categoria: Precioso. Contém uma Safira-Dragão Translúcida entre as classes Crua a Antiga.
-51533	Cor Granatum (Precioso)	Cor Draconis laranja. Categoria: Precioso. Contém uma Granada-Dragão Translúcida entre as classes Crua a Antiga.
-51534	Cor Atrum (Precioso)	Cor Draconis preto. Categoria: Precioso. Contém uma Ónix-Dragão Translúcida entre as classes Crua a Antiga.
-51535	Cor Diamas (Perfeito)	Cor Draconis branco. Categoria: Perfeito. Contém um Diamante-Dragão Translúcido entre as classes Crua a Lendária.
-51536	Cor Rubinum (Perfeito)	Cor Draconis vermelho. Categoria: Perfeito. Contém um Rubi-Dragão Translúcido entre as classes Crua a Lendária.
-51537	Cor Jadeit (Perfeito)	Cor Draconis verde. Categoria: Perfeito. Contém uma Jade-Dragão Translúcida entre as classes Crua a Lendária.
-51538	Cor Saphirum (Perfeito)	Cor Draconis azul. Categoria: Perfeito. Contém uma Safira-Dragão Translúcida entre as classes Crua a Lendária.
-51539	Cor Granatum (Perfeito)	Cor Draconis laranja. Categoria: Perfeito. Contém uma Granada-Dragão Translúcida entre as classes Crua a Lendária.
-51540	Cor Atrum (Perfeito)	Cor Draconis preto. Categoria: Perfeito. Contém uma Ónix-Dragão Translúcida entre as classes Crua a Lendária.
-51541	Cor Draconis (Reluzente)	Coração de dragão cristalino. Categoria: Reluzente. Contém uma Pedra do Dragão Translúcida entre as classes Talhada a Rara.
-51542	Cor Diamas (Reluzente)	Cor Draconis branco. Categoria: Reluzente. Contém um Diamante-Dragão Translúcido entre as classes Talhada a Rara.
-51543	Cor Rubinum (Reluzente)	Cor Draconis vermelho. Categoria: Reluzente. Contém um Rubi-Dragão Translúcido entre as classes Talhada a Rara.
-51544	Cor Jadeit (Reluzente)	Cor Draconis verde. Categoria: Reluzente. Contém uma Jade-Dragão Translúcida entre as classes Talhada a Rara.
-51545	Cor Saphirum (Reluzente)	Cor Draconis azul. Categoria: Reluzente. Contém uma Safira-Dragão Translúcida entre as classes Talhada a Rara.
-51546	Cor Granatum (Reluzente)	Cor Draconis laranja. Categoria: Reluzente. Contém uma Granada-Dragão Translúcida entre as classes Talhada a Rara.
-51547	Cor Atrum (Reluzente)	Cor Draconis preto. Categoria: Reluzente. Contém uma Ónix-Dragão Translúcida entre as classes Talhada a Rara.
-51548	Cor Draconis (Perfeito)	Coração de dragão cristalino. Categoria: Perfeito. Contém uma Pedra do Dragão Translúcida entre as classes Crua a Lendária.
-51549	Cor Draconis (Eterno)	Coração de dragão cristalino. Categoria: Eterno. Contém uma Pedra do Dragão Translúcida entre as classes Talhada a Antiga.
-51550	Cor Diamas (Eterno)	Cor Draconis branco. Categoria: Eterno. Contém um Diamante-Dragão Translúcido entre as classes Talhada a Antiga.
-51551	Cor Rubinum (Eterno)	Cor Draconis vermelho. Categoria: Eterno. Contém um Rubi-Dragão Translúcido entre as classes Talhada a Antiga.
-51552	Cor Jadeit (Eterno)	Cor Draconis verde. Categoria: Eterno. Contém uma Jade-Dragão Translúcida entre as classes Talhada a Antiga.
-51553	Cor Saphirum (Eterno)	Cor Draconis azul. Categoria: Eterno. Contém uma Safira-Dragão Translúcida entre as classes Talhada a Antiga.
-51554	Cor Granatum (Eterno)	Cor Draconis laranja. Categoria: Eterno. Contém uma Granada-Dragão Translúcida entre as classes Talhada a Antiga.
-51555	Cor Atrum (Eterno)	Cor Draconis preto. Categoria: Eterno. Contém uma Ónix-Dragão Translúcida entre as classes Talhada a Antiga.
-51556	Cor Diamas (Místico)	Cor Draconis branco. Categoria: Místico. Contém um Diamante-Dragão Translúcido entre as classes Talhada a Lendária.
-51557	Cor Rubinum (Místico)	Cor Draconis vermelho. Categoria: Místico. Contém um Rubi-Dragão Translúcido entre as classes Talhada a Lendária.
-51558	Cor Jadeit (Místico)	Cor Draconis verde. Categoria: Místico. Contém uma Jade-Dragão Translúcida entre as classes Talhada a Lendária.
-51559	Cor Saphirum (Místico)	Cor Draconis azul. Categoria: Místico. Contém uma Safira-Dragão Translúcida entre as classes Talhada a Lendária.
-51560	Cor Granatum (Místico)	Cor Draconis laranja. Categoria: Místico. Contém uma Granada-Dragão Translúcida entre as classes Talhada a Lendária.
-51561	Cor Atrum (Místico)	Cor Draconis preto. Categoria: Místico. Contém uma Ónix-Dragão Translúcida entre as classes Talhada a Lendária.
-51562	Cor Draconis (Épico)	Coração de dragão cristalino. Categoria: Épico. Contém uma Pedra do Dragão Translúcida entre as classes Rara a Antiga.
-51563	Cor Diamas (Épico)	Cor Draconis branco. Categoria: Épico. Contém um Diamante-Dragão Translúcido entre as classes Rara a Antiga.
-51564	Cor Rubinum (Épico)	Cor Draconis vermelho. Categoria: Épico. Contém um Rubi-Dragão Translúcido entre as classes Rara a Antiga.
-51565	Cor Jadeit (Épico)	Cor Draconis verde. Categoria: Épico. Contém uma Jade-Dragão Translúcida entre as classes Rara a Antiga.
-51566	Cor Saphirum (Épico)	Cor Draconis azul. Categoria: Épico. Contém uma Safira-Dragão Translúcida entre as classes Rara a Antiga.
-51567	Cor Granatum (Épico)	Cor Draconis laranja. Categoria: Épico. Contém uma Granada-Dragão Translúcida entre as classes Rara a Antiga.
-51568	Cor Atrum (Épico)	Cor Draconis preto. Categoria: Épico. Contém uma Ónix-Dragão Translúcida entre as classes Rara a Antiga.
-51569	Cor Draconis (Divino)	Coração de dragão cristalino. Categoria: Divino. Contém uma Pedra do Dragão Translúcida entre as classes Rara a Lendária.
-51570	Cor Diamas (Divino)	Cor Draconis branco. Categoria: Divino. Contém um Diamante-Dragão Translúcido entre as classes Rara a Lendária.
-51571	Cor Rubinum (Divino)	Cor Draconis vermelho. Categoria: Divino. Contém um Rubi-Dragão Translúcido entre as classes Rara a Lendária.
-51572	Cor Jadeit (Divino)	Cor Draconis verde. Categoria: Divino. Contém uma Jade-Dragão Translúcida entre as classes Rara a Lendária.
-51573	Cor Saphirum (Divino)	Cor Draconis azul. Categoria: Divino. Contém uma Safira-Dragão Translúcida entre as classes Rara a Lendária.
-51574	Cor Granatum (Divino)	Cor Draconis laranja. Categoria: Divino. Contém uma Granada-Dragão Translúcida entre as classes Rara a Lendária.
-51575	Cor Atrum (Divino)	Cor Draconis preto. Categoria: Divino. Contém uma Ónix-Dragão Translúcida entre as classes Rara a Lendária.
-51576	Cor Draconis+ (Normal)	Cor Draconis Poderoso. Categoria: Normal. Contém uma Pedra do Dragão entre as classes Crua a Talhada, com um grau de clareza aleatório.
-51577	Cor Diamas+ (Normal)	Cor Draconis Poderoso. Categoria: Normal. Contém um Diamante-Dragão entre as classes Crua a Talhada, com um grau de clareza aleatório.
-51578	Cor Rubinum+ (Normal)	Cor Draconis Poderoso. Categoria: Normal. Contém um Rubi-Dragão entre as classes Crua a Talhada, com um grau de clareza aleatório.
-51579	Cor Jadeit+ (Normal)	Cor Draconis Poderoso. Categoria: Normal. Contém uma Jade-Dragão entre as classes Crua a Talhada, com um grau de clareza aleatório.
-51580	Cor Saphirum+ (Normal)	Cor Draconis Poderoso. Categoria: Normal. Contém uma Safira-Dragão entre as classes Crua a Talhada, com um grau de clareza aleatório.
-51581	Cor Granatum+ (Normal)	Cor Draconis Poderoso. Categoria: Normal. Contém uma Granada-Dragão entre as classes Crua a Talhada, com um grau de clareza aleatório.
-51582	Cor Atrum+ (Normal)	Cor Draconis Poderoso. Categoria: Normal. Contém uma Ónix-Dragão entre as classes Crua a Talhada, com um grau de clareza aleatório.
-51583	Cor Draconis+ (Nobre)	Cor Draconis Poderoso. Categoria: Nobre. Contém uma Pedra do Dragão entre as classes Crua a Rara, com um grau de clareza aleatório.
-51584	Cor Diamas+ (Nobre)	Cor Draconis Poderoso. Categoria: Nobre. Contém um Diamante-Dragão entre as classes Crua a Rara, com um grau de clareza aleatório.
-51585	Cor Rubinum+ (Nobre)	Cor Draconis Poderoso. Categoria: Nobre. Contém um Rubi-Dragão entre as classes Crua a Rara, com um grau de clareza aleatório.
-51586	Cor Jadeit+ (Nobre)	Cor Draconis Poderoso. Categoria: Nobre. Contém uma Jade-Dragão entre as classes Crua a Rara, com um grau de clareza aleatório.
-51587	Cor Saphirum+ (Nobre)	Cor Draconis Poderoso. Categoria: Nobre. Contém uma Safira-Dragão entre as classes Crua a Rara, com um grau de clareza aleatório.
-51588	Cor Granatum+ (Nobre)	Cor Draconis Poderoso. Categoria: Nobre. Contém uma Granada-Dragão entre as classes Crua a Rara, com um grau de clareza aleatório.
-51589	Cor Atrum+ (Nobre)	Cor Draconis Poderoso. Categoria: Nobre. Contém uma Ónix-Dragão entre as classes Crua a Rara, com um grau de clareza aleatório.
-51590	Cor Draconis+ (Precioso)	Cor Draconis Poderoso. Categoria: Precioso. Contém uma Pedra do Dragão entre as classes Crua a Antiga, com um grau de clareza aleatório.
-51591	Cor Diamas+ (Precioso)	Cor Draconis Poderoso. Categoria: Precioso. Contém um Diamante-Dragão entre as classes Crua a Antiga, com um grau de clareza aleatório.
-51592	Cor Rubinum+ (Precioso)	Cor Draconis Poderoso. Categoria: Precioso. Contém um Rubi-Dragão entre as classes Crua a Antiga, com um grau de clareza aleatório.
-51593	Cor Jadeit+ (Precioso)	Cor Draconis Poderoso. Categoria: Precioso. Contém uma Jade-Dragão entre as classes Crua a Antiga, com um grau de clareza aleatório.
-51594	Cor Saphirum+ (Precioso)	Cor Draconis Poderoso. Categoria: Precioso. Contém uma Safira-Dragão entre as classes Crua a Antiga, com um grau de clareza aleatório.
-51595	Cor Granatum+ (Precioso)	Cor Draconis Poderoso. Categoria: Precioso. Contém uma Granada-Dragão entre as classes Crua a Antiga, com um grau de clareza aleatório.
-51596	Cor Atrum+ (Precioso)	Cor Draconis Poderoso. Categoria: Precioso. Contém uma Ónix-Dragão entre as classes Crua a Antiga, com um grau de clareza aleatório.
-51597	Cor Draconis+ (Perfeito)	Cor Draconis Poderoso. Categoria: Perfeito. Contém uma Pedra do Dragão entre as classes Crua a Lendária, com um grau de clareza aleatório.
-51598	Cor Diamas+ (Perfeito)	Cor Draconis Poderoso. Categoria: Perfeito. Contém um Diamante-Dragão entre as classes Crua a Lendária, com um grau de clareza aleatório.
-51599	Cor Rubinum+ (Perfeito)	Cor Draconis Poderoso. Categoria: Perfeito. Contém um Rubi-Dragão entre as classes Crua a Lendária, com um grau de clareza aleatório.
-51600	Cor Jadeit+ (Perfeito)	Cor Draconis Poderoso. Categoria: Perfeito. Contém uma Jade-Dragão entre as classes Crua a Lendária, com um grau de clareza aleatório.
-51601	Cor Saphirum+ (Perfeito)	Cor Draconis Poderoso. Categoria: Perfeito. Contém uma Safira-Dragão entre as classes Crua a Lendária, com um grau de clareza aleatório.
-51602	Cor Granatum+ (Perfeito)	Cor Draconis Poderoso. Categoria: Perfeito. Contém uma Granada-Dragão entre as classes Crua a Lendária, com um grau de clareza aleatório.
-51603	Cor Atrum+ (Perfeito)	Cor Draconis Poderoso. Categoria: Perfeito. Contém uma Ónix-Dragão entre as classes Crua a Lendária, com um grau de clareza aleatório.
-51604	Cor Draconis+ (Reluzente)	Cor Draconis Poderoso. Categoria: Reluzente. Contém uma Pedra do Dragão entre as classes Talhada a Rara, com um grau de clareza aleatório.
-51605	Cor Diamas+ (Reluzente)	Cor Draconis Poderoso. Categoria: Reluzente. Contém um Diamante-Dragão entre as classes Talhada a Rara, com um grau de clareza aleatório.
-51606	Cor Rubinum+ (Reluzente)	Cor Draconis Poderoso. Categoria: Reluzente. Contém um Rubi-Dragão entre as classes Talhada a Rara, com um grau de clareza aleatório.
-51607	Cor Jadeit+ (Reluzente)	Cor Draconis Poderoso. Categoria: Reluzente. Contém uma Jade-Dragão entre as classes Talhada a Rara, com um grau de clareza aleatório.
-51608	Cor Saphirum+ (Reluzente)	Cor Draconis Poderoso. Categoria: Reluzente. Contém uma Safira-Dragão entre as classes Talhada a Rara, com um grau de clareza aleatório.
-51609	Cor Granatum+ (Reluzente)	Cor Draconis Poderoso. Categoria: Reluzente. Contém uma Granada-Dragão entre as classes Talhada a Rara, com um grau de clareza aleatório.
-51610	Cor Atrum+ (Reluzente)	Cor Draconis Poderoso. Categoria: Reluzente. Contém uma Ónix-Dragão entre as classes Talhada a Rara, com um grau de clareza aleatório.
-51611	Cor Draconis+ (Eterno)	Cor Draconis Poderoso. Categoria: Eterno. Contém uma Pedra do Dragão entre as classes Talhada a Antiga, com um grau de clareza aleatório.
-51612	Cor Diamas+ (Eterno)	Cor Draconis Poderoso. Categoria: Eterno. Contém um Diamante-Dragão entre as classes Talhada a Antiga, com um grau de clareza aleatório.
-51613	Cor Rubinum+ (Eterno)	Cor Draconis Poderoso. Categoria: Eterno. Contém um Rubi-Dragão entre as classes Talhada a Antiga, com um grau de clareza aleatório.
-51614	Cor Jadeit+ (Eterno)	Cor Draconis Poderoso. Categoria: Eterno. Contém uma Jade-Dragão entre as classes Talhada a Antiga, com um grau de clareza aleatório.
-51615	Cor Saphirum+ (Eterno)	Cor Draconis Poderoso. Categoria: Eterno. Contém uma Safira-Dragão entre as classes Talhada a Antiga, com um grau de clareza aleatório.
-51616	Cor Granatum+ (Eterno)	Cor Draconis Poderoso. Categoria: Eterno. Contém uma Granada-Dragão entre as classes Talhada a Antiga, com um grau de clareza aleatório.
-51617	Cor Atrum+ (Eterno)	Cor Draconis Poderoso. Categoria: Eterno. Contém uma Ónix-Dragão entre as classes Talhada a Antiga, com um grau de clareza aleatório.
-51618	Cor Draconis+ (Místico)	Cor Draconis Poderoso. Categoria: Místico. Contém uma Pedra do Dragão entre as classes Talhada a Lendária, com um grau de clareza aleatório.
-51619	Cor Diamas+ (Místico)	Cor Draconis Poderoso. Categoria: Místico. Contém um Diamante-Dragão entre as classes Talhada a Lendária, com um grau de clareza aleatório.
-51620	Cor Rubinum+ (Místico)	Cor Draconis Poderoso. Categoria: Místico. Contém um Rubi-Dragão entre as classes Talhada a Lendária, com um grau de clareza aleatório.
-51621	Cor Jadeit+ (Místico)	Cor Draconis Poderoso. Categoria: Místico. Contém uma Jade-Dragão entre as classes Talhada a Lendária, com um grau de clareza aleatório.
-51622	Cor Saphirum+ (Místico)	Cor Draconis Poderoso. Categoria: Místico. Contém uma Safira-Dragão entre as classes Talhada a Lendária, com um grau de clareza aleatório.
-51623	Cor Granatum+ (Místico)	Cor Draconis Poderoso. Categoria: Místico. Contém uma Granada-Dragão entre as classes Talhada a Lendária, com um grau de clareza aleatório.
-51624	Cor Atrum+ (Místico)	Cor Draconis Poderoso. Categoria: Místico. Contém uma Ónix-Dragão entre as classes Talhada a Lendária, com um grau de clareza aleatório.
-51625	Cor Draconis+ (Épico)	Cor Draconis Poderoso. Categoria: Épico. Contém uma Pedra do Dragão entre as classes Rara a Antiga, com um grau de clareza aleatório.
-51626	Cor Diamas+ (Épico)	Cor Draconis Poderoso. Categoria: Épico. Contém um Diamante-Dragão entre as classes Rara a Antiga, com um grau de clareza aleatório.
-51627	Cor Rubinum+ (Épico)	Cor Draconis Poderoso. Categoria: Épico. Contém um Rubi-Dragão entre as classes Rara a Antiga, com um grau de clareza aleatório.
-51628	Cor Jadeit+ (Épico)	Cor Draconis Poderoso. Categoria: Épico. Contém uma Jade-Dragão entre as classes Rara a Antiga, com um grau de clareza aleatório.
-51629	Cor Saphirum+ (Épico)	Cor Draconis Poderoso. Categoria: Épico. Contém uma Safira-Dragão entre as classes Rara a Antiga, com um grau de clareza aleatório.
-51630	Cor Granatum+ (Épico)	Cor Draconis Poderoso. Categoria: Épico. Contém uma Granada-Dragão entre as classes Rara a Antiga, com um grau de clareza aleatório.
-51631	Cor Atrum+ (Épico)	Cor Draconis Poderoso. Categoria: Épico. Contém uma Ónix-Dragão entre as classes Rara a Antiga, com um grau de clareza aleatório.
-51632	Cor Draconis+ (Divino)	Cor Draconis Poderoso. Categoria: Divino. Contém uma Pedra do Dragão entre as classes Rara a Lendária, com um grau de clareza aleatório.
-51633	Cor Diamas+ (Divino)	Cor Draconis Poderoso. Categoria: Divino. Contém um Diamante-Dragão entre as classes Rara a Lendária, com um grau de clareza aleatório.
-51634	Cor Rubinum+ (Divino)	Cor Draconis Poderoso. Categoria: Divino. Contém um Rubi-Dragão entre as classes Rara a Lendária, com um grau de clareza aleatório.
-51635	Cor Jadeit+ (Divino)	Cor Draconis Poderoso. Categoria: Divino. Contém uma Jade-Dragão entre as classes Rara a Lendária, com um grau de clareza aleatório.
-51636	Cor Saphirum+ (Divino)	Cor Draconis Poderoso. Categoria: Divino. Contém uma Safira-Dragão entre as classes Rara a Lendária, com um grau de clareza aleatório.
-51637	Cor Granatum+ (Divino)	Cor Draconis Poderoso. Categoria: Divino. Contém uma Granada-Dragão entre as classes Rara a Lendária, com um grau de clareza aleatório.
-51638	Cor Atrum+ (Divino)	Cor Draconis Poderoso. Categoria: Divino. Contém uma Ónix-Dragão entre as classes Rara a Lendária, com um grau de clareza aleatório.
-51639	Baú do Dragão	O cofre azul-celeste contém onze Cor Draconis normais.
-51640	Baú do Dragão+	O cofre azul-celeste contém onze Cor Draconis poderosos de categoria "Normal", assim como um Feijão do Dragão Verde.
-51641	Baú do Dragão+ (Multi)	O cofre azul-celeste contém um Cor Draconis poderoso de cada cor, de categoria "Normal", assim como um Feijão do Dragão Verde.
-51642	Baú do Dragão (Multi)	O cofre azul-celeste contém um Cor Draconis normal de cada cor, assim como um Feijão do Dragão Verde.
-51643	Baú do Dragão Nobre	O cofre azul-celeste contém onze Cor Draconis nobres.
-51644	Baú do Dragão Nobre+	O cofre azul-celeste contém onze Cor Draconis poderosos de categoria "Nobre", assim como um Feijão do Dragão Verde.
-51645	Baú do Dragão N+ (Multi)	O cofre azul-celeste contém um Cor Draconis poderoso de cada cor, de categoria "Nobre", assim como um Feijão do Dragão Verde.
-51646	Baú do Dragão (Multi)	O cofre azul-celeste contém um Cor Draconis poderoso de cada cor, assim como um Feijão do Dragão Verde.
 52001	Javali Jovem (Selo)	O selo invoca o teu Javali Jovem. Depois de treinada, esta montada garante ao seu utilizador até 5% Forte contra Monstros.
 52002	Javali Jovem (Selo)	O selo invoca o teu Javali Jovem. Depois de treinada, esta montada aumenta até 5% a Experiência obtida.
 52003	Javali Jovem (Selo)	O selo invoca o teu Javali Jovem. Depois de treinada, esta montada aumenta até 500 a VD do seu utilizador.

@@ -1,11 +1,3 @@
-100000	Elixirul Timpului (S)	Umple timpul unei Pietre Dragon.
-100001	Elixirul Timpului (M)	Umple timpul unei Pietre Dragon.
-100002	Elixirul Timpului (L)	Umple timpul unei Pietre Dragon.
-100100	Clesti de Dragon	Unealta flositoare la cresterea sansei de succes in timpul inlocuirii Pietrei Dragon.
-100200	Clestii Timpului	Extrage timpul unei Pietre Dragon.
-100300	Fasole Dragon Verde	Fasolea magica creste nivelul Pietrei Dragon. Procesul de intarire poate esua.
-100400	Fasole Dragon Albastra	Fasolea magica creste sansa de succes a imbunatatirii unei Pietrei Dragon cu un nivel.
-100500	Fasole Dragon Roz	Sansa de succes a imbunatatirii unei Pietrei Dragon cu un nivel este cu 10% mai mare.
 11901	Smoking	Un costum barbatesc, elegant, ce poate fi purtat la nunta.
 11902	Smoking	Un costum barbatesc, elegant, ce poate fi purtat la nunta.
 11903	Rochie de mireasă	O rochie deosebită pe care o poartă o femeie la nunta ei.
@@ -227,7 +219,6 @@
 27995	Sticlă goală	O sticlă goală, intactă.
 27996	Sticlă cu otravă	O sticlă cu otravă care cauzează moartea.
 27997	Marmura Vitalitate	Glob care îţi reface câteva puncte de viaţă.
-27998	Tolbă de alchimie	Tolba uzată a unui alchimist ce ascunde înăuntrul ei secretele alchimiei, ferindu-le de privirile străinilor.
 27999	Geantă cu pietre-stafie	O geantă cu pietre-stafie. Poate să conţină pietre folosite la îmbunătăţirea obiectelor.
 29001	Scoică Iacob	Una dintre cele mai mari si mai gustoase midii. Are o carapace in forma de pieptane.
 29002	Scoică Iacob albastră	O scoica sidefata, stralucitoare cu tonuri de albastru.
@@ -418,7 +409,6 @@
 30267	Bucata de Medalie (3)	Al treilea fragment al Medaliei Eroilor
 30268	Bucata de Medalie (4)	Al patrulea fragment al Medaliei Eroilor
 30269	Bucata de Medalie (5)	Al cincilea fragment al Medaliei Eroilor
-30270	Ciob Piatra Dragon	Fragmentul unei Pietre Dragon.
 30311	Cheia Suflet Cristalizat	Cheia delicata cu Suflet Albastru Cristalizat deschide poarta etajului 2 din Catacomba Diavolului.
 30312	Totem Schimonosit	Simbolul de lemn cu o grimasa bine conturata te ajuta la deschiderea portii de la etajul 6 al Catacombei Diavolului.
 30315	Paine	Paine folosita in perioada postului.
@@ -1483,15 +1473,8 @@
 50215	Cufar de Halloween	Un cufar cu o fata infricosatoare de dovleac. Cu o scartaitura puternica acesta se deschide si poti descoperi ce se afla inauntru.
 50216	Vin Fiert	Bautura calda facuta din vin si mirodenii care iti ofera +10% viteza, +5% paguba si +10% experienta pentru 30 de minute.
 50249	Cufarul Triumfului	Cufarul contine un obiect ales la intamplare oferit recompensa tuturor Olimpicilor.
-50252	Cor Draconis	Inima cristalina a dragonului pastreaza in ea sufletul, Piatra Dragonului.
 50253		
 50254	Cufarul Intunericului	Acest cufar extrem de greu ascunde bogatiile considerate ca apartinand Natiunii Intunecate.
-50255	Cor Draconis (Brut)	Inima cristalina a dragonului pastreaza in ea sufletul, Piatra Dragonului.
-50256	Cor Draconis (Taiat)	Inima cristalina a dragonului pastreaza in ea sufletul, Piatra Dragonului.
-50257	Cor Draconis (Rar)	Inima cristalina a dragonului pastreaza in ea sufletul, Piatra Dragonului.
-50258	Cor Draconis (Antic)	Inima cristalina a dragonului pastreaza in ea sufletul, Piatra Dragonului.
-50259	Cor Draconis (Legendar)	Inima cristalina a dragonului pastreaza in ea sufletul, Piatra Dragonului.
-50260	Cor Draconis (Brut)	Inima cristalina a dragonului pastreaza in ea sufletul, Piatra Dragonului.
 50263	Pergament Personalizat	Aceasta actiune leaga un obiect la alegere de caracterul tau. Obiectele personalizate nu pot fi vandute, aruncate sau fermecate.
 50264	Pergam. Depersonalizat	Inlatura un obiect personalizat.
 50265	Balon de Aur	Mingea este rotunda si din aur.
@@ -1663,152 +1646,6 @@
 50910	Reteta pentru apa Hwal	Apa obtinuta din Radacina de Gango, Ciuperci Tue si Dude.
 51001	Fragment de Energie	Fragment pentru un Cristal de Energie. 30 de bucati pot fi topite si unite intr-un cristal.
 51002	Cristal de Energie	Cristalul iti mareste bonusurile pentru doua ore.
-51501	Cor Draconis (Brut)	Cristalul Inima de Dragon contine o Piatra Dragon aleatoare din clasa bruta.
-51502	Cor Draconis (Brut)	Cristalul Inima de Dragon contine o Piatra Dragon aleatoare din clasa bruta.
-51503	Cor Draconis (Normal)	Cristal Inima de Dragon. Rang: normal. Contine o Piatra Dragon mat din clasa brut catre taiat.
-51504	Cor Draconis (Nobil)	Cristal Inima de Dragon. Rang: nobil. Contine o Piatra Dragon mat din clasa brut catre rar.
-51505	Cor Draconis (Pretios)	Cristal Inima de Dragon. Rang: pretios. Contine o Piatra Dragon mat din clasa brut catre antic.
-51506	Cor Draconis (Mistic)	Cristal Inima de Dragon. Rang: mistic. Contine o Piatra Dragon mat din clasa taiat catre legendar.
-51507	Cor Draconis (Taiat)	Cristalul Inima de Dragon contine o Piatra Dragon aleatoare din clasa taiata.
-51508	Cor Draconis (Rar)	Cristalul Inima de Dragon contine o Piatra Dragon aleatoare din clasa rara.
-51509	Cor Draconis (Antic)	Cristalul Inima de Dragon contine o Piatra Dragon aleatoare din clasa antica.
-51510	Cor Draconis (Legendar)	Cristalul Inima de Dragon contine o Piatra Dragon aleatoare din clasa legendara.
-51511	Cor Diamas	Cor Draconis Alb. Contine un Diamant Dragon aleatoriu.
-51512	Cor Rubinum	Cor Draconis Rosu. Contine un Rubin Dragon aleatoriu.
-51513	Cor Jade	Cor Draconis Verde. Contine un Jad Dragon aleatoriu.
-51514	Cor Safir	Cor Draconis Albastru. Contine un Safir Dragon aleatoriu.
-51515	Cor Granat	Cor Draconis Oranj. Contine un Granat Dragon aleatoriu.
-51516	Cor Atrum	Cor Draconis Negru. Contine un Onyx Dragon aleatoriu.
-51517	Cor Diamas (Normal)	Cor Draconis Alb. Rang: normal. Contine un Diamant Dragon mat din clasa brut catre taiat.
-51518	Cor Rubinum (Normal)	Cor Draconis Rosu. Rang: normal. Contine un Rubin Dragon mat din clasa brut catre taiat.
-51519	Cor Jade (Normal)	Cor Draconis Verde. Rang: normal. Contine un Jad Dragon mat din clasa brut catre taiat.
-51520	Cor Safir (Normal)	Cor Draconis Albastru. Rang: normal. Contine un Safir Dragon mat din clasa brut catre taiat.
-51521	Cor Granat (Normal)	Cor Draconis Oranj. Rang: normal. Contine un Granat Dragon mat din clasa brut catre taiat.
-51522	Cor Atrum (Normal)	Cor Draconis Negru. Rang: normal. Contine un Onyx Dragon mat din clasa brut catre taiat.
-51523	Cor Diamas (Nobil)	Cor Draconis Alb. Rang: nobil. Contine un Diamant Dragon mat din clasa brut catre rar.
-51524	Cor Rubin (Nobil)	Cor Draconis Rosu. Rang: nobil. Contine un Rubin Dragon mat din clasa brut catre rar.
-51525	Cor Jade (Nobil)	Cor Draconis Verde. Rang: nobil. Contine un Jad Dragon mat din clasa brut catre rar.
-51526	Cor Safir (Nobil)	Cor Draconis Albastru. Rang: nobil. Contine un Safir Dragon mat din clasa brut catre rar.
-51527	Cor Granat (Nobil)	Cor Draconis Oranj. Rang: nobil. Contine un Granat Dragon mat din clasa brut catre rar.
-51528	Cor Atrum (Nobil)	Cor Draconis Negru. Rang: nobil. Contine un Onyx Dragon mat din clasa brut catre rar.
-51529	Cor Diamas (Pretios)	Cor Draconis Alb. Rang: pretios. Contine un Diamant Dragon mat din clasa brut catre antic.
-51530	Cor Rubin (Pretios)	Cor Draconis Rosu. Rang: pretios. Contine un Rubin Dragon mat din clasa brut catre antic.
-51531	Cor Jade (Pretios)	Cor Draconis Verde. Rang: pretios. Contine un Jad Dragon mat din clasa brut catre antic.
-51532	Cor Safit (Pretios)	Cor Draconis Albastru. Rang: pretios. Contine un Safir Dragon mat din clasa brut catre antic.
-51533	Cor Granat (Pretios)	Cor Draconis Oranj. Rang: pretios. Contine un Granat Dragon mat din clasa brut catre antic.
-51534	Cor Atrum (Pretios)	Cor Draconis Negru. Rang: pretios. Contine un Onyx Dragon mat din clasa brut catre antic.
-51535	Cor Diamas (Perfect)	Cor Draconis Alb. Rang: perfect. Contine un Diamant Dragon mat din clasa brut catre legendar.
-51536	Cor Rubinum+ (Perfect)	Cor Draconis Rosu. Rang: perfect. Contine un Rubin Dragon mat din clasa brut catre legendar.
-51537	Cor Jade (Perfect)	Cor Draconis Verde. Rang: perfect. Contine un Jad Dragon mat din clasa brut catre legendar.
-51538	Cor Safir (Perfect)	Cor Draconis Albastru. Rang: perfect. Contine un Safir Dragon mat din clasa brut catre legendar.
-51539	Cor Granat (Perfect)	Cor Draconis Oranj. Rang: perfect. Contine un Granat Dragon mat din clasa brut catre legendar.
-51540	Cor Atrum (Perfect)	Cor Draconis Negru. Rang: perfect. Contine un Onyx Dragon mat din clasa brut catre legendar.
-51541	Cor Draconis (Stralucit)	Cristal Inima de Dragon. Rang: stralucitor. Contine o Piatra Dragon mat din clasa taiat catre rar.
-51542	Cor Diamas (Stralucitor)	Cor Draconis Alb. Rang: stralucitor. Contine un Diamant Dragon mat din clasa taiat catre rar.
-51543	Cor Rubinum (Stralucitor)	Cor Draconis Rosu. Rang: stralucitor. Contine un Rubin Dragon mat din clasa taiat catre rar.
-51544	Cor Jade (Stralucitor)	Cor Draconis Verde. Rang: stralucitor. Contine un Jad Dragon mat din clasa taiat catre rar.
-51545	Cor Safir (Stralucitor)	Cor Draconis Albastru. Rang: stralucitor. Contine un Safir Dragon mat din clasa taiat catre rar.
-51546	Cor Granat (Stralucitor)	Cor Draconis Oranj. Rang: stralucitor. Contine un Granat Dragon mat din clasa taiat catre rar.
-51547	Cor Atrum (Stralucitor)	Cor Draconis Negru. Rang: stralucitor. Contine un Onyx Dragon mat din clasa taiat catre rar.
-51548	Cor Draconis (Perfect)	Cristal Inima de Dragon. Rang: perfect. Contine o Piatra Dragon mat din clasa brut catre legendar.
-51549	Cor Draconis (Etern)	Cristal Inima de Dragon. Rang: etern. Contine o Piatra Dragon mat din clasa taiat catre antic.
-51550	Cor Diamas (Etern)	Cor Draconis Alb. Rang: etern. Contine un Diamant Dragon mat din clasa taiat catre antic.
-51551	Cor Rubinum (Etern)	Cor Draconis Rosu. Rang: etern. Contine un Rubin Dragon mat din clasa taiat catre antic.
-51552	Cor Jade (Etern)	Cor Draconis Verde. Rang: etern. Contine un Jad Dragon mat din clasa taiat catre antic.
-51553	Cor Safir (Etern)	Cor Draconis Albastru. Rang: etern. Contine un Safir Dragon mat din clasa taiat catre antic.
-51554	Cor Granat (Etern)	Cor Draconis Oranj. Rang: etern. Contine un Granat Dragon mat din clasa taiat catre antic.
-51555	Cor Atrum (Etern)	Cor Draconis Negru. Rang: etern. Contine un Onyx Dragon mat din clasa taiat catre antic.
-51556	Cor Diamas (Mistic)	Cor Draconis Alb. Rang: mistic. Contine un Diamant Dragon mat din clasa taiat catre legendar.
-51557	Cor Rubinum (Mistic)	Cor Draconis Rosu. Rang: mistic. Contine un Rubin Dragon mat din clasa taiat catre legendar.
-51558	Cor Jade (Mistic)	Cor Draconis Verde. Rang: mistic. Contine un Jad Dragon mat din clasa taiat catre legendar.
-51559	Cor Safir (Mistic)	Cor Draconis Albastru. Rang: mistic. Contine un Safir Dragon mat din clasa taiat catre legendar.
-51560	Cor Granat (Mistic)	Cor Draconis Oranj. Rang: mistic. Contine un Granat Dragon mat din clasa taiat catre legendar.
-51561	Cor Atrum (Mistic)	Cor Draconis Negru. Rang: mistic. Contine un Onyx Dragon mat din clasa taiat catre legendar.
-51562	Cor Draconis (Epic)	Cristal Inima de Dragon. Rang: epic. Contine o Piatra Dragon mat din clasa rar catre antic.
-51563	Cor Diamas (Epic)	Cor Draconis Alb. Rang: epic. Contine un Diamant Dragon mat din clasa rar catre antic.
-51564	Cor Rubinum (Epic)	Cor Draconis Rosu. Rang: epic. Contine un Rubin Dragon mat din clasa rar catre antic.
-51565	Cor Jade (Epic)	Cor Draconis Verde. Rang: epic. Contine un Jad Dragon mat din clasa rar catre antic.
-51566	Cor Safir (Epic)	Cor Draconis Albastru. Rang: epic. Contine un Safir Dragon mat din clasa rar catre antic.
-51567	Cor Granat (Epic)	Cor Draconis Oranj. Rang: epic. Contine un Granat Dragon mat din clasa rar catre antic.
-51568	Cor Atrum (Epic)	Cor Draconis Negru. Rang: epic. Contine un Onyx Dragon mat din clasa rar catre antic.
-51569	Cor Draconis (Divin)	Cristal Inima de Dragon. Rang: divin. Contine o Piatra Dragon mat din clasa rar catre legendar.
-51570	Cor Diamas (Divin)	Cor Draconis Alb. Rang: divin. Contine un Diamant Dragon mat din clasa rar catre legendar.
-51571	Cor Rubinum (Divin)	Cor Draconis Rosu. Rang: divin. Contine un Rubin Dragon mat din clasa rar catre legendar.
-51572	Cor Jade (Divin)	Cor Draconis Verde. Rang: divin. Contine un Jad Dragon mat din clasa rar catre legendar.
-51573	Cor Safir (Divin)	Cor Draconis Albastru. Rang: divin. Contine un Safir Dragon mat din clasa rar catre legendar.
-51574	Cor Granat (Divin)	Cor Draconis Oranj. Rang: divin. Contine un Granat Dragon mat din clasa rar catre legendar.
-51575	Cor Atrum (Divin)	Cor Draconis Negru. Rang: divin. Contine un Onyx Dragon mat din clasa rar catre legendar.
-51576	Cor Draconis+ (Normal)	Cor Draconis Puternic. Rang: normal. Contine o Piatra Dragon din clasa brut catre taiat cu un grad de claritate aleatoriu.
-51577	Cor Diamas+ (Normal)	Cor Draconis Puternic. Rang: normal. Contine un Diamant Dragon din clasa brut catre taiat cu un grad de claritate aleatoriu.
-51578	Cor Rubin+ (Normal)	Cor Draconis Puternic. Rang: normal. Contine un Rubin Dragon din clasa brut catre taiat cu un grad de claritate aleatoriu.
-51579	Cor Jade+ (Normal)	Cor Draconis Puternic. Rang: normal. Contine un Jad Dragon din clasa brut catre taiat cu un grad de claritate aleatoriu.
-51580	Cor Safir+ (Normal)	Cor Draconis Puternic. Rang: normal. Contine un Safir Dragon din clasa brut catre taiat cu un grad de claritate aleatoriu.
-51581	Cor Granat+ (Normal)	Cor Draconis Puternic. Rang: normal. Contine un Granat Dragon din clasa brut catre taiat cu un grad de claritate aleatoriu.
-51582	Cor Atrum+ (Normal)	Cor Draconis Puternic. Rang: normal. Contine un Onyx Dragon din clasa brut catre taiat cu un grad de claritate aleatoriu.
-51583	Cor Draconis+ (Nobil)	Cor Draconis Puternic. Rang: nobil. Contineo Piatra Dragon din clasa brut catre rar cu un grad de claritate aleatoriu.
-51584	Cor Diamas+ (Nobil)	Cor Draconis Puternic. Rang: nobil. Contine un Diamant Dragon din clasa brut catre rar cu un grad de claritate aleatoriu.
-51585	Cor Rubin+ (Nobil)	Cor Draconis Puternic. Rang: nobil. Contine un Rubin Dragon din clasa brut catre rar cu un grad de claritate aleatoriu.
-51586	Cor Jade+ (Nobil)	Cor Draconis Puternic. Rang: nobil. Contine un Jad Dragon din clasa brut catre rar cu un grad de claritate aleatoriu.
-51587	Cor Safir+ (Nobil)	Cor Draconis Puternic. Rang: nobil. Contine un Safir Dragon din clasa brut catre rar cu un grad de claritate aleatoriu.
-51588	Cor Granat+ (Nobil)	Cor Draconis Puternic. Rang: nobil. Contine un Granat Dragon din clasa brut catre rar cu un grad de claritate aleatoriu.
-51589	Cor Atrum+ (Nobil)	Cor Draconis Puternic. Rang: nobil. Contine un Onyx Dragon din clasa brut catre rar cu un grad de claritate aleatoriu.
-51590	Cor Draconis+ (Pretios)	Cor Draconis Puternic. Rang: pretios. Contine o Piatra Dragon din clasa brut catre antic cu un grad de claritate aleatoriu.
-51591	Cor Diamas+ (Pretios)	Cor Draconis Puternic. Rang: pretios. Contine un Diamant Dragon din clasa brut catre antic cu un grad de claritate aleatoriu.
-51592	Cor Rubinum+ (Pretios)	Cor Draconis Puternic. Rang: pretios. Contine un Rubin Dragon din clasa brut catre antic cu un grad de claritate aleatoriu.
-51593	Cor Rubinum+ (Pretios)	Cor Draconis Puternic. Rang: pretios. Contine un Jad Dragon din clasa brut catre antic cu un grad de claritate aleatoriu.
-51594	Cor Safir+ (Pretios)	Cor Draconis Puternic. Rang: pretios. Contine un Safir Dragon din clasa brut catre antic cu un grad de claritate aleatoriu.
-51595	Cor Granat+ (Pretios)	Cor Draconis Puternic. Rang: pretios. Contine un Granat Dragon din clasa brut catre antic cu un grad de claritate aleatoriu.
-51596	Cor Atrum+ (Pretios)	Cor Draconis Puternic. Rang: pretios. Contine un Onyx Dragon din clasa brut catre antic cu un grad de claritate aleatoriu.
-51597	Cor Draconis+ (Perfect)	Cor Draconis Puternic. Rang: perfect. Contine o Piatra Dragon din clasa brut catre legendar cu un grad de claritate aleatoriu.
-51598	Cor Diamas+ (Perfect)	Cor Draconis Puternic. Rang: perfect. Contine un Diamant Dragon din clasa brut catre legendar cu un grad de claritate aleatoriu.
-51599	Cor Rubinum+ (Perfect)	Cor Draconis Puternic. Rang: perfect. Contine un Rubin Dragon din clasa brut catre legendar cu un grad de claritate aleatoriu.
-51600	Cor Jade+ (Perfect)	Cor Draconis Puternic. Rang: perfect. Contine un Jad Dragon din clasa brut catre legendar cu un grad de claritate aleatoriu.
-51601	Cor Safir+ (Perfect)	Cor Draconis Puternic. Rang: perfect. Contine un Safir Dragon din clasa brut catre legendar cu un grad de claritate aleatoriu.
-51602	Cor Granat+ (Perfect)	Cor Draconis Puternic. Rang: perfect. Contine un Granat Dragon din clasa brut catre legendar cu un grad de claritate aleatoriu.
-51603	Cor Atrum+ (Perfect)	Cor Draconis Puternic. Rang: perfect. Contine un Onyx Dragon din clasa brut catre legendar cu un grad de claritate aleatoriu.
-51604	Cor Draconis+ (Straluci)	Cor Draconis Puternic. Rang: stralucitor. Contine o Piatra Dragon din clasa taiat catre rar cu un grad de claritate aleatoriu.
-51605	Cor Diamas+ (Stralucitor)	Cor Draconis Puternic. Rang: stralucitor. Contine un Diamant Dragon din clasa taiat catre rar cu un grad de claritate aleatoriu.
-51606	Cor Rubinum+ (Stralucit)	Cor Draconis Puternic. Rang: stralucitor. Contine un Rubin Dragon din clasa taiat catre rar cu un grad de claritate aleatoriu.
-51607	Cor Jade+ (Stralucitor)	Cor Draconis Puternic. Rang: stralucitor. Contine un Jad Dragon din clasa taiat catre rar cu un grad de claritate aleatoriu.
-51608	Cor Safir+ (Stralucitor)	Cor Draconis Puternic. Rang: stralucitor. Contine un Safir Dragon din clasa taiat catre rar cu un grad de claritate aleatoriu.
-51609	Cor Granat+ (Stralucitor)	Cor Draconis Puternic. Rang: stralucitor. Contine un Granat Dragon din clasa taiat catre rar cu un grad de claritate aleatoriu.
-51610	Cor Atrum+ (Stralucitor)	Cor Draconis Puternic. Rang: stralucitor. Contine un Onyx Dragon din clasa taiat catre rar cu un grad de claritate aleatoriu.
-51611	Cor Draconis+ (Etern)	Cor Draconis Puternic. Rang: etern. Contine o Piatra Dragon din clasa taiat catre antic cu un grad de claritate aleatoriu.
-51612	Cor Diamas+ (Etern)	Cor Draconis Puternic. Rang: etern. Contine un Diamant Dragon din clasa taiat catre antic cu un grad de claritate aleatoriu.
-51613	Cor Rubinum+ (Etern)	Cor Draconis Puternic. Rang: etern. Contine un Rubin Dragon din clasa taiat catre antic cu un grad de claritate aleatoriu.
-51614	Cor Jade+ (Etern)	Cor Draconis Puternic. Rang: etern. Contine un Jad Dragon din clasa taiat catre antic cu un grad de claritate aleatoriu.
-51615	Cor Safir+ (Etern)	Cor Draconis Puternic. Rang: entern. Contine un Safir Dragon din clasa taiat catre antic cu un grad de claritate aleatoriu.
-51616	Cor Granat+ (Etern)	Cor Draconis Puternic. Rang: entern. Contine un Granat Dragon din clasa taiat catre antic cu un grad de claritate aleatoriu.
-51617	Cor Atrum+ (Etern)	Cor Draconis Puternic. Rang: etern. Contine un Onyx Dragon din clasa taiat catre antic cu un grad de claritate aleatoriu.
-51618	Cor Draconis+ (Mistic)	Cor Draconis Puternic. Rang: mistic. Contine o Piatra Dragon din clasa taiat catre legendar cu un grad de claritate aleatoriu.
-51619	Cor Diamas+ (Mistic)	Cor Draconis Puternic. Rang: mistic. Contine un Diamant Dragon din clasa taiat catre legendar cu un grad de claritate aleatoriu.
-51620	Cor Rubinum+ (Mistic)	Cor Draconis Puternic. Rang: mistic. Contine un Rubin Dragon din clasa taiat catre legendar cu un grad de claritate aleatoriu.
-51621	Cor Jade+ (Mistic)	Cor Draconis Puternic. Rang: mistic. Contine un Jad Dragon din clasa taiat catre legendar cu un grad de claritate aleatoriu.
-51622	Cor Safir+ (Mistic)	Cor Draconis Puternic. Rang: mistic. Contine un Safir Dragon din clasa taiat catre legendar cu un grad de claritate aleatoriu.
-51623	Cor Granat+ (Mistic)	Cor Draconis Puternic. Rang: mistic. Contine un Granat Dragon din clasa taiat catre legendar cu un grad de claritate aleatoriu.
-51624	Cor Atrum+ (Mistic)	Cor Draconis Puternic. Rang: mistic. Contine un Onyx Dragon din clasa taiat catre legendar cu un grad de claritate aleatoriu.
-51625	Cor Draconis+ (Epic)	Cor Draconis Puternic. Rang: epic. Contine o Piatra Dragon din clasa rar catre antic cu un grad de claritate aleatoriu.
-51626	Cor Diamas+ (Epic)	Cor Draconis Puternic. Rang: epic. Contine un Diamant Dragon din clasa rar catre antic cu un grad de claritate aleatoriu.
-51627	Cor Rubinum+ (Epic)	Cor Draconis Puternic. Rang: epic. Contine un Rubin Dragon din clasa rar catre antic cu un grad de claritate aleatoriu.
-51628	Cor Jade+ (Epic)	Cor Draconis Puternic. Rang: epic. Contine un Jad Dragon din clasa rar catre antic cu un grad de claritate aleatoriu.
-51629	Cor Safir+ (Epic)	Cor Draconis Puternic. Rang: epic. Contine un Safir Dragon din clasa rar catre antic cu un grad de claritate aleatoriu.
-51630	Cor Granat+ (Epic)	Cor Draconis Puternic. Rang: epic. Contine un Granat Dragon din clasa rar catre antic cu un grad de claritate aleatoriu.
-51631	Cor Atrum+ (Epic)	Cor Draconis Puternic. Rang: epic. Contine un Onyx Dragon din clasa rar catre antic cu un grad de claritate aleatoriu.
-51632	Cor Draconis+ (Divin)	Cor Draconis Puternic. Rang: divin. Contine o Piatra Dragon din clasa rar catre legendar cu un grad de claritate aleatoriu.
-51633	Cor Diamas+ (Divin)	Cor Draconis Puternic. Rang: divin. Contine un Diamant Dragon din clasa rar catre legendar cu un grad de claritate aleatoriu.
-51634	Cor Rubinum+ (Divin)	Cor Draconis Puternic. Rang: divin. Contine un Rubin Dragon din clasa rar catre legendar cu un grad de claritate aleatoriu.
-51635	Cor Jade+ (Divin)	Cor Draconis Puternic. Rang: divin. Contine un Jad Dragon din clasa rar catre legendar cu un grad de claritate aleatoriu.
-51636	Cor Safir+ (Divin)	Cor Draconis Puternic. Rang: divin. Contine un Safir Dragon din clasa rar catre legendar cu un grad de claritate aleatoriu.
-51637	Cor Granat+ (Divin)	Cor Draconis Puternic. Rang: divin. Contine un Granat Dragon din clasa rar catre legendar cu un grad de claritate aleatoriu.
-51638	Cor Atrum+ (Divin)	Cor Draconis Puternic. Rang: divin. Contine un Onyx Deagon din clasa rar catre legenda cu un grad de claritate aleatoriu.
-51639	Cufar Dragon	Cufarul albastru azuriu contine unsprezece Cor Draconis normal.
-51640	Cufar Dragon+	Cufarul albastru azuriu contine unsprezece Cor Draconis de rang "normal" dar si Fasole Dragon Verde.
-51641	Cufar Dragon+ (MultiCol)	Cufarul albastru azuriu contine un Cor Draconis in fiecare culoare de rang "normal" dar si Fasole Dragon Verde.
-51642	Cufar Dragon (MultiCol)	Cufarul albastru azuriu contine un Cor Draconis normal in fiecare culoare dar si Fasole Dragon Verde.
-51643	Cufar Dragon Nobil	Cufarul albastru azuriu contine unsprezece Cor Draconis nobil.
-51644	Cufar Dragon Nobil+	Cufarul albastru azuriu contine unsprezece Cor Draconis de rang "nobil" in fiecare culoare dar si Fasole Dragon Verde.
-51645	Cuf Drag Nobil+ (MultiC)	Cufarul albastru azuriu contine un Cor Draconis de rang "nobil" in fiecare culoare dar si Fasole Dragon Verde.
-51646	Cuf Drag Nobil (MultiC)	Cufarul albastru azuriu contine un Cor Draconis nobil in fiecare culoare dar si Fasole Dragon Verde.
 52001	Mistret Salb Mic (sig)	Sigiliul foloseste la chemarea Mistretului Salbatic Mic. Dupa antrenamentul de lupta, acesta iti va oferi pana la 5% mai multa putere impotriva monstrilor.
 52002	Mistret Salb Mic (sig)	Sigiliul foloseste la chemarea Mistretului Salbatic Mic. Dupa antrenamentul de lupta, acesta iti va oferi pana la 5% mai multa colectare de experienta.
 52003	Mistret Salb Mic (sig)	Sigiliul foloseste la chemarea Mistretului Salbatic Mic. Dupa antrenamentul de lupta, acesta iti va oferi pana la 500 mai multe PV.

@@ -94,19 +94,19 @@ window = {
 										{"index":item.EQUIPMENT_BELT, "x":39, "y":106, "width":32, "height":32},
 									),
 						},
-						## Dragon Soul Button
+						## Item Shop
 						{
-							"name" : "DSSButton",
+							"name" : "ItemShopButton",
 							"type" : "button",
 
 							"x" : 114,
 							"y" : 107,
 
-							"tooltip_text" : uiScriptLocale.TASKBAR_DRAGON_SOUL,
+							"tooltip_text" : "Nesne Market" if uiScriptLocale.LOCALE_UISCRIPT_PATH.lower().find("/tr/") >= 0 else "Item Shop",
 
-							"default_image" : "d:/ymir work/ui/dragonsoul/dss_inventory_button_01.tga",
-							"over_image" : "d:/ymir work/ui/dragonsoul/dss_inventory_button_02.tga",
-							"down_image" : "d:/ymir work/ui/dragonsoul/dss_inventory_button_03.tga",
+							"default_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_01.tga",
+							"over_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_02.tga",
+							"down_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_03.tga",
 						},
 						## MallButton
 						{
@@ -116,7 +116,7 @@ window = {
 							"x" : 118,
 							"y" : 148,
 
-							"tooltip_text" : uiScriptLocale.MALL_TITLE,
+							"tooltip_text" : "Market Teslimati" if uiScriptLocale.LOCALE_UISCRIPT_PATH.lower().find("/tr/") >= 0 else "Item Shop Delivery",
 
 							"default_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_01.tga",
 							"over_image" : "d:/ymir work/ui/game/TaskBar/Mall_Button_02.tga",

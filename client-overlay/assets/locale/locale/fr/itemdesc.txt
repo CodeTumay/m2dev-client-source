@@ -1,11 +1,3 @@
-100000	Élixir temporel (p)	Recharge la durée d'action d'une pierre-dragon.
-100001	Élixir temporel (m)	Recharge la durée d'action d'une pierre-dragon.
-100002	Élixir temporel (g)	Recharge la durée d'action d'une pierre-dragon.
-100100	Pince-dragon	Un outil utile qui augmente vos chances de réussir à dessertir une pierre-dragon.
-100200	Pince temporelle	Aspire la durée d'action d'une pierre-dragon.
-100300	Haricot-dragon vert	Ce haricot magique augmente le niveau de votre pierre-dragon. Le renforcement peut toutefois échouer.
-100400	Haricot-dragon bleu	Ce haricot magique accroît la probabilité que l'amélioration d'un niveau d'une pierre-dragon réussisse.
-100500	Haricot-dragon rose	La probabilité que l'amélioration d'un niveau de la pierre-dragon réussisse est 10 % plus élevée.
 11901	Smoking	Un costume noir pour un homme se rendant à un mariage.
 11902	Smoking	Un costume noir pour un homme se rendant à un mariage.
 11903	Robe de mariée	Une robe extraordinaire pour une femme se rendant à un mariage.
@@ -181,7 +173,6 @@
 27995	Bouteille vide	Une bouteille vide.
 27996	Fiole de poison	Son utilisation est mortelle.
 27997	Orbe vital	Un orbe régénérant quelques points de vie.
-27998	Sacoche d'Alchimiste	Une sacoche d'Alchimiste.
 27999	Bourse Pierre d'Esprit	Une bourse contenant une Pierre d'Esprit.
 29001	Coquillage	Une des moules les plus grandes et délicieuses. Elle a une coquille en forme de peigne.
 29002	Coquillage bleu	La couche de nacre de cette coquille scintille avec une nuance dans les tons bleus.
@@ -372,7 +363,6 @@
 30267	Morceau de médaille (3)	Le troisième morceau d'une médaille de héros
 30268	Morceau de médaille (4)	Le quatrième morceau d'une médaille de héros
 30269	Morceau de médaille (5)	Le cinquième morceau d'une médaille de héros
-30270	Fragment de pierre-dragon	Le fragment d'une pierre-dragon rarissime.
 30311	Clé à cristal d'âme	Cette clé en filigrane enchâssée d'un cristal d'âme bleuté ouvre la porte du deuxième étage des Catacombes du Diable.
 30312	Totem grimace	Cette tablette en bois gravée de grimaces sert de clé au sixième étage des Catacombes du Diable.
 30315		
@@ -1231,15 +1221,8 @@
 50215	Coffre d'Halloween	Un coffre décoré avec une tête de citrouille. Le couvercle s'ouvre avec un grincement comparable à un ricanement et révèle son contenu.
 50216	Vin chaud	Une boisson chaude à base de vin et d'épices qui vous confère +10 % de vitesse, +5 % de dégâts et +10 % d'expérience pendant 30 minutes.
 50249	Coffre du triomphe	Ce coffre contient un objet aléatoire en récompense pour tous les athlètes olympiques.
-50252	Cor Draconis	Le cœur cristallin du dragon renferme son âme, sa pierre-dragon.
 50253		
 50254	Coffre de l'obscurité	Ce coffre très lourd abrite les richesses de la Nation Obscure qu'on croyait perdues.
-50255	Cor Draconis (brut)	Le cœur cristallin du dragon renferme son âme, sa pierre-dragon.
-50256	Cor Draconis (taillé)	Le cœur cristallin du dragon renferme son âme, sa pierre-dragon.
-50257	Cor Draconis (rare)	Le cœur cristallin du dragon renferme son âme, sa pierre-dragon.
-50258	Cor Draconis (antique)	Le cœur cristallin du dragon renferme son âme, sa pierre-dragon.
-50259	Cor Draconis (légend.)	Le cœur cristallin du dragon renferme son âme, sa pierre-dragon.
-50260	Cor Draconis (brut)	Le cœur cristallin du dragon renferme son âme, sa pierre-dragon.
 50300	Livre de compétence	Augmente les compétences de maître.
 50301	L'Art de guerre Sun-Zi	Le premier des trois livres sur l'art de la guerre. Il augmente le commandement de celui qui le possède. Le livre disparaît après avoir été lu.
 50302	L'Art de guerre Wu-Zi	Le deuxième des trois livres sur l'art de la guerre. Il augmente le commandement de celui qui le possède. Le livre disparaît après avoir été lu.
@@ -1396,152 +1379,6 @@
 50910	Recette d'eau de Hwal	Cela décrit la recette exacte de fabrication  de l'eau faite à partir de Sirop de racine de Gagno, de champignon Tue et de mûre.
 51001	Fragment d'énergie	Fragment d'un cristal d'énergie. Il en faut 30 pour fabriquer un cristal.
 51002	Cristal d'énergie	Ce cristal augmente vos bonus pendant deux heures.
-51501	Cor Draconis (brut)	Ce cœur de dragon cristallin contient une pierre-dragon déterminée au hasard de classe brute.
-51502	Cor Draconis (brut)	Ce cœur de dragon cristallin contient une pierre-dragon déterminée au hasard de classe brute.
-51503	Cor Draconis (normal)	Cœur de dragon cristallin de rang normal. Contient une pierre-dragon mate de classe brute à taillée.
-51504	Cor Draconis (noble)	Cœur de dragon cristallin de rang noble. Contient une pierre-dragon mate de classe brute à rare.
-51505	Cor Draconis (précieux)	Cœur de dragon cristallin de rang précieux. Contient une pierre-dragon mate de classe brute à antique.
-51506	Cor Draconis (mythique)	Cœur de dragon cristallin de rang mythique. Contient une pierre-dragon mate de classe taillée à légendaire.
-51507	Cor Draconis (taillé)	Ce cœur de dragon cristallin contient une pierre-dragon déterminée au hasard de classe taillée.
-51508	Cor Draconis (rare)	Ce cœur de dragon cristallin contient une pierre-dragon déterminée au hasard de classe rare.
-51509	Cor Draconis (antique)	Ce cœur de dragon cristallin contient une pierre-dragon déterminée au hasard de classe antique.
-51510	Cor Draconis (légendaire)	Ce cœur de dragon cristallin contient une pierre-dragon déterminée au hasard de classe légendaire.
-51511	Cor Diamas	Cor Draconis blanc contenant un diamant-dragon déterminé au hasard.
-51512	Cor Rubinum	Cor Draconis rouge contenant un rubis-dragon déterminé au hasard.
-51513	Cor Jadeit	Cor Draconis vert contenant un jade-dragon déterminé au hasard.
-51514	Cor Saphirum	Cor Draconis bleu contenant un saphir-dragon déterminé au hasard.
-51515	Cor Granatum	Cor Draconis orange contenant un grenat-dragon déterminé au hasard.
-51516	Cor Atrum	Cor Draconis noir contenant un onyx-dragon déterminé au hasard.
-51517	Cor Diamas (normal)	Cor Draconis blanc de rang normal. Contient un diamant-dragon mate de classe brute à taillée.
-51518	Cor Rubinum (normal)	Cor Draconis rouge de rang normal. Contient un rubis-dragon mate de classe brute à taillée.
-51519	Cor Jadeit (normal)	Cor Draconis vert de rang normal. Contient un jade-dragon mate de classe brute à taillée.
-51520	Cor Saphirum (normal)	Cor Draconis bleu de rang normal. Contient un saphir-dragon mate de classe brute à taillée.
-51521	Cor Granatum (normal)	Cor Draconis orange de rang normal. Contient un grenat-dragon mate de classe brute à taillée.
-51522	Cor Atrum (normal)	Cor Draconis noir de rang normal. Contient un onyx-dragon mate de classe brute à taillée.
-51523	Cor Diamas (noble)	Cor Draconis blanc de rang noble. Contient un diamant-dragon mate de classe brute à rare.
-51524	Cor Rubinum (noble)	Cor Draconis rouge de rang noble. Contient un rubis-dragon mate de classe brute à rare.
-51525	Cor Jadeit (noble)	Cor Draconis vert de rang noble. Contient un jade-dragon mate de classe brute à rare.
-51526	Cor Saphirum (noble)	Cor Draconis bleu de rang noble. Contient un saphir-dragon mate de classe brute à rare.
-51527	Cor Granatum (noble)	Cor Draconis orange de rang noble. Contient un grenat-dragon mate de classe brute à rare.
-51528	Cor Atrum (noble)	Cor Draconis noir de rang noble. Contient un onyx-dragon mate de classe brute à rare.
-51529	Cor Diamas (précieux)	Cor Draconis blanc de rang précieux. Contient un diamant-dragon mate de classe brute à antique.
-51530	Cor Rubinum (précieux)	Cor Draconis rouge de rang précieux. Contient un rubis-dragon mate de classe brute à antique.
-51531	Cor Jadeit (précieux)	Cor Draconis vert de rang précieux. Contient un jade-dragon mate de classe brute à antique.
-51532	Cor Saphirum (précieux)	Cor Draconis bleu de rang précieux. Contient un saphir-dragon mate de classe brute à antique.
-51533	Cor Granatum (précieux)	Cor Draconis orange de rang précieux. Contient un grenat-dragon mate de classe brute à antique.
-51534	Cor Atrum (précieux)	Cor Draconis noir de rang précieux. Contient un onyx-dragon mate de classe brute à antique.
-51535	Cor Diamas (pur)	Cor Draconis blanc de rang pur. Contient un diamant-dragon mate de classe brute à légendaire.
-51536	Cor Rubinum (pur)	Cor Draconis rouge de rang pur. Contient un rubis-dragon mate de classe brute à légendaire.
-51537	Cor Jadeit (pur)	Cor Draconis vert de rang pur. Contient un jade-dragon mate de classe brute à légendaire.
-51538	Cor Saphirum (pur)	Cor Draconis bleu de rang pur. Contient un saphir-dragon mate de classe brute à légendaire.
-51539	Cor Granatum (pur)	Cor Draconis orange de rang pur. Contient un grenat-dragon mate de classe brute à légendaire.
-51540	Cor Atrum (pur)	Cor Draconis noir de rang pur. Contient un onyx-dragon mate de classe brute à légendaire.
-51541	Cor Draconis (brillant)	Cœur de dragon cristallin de rang brillant. Contient une pierre-dragon mate de classe taillée à rare.
-51542	Cor Diamas (brillant)	Cor Draconis blanc de rang brillant. Contient un diamant-dragon mate de classe taillée à rare.
-51543	Cor Rubinum (brillant)	Cor Draconis rouge de rang brillant. Contient un rubis-dragon mate de classe taillée à rare.
-51544	Cor Jadeit (brillant)	Cor Draconis vert de rang brillant. Contient un jade-dragon mate de classe taillée à rare.
-51545	Cor Saphirum (brillant)	Cor Draconis bleu de rang brillant. Contient un saphir-dragon mate de classe taillée à rare.
-51546	Cor Granatum (brillant)	Cor Draconis orange de rang brillant. Contient un grenat-dragon mate de classe taillée à rare.
-51547	Cor Atrum (brillant)	Cor Draconis noir de rang brillant. Contient un onyx-dragon mate de classe taillée à rare.
-51548	Cor Draconis (pur)	Cœur de dragon cristallin de rang pur. Contient une pierre-dragon mate de classe brute à légendaire.
-51549	Cor Draconis (éternel)	Cœur de dragon cristallin de rang éternel. Contient une pierre-dragon mate de classe taillée à antique.
-51550	Cor Diamas (éternel)	Cor Draconis blanc de rang éternel. Contient un diamant-dragon mate de classe taillée à antique.
-51551	Cor Rubinum (éternel)	Cor Draconis rouge de rang éternel. Contient un rubis-dragon mate de classe taillée à antique.
-51552	Cor Jadeit (éternel)	Cor Draconis vert de rang éternel. Contient un jade-dragon mate de classe taillée à antique.
-51553	Cor Saphirum (éternel)	Cor Draconis bleu de rang éternel. Contient un saphir-dragon mate de classe taillée à antique.
-51554	Cor Granatum (éternel)	Cor Draconis orange de rang éternel. Contient un grenat-dragon mate de classe taillée à antique.
-51555	Cor Atrum (éternel)	Cor Draconis noir de rang éternel. Contient un onyx-dragon mate de classe taillée à antique.
-51556	Cor Diamas (mythique)	Cor Draconis blanc de rang mythique. Contient un diamant-dragon mate de classe taillée à légendaire.
-51557	Cor Rubinum (mythique)	Cor Draconis rouge de rang mythique. Contient un rubis-dragon mate de classe taillée à légendaire.
-51558	Cor Jadeit (mythique)	Cor Draconis vert de rang mythique. Contient un jade-dragon mate de classe taillée à légendaire.
-51559	Cor Saphirum (mythique)	Cor Draconis bleu de rang mythique. Contient un saphir-dragon mate de classe taillée à légendaire.
-51560	Cor Granatum (mythique)	Cor Draconis oragne de rang mythique. Contient un grenat-dragon mate de classe taillée à légendaire.
-51561	Cor Atrum (mythique)	Cor Draconis noir de rang mythique. Contient un onyx-dragon mate de classe taillée à légendaire.
-51562	Cor Draconis (épique)	Cœur de dragon cristallin de rang épique. Contient une pierre-dragon mate de classe rare à antique.
-51563	Cor Diamas (épique)	Cor Draconis blanc de rang épique. Contient un diamant-dragon mate de classe rare à antique.
-51564	Cor Rubinum (épique)	Cor Draconis rouge de rang épique. Contient un rubis-dragon mate de classe rare à antique.
-51565	Cor Jadeit (épique)	Cor Draconis vert de rang épique. Contient un jade-dragon mate de classe rare à antique.
-51566	Cor Saphirum (épique)	Cor Draconis bleu de rang épique. Contient un saphir-dragon mate de classe rare à antique.
-51567	Cor Granatum (épique)	Cor Draconis orange de rang épique. Contient un grenat-dragon mate de classe rare à antique.
-51568	Cor Atrum (épique)	Cor Draconis noir de rang épique. Contient un onyx-dragon mate de classe rare à antique.
-51569	Cor Draconis (divin)	Cœur de dragon cristallin de rang divin. Contient une pierre-dragon mate de classe rare à légendaire.
-51570	Cor Diamas (divin)	Cor Draconis blanc de rang divin. Contient un diamant-dragon mate de classe rare à légendaire.
-51571	Cor Rubinum (divin)	Cor Draconis rouge de rang divin. Contient un rubis-dragon mate de classe rare à légendaire.
-51572	Cor Jadeit (divin)	Cor Draconis vert de rang divin. Contient un jade-dragon mate de classe rare à légendaire.
-51573	Cor Saphirum (divin)	Cor Draconis bleu de rang divin. Contient un saphir-dragon mate de classe rare à légendaire.
-51574	Cor Granatum (divin)	Cor Draconis orange de rang divin. Contient un grenat-dragon mate de classe rare à légendaire.
-51575	Cor Atrum (divin)	Cor Draconis noir de rang divin. Contient un onyx-dragon mate de classe rare à légendaire.
-51576	Cor Draconis+ (normal)	Puissant Cor Draconis de rang normal. Contient une pierre-dragon de classe brute à taillée au degré de pureté déterminé au hasard.
-51577	Cor Diamas+ (normal)	Puissant Cor Draconis de rang normal. Contient un diamant-dragon de classe brute à taillée au degré de pureté déterminé au hasard.
-51578	Cor Rubinum+ (normal)	Puissant Cor Draconis de rang normal. Contient un rubis-dragon de classe brute à taillée au degré de pureté déterminé au hasard.
-51579	Cor Jadeit+ (normal)	Puissant Cor Draconis de rang normal. Contient un jade-dragon de classe brute à taillée au degré de pureté déterminé au hasard.
-51580	Cor Saphirum+ (normal)	Puissant Cor Draconis de rang normal. Contient un saphir-dragon de classe brute à taillée au degré de pureté déterminé au hasard.
-51581	Cor Granatum+ (normal)	Puissant Cor Draconis de rang normal. Contient un grenat-dragon de classe brute à taillée au degré de pureté déterminé au hasard.
-51582	Cor Atrum+ (normal)	Puissant Cor Draconis de rang normal. Contient un onyx-dragon de classe brute à taillée au degré de pureté déterminé au hasard.
-51583	Cor Draconis+ (noble)	Puissant Cor Draconis de rang noble. Contient une pierre-dragon de classe brute à rare au degré de pureté déterminé au hasard.
-51584	Cor Diamas+ (noble)	Puissant Cor Draconis de rang noble. Contient un diamant-dragon de classe brute à rare au degré de pureté déterminé au hasard.
-51585	Cor Rubinum+ (noble)	Puissant Cor Draconis de rang noble. Contient un rubis-dragon de classe brute à rare au degré de pureté déterminé au hasard.
-51586	Cor Jadeit+ (noble)	Puissant Cor Draconis de rang noble. Contient un jade-dragon de classe brute à rare au degré de pureté déterminé au hasard.
-51587	Cor Saphirum+ (noble)	Puissant Cor Draconis de rang noble. Contient un saphir-dragon de classe brute à rare au degré de pureté déterminé au hasard.
-51588	Cor Granatum+ (noble)	Puissant Cor Draconis de rang noble. Contient un grenat-dragon de classe brute à rare au degré de pureté déterminé au hasard.
-51589	Cor Atrum+ (noble)	Puissant Cor Draconis de rang noble. Contient un onyx-dragon de classe brute à rare au degré de pureté déterminé au hasard.
-51590	Cor Draconis+ (précieux)	Puissant Cor Draconis de rang précieux. Contient une pierre-dragon de classe brute à antique au degré de pureté déterminé au hasard.
-51591	Cor Diamas+ (précieux)	Puissant Cor Draconis de rang précieux. Contient un diamant-dragon de classe brute à antique au degré de pureté déterminé au hasard.
-51592	Cor Rubinum+ (précieux)	Puissant Cor Draconis de rang précieux. Contient un rubis-dragon de classe brute à antique au degré de pureté déterminé au hasard.
-51593	Cor Jadeit+ (précieux)	Puissant Cor Draconis de rang précieux. Contient un jade-dragon de classe brute à antique au degré de pureté déterminé au hasard.
-51594	Cor Saphirum+ (précieux)	Puissant Cor Draconis de rang précieux. Contient un saphir-dragon de classe brute à antique au degré de pureté déterminé au hasard.
-51595	Cor Granatum+ (précieux)	Puissant Cor Draconis de rang précieux. Contient un grenat-dragon de classe brute à antique au degré de pureté déterminé au hasard.
-51596	Cor Atrum+ (précieux)	Puissant Cor Draconis de rang précieux. Contient un onyx-dragon de classe brute à antique possédant un degré de pureté déterminé au hasard.
-51597	Cor Draconis+ (pur)	Puissant Cor Draconis de rang pur. Contient une pierre-dragon de classe brute à légendaire au degré de pureté déterminé au hasard.
-51598	Cor Diamas+ (pur)	Puissant Cor Draconis de rang pur. Contient un diamant-dragon de classe brute à légendaire au degré de pureté déterminé au hasard.
-51599	Cor Rubinum+ (pur)	Puissant Cor Draconis de rang pur. Contient un rubis-dragon de classe brute à légendaire au degré de pureté déterminé au hasard.
-51600	Cor Jadeit+ (pur)	Puissant Cor Draconis de rang pur. Contient un jade-dragon de classe brute à légendaire au degré de pureté déterminé au hasard.
-51601	Cor Saphirum+ (pur)	Puissant Cor Draconis de rang pur. Contient un saphir-dragon de classe brute à légendaire au degré de pureté déterminé au hasard.
-51602	Cor Granatum+ (pur)	Puissant Cor Draconis de rang pur. Contient un grenat-dragon de classe brute à légendaire au degré de pureté déterminé au hasard.
-51603	Cor Atrum+ (pur)	Puissant Cor Draconis de rang pur. Contient un onyx-dragon de classe brute à légendaire au degré de pureté déterminé au hasard.
-51604	Cor Draconis+ (brillant)	Puissant Cor Draconis de rang brillant. Contient une pierre-dragon de classe taillée à rare au degré de pureté déterminé au hasard.
-51605	Cor Diamas+ (brillant)	Puissant Cor Draconis de rang brillant. Contient un diamant-dragon de classe taillée à rare au degré de pureté déterminé au hasard.
-51606	Cor Rubinum+ (brillant)	Puissant Cor Draconis de rang brillant. Contient un rubis-dragon de classe taillée à rare au degré de pureté déterminé au hasard.
-51607	Cor Jadeit+ (brillant)	Puissant Cor Draconis de rang brillant. Contient un jade-dragon de classe taillée à rare au degré de pureté déterminé au hasard.
-51608	Cor Saphirum+ (brillant)	Puissant Cor Draconis de rang brillant. Contient un saphir-dragon de classe taillée à rare au degré de pureté déterminé au hasard.
-51609	Cor Granatum+ (brillant)	Puissant Cor Draconis de rang brillant. Contient un grenat-dragon de classe taillée à rare au degré de pureté déterminé au hasard.
-51610	Cor Atrum+ (brillant)	Puissant Cor Draconis de rang brillant. Contient un onyx-dragon de classe taillée à rare au degré de pureté déterminé au hasard.
-51611	Cor Draconis+ (éternel)	Puissant Cor Draconis de rang éternel. Contient une pierre-dragon de classe taillée à antique au degré de pureté déterminé au hasard.
-51612	Cor Diamas+ (éternel)	Puissant Cor Draconis de rang éternel. Contient un diamant-dragon de classe taillée à antique au degré de pureté déterminé au hasard.
-51613	Cor Rubinum+ (éternel)	Puissant Cor Draconis de rang éternel. Contient un rubis-dragon de classe taillée à antique au degré de pureté déterminé au hasard.
-51614	Cor Jadeit+ (éternel)	Puissant Cor Draconis de rang éternel. Contient un jade-dragon de classe taillée à antique au degré de pureté déterminé au hasard.
-51615	Cor Saphirum+ (éternel)	Puissant Cor Draconis de rang éternel. Contient un saphir-dragon de classe taillée à antique au degré de pureté déterminé au hasard.
-51616	Cor Granatum+ (éternel)	Puissant Cor Draconis de rang éternel. Contient un grenat-dragon de classe taillée à antique au degré de pureté déterminé au hasard.
-51617	Cor Atrum+ (éternel)	Puissant Cor Draconis de rang éternel. Contient un onyx-dragon de classe taillée à antique au degré de pureté déterminé au hasard.
-51618	Cor Draconis+ (mythique)	Puissant Cor Draconis de rang mythique. Contient une pierre-dragon de classe taillée à légendaire au degré de pureté déterminé au hasard.
-51619	Cor Diamas+ (mythique)	Puissant Cor Draconis de rang mythique. Contient un diamant-dragon de classe taillée à légendaire au degré de pureté déterminé au hasard.
-51620	Cor Rubinum+ (mythique)	Puissant Cor Draconis de rang mythique. Contient un rubis-dragon de classe taillée à légendaire au degré de pureté déterminé au hasard.
-51621	Cor Jadeit+ (mythique)	Puissant Cor Draconis de rang mythique. Contient un jade-dragon de classe taillée à légendaire au degré de pureté déterminé au hasard.
-51622	Cor Saphirum+ (mythique)	Puissant Cor Draconis de rang mythique. Contient un saphir-dragon de classe taillée à légendaire au degré de pureté déterminé au hasard.
-51623	Cor Granatum+ (mythique)	Puissant Cor Draconis de rang mythique. Contient un grenat-dragon de classe taillée à légendaire au degré de pureté déterminé au hasard.
-51624	Cor Atrum+ (mythique)	Puissant Cor Draconis de rang mythique. Contient un onyx-dragon de classe taillée à légendaire au degré de pureté déterminé au hasard.
-51625	Cor Draconis+ (épique)	Puissant Cor Draconis de rang épique. Contient une pierre-dragon de classe rare à antique au degré de pureté déterminé au hasard.
-51626	Cor Diamas+ (épique)	Puissant Cor Draconis de rang épique. Contient un diamant-dragon de classe rare à antique au degré de pureté déterminé au hasard.
-51627	Cor Rubinum+ (épique)	Puissant Cor Draconis de rang épique. Contient un rubis-dragon de classe rare à antique au degré de pureté déterminé au hasard.
-51628	Cor Jadeit+ (épique)	Puissant Cor Draconis de rang épique. Contient un jade-dragon de classe rare à antique au degré de pureté déterminé au hasard.
-51629	Cor Saphirum+ (épique)	Puissant Cor Draconis de rang épique. Contient un saphir-dragon de classe rare à antique au degré de pureté déterminé au hasard.
-51630	Cor Granatum+ (épique)	Puissant Cor Draconis de rang épique. Contient un grenat-dragon de classe rare à antique au degré de pureté déterminé au hasard.
-51631	Cor Atrum+ (épique)	Puissant Cor Draconis de rang épique. Contient un onyx-dragon de classe rare à antique au degré de pureté déterminé au hasard.
-51632	Cor Draconis+ (divin)	Puissant Cor Draconis de rang divin. Contient une pierre-dragon de classe rare à légendaire au degré de pureté déterminé au hasard.
-51633	Cor Diamas+ (divin)	Puissant Cor Draconis de rang divin. Contient un diamant-dragon de classe rare à légendaire au degré de pureté déterminé au hasard.
-51634	Cor Rubinum+ (divin)	Puissant Cor Draconis de rang divin. Contient un rubis-dragon de classe rare à légendaire au degré de pureté déterminé au hasard.
-51635	Cor Jadeit+ (divin)	Puissant Cor Draconis de rang divin. Contient un jade-dragon de classe rare à légendaire au degré de pureté déterminé au hasard.
-51636	Cor Saphirum+ (divin)	Puissant Cor Draconis de rang divin. Contient un saphir-dragon de classe rare à légendaire au degré de pureté déterminé au hasard.
-51637	Cor Granatum+ (divin)	Puissant Cor Draconis de rang divin. Contient un grenat-dragon de classe rare à légendaire au degré de pureté déterminé au hasard.
-51638	Cor Atrum+ (divin)	Puissant Cor Draconis de rang divin. Contient un onyx-dragon de classe rare à légendaire au degré de pureté déterminé au hasard.
-51639	Coffre-dragon	Ce coffre bleu azur contient onze Cor Draconis normaux.
-51640	Coffre-dragon+	Ce coffre bleu azur contient onze puissants Cor Draconis de rang « normal » ainsi qu'un haricot-dragon vert.
-51641	Coffre-dragon+ (coloré)	Ce coffre bleu azur contient un puissant Cor Draconis de rang « normal » de chaque couleur ainsi qu'un haricot-dragon vert.
-51642	Coffre-dragon (coloré)	Ce coffre bleu azur contient un Cor Draconis normal de chaque couleur ainsi qu'un haricot-dragon vert.
-51643	Coffre-dragon noble	Ce coffre bleu azur contient onze nobles Cor Draconis.
-51644	Coffre-dragon+ noble	Le coffre bleu azur contient onze puissants Cor Draconis de rang noble ainsi qu'un haricot-dragon vert.
-51645	Coffre-dragon+ nob. col.	Ce coffre bleu azur contient un puissant Cor Draconis de rang noble de chaque couleur ainsi qu'un haricot-dragon vert.
-51646	Coffre-dragon nob. col.	Ce coffre bleu azur contient un Cor Draconis noble de chaque couleur ainsi qu'un haricot-dragon vert.
 52001	Sceau du jeune sanglier	Ce sceau appelle votre jeune sanglier. Après son entraînement au combat, il conférera à son cavalier jusqu'à +5 % de force contre les monstres.
 52002	Sceau du jeune sanglier	Ce sceau appelle votre jeune sanglier. Après son entraînement au combat, il augmentera les gains d'expérience de jusqu'à 5 %.
 52003	Sceau du jeune sanglier	Ce sceau appelle votre jeune sanglier. Après son entraînement au combat, il augmentera les PV de son cavalier de jusqu'à 500.

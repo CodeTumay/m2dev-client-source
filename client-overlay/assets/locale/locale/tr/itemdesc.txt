@@ -1,11 +1,3 @@
-100000	Süre Özütü (K)	Bir ejderha taşının süresini doldurur.
-100001	Süre Özütü (O)	Bir ejderha taşının süresini doldurur.
-100002	Süre Özütü (B)	Bir ejderha taşının süresini doldurur.
-100100	Ejderha Kerpeteni	Ejderha taşını çıkarmada başarı olasılığını yükseltmeye yarayan bir tamir aleti.
-100200	Sürenin Kerpeteni	Bir ejderha taşının süresini çeker alır.
-100300	Yeşil Ejderha Fasulyesi	Büyülü fasulye, ejderha taşı seviyesini yükseltir. Güçlendirme başarısız olabilir.
-100400	Mavi Ejderha Fasulyesi	Büyülü fasulye, ejderha taşının bir seviye yükselmesi olasılığını artırır.
-100500	Pembe Ejderha Fasulyesi	Ejderha taşını başarıyla bir seviye geliştirme şansı %10 artar.
 11901	Smokin	Erkeklerin düğünde giydiği takım elbise.
 11902	Smokin	Erkeklerin düğünde giydiği takım elbise.
 11903	Gelinlik	Bayanların düğünde giydiği özel kıyafet.
@@ -227,7 +219,6 @@
 27995	Boş Şişe	Camdan yapılmış boş ve sağlam şişe.
 27996	Zehir Şişesi	Zehir dolu şişe |Öldürür.
 27997	Yaşam Küresi	Bir miktar HP yükler.
-27998	Simya Kesesi	İçinde simya sırları saklı kese.
 27999	Ruh Taşı Kesesi	Ruh taşlarının içine konulduğu kese.
 29001	Tarak	Büyük ve lezzetli bir midye türü. Tarağa benzer kabuklu bir canlıdır.
 29002	Mavi Tarak	Sedef gibi yumuşak tabakası olan mavinin birçok tonunu üstünde taşıyan bir kabuklu çeşidi.
@@ -418,7 +409,6 @@
 30267	Madalya Parçası (3)	Kahramanlık madalyasının üçüncü parçası
 30268	Madalya Parçası (4)	Kahramanlık madalyasının dördüncü parçası
 30269	Madalya Parçası (5)	Kahramanlık madalyasının beşinci parçası
-30270	Ejderha Taşı Parçası	Ender bulunan bir ejderha taşı limesi
 30311	Ruh Kristali Anahtarı	İnce işlenen mavi ruh kristalli bu anahtar Şeytan Katakombu'nun 2. katını açar.
 30312	Surat Totemi	Surat kakmalı bu tahta levha Şeytan Katakombu'nun 6. katının anahtarıdır.
 30315	Simit	Bol susamlı çıtır çıtır bir simit.
@@ -1483,15 +1473,8 @@
 50215	Cadılar Bayramı Sandığı	Kenarında balkabağı suratı olan bir sandık. Kapağı, kıkırdama sesine benzeyen bir gıcırdamayla açılır ve içindekiler tezahür eder.
 50216	Punç	Meyve suyu ve baharatlardan oluşan sıcacık bir içecek, sana 30 dakika boyunca +%10 Hız, +%5 Hasar ve +%10 Tecrübe verir.
 50249	Zafer Sandığı	Bu sandık, tüm olimpiyatçılar için ödül olarak bir rastgele eşya içerir.
-50252	Cor Draconis	Kristal ejderha kalbi, içinde ruhu, ejderha taşını barındırır.
 50253		
 50254	Karanlığın Sandığı	Ağır sandıkta Karanlık Millet'in kayıp sanılan servetleri saklı.
-50255	Cor Draconis; İşlenmemiş	Kristal ejderha kalbi, içinde ruhu, ejderha taşını barındırır.
-50256	Cor Draconis; Yontulmuş	Kristal ejderha kalbi, içinde ruhu, ejderha taşını barındırır.
-50257	Cor Draconis; Ender	Kristal ejderha kalbi, içinde ruhu, ejderha taşını barındırır.
-50258	Cor Draconis; Antika	Kristal ejderha kalbi, içinde ruhu, ejderha taşını barındırır.
-50259	Cor Draconis; Efsanevi	Kristal ejderha kalbi, içinde ruhu, ejderha taşını barındırır.
-50260	Cor Draconis; İşlenmemiş	Kristal ejderha kalbi, içinde ruhu, ejderha taşını barındırır.
 50263	Bağlama Parşömeni	Bu sözleşmeyle seçtiğin bir obje sıkıca karakterinin ruhuna bağlanır. Bu sözleşme devam ederken objeyle pazarlık yapılamaz, düşürülemez ve sihir uygulanamaz.
 50264	Ayırma Parşömeni	Ruhuna bağlı bir objeyi ruhundan ayırır.
 50265	Altın Futbol Topu	Yuvarlak ve altın renginde top.
@@ -1663,152 +1646,6 @@
 50910	Hwal SuyuReçetesi	Gango kökü suyu, Tue mantarı ve dut karışımını anlatan reçete.
 51001	Enerji Parçası	Enerji kristaline ait parça. 30 tanesiyle bir kristal üretilebilir.
 51002	Enerji Kristali	Bu kristal iki saat boyunca bonuslarını artırır.
-51501	Cor Draconis (işlenmemiş)	Kristal ejderha kalbi işlenmemiş sınıfından rastgele bir ejderha taşı içerir.
-51502	Cor Draconis (işlenmemiş)	Kristal ejderha kalbi işlenmemiş sınıfından rastgele bir ejderha taşı içerir.
-51503	Cor Draconis (normal)	Kristal ejderha kalbi. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında mat bir ejderha taşı içerir.
-51504	Cor Draconis (soylu)	Kristal ejderha kalbi. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında mat bir ejderha taşı içerir.
-51505	Cor Draconis (değerli)	Kristal ejderha kalbi. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında mat bir ejderha taşı içerir.
-51506	Cor Draconis (destansı)	Kristal ejderha kalbi. Rütbe: destansı. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha taşı içerir.
-51507	Cor Draconis (yontulmuş)	Kristal ejderha kalbi yontulmuş sınıfından rastgele bir ejderha taşı içerir.
-51508	Cor Draconis (ender)	Kristal ejderha kalbi ender sınıfından rastgele bir ejderha taşı içerir.
-51509	Cor Draconis (antika)	Kristal ejderha kalbi antika sınıfından rastgele bir ejderha taşı içerir.
-51510	Cor Draconis (efsanevi)	Kristal ejderha kalbi efsanevi sınıfından rastgele bir ejderha taşı içerir.
-51511	Cor Diamas	Beyaz Cor Draconis. Rastgele bir ejderha elması içerir.
-51512	Cor Rubinum	Kırmızı Cor Draconis. Rastgele bir ejderha yakutu içerir.
-51513	Cor Jadeit	Yeşil Cor Draconis. Rastgele bir ejderha yeşimi içerir.
-51514	Cor Saphirum	Mavi Cor Draconis. Rastgele bir ejderha safiri içerir.
-51515	Cor Granatum	Turuncu renkli Cor Draconis. Rastgele bir ejderha grenası içerir.
-51516	Cor Atrum	Siyah Cor Draconis. Rastgele bir ejderha oniksi içerir.
-51517	Cor Diamas (normal)	Beyaz Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında mat bir ejderha elması içerir.
-51518	Cor Rubinum (normal)	Kırmızı Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında mat bir ejderha yakutu içerir.
-51519	Cor Jadeit (normal)	Yeşil Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında mat bir ejderha yeşimi içerir.
-51520	Cor Saphirum (normal)	Mavi Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında mat bir ejderha safiri içerir.
-51521	Cor Granatum (normal)	Turuncu Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında mat bir ejderha grenası içerir.
-51522	Cor Atrum (normal)	Siyah Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında mat bir ejderha oniksi içerir.
-51523	Cor Diamas (soylu)	Beyaz Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında mat bir ejderha elması içerir.
-51524	Cor Rubinum (soylu)	Kırmızı Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında mat bir ejderha yakutu içerir.
-51525	Cor Jadeit (soylu)	Yeşil Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında mat bir ejderha yeşimi içerir.
-51526	Cor Saphirum (soylu)	Mavi Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında mat bir ejderha safiri içerir.
-51527	Cor Granatum (soylu)	Turuncu Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında mat bir ejderha grenası içerir.
-51528	Cor Atrum (değerli)	Siyah Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında mat bir ejderha oniksi içerir.
-51529	Cor Diamas (değerli)	Beyaz Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında mat bir ejderha elması içerir.
-51530	Cor Rubinum (değerli)	Kırmızı Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında mat bir ejderha yakutu içerir.
-51531	Cor Jadeit (değerli)	Yeşil Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında mat bir ejderha yeşimi içerir.
-51532	Cor Saphirum (değerli)	Mavi Cor Draconis. Rütbe: soylu. İşlenmemiş ile antika sınıfları arasında mat bir ejderha safiri içerir.
-51533	Cor Granatum (değerli)	Turuncu Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında mat bir ejderha grenası içerir.
-51534	Cor Atrum (değerli)	Siyah Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında mat bir ejderha oniksi içerir.
-51535	Cor Diamas (kusursuz)	Beyaz Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha elması içerir.
-51536	Cor Rubinum (kusursuz)	Kırmızı Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha yakutu içerir.
-51537	Cor Jadeit (kusursuz)	Yeşil Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha yeşimi içerir.
-51538	Cor Saphirum (kusursuz)	Mavi Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha safiri içerir.
-51539	Cor Granatum (kusursuz)	Turuncu Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha grenası içerir.
-51540	Cor Atrum (kusursuz)	Siyah Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha oniksi içerir.
-51541	Cor Draconis (kor)	Kristal ejderha kalbi. Rütbe: kor. Yontulmuş ile ender sınıfları arasında mat bir ejderha elması içerir.
-51542	Cor Diamas (kor)	Beyaz Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında mat bir ejderha elması içerir.
-51543	Cor Rubinum (kor)	Kırmızı Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında mat bir ejderha yakutu içerir.
-51544	Cor Jadeit (kor)	Yeşil Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında mat bir ejderha yeşimi içerir.
-51545	Cor Saphirum (kor)	Mavi Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında mat bir ejderha safiri içerir.
-51546	Cor Granatum (kor)	Turuncu Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında mat bir ejderha grenası içerir.
-51547	Cor Atrum (kor)	Siyah Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında mat bir ejderha oniksi içerir.
-51548	Cor Draconis (kusursuz)	Kristal ejderha kalbi. Rütbe: Kusursuz. İşlenmemiş ile efsanevi sınıfları arasında mat bir ejderha taşı içerir.
-51549	Cor Draconis (sonsuz)	Kristal ejderha kalbi. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında mat bir ejderha taşı içerir.
-51550	Cor Diamas (sonsuz)	Beyaz Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında mat bir ejderha elması içerir.
-51551	Cor Rubinum (sonsuz)	Kırmızı Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında mat bir ejderha yakutu içerir.
-51552	Cor Jadeit (sonsuz)	Yeşil Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında mat bir ejderha yeşimi içerir.
-51553	Cor Saphirum (sonsuz)	Mavi Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında mat bir ejderha safiri içerir.
-51554	Cor Granatum (sonsuz)	Turuncu Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında mat bir ejderha grenası içerir.
-51555	Cor Atrum (sonsuz)	Siyah Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında mat bir ejderha oniksi içerir.
-51556	Cor Diamas (destansı)	Beyaz Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında mat bir ejderha elması içerir.
-51557	Cor Rubinum (destansı)	Kırmızı Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında mat bir ejderha yakutu içerir.
-51558	Cor Jadeit (destansı)	Yeşil Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında mat bir ejderha yeşimi içerir.
-51559	Cor Saphirum (destansı)	Mavi Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında mat bir ejderha safiri içerir.
-51560	Cor Granatum (destansı)	Turuncu Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında mat bir ejderha grenası içerir.
-51561	Cor Atrum (destansı)	Siyah Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında mat bir ejderha oniksi içerir.
-51562	Cor Draconis (epik)	Kristal ejderha kalbi. Rütbe: epik. Ender ile antika sınıfları arasında mat bir ejderha taşı içerir.
-51563	Cor Diamas (epik)	Beyaz Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında mat bir ejderha elması içerir.
-51564	Cor Rubinum (epik)	Kırmızı Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında mat bir ejderha yakutu içerir.
-51565	Cor Jadeit (epik)	Yeşil Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında mat bir ejderha yeşimi içerir.
-51566	Cor Saphirum (epik)	Mavi Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında mat bir ejderha safiri içerir.
-51567	Cor Granatum (epik)	Turuncu Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında mat bir ejderha grenası içerir.
-51568	Cor Atrum (epik)	Siyah Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında mat bir ejderha oniksi içerir.
-51569	Cor Draconis (tanrısal)	Kristal ejderha kalbi. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında mat bir ejderha taşı içerir.
-51570	Cor Diamas (tanrısal)	Beyaz Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında mat bir ejderha elması içerir.
-51571	Cor Rubinum (tanrısal)	Kırmızı Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında mat bir ejderha yakutu içerir.
-51572	Cor Jadeit (tanrısal)	Yeşil Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında mat bir ejderha yeşimi içerir.
-51573	Cor Saphirum (tanrısal)	Mavi Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında mat bir ejderha safiri içerir.
-51574	Cor Granatum (tanrısal)	Turuncu Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında mat bir ejderha grenası içerir.
-51575	Cor Atrum (tanrısal)	Siyah Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında mat bir ejderha oniksi içerir.
-51576	Cor Draconis+ (normal)	Güçlü Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51577	Cor Diamas+ (normal)	Güçlü Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51578	Cor Rubinum+ (normal)	Güçlü Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51579	Cor Jadeit+ (normal)	Güçlü Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51580	Cor Saphirum+ (normal)	Güçlü Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51581	Cor Granatum+ (normal)	Güçlü Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51582	Cor Atrum+ (normal)	Güçlü Cor Draconis. Rütbe: normal. İşlenmemiş ile yontulmuş sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51583	Cor Draconis+ (soylu)	Güçlü Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51584	Cor Diamas+ (soylu)	Güçlü Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51585	Cor Rubinum+ (soylu)	Güçlü Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51586	Cor Jadeit+ (soylu)	Güçlü Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51587	Cor Saphirum+ (soylu)	Güçlü Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51588	Cor Granatum+ (soylu)	Güçlü Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51589	Cor Atrum+ (soylu)	Güçlü Cor Draconis. Rütbe: soylu. İşlenmemiş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51590	Cor Draconis+ (değerli)	Güçlü Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51591	Cor Diamas+ (değerli)	Güçlü Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51592	Cor Rubinum+ (değerli)	Güçlü Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51593	Cor Jadeit+ (değerli)	Güçlü Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51594	Cor Saphirum+ (değerli)	Güçlü Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51595	Cor Granatum+ (değerli)	Güçlü Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51596	Cor Atrum+ (değerli)	Güçlü Cor Draconis. Rütbe: değerli. İşlenmemiş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51597	Cor Draconis+ (kusursuz)	Güçlü Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51598	Cor Diamas+ (kusursuz)	Güçlü Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51599	Cor Rubinum+ (kusursuz)	Güçlü Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51600	Cor Jadeit+ (kusursuz)	Güçlü Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51601	Cor Saphirum+ (kusursuz)	Güçlü Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51602	Cor Granatum+ (kusursuz)	Güçlü Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51603	Cor Atrum+ (kusursuz)	Güçlü Cor Draconis. Rütbe: kusursuz. İşlenmemiş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51604	Cor Draconis+ (kor)	Güçlü Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51605	Cor Diamas+ (kor)	Güçlü Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha elmas içerir.
-51606	Cor Rubinum+ (kor)	Güçlü Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51607	Cor Jadeit+ (kor)	Güçlü Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51608	Cor Saphirum+ (kor)	Güçlü Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51609	Cor Granatum+ (kor)	Güçlü Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51610	Cor Atrum+ (kor)	Güçlü Cor Draconis. Rütbe: kor. Yontulmuş ile ender sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51611	Cor Draconis+ (sonsuz)	Güçlü Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51612	Cor Diamas+ (sonsuz)	Güçlü Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51613	Cor Rubinum+ (sonsuz)	Güçlü Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51614	Cor Jadeit+ (sonsuz)	Güçlü Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51615	Cor Saphirum+ (sonsuz)	Güçlü Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51616	Cor Granatum+ (sonsuz)	Güçlü Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51617	Cor Atrum+ (sonsuz)	Güçlü Cor Draconis. Rütbe: sonsuz. Yontulmuş ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51618	Cor Draconis+ (destansı)	Güçlü Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51619	Cor Diamas+ (destansı)	Güçlü Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51620	Cor Rubinum+ (destansı)	Güçlü Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51621	Cor Jadeit+ (destansı)	Güçlü Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51622	Cor Saphirum+ (destansı)	Güçlü Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51623	Cor Granatum+ (destansı)	Güçlü Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51624	Cor Atrum+ (destansı)	Güçlü Cor Draconis. Rütbe: destansı. Yontulmuş ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51625	Cor Draconis+ (epik)	Güçlü Cor Draconis. Rütbe: destansı. Ender ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51626	Cor Diamas+ (epik)	Güçlü Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51627	Cor Rubinum+ (epik)	Güçlü Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51628	Cor Jadeit+ (epik)	Güçlü Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51629	Cor Saphirum+ (epik)	Güçlü Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51630	Cor Granatum+ (epik)	Güçlü Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51631	Cor Atrum+ (epik)	Güçlü Cor Draconis. Rütbe: epik. Ender ile antika sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51632	Cor Draconis+ (tanrısal)	Güçlü Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha taşı içerir.
-51633	Cor Diamas+ (tanrısal)	Güçlü Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha elması içerir.
-51634	Cor Rubinum+ (tanrısal)	Güçlü Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha yakutu içerir.
-51635	Cor Jadeit+ (tanrısal)	Güçlü Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha yeşimi içerir.
-51636	Cor Saphirum+ (tanrısal)	Güçlü Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha safiri içerir.
-51637	Cor Granatum+ (tanrısal)	Güçlü Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha grenası içerir.
-51638	Cor Atrum+ (tanrısal)	Güçlü Cor Draconis. Rütbe: tanrısal. Ender ile efsanevi sınıfları arasında rastgele bir saflık derecesine sahip ejderha oniksi içerir.
-51639	Ejderha Kutusu	Bu açık mavi kutu 11 normal Cor Draconis içerir.
-51640	Ejderha Kutusu+	Bu açık mavi kutu "normal" rütbeli 11 güçlü Cor Draconis ve bir yeşil ejderha fasulyesi içerir.
-51641	Ejderha Kutusu+ (renkli)	Bu açık mavi kutu "normal" rütbeli her renkten bir güçlü Cor Draconis ve bir yeşil ejderha fasulyesi içerir.
-51642	Ejderha Kutusu (renkli)	Bu açık mavi kutu her renkten normal bir Cor Draconis ve bir yeşil ejderha fasulyesi içerir.
-51643	Soylu Ejderha Kutusu	Bu açık mavi kutu 11 soylu Cor Draconis içerir.
-51644	Soylu Ejderha Kutusu+	Bu açık mavi kutu "soylu" rütbeli 11 güçlü Cor Draconis ve bir yeşil ejderha fasulyesi içerir.
-51645	Syl. Ej. Kutusu+(renkli)	Bu açık mavi kutu "soylu" rütbeli her renkten bir güçlü Cor Draconis ve bir yeşil ejderha fasulyesi içerir.
-51646	Syl. Ejd. Kutusu(renkli)	Bu açık mavi kutu her renkten soylu bir Cor Draconis ve bir yeşil ejderha fasulyesi içerir.
 52001	Yavru Yaban Domuzu;Mühür	Mühür, yavru yaban domuzunu çağırır. Savaş eğitimi aldıktan sonra binicisine canavarlara karşı %5 oranına kadar güç verir.
 52002	Yavru Yaban Domuzu;Mühür	Mühür, yavru yaban domuzunu çağırır. Savaş eğitimi aldıktan sonra tecrübe kazanımını %5 oranına kadar artırır.
 52003	Yavru Yaban Domuzu;Mühür	Mühür, yavru yaban domuzunu çağırır. Savaş eğitimi aldıktan sonra binicisinin HP'sini 500 oranına kadar artırır.

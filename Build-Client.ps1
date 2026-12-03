@@ -40,6 +40,33 @@ if ($checkedOut -ne $assetCommit) {
 
 $overlay = Join-Path $PSScriptRoot 'client-overlay'
 Copy-Item -Path (Join-Path $overlay 'assets/*') -Destination (Join-Path $runtime 'assets') -Recurse -Force
+$alchemyScripts = @(
+    'assets/root/uidragonsoul.py',
+    'assets/root/dragon_soul_refine_settings.py',
+    'assets/uiscript/uiscript/expandedtaskbar.py',
+    'assets/uiscript/uiscript/dragonsoulwindow.py',
+    'assets/uiscript/uiscript/dragonsoulrefinewindow.py'
+)
+foreach ($script in $alchemyScripts) {
+    $file = Join-Path $runtime $script
+    if (Test-Path -LiteralPath $file -PathType Leaf) {
+        Remove-Item -LiteralPath $file
+    }
+}
+$filteredPacks = @(Get-Content -LiteralPath (Join-Path $overlay 'filtered-packs.txt'))
+foreach ($pack in $filteredPacks) {
+    $packRoot = Join-Path $runtime "assets/$pack"
+    $alchemyImages = Join-Path $packRoot 'ymir work/ui/dragonsoul'
+    if (Test-Path -LiteralPath $alchemyImages -PathType Container) {
+        Get-ChildItem -LiteralPath $alchemyImages -File | ForEach-Object { Remove-Item -LiteralPath $_.FullName }
+    }
+    $itemIcons = Join-Path $packRoot 'icon/item'
+    if (Test-Path -LiteralPath $itemIcons -PathType Container) {
+        Get-ChildItem -LiteralPath $itemIcons -File | Where-Object {
+            $_.BaseName -match '^(27998|30270|50252|5025[5-9]|50260|515(0[1-9]|[1-9][0-9])|516([0-3][0-9]|4[0-6])|10000[0-2]|100[1-5]00|1[1-6][0-4][0-4][0-9]{2})$'
+        } | ForEach-Object { Remove-Item -LiteralPath $_.FullName }
+    }
+}
 $runtimeConfig = Join-Path $runtime 'config'
 New-Item -ItemType Directory -Force $runtimeConfig | Out-Null
 foreach ($name in @('metin2.cfg','locale.cfg')) {
@@ -86,6 +113,7 @@ $assets = Join-Path $runtime 'assets'
 $packer = Join-Path $assets 'PackMaker.exe'
 $pending = [System.Collections.Generic.Queue[object]]::new()
 $overridePacks = @(Get-ChildItem -LiteralPath (Join-Path $overlay 'assets') -Directory | Select-Object -ExpandProperty Name)
+$overridePacks += $filteredPacks
 function Wait-Pack {
     $entry = $pending.Dequeue()
     $entry.Process.WaitForExit()
