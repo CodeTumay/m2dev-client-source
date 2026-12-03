@@ -23,7 +23,7 @@ jobs:
         
       - name: Build game and launcher
         shell: pwsh
-        run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build
+        run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build -UpdateOnly
 
       - name: Publish client update files
         shell: pwsh

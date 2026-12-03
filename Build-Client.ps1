@@ -5,6 +5,7 @@ param(
     [string]$VisualStudioInstance,
     [string]$AssetRepository = 'https://github.com/d1str4ught/m2dev-client.git',
     [string]$DirectXPackage,
+    [switch]$UpdateOnly,
     [ValidateRange(1,16)][int]$Jobs = 4
 )
 
@@ -83,6 +84,7 @@ New-Item -ItemType Directory -Force $packDirectory | Out-Null
 $assets = Join-Path $runtime 'assets'
 $packer = Join-Path $assets 'PackMaker.exe'
 $pending = [System.Collections.Generic.Queue[object]]::new()
+$overridePacks = @(Get-ChildItem -LiteralPath (Join-Path $overlay 'assets') -Directory | Select-Object -ExpandProperty Name)
 function Wait-Pack {
     $entry = $pending.Dequeue()
     $entry.Process.WaitForExit()
@@ -90,7 +92,9 @@ function Wait-Pack {
     $entry.Process.Dispose()
 }
 try {
-    foreach ($directory in Get-ChildItem -LiteralPath $assets -Directory | Where-Object Name -ne 'zz_ignore_old') {
+    foreach ($directory in Get-ChildItem -LiteralPath $assets -Directory | Where-Object {
+        $_.Name -ne 'zz_ignore_old' -and (!$UpdateOnly -or $_.Name -in $overridePacks)
+    }) {
         $arguments = @('--input',('"' + $directory.Name + '"'),'--output',('"' + $packDirectory + '"'))
         $process = Start-Process -FilePath $packer -ArgumentList $arguments -WorkingDirectory $assets -WindowStyle Hidden -PassThru
         $pending.Enqueue(@{Name=$directory.Name;Process=$process})
@@ -105,4 +109,5 @@ try {
     }
 }
 
-Write-Host "Build complete. Start $(Join-Path $runtime 'Launcher.exe') and sign in with your game account."
+if ($UpdateOnly) { Write-Host "Client update assets are ready in $runtime." }
+else { Write-Host "Build complete. Start $(Join-Path $runtime 'Launcher.exe') and sign in with your game account." }

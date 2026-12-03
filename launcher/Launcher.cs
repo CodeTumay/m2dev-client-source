@@ -256,7 +256,7 @@ sealed class LauncherForm : Form
             ClientUpdater.Recover(root);
             restart=await ClientUpdater.Run(root,patch);
             updateRetry=false;
-            SetStatus("Oyun hazır. Dil ve ekran ayarlarını seçebilirsin.");
+            SetStatus(restart ? "Başlatıcı yeniden açılıyor…" : "Oyun hazır. Dil ve ekran ayarlarını seçebilirsin.");
         }
         catch (Exception e)
         {
