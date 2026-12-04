@@ -203,6 +203,8 @@ class LoginWindow(ui.ScriptWindow):
 
 		from saved_accounts import SavedAccounts
 		self.savedAccounts = SavedAccounts(self)
+		self.idEditLine.OnKeyDown = ui.__mem_func__(self.__OnAccountEditKeyDown)
+		self.pwdEditLine.OnKeyDown = ui.__mem_func__(self.__OnAccountEditKeyDown)
 
 		screenWidth, screenHeight = wndMgr.GetScreenWidth(), wndMgr.GetScreenHeight()
 		for name in ("bg1", "bg2"):
@@ -266,8 +268,14 @@ class LoginWindow(ui.ScriptWindow):
 
 		self.savedAccounts.Place(self.loginBoard)
 		if self.loginBoard.IsShow() and not app.loggined and not self.stream.isAutoLogin:
-			self.savedAccounts.Show()
+			self.savedAccounts.ShowForLogin()
 		app.ShowCursor()
+
+	def OnKeyDown(self, key):
+		return bool(getattr(self, "savedAccounts", None) and self.savedAccounts.OnAccountKey(key))
+
+	def __OnAccountEditKeyDown(self, key):
+		return self.OnKeyDown(key) or ui.EditLine.OnKeyDown(self.idEditLine, key)
 
 	def Close(self):
 
@@ -880,10 +888,7 @@ class LoginWindow(ui.ScriptWindow):
 		self.serverBoard.Show()
 		self.connectBoard.Hide()
 		self.loginBoard.Hide()
-		self.savedAccounts.Hide()
-
-		if self.virtualKeyboard:
-			self.virtualKeyboard.Hide()
+		self.savedAccounts.HideForLogin()
 
 		if app.loggined and not SKIP_LOGIN_PHASE_SUPPORT_CHANNEL:
 			self.serverList.SelectItem(self.loginnedServer-1)
@@ -898,20 +903,17 @@ class LoginWindow(ui.ScriptWindow):
 		self.serverBoard.SetPosition(self.xServerBoard, wndMgr.GetScreenHeight())
 		self.serverBoard.Hide()
 
-		if self.virtualKeyboard:
-			self.virtualKeyboard.Show()
-
 		if app.loggined:
 			self.Connect(self.id, self.pwd)
 			self.connectBoard.Hide()
 			self.loginBoard.Hide()
-			self.savedAccounts.Hide()
+			self.savedAccounts.HideForLogin()
 		elif not self.stream.isAutoLogin:
 			self.connectBoard.Show()
 			self.loginBoard.Show()
-			self.savedAccounts.Show()
+			self.savedAccounts.ShowForLogin()
 		else:
-			self.savedAccounts.Hide()
+			self.savedAccounts.HideForLogin()
 
 		## if users have the login infomation, then don't initialize.2005.9 haho
 		if self.idEditLine == None:

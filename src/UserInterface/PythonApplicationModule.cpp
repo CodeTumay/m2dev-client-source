@@ -19,6 +19,7 @@ extern int TWOHANDED_WEWAPON_ATT_SPEED_DECREASE_VALUE = 0;
 namespace
 {
 	constexpr wchar_t AccountPrefix[] = L"Aervyron.Game.Account.";
+	constexpr std::wstring_view AccountSlotPrefix = L"Aervyron slot ";
 
 	std::wstring SavedAccountTarget(std::string_view login)
 	{
@@ -40,25 +41,37 @@ namespace
 	{
 		const char* login;
 		const char* password;
-		if (!PyArg_ParseTuple(args, "ss", &login, &password))
+		int slot = 0;
+		if (!PyArg_ParseTuple(args, "ss|i", &login, &password, &slot))
 			return nullptr;
 
 		auto target = SavedAccountTarget(login);
 		const auto length = strlen(password);
-		if (target.empty() || length == 0 || length > 16)
+		if (target.empty() || length == 0 || length > 16 || slot < 0 || slot > 6)
 			return PyBool_FromLong(false);
 
+		std::wstring comment;
 		CREDENTIALW credential{};
 		credential.Type = CRED_TYPE_GENERIC;
 		credential.TargetName = target.data();
 		credential.CredentialBlob = reinterpret_cast<LPBYTE>(const_cast<char*>(password));
 		credential.CredentialBlobSize = static_cast<DWORD>(length);
 		credential.Persist = CRED_PERSIST_LOCAL_MACHINE;
+		if (slot)
+		{
+			comment = AccountSlotPrefix;
+			comment.push_back(static_cast<wchar_t>(L'0' + slot));
+			credential.Comment = comment.data();
+		}
 		return PyBool_FromLong(CredWriteW(&credential, 0));
 	}
 
-	PyObject* appListSavedGameAccounts(PyObject*, PyObject*)
+	PyObject* appListSavedGameAccounts(PyObject*, PyObject* args)
 	{
+		int includeSlots = 0;
+		if (!PyArg_ParseTuple(args, "|p", &includeSlots))
+			return nullptr;
+
 		DWORD count = 0;
 		PCREDENTIALW* credentials = nullptr;
 		const std::wstring filter = std::wstring(AccountPrefix) + L"*";
@@ -83,7 +96,19 @@ namespace
 			if (target.size() <= prefixLength || target.compare(0, prefixLength, AccountPrefix) != 0)
 				continue;
 			PyObject* login = PyUnicode_FromWideChar(target.data() + prefixLength, target.size() - prefixLength);
-			const int result = login ? PyList_Append(accounts, login) : -1;
+			PyObject* row = login;
+			if (login && includeSlots)
+			{
+				const std::wstring_view comment = credential.Comment ? credential.Comment : L"";
+				int slot = 0;
+				if (comment.size() == AccountSlotPrefix.size() + 1 && comment.starts_with(AccountSlotPrefix) &&
+					comment.back() >= L'1' && comment.back() <= L'6')
+					slot = comment.back() - L'0';
+				row = Py_BuildValue("(Oi)", login, slot);
+			}
+			const int result = row ? PyList_Append(accounts, row) : -1;
+			if (row != login)
+				Py_XDECREF(row);
 			Py_XDECREF(login);
 			if (result < 0)
 			{
@@ -1285,7 +1310,7 @@ void initapp()
 	static PyMethodDef s_methods[] =
 	{
 		{ "SaveGameAccount", appSaveGameAccount, METH_VARARGS },
-		{ "ListSavedGameAccounts", appListSavedGameAccounts, METH_NOARGS },
+		{ "ListSavedGameAccounts", appListSavedGameAccounts, METH_VARARGS },
 		{ "ReadSavedGamePassword", appReadSavedGamePassword, METH_VARARGS },
 		{ "DeleteSavedGameAccount", appDeleteSavedGameAccount, METH_VARARGS },
 		// TEXTTAIL_LIVINGTIME_CONTROL
