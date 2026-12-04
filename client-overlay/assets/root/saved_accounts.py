@@ -82,10 +82,15 @@ class SavedAccounts(ui.ThinBoard):
     def Place(self, loginBoard):
         x, y = loginBoard.GetLocalPosition()
         right = x + loginBoard.GetWidth() + 12
+        keyboard = self.loginWindow.virtualKeyboard
+        if keyboard:
+            _, keyboardTop = keyboard.GetLocalPosition()
+            keyboardLimit = keyboardTop - self.HEIGHT - 8
         if right + self.WIDTH <= wndMgr.GetScreenWidth():
-            self.SetPosition(right, y)
+            self.SetPosition(right, max(0, min(y, keyboardLimit)) if keyboard else y)
         else:
-            self.SetPosition((wndMgr.GetScreenWidth() - self.WIDTH) // 2, y + loginBoard.GetHeight() + 8)
+            top = max(0, y - self.HEIGHT - 42) if keyboard else y + loginBoard.GetHeight() + 8
+            self.SetPosition((wndMgr.GetScreenWidth() - self.WIDTH) // 2, top)
 
     def _onSelect(self, row):
         if row:
