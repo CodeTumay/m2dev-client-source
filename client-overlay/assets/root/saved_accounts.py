@@ -6,9 +6,8 @@ import uiCommon
 import wndMgr
 
 
-SLOT_KEYS = (app.DIK_F1, app.DIK_F2, app.DIK_F3, app.DIK_F4, app.DIK_F5, app.DIK_F6)
+SLOT_KEYS = (app.DIK_F1, app.DIK_F2, app.DIK_F3)
 ROW_HEIGHT = 30
-VISIBLE_ROWS = 5
 
 
 def placeChild(child, parent, x, y):
@@ -30,8 +29,12 @@ def makeButton(parent, x, y, size, text, tooltip, handler, *args):
 
 
 class AccountSlot(ui.Window):
-    NORMAL = 0xE3221A15
-    HOVER = 0xEE3A2B1C
+    NORMAL = 0xE01B2225
+    HOVER = 0xEE2A3437
+    BORDER = 0xFF635C50
+    GOLD = 0xFFD8BA88
+    TEXT = 0xFFE1D6C4
+    MUTED = 0xFFAEA497
 
     def __init__(self, panel, index):
         super().__init__()
@@ -39,16 +42,17 @@ class AccountSlot(ui.Window):
         self.index = index
         self.account = None
         self.SetParent(panel)
+        self.SetPosition(6, 6 + index * ROW_HEIGHT)
         self.SetSize(238, 27)
-        self.border = self._bar(0, 0, 238, 27, 0xFF766040)
+        self.border = self._bar(0, 0, 238, 27, self.BORDER)
         self.background = self._bar(1, 1, 236, 25, self.NORMAL)
-        if index < len(SLOT_KEYS):
-            self.key = self._text(7, "F%d" % (index + 1), 0xFFE6C792)
-        self.name = self._text(36, "", 0xFFEBDBC0)
+        self.key = self._text(7, "F%d" % (index + 1), self.GOLD)
+        self.name = self._text(36, "", self.TEXT)
         self.saveButton = makeButton(self, 189, 3, "small", "+", panel.labels["save"], panel.Save, index)
         self.deleteButton = makeButton(self, 189, 3, "small", "×", panel.labels["delete"], panel.Delete, index)
-        self.saveButton.SetTextColor(0xFFBBDF9B)
-        self.deleteButton.SetTextColor(0xFFF3AE9A)
+        self.saveButton.SetTextColor(self.GOLD)
+        self.deleteButton.SetTextColor(self.GOLD)
+        self.Show()
 
     def _bar(self, x, y, width, height, color):
         bar = placeChild(ui.Bar(), self, x, y)
@@ -69,7 +73,7 @@ class AccountSlot(ui.Window):
     def SetAccount(self, account):
         self.account = account
         self.name.SetText(account or self.panel.labels["empty"])
-        self.name.SetPackedFontColor(0xFFEBDBC0 if account else 0xFFB49A75)
+        self.name.SetPackedFontColor(self.TEXT if account else self.MUTED)
         if account:
             self.saveButton.Hide()
             self.deleteButton.Show()
@@ -93,8 +97,8 @@ class AccountSlot(ui.Window):
 
 
 class SavedAccounts(ui.ThinBoard):
-    WIDTH = 274
-    HEIGHT = VISIBLE_ROWS * ROW_HEIGHT + 12
+    WIDTH = 250
+    HEIGHT = len(SLOT_KEYS) * ROW_HEIGHT + 9
 
     def __init__(self, loginWindow):
         super().__init__()
@@ -115,13 +119,8 @@ class SavedAccounts(ui.ThinBoard):
              "Delete this saved account?")
         ))
         self.SetWindowName(self.labels["title"])
-        self.rows = []
-        self.offset = 0
+        self.rows = [AccountSlot(self, index) for index in range(len(SLOT_KEYS))]
         self.question = None
-        self.scroll = placeChild(ui.ScrollBar(), self, 249, 6)
-        self.scroll.SetScrollBarSize(VISIBLE_ROWS * ROW_HEIGHT)
-        self.scroll.SetScrollEvent(ui.__mem_func__(self._scrollChanged))
-        self.scroll.Show()
 
         self.keyboardButton = None
         if loginWindow.virtualKeyboard:
@@ -161,33 +160,15 @@ class SavedAccounts(ui.ThinBoard):
         slots = [None] * len(SLOT_KEYS)
         unassigned = []
         for login, number in sorted(app.ListSavedGameAccounts(True)):
-            if number and not slots[number - 1]:
+            if 0 < number <= len(slots) and not slots[number - 1]:
                 slots[number - 1] = login
             else:
                 unassigned.append(login)
-        for login in unassigned:
-            if None in slots:
-                slots[slots.index(None)] = login
-            else:
-                slots.append(login)
-        while len(self.rows) < len(slots):
-            self.rows.append(AccountSlot(self, len(self.rows)))
-        while len(self.rows) > len(slots):
-            self.rows.pop().Destroy()
+        free = (index for index, login in enumerate(slots) if login is None)
+        for index, login in zip(free, unassigned):
+            slots[index] = login
         for row, name in zip(self.rows, slots):
             row.SetAccount(name)
-        self.scroll.SetMiddleBarSize(VISIBLE_ROWS / len(self.rows))
-        self.scroll.SetScrollStep(1.0 / (len(self.rows) - VISIBLE_ROWS))
-        self.scroll.SetPos(self.scroll.GetPos())
-
-    def _scrollChanged(self):
-        self.offset = round(self.scroll.GetPos() * (len(self.rows) - VISIBLE_ROWS))
-        for index, row in enumerate(self.rows):
-            if self.offset <= index < self.offset + VISIBLE_ROWS:
-                row.SetPosition(6, 6 + (index - self.offset) * ROW_HEIGHT)
-                row.Show()
-            else:
-                row.Hide()
 
     def OnAccountKey(self, key):
         if self.IsShow() and key in SLOT_KEYS:
@@ -253,7 +234,6 @@ class SavedAccounts(ui.ThinBoard):
 
     def Destroy(self):
         self.HideForLogin()
-        self.scroll.Destroy()
         if self.keyboardButton:
             self.keyboardButton.SetEvent(None)
         for row in self.rows:
