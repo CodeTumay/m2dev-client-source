@@ -118,7 +118,7 @@ class SavedAccounts(ui.ThinBoard):
         self.rows = []
         self.offset = 0
         self.question = None
-        self.scroll = placeChild(ui.ThinScrollBar(), self, 251, 6)
+        self.scroll = placeChild(ui.ScrollBar(), self, 249, 6)
         self.scroll.SetScrollBarSize(VISIBLE_ROWS * ROW_HEIGHT)
         self.scroll.SetScrollEvent(ui.__mem_func__(self._scrollChanged))
         self.scroll.Show()
