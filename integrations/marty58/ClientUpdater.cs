@@ -1,4 +1,5 @@
-﻿using System;
+﻿using System.IO.Compression;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
@@ -283,6 +284,106 @@ static class ClientUpdater
         });
     }
 
+    sealed class BaseCatalog
+    {
+        public int schema { get; set; }
+        public string version { get; set; }
+        public BaseBundle[] bundles { get; set; }
+    }
+
+    sealed class BaseBundle
+    {
+        public string asset { get; set; }
+        public long size { get; set; }
+        public string sha256 { get; set; }
+    }
+
+    static async Task EnsureBase(string root, string work, HttpClient http, PatchWindow window, CancellationToken stop)
+    {
+        if (File.Exists(SafePath(root, "pack/maps.epk")) && File.Exists(SafePath(root, "pack/yw_pc.epk"))
+            && File.Exists(SafePath(root, "python27.dll")) && Directory.Exists(SafePath(root, "lib"))) return;
+        window.Say("İlk kurulum için oyun dosyaları indiriliyor…");
+        var release = Releases + "download/client-marty58-stable/";
+        BaseCatalog catalog;
+        using (var response = await Download(http, new Uri(release + "client-base-marty58.json"), stop))
+        using (var buffer = new MemoryStream())
+        {
+            await CopyDownload(response.Content, buffer, MaxManifestBytes, null, stop);
+            catalog = Json.Deserialize<BaseCatalog>(System.Text.Encoding.UTF8.GetString(buffer.ToArray()));
+        }
+        if (catalog == null || catalog.schema != 1 || catalog.version != "marty58-base-2-5"
+            || catalog.bundles == null || catalog.bundles.Length < 1 || catalog.bundles.Length > 12)
+            throw new IOException("İlk kurulum listesi geçersiz.");
+        var names = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var bundle in catalog.bundles)
+        {
+            if (bundle == null || bundle.asset == null || !Regex.IsMatch(bundle.asset, @"\Aaervyron-marty58-base-[0-9]{2}\.zip\z")
+                || !names.Add(bundle.asset) || bundle.size < 1 || bundle.size > 1024L * 1024 * 1024
+                || bundle.sha256 == null || !Regex.IsMatch(bundle.sha256, @"\A[a-f0-9]{64}\z"))
+                throw new IOException("İlk kurulum arşiv tanımı geçersiz.");
+        }
+        var staging = SafePath(work, "base-marty58");
+        Directory.CreateDirectory(staging);
+        foreach (var bundle in catalog.bundles)
+        {
+            stop.ThrowIfCancellationRequested();
+            var cache = SafePath(staging, bundle.asset);
+            var description = new Entry { size = bundle.size, sha256 = bundle.sha256 };
+            if (!await Task.Run(() => Matches(cache, description), stop))
+            {
+                using (var deadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
+                {
+                    deadline.CancelAfter(TimeSpan.FromMinutes(20));
+                    window.Say("İndiriliyor: " + bundle.asset);
+                    using (var response = await Download(http, new Uri(release + bundle.asset), deadline.Token))
+                    using (var output = new FileStream(cache, FileMode.Create, FileAccess.Write, FileShare.None, 65536, true))
+                        await CopyDownload(response.Content, output, bundle.size, n => window.Progress(bundle.asset, n, bundle.size), deadline.Token);
+                }
+                if (!await Task.Run(() => Matches(cache, description), stop))
+                    throw new IOException("İlk kurulum arşivi doğrulanamadı: " + bundle.asset);
+            }
+        }
+        await Task.Run(() => ExtractBase(root, staging, catalog, stop), stop);
+    }
+
+    static void ExtractBase(string root, string staging, BaseCatalog catalog, CancellationToken stop)
+    {
+        var files = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var extracted = SafePath(staging, "extracted");
+        Directory.CreateDirectory(extracted);
+        foreach (var bundle in catalog.bundles)
+        using (var archive = ZipFile.OpenRead(SafePath(staging, bundle.asset)))
+        {
+            long expanded = 0;
+            foreach (var entry in archive.Entries)
+            {
+                stop.ThrowIfCancellationRequested();
+                var path = entry.FullName;
+                if (!Regex.IsMatch(path, @"\A[\p{L}\p{N} _.,()!+@'\[\]-]+(?:/[\p{L}\p{N} _.,()!+@'\[\]-]+)*\z")
+                    || path.Split('/').Any(p => p == "." || p == ".." || p.EndsWith(".") || p.EndsWith(" "))
+                    || path.Equals("Launcher.exe", StringComparison.OrdinalIgnoreCase)
+                    || path.Equals("Metin2_Release.exe", StringComparison.OrdinalIgnoreCase)
+                    || !files.Add(path)) throw new IOException("İlk kurulumda geçersiz dosya yolu: " + path);
+                expanded += entry.Length;
+                if (expanded > bundle.size) throw new IOException("İlk kurulum arşivi beklenenden büyük.");
+                var file = SafePath(extracted, path);
+                Directory.CreateDirectory(Path.GetDirectoryName(file));
+                entry.ExtractToFile(file, true);
+            }
+        }
+        // Move the sentinel files last so interrupted installs retry after startup.
+        foreach (var path in files.OrderBy(p => p.Equals("pack/maps.epk", StringComparison.OrdinalIgnoreCase) ? 1 : 0))
+        {
+            stop.ThrowIfCancellationRequested();
+            var destination = SafePath(root, path);
+            Directory.CreateDirectory(Path.GetDirectoryName(destination));
+            var from = SafePath(extracted, path);
+            if (File.Exists(destination)) File.Replace(from, destination, null);
+            else File.Move(from, destination);
+        }
+        foreach (var bundle in catalog.bundles) File.Delete(SafePath(staging, bundle.asset));
+    }
+
     public static async Task<bool> Run(string root, PatchWindow window, Action<Manifest> ready = null)
     {
         var work = SafePath(root, WorkName);
@@ -303,6 +404,7 @@ static class ClientUpdater
                 if (manifest.files.Any(file => !Matches(SafePath(root, file.path), file)))
                     throw new IOException("Kurulu MartySama paketinin SHA-256 kontrolü başarısız.");
             }
+            await EnsureBase(root, work, http, window, stop);
             window.Say("Sürüm: " + manifest.version);
             var changed = await Task.Run(() => manifest.files.Where(f => !Matches(SafePath(root, f.path), f)).ToArray(), stop);
             var launcher = changed.FirstOrDefault(f => f.path == "Launcher.exe");
