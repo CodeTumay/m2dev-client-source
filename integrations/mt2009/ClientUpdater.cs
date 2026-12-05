@@ -48,12 +48,11 @@ sealed class PatchWindow : Form
             if (!completed) { e.Cancel = true; Stop.Cancel(); cancel.Enabled = false; }
         };
         Controls.AddRange(new Control[] { label, log, detail, progress, cancel });
-        UiLanguage.Apply(this);
     }
 
     public void Say(string message)
     {
-        log.Items.Add(UiLanguage.Text(message));
+        log.Items.Add(message);
         log.TopIndex = log.Items.Count - 1;
     }
 
@@ -315,6 +314,38 @@ static class ClientUpdater
         public string sha256 { get; set; }
     }
 
+    public static async Task<string> EnsureConfigTool(string root)
+    {
+        string target=SafePath(root,"config.exe");
+        if(File.Exists(target))return target;
+
+        var entry=new Entry {
+            path="config.exe",
+            tag="client-mt2009-stable",
+            asset="config.exe-c6a01520f80db8b2",
+            size=3817784,
+            sha256="c6a01520f80db8b2e3477841cc014f0f38fe4bc3f4238974b68a50ff92025d4d"
+        };
+        string temporary=SafePath(root,"config-"+Guid.NewGuid().ToString("N")+".tmp");
+        ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
+        try
+        {
+            using(var handler=new HttpClientHandler {AllowAutoRedirect=false,UseCookies=false,UseDefaultCredentials=false})
+            using(var http=CreateClient(handler))
+            using(var deadline=new CancellationTokenSource(TimeSpan.FromMinutes(2)))
+            using(var response=await Download(http,new Uri(Releases+"download/"+entry.tag+"/"+entry.asset),deadline.Token))
+            using(var output=new FileStream(temporary,FileMode.CreateNew,FileAccess.Write,FileShare.None))
+                await CopyDownload(response.Content,output,entry.size,null,deadline.Token);
+            if(!Matches(temporary,entry))throw new IOException("Oyunun ayar aracı doğrulanamadı.");
+            if(!File.Exists(target))File.Move(temporary,target);
+            return target;
+        }
+        finally
+        {
+            if(File.Exists(temporary))File.Delete(temporary);
+        }
+    }
+
     static async Task EnsureBase(string root, string work, HttpClient http, PatchWindow window, CancellationToken stop)
     {
         if (File.Exists(SafePath(root, "pack/locale.data")) && File.Exists(SafePath(root, "pack/item.data"))
@@ -519,6 +550,6 @@ static class ClientUpdater
             try { Process.Start(new ProcessStartInfo(launcher) { WorkingDirectory = root, UseShellExecute = false }).Dispose(); }
             catch { File.Replace(backup, launcher, null); throw; }
         }
-        catch (Exception e) { MessageBox.Show(UiLanguage.Text(e.Message), UiLanguage.Text(GameBrand.Name + " Güncelleme")); }
+        catch (Exception e) { MessageBox.Show(e.Message, GameBrand.Name + " Güncelleme"); }
     }
 }
