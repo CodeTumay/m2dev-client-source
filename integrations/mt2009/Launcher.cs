@@ -5,6 +5,7 @@ using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Linq;
+using System.Globalization;
 using System.Net;
 using System.Net.Http;
 using System.Net.Sockets;
@@ -238,12 +239,44 @@ sealed class LauncherForm : Form
     {
         string path=PrepareGameConfig(root);
         var lines=File.Exists(path) ? File.ReadAllLines(path).ToList() : new List<string>();
+        var original=lines.ToArray();
+        for(int i=0;i<lines.Count;i++)
+        {
+            var fields=lines[i].TrimStart().Split(new[]{' ','\t'},2,StringSplitOptions.RemoveEmptyEntries);
+            if(fields.Length==0 || !fields[0].Equals("VOICE_VOLUME",StringComparison.OrdinalIgnoreCase))continue;
+            string value=fields.Length==2 ? fields[1].Trim().Replace(',','.') : "";
+            int grade;
+            if(!int.TryParse(value,NumberStyles.Integer,CultureInfo.InvariantCulture,out grade))
+            {
+                // Older launchers saved an audio ratio, but the native configuration requires a grade from 0 to 5.
+                decimal level;
+                grade=decimal.TryParse(value,NumberStyles.Number,CultureInfo.InvariantCulture,out level)
+                    ? (int)Math.Round(Math.Max(0,Math.Min(1,level))*5,MidpointRounding.AwayFromZero)
+                    : 5;
+            }
+            grade=Math.Max(0,Math.Min(5,grade));
+            if(fields.Length!=2 || fields[1].Trim()!=grade.ToString(CultureInfo.InvariantCulture))
+                lines[i]="VOICE_VOLUME\t"+grade.ToString(CultureInfo.InvariantCulture);
+        }
         string entry="LANGUAGE\t"+language;
         int index=lines.FindIndex(IsLanguageSetting);
-        if(index>=0 && lines[index]==entry && lines.Count(IsLanguageSetting)==1)return;
-        lines.RemoveAll(IsLanguageSetting);
-        lines.Insert(index<0 ? lines.Count : index,entry);
-        File.WriteAllLines(path,lines,new UTF8Encoding(false));
+        if(index<0 || lines[index]!=entry || lines.Count(IsLanguageSetting)!=1)
+        {
+            lines.RemoveAll(IsLanguageSetting);
+            lines.Insert(index<0 ? lines.Count : index,entry);
+        }
+        if(lines.SequenceEqual(original))return;
+        string temporary=path+"."+Guid.NewGuid().ToString("N")+".tmp";
+        try
+        {
+            File.WriteAllLines(temporary,lines,new UTF8Encoding(false));
+            if(File.Exists(path))File.Replace(temporary,path,null);
+            else File.Move(temporary,path);
+        }
+        finally
+        {
+            if(File.Exists(temporary))File.Delete(temporary);
+        }
     }
 
     static bool IsLanguageSetting(string line)
@@ -264,6 +297,9 @@ sealed class LauncherForm : Form
             config.Exited+=delegate { closed.TrySetResult(true); };
             if(!config.Start())throw new IOException("Oyunun ayar aracı açılamadı.");
             await closed.Task;
+            int code=config.ExitCode;
+            if(code!=0 && code!=1 && code!=2)
+                throw new IOException("Oyunun ayar aracı beklenmedik şekilde kapandı (0x"+code.ToString("X8") + ").");
         }
     }
 
@@ -273,16 +309,20 @@ sealed class LauncherForm : Form
         configuring=true;
         bool couldPlay=play.Enabled;
         bool retryEnabled=retry.Enabled;
+        string previousStatus=status.Text;
         settings.Enabled=play.Enabled=retry.Enabled=languages.Enabled=false;
         try
         {
             string root=AppDomain.CurrentDomain.BaseDirectory;
-            PrepareGameConfig(root);
+            WriteGameLanguage(root,SelectedGameLanguage());
+            SetStatus("Oyun ayarları açılıyor…");
             await RunNativeConfig(root);
             WriteGameLanguage(root,SelectedGameLanguage());
+            SetStatus(previousStatus);
         }
         catch(Exception ex)
         {
+            SetStatus("Oyun ayarları açılamadı.");
             MessageBox.Show(this,ex.Message,"Ayarlar",MessageBoxButtons.OK,MessageBoxIcon.Warning);
         }
         finally
