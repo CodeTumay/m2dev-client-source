@@ -137,8 +137,8 @@ sealed class LauncherForm : Form
     readonly Dictionary<string,ComboBox> choices=new Dictionary<string,ComboBox>(StringComparer.OrdinalIgnoreCase);
     readonly Dictionary<string,Tuple<CheckBox,TrackBar>> volume=new Dictionary<string,Tuple<CheckBox,TrackBar>>(StringComparer.OrdinalIgnoreCase);
     readonly Dictionary<string,CheckBox> toggles=new Dictionary<string,CheckBox>(StringComparer.OrdinalIgnoreCase);
-    static readonly string[] localeIds={"tr","en","de","fr","es","it","pl","pt","br","ru","ro","nl","cz","dk","gr","hu","ae"};
-    static readonly string[] localeNames={"Türkçe","English","Deutsch","Français","Español","Italiano","Polski","Português","Português (Brasil)","Русский","Română","Nederlands","Čeština","Dansk","Ελληνικά","Magyar","العربية"};
+    static readonly string[] localeIds={"tr","en"};
+    static readonly string[] localeNames={"Türkçe","English"};
     readonly System.Windows.Forms.Timer updateTimer = new System.Windows.Forms.Timer { Interval = 60000 };
     readonly NotifyIcon tray = new NotifyIcon();
     readonly ContextMenuStrip trayMenu = new ContextMenuStrip();
@@ -158,7 +158,7 @@ sealed class LauncherForm : Form
         tray.Icon=Icon;
         tray.Text=GameBrand.Name;
         tray.ContextMenuStrip=trayMenu;
-        trayMenu.Items.Add("Başlatıcıyı göster",null,delegate { RestoreLauncher(); });
+        trayMenu.Items.Add(UiLanguage.Text("Başlatıcıyı göster"),null,delegate { RestoreLauncher(); });
         tray.MouseDoubleClick+=delegate(object sender, MouseEventArgs e) {
             if(e.Button==MouseButtons.Left)RestoreLauncher();
         };
@@ -175,6 +175,8 @@ sealed class LauncherForm : Form
         Controls.AddRange(new Control[]{emblem,title,status,retry,settings,play});
         AcceptButton=play;
         BuildSettingsDialog();
+        UiLanguage.Apply(this);
+        UiLanguage.Apply(settingsDialog);
         updateTimer.Tick+=async delegate { await LookForUpdate(); };
         Shown+=async delegate {
             if(Array.IndexOf(args,"--transport-only")>=0) await Start();
@@ -323,7 +325,12 @@ sealed class LauncherForm : Form
         try
         {
             ReadSettings();
-            if(settingsDialog.ShowDialog(this)==DialogResult.OK) WriteSettings();
+            if(settingsDialog.ShowDialog(this)==DialogResult.OK)
+            {
+                bool changed=UiLanguage.English != (languages.SelectedIndex==1);
+                WriteSettings();
+                if(changed && (game==null || game.HasExited)) Application.Restart();
+            }
         }
         catch (Exception ex) { MessageBox.Show(this,ex.Message,"Ayarlar",MessageBoxButtons.OK,MessageBoxIcon.Warning); }
     }
@@ -332,6 +339,8 @@ sealed class LauncherForm : Form
     string Config(string name) { return Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"config",name); }
     string ReadConfigPath()
     {
+        string active=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"game1.cfg");
+        if(File.Exists(active)) return active;
         string config=Config("metin2.cfg");
         string legacy=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"metin2.cfg");
         if(File.Exists(legacy) && (!File.Exists(config) || File.GetLastWriteTimeUtc(legacy)>File.GetLastWriteTimeUtc(config)))
@@ -412,7 +421,7 @@ sealed class LauncherForm : Form
             throw new FormatException("Frekans 0 ile 360 Hz arasında olmalı.");
         Directory.CreateDirectory(Path.GetDirectoryName(Config("locale.cfg")));
         File.WriteAllText(Config("locale.cfg"),localeIds[languages.SelectedIndex]+Environment.NewLine,Encoding.ASCII);
-        string file=Config("metin2.cfg");
+        string file=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"game1.cfg");
         string previous=ReadConfigPath();
         var size=resolutions.Text.Split('x');
         var revised=new List<string>();
@@ -421,12 +430,13 @@ sealed class LauncherForm : Form
             var parts=line.Split(new[]{' ','\t'},StringSplitOptions.RemoveEmptyEntries);
             if(parts.Length!=2)continue;
             string key=parts[0].ToUpperInvariant();
-            if(key!="WIDTH" && key!="HEIGHT" && key!="WINDOWED" && key!="FREQUENCY" && key!="USE_DEFAULT_IME" &&
+            if(key!="WIDTH" && key!="HEIGHT" && key!="WINDOWED" && key!="FREQUENCY" && key!="USE_DEFAULT_IME" && key!="LANGUAGE" &&
                 !numeric.ContainsKey(key) && !toggles.ContainsKey(key) && !choices.ContainsKey(key) && !volume.ContainsKey(key))
                 revised.Add(line);
         }
         revised.Add("WIDTH\t"+size[0].Trim());revised.Add("HEIGHT\t"+size[1].Trim());
         revised.Add("WINDOWED\t"+(windowed.Checked?"1":"0"));
+        revised.Add("LANGUAGE\t"+localeIds[languages.SelectedIndex]);
         revised.Add("USE_DEFAULT_IME\t"+(externalIme.Checked?"1":"0"));
         revised.Add("FREQUENCY\t"+hz.ToString(CultureInfo.InvariantCulture));
         foreach(var pair in numeric)revised.Add(pair.Key+"\t"+pair.Value.Value.ToString(CultureInfo.InvariantCulture));
@@ -443,7 +453,7 @@ sealed class LauncherForm : Form
     {
         if(IsDisposed)return;
         if(InvokeRequired){BeginInvoke(new Action<string>(SetStatus),text);return;}
-        status.Text=text;
+        status.Text=UiLanguage.Text(text);
         try { File.AppendAllText(Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"launcher.log"),DateTime.Now.ToString("s")+" "+text+Environment.NewLine,Encoding.UTF8); } catch { }
     }
 
@@ -485,7 +495,7 @@ sealed class LauncherForm : Form
             updatePending=true;
             updateRetry=false;
             retry.Visible=false;
-            play.Text="Güncelle";
+            play.Text=UiLanguage.Text("Güncelle");
             play.Enabled=game==null;
             SetStatus(game==null ? "Yeni güncelleme hazır." : "Yeni güncelleme hazır. Oyun kapatılıyor…");
             if(game!=null) await StopGameForUpdate();
@@ -544,7 +554,7 @@ sealed class LauncherForm : Form
             ClientUpdater.Recover(root);
             restart=await ClientUpdater.Run(root,patch,manifest => installedManifest=manifest);
             updatePending=false;
-            play.Text="Oyunu başlat";
+            play.Text=UiLanguage.Text("Oyunu başlat");
             updateRetry=false;
             SetStatus(restart ? "Başlatıcı yeniden açılıyor…" : "Oyun hazır.");
         }
@@ -612,9 +622,95 @@ sealed class LauncherForm : Form
         play.Enabled=true;
         settings.Enabled=true;
         retry.Visible=!updatePending && code!=0;
-        play.Text=updatePending ? "Güncelle" : "Oyunu başlat";
+        play.Text=UiLanguage.Text(updatePending ? "Güncelle" : "Oyunu başlat");
         SetStatus(updatePending ? "Yeni güncelleme hazır." :
             (code==0 ? "Oyun hazır." : "Oyun kapandı. Windows çıkış kodu " + code + "."));
+    }
+}
+
+static class UiLanguage
+{
+    public static readonly bool English = ReadEnglish();
+    static readonly Dictionary<string,string> labels = new Dictionary<string,string> {
+        {"Başlatıcıyı göster","Show launcher"}, {"Oyun dosyaları kontrol ediliyor…","Checking game files…"},
+        {"Yeniden dene","Retry"}, {"Ayarlar","Settings"}, {"Oyunu başlat","Play"},
+        {"Görüntü","Display"}, {"Ses","Audio"}, {"Pencere modu","Window mode"}, {"IME modu","IME mode"},
+        {"Grafik","Graphics"}, {"Diğer ayarlar","Other settings"}, {"Çözünürlük","Resolution"},
+        {"Frekans (Hz)","Refresh rate (Hz)"}, {"Parlaklık","Brightness"}, {"Müzik","Music"}, {"Efekt","Effects"},
+        {"Pencere","Windowed"}, {"Tam ekran","Fullscreen"}, {"Oyun IME","Game IME"}, {"Sis","Fog"},
+        {"Arazi işleme","Terrain rendering"}, {"Otomatik","Automatic"}, {"Gölge","Shadows"},
+        {"Kapalı","Off"}, {"Zemin","Ground"}, {"Zemin ve karakter","Ground and character"},
+        {"Tümü","All"}, {"Yüksek","High"}, {"En yüksek","Highest"}, {"Yazılım imlecini kullan","Use software cursor"},
+        {"Oyun dili","Game language"}, {"Renk derinliği","Color depth"}, {"Görüş mesafesi","View distance"},
+        {"Ön yükleme (sn)","Preload (sec)"}, {"Görünmeyen nesneleri ayıkla","Cull hidden objects"},
+        {"Sıkıştırılmamış dokular","Uncompressed textures"}, {"Sesi tamamen kapat","Disable sound"},
+        {"Sohbeti göster","Show chat"}, {"Karakter adlarını göster","Show character names"},
+        {"Hasar sayılarını göster","Show damage numbers"}, {"Pazar tabelalarını göster","Show shop signs"},
+        {"Tamam","OK"}, {"İptal","Cancel"}, {"Güncelle","Update"},
+        {"Aervyron Güncelleme","Aervyron Update"}, {"İstemci güncelleme günlüğü","Client update log"},
+        {"İlk kurulum için oyun dosyaları indiriliyor…","Downloading the game files for first-time setup…"},
+        {"GitHub sürümü kontrol ediliyor…","Checking the GitHub release…"},
+        {"İndiriliyor: ","Downloading: "}, {"Sürüm: ","Version: "},
+        {"Yeni güncelleme hazır. Oyun kapatılıyor…","An update is available. Closing the game…"},
+        {"Yeni güncelleme hazır.","An update is available."},
+        {"Güncelleme hazır. Oyun henüz kapatılamadı.","The update is ready. The game is still open."},
+        {"Başlatıcı yeniden açılıyor…","Restarting the launcher…"}, {"Oyun hazır.","The game is ready."},
+        {"Güncelleme iptal edildi.","Update canceled."}, {"Güncelleme alınamadı. ","Update failed. "},
+        {"Oyun dosyaları geri yüklenemedi. Güncellemeyi yeniden dene.","The game files could not be restored. Retry the update."},
+        {"Sunucuya bağlanılıyor…","Connecting to the server…"}, {"Oyun dosyası bulunamadı.","The game executable was not found."},
+        {"Bağlantı hazır. Tanılama modu çalışıyor.","Connection ready. Diagnostics mode is running."},
+        {"Oyun açıldı.","The game started."}, {"Oyun başlatılamadı. ","The game could not start. "},
+        {"Oyun kapandı. Windows çıkış kodu ","The game closed. Windows exit code "},
+        {"Başlatıcı zaten açık.","The launcher is already open."},
+        {"Frekans 0 ile 360 Hz arasında olmalı.","The refresh rate must be between 0 and 360 Hz."},
+        {"GitHub sürümü alınamadı. İlk kurulum için bağlantıyı kontrol edip tekrar dene.","The GitHub release could not be reached. Check your connection and retry."},
+        {"Kurulu Mt2009 paketinin SHA-256 kontrolü başarısız.","SHA-256 verification failed for the installed game."},
+        {"Sunucu bağlantısı doğrulanamadı.","The game server connection could not be verified."},
+        {"Yerel bağlantı açılamadı.","The local connection could not be opened."},
+        {"Sunucu bağlantı protokolü uyuşmuyor.","The game server connection protocol does not match."},
+        {"Bağlantı kesildi. Oyundan yeniden giriş yapabilirsiniz. (","Connection lost. You can log in again in the game. ("},
+        {"GitHub yanıtı: HTTP ","GitHub returned HTTP "}, {"GitHub sürüm listesi geçersiz.","The GitHub release manifest is invalid."},
+        {"GitHub sürüm listesi eksik.","The GitHub release manifest is incomplete."}, {"GitHub dosya tanımı geçersiz.","Invalid GitHub file entry."},
+        {"Güncelleme adresi doğrulanamadı.","The update URL could not be verified."}, {"Güncelleme dizininde bağlantı bulundu: ","A link was found in the update folder: "},
+        {"Başlatıcının dosya adı geçersiz.","The launcher filename is invalid."}, {"Güncelleme kurtarma kaydı geçersiz.","The update recovery journal is invalid."},
+        {"GitHub çok fazla yönlendirme döndürdü.","GitHub returned too many redirects."}, {"Güncelleme dosyası beklenenden büyük.","The update file is larger than expected."},
+        {"İlk kurulum listesi geçersiz.","The first-time setup manifest is invalid."}, {"İlk kurulum arşiv tanımı geçersiz.","Invalid first-time setup archive entry."},
+        {"İlk kurulum arşivi doğrulanamadı: ","First-time setup archive could not be verified: "}, {"İlk kurulumda geçersiz dosya yolu: ","Invalid path in the first-time setup: "},
+        {"İlk kurulum arşivi beklenenden büyük.","The first-time setup archive is larger than expected."},
+        {"SHA-256 doğrulaması başarısız: ","SHA-256 verification failed: "}, {"Başlatıcı kapanmadı.","The launcher did not close."},
+        {"Yeni başlatıcı doğrulanamadı.","The new launcher could not be verified."}
+    };
+
+    static bool ReadEnglish()
+    {
+        try
+        {
+            string path=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"config","locale.cfg");
+            return File.Exists(path) && File.ReadAllText(path).Trim()=="en";
+        }
+        catch (IOException) { return false; }
+        catch (UnauthorizedAccessException) { return false; }
+    }
+
+    public static string Text(string message)
+    {
+        if(!English || string.IsNullOrEmpty(message)) return message;
+        string translated;
+        if(labels.TryGetValue(message,out translated)) return translated;
+        foreach(var item in labels)
+            if(item.Key.EndsWith(" ",StringComparison.Ordinal) && message.StartsWith(item.Key,StringComparison.Ordinal))
+                return item.Value+Text(message.Substring(item.Key.Length));
+        return message;
+    }
+
+    public static void Apply(Control control)
+    {
+        control.Text=Text(control.Text);
+        var combo=control as ComboBox;
+        if(combo!=null && combo.DropDownStyle==ComboBoxStyle.DropDownList)
+            for(int i=0;i<combo.Items.Count;i++)
+                if(combo.Items[i] is string) combo.Items[i]=Text((string)combo.Items[i]);
+        foreach(Control child in control.Controls) Apply(child);
     }
 }
 
@@ -631,7 +727,7 @@ static class Program
         bool created;
         using(var mutex=new Mutex(true,"Local\\Droopshipping.M2Dev.Launcher",out created))
         {
-            if(!created){MessageBox.Show("Başlatıcı zaten açık.",GameBrand.Name);return;}
+            if(!created){MessageBox.Show(UiLanguage.Text("Başlatıcı zaten açık."),GameBrand.Name);return;}
             Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);Application.Run(new LauncherForm(args));
             mutex.ReleaseMutex();
         }

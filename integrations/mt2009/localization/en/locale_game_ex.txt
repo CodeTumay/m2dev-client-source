@@ -1,0 +1,44 @@
+ACCE_REFINE_COST	?Absorption?price: %d
+ACCE_ABSORB_CHANCE	?Absorption?rate: %d%%
+ACCE_ABSORB_CHANCE2	?Absorption?rate: %d%% ~ %d%%
+ACCE_DO_YOU_CLEAN	Do you?want to?remove all?available?bonuses?
+ACCE_FAILURE_CLEAN	No?bonuses can be?taken?away.
+UI_BOLD_FONT	Tahoma:12b
+UI_BOLD_FONT_LARGE	Tahoma:14b
+UI_BOLD_FONT_SMALL	Tahoma:9b
+UI_NORMAL_FONT	Tahoma:12
+UI_NORMAL_FONT_LARGE	Tahoma:14
+UI_NORMAL_FONT_SMALL	Tahoma:9
+UI_ITALIC_FONT	Tahoma:12i
+UI_ITALIC_FONT_LARGE	Tahoma:14i
+UI_ITALIC_FONT_SMALL	Tahoma:9i
+UI_STRIKE_FONT	Tahoma:12s
+UI_STRIKE_FONT_LARGE	Tahoma:14s
+UI_STRIKE_FONT_SMALL	Tahoma:9s
+UI_UNDER_FONT	Tahoma:12u
+UI_UNDER_FONT_LARGE	Tahoma:14u
+UI_UNDER_FONT_SMALL	Tahoma:9u
+GAME_PICK_CHEQUE	You?have?received %d Get?out.
+DROP_CHEQUE_FAILURE_1000_OVER	You can?drop a?maximum of 999?Won.
+DO_YOU_DROP_CHEQUE	Do you?want?drop %d Get?out?
+CHEQUE_SYSTEM_UNIT_WON	?Out
+CHEQUE_ONLY_VALUE	You can?only?enter a?value.
+CHEQUE_NO_ADD_SALE_PRICE	You?must?enter at?least one sale?price.?If you?don't?want to?put a?price,?then?enter?"0".
+CHEQUE_SYSTEM_SELL_PRICE	[Sales?price]
+CHEQUE_SYSTEM_YANG	%s
+CHEQUE_SYSTEM_WON	%s
+DO_YOU_SELL_ITEM1	Do you?want to?sell %s for %s Yang?
+DO_YOU_SELL_ITEM2	Do you?want to?sell %s (%s (numbers) for %s Yang?
+CHEQUE_SYSTEM_DO_NOT_DROP_MONEY	You can't?drop?money.
+CHEQUE_SYSTEM_UNIT_CHEQUE	?Out
+CHEQUE_SYSTEM_UNIT_YANG	Yang
+CHEQUE_SYSTEM_CHEQUE	%s ?Out
+SHOP_NOT_ENOUGH_CHEQUE	You?don't?have?enough?enough?Won.
+SHOP_NOT_ENOUGH_MONEY_CHEQUE	You?don't?have?enough?Won or Yang.
+DO_YOU_BUY_ITEM1_CHEQUE	Do you?want to?buy %s for %s ?Won and %s Yang?
+DO_YOU_BUY_ITEM2_CHEQUE	Do you?want to?buy %s (%s (numbers) for %s ?Won and %s Yang?
+DO_YOU_BUY_ITEM1_CHEQUE1	Do you?want to?buy %s for %s And 0 Yang?
+DO_YOU_BUY_ITEM2_CHEQUE1	Do you?want to?buy %s (%s (numbers) for %s And 0 Yang?
+WONEXCHANGE_CONFIRM_QUESTION_1	Do you?want to?sell %d ?Won for %s Yang.
+WONEXCHANGE_CONFIRM_QUESTION_2	Do you?want to?buy %d ?Won for %s Yang.
+WONEXCHANGE_CONFIRM_QUESTION_3	?Continue?

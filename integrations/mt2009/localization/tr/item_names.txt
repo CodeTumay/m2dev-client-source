@@ -1,0 +1,5743 @@
+1	Yang
+2	Mt2009
+10	Kýlýç+0
+11	Kýlýç+1
+12	Kýlýç+2
+13	Kýlýç+3
+14	Kýlýç+4
+15	Kýlýç+5
+16	Kýlýç+6
+17	Kýlýç+7
+18	Kýlýç+8
+19	Kýlýç+9
+20	Uzun Kýlýç+0
+21	Uzun Kýlýç+1
+22	Uzun Kýlýç+2
+23	Uzun Kýlýç+3
+24	Uzun Kýlýç+4
+25	Uzun Kýlýç+5
+26	Uzun Kýlýç+6
+27	Uzun Kýlýç+7
+28	Uzun Kýlýç+8
+29	Uzun Kýlýç+9
+30	Kýlýcý+0
+31	Kýlýcý+1
+32	Kýlýcý+2
+33	Kýlýcý+3
+34	Kýlýcý+4
+35	Kýlýcý+5
+36	Kýlýcý+6
+37	Kýlýcý+7
+38	Kýlýcý+8
+39	Kýlýcý+9
+40	Þarap Kýlýcý+0
+41	Þarap Kýlýcý+1
+42	Þarap Kýlýcý+2
+43	Þarap Kýlýcý+3
+44	Þarap Kýlýcý+4
+45	Þarap Kýlýcý+5
+46	Þarap Kýlýcý+6
+47	Þarap Kýlýcý+7
+48	Þarap Kýlýcý+8
+49	Þarap Kýlýcý+9
+50	Geniþ Kýlýç+0
+51	Geniþ Kýlýç+1
+52	Geniþ Kýlýç+2
+53	Geniþ Kýlýç+3
+54	Geniþ Kýlýç+4
+55	Geniþ Kýlýç+5
+56	Geniþ Kýlýç+6
+57	Geniþ Kýlýç+7
+58	Geniþ Kýlýç+8
+59	Geniþ Kýlýç+9
+60	Gümüþ Kýlýç+0
+61	Gümüþ Kýlýç+1
+62	Gümüþ Kýlýç+2
+63	Gümüþ Kýlýç+3
+64	Gümüþ Kýlýç+4
+65	Gümüþ Kýlýç+5
+66	Gümüþ Kýlýç+6
+67	Gümüþ Kýlýç+7
+68	Gümüþ Kýlýç+8
+69	Gümüþ Kýlýç+9
+70	Orchid Kýlý+0
+71	Orchid Kýlý+1
+72	Orchid Kýlý+2
+73	Orchid Kýlý+3
+74	Orchid Kýlý+4
+75	Orchid Kýlý+5
+76	Orchid Kýlý+6
+77	Orchid Kýlý+7
+78	Orchid Kýlý+8
+79	Orchid Kýlý+9
+80	Bastard Kýlý+0
+81	Bastard Kýlý+1
+82	Bastard Kýlý+2
+83	Bastard Kýlý+3
+84	Bastard Kýlý+4
+85	Bastard Kýlý+5
+86	Bastard Kýlý+6
+87	Bastard Kýlý+7
+88	Bastard Kýlý+8
+89	Bastard Kýlý+9
+90	Barbar Kýlýcý+0
+91	Barbar Kýlýcý+1
+92	Barbar Kýlýcý+2
+93	Barbar Kýlýcý+3
+94	Barbar Kýlýcý+4
+95	Barbar Kýlýcý+5
+96	Barbar Kýlýcý+6
+97	Barbar Kýlýcý+7
+98	Barbar Kýlýcý+8
+99	Barbar Kýlýcý+9
+100	Kanlý Kýlý+0
+101	Kanlý Kýlý+1
+102	Kanlý Kýlý+2
+103	Kanlý Kýlý+3
+104	Kanlý Kýlý+4
+105	Kanlý Kýlý+5
+106	Kanlý Kýlý+6
+107	Kanlý Kýlý+7
+108	Kanlý Kýlý+8
+109	Kanlý Kýlý+9
+110	Büyük Kýlýcý+0
+111	Büyük Kýlýcý+1
+112	Büyük Kýlýcý+2
+113	Büyük Kýlýcý+3
+114	Büyük Kýlýcý+4
+115	Büyük Kýlýcý+5
+116	Büyük Kýlýcý+6
+117	Büyük Kýlýcý+7
+118	Büyük Kýlýcý+8
+119	Büyük Kýlýcý+9
+120	Uçan Sihirbaz Kýlý+0
+121	Uçan Sihirbaz Kýlý+1
+122	Uçan Sihirbaz Kýlý+2
+123	Uçan Sihirbaz Kýlý+3
+124	Uçan Sihirbaz Kýlý+4
+125	Uçan Sihirbaz Kýlý+5
+126	Uçan Sihirbaz Kýlý+6
+127	Uçan Sihirbaz Kýlý+7
+128	Uçan Sihirbaz Kýlý+8
+129	Uçan Sihirbaz Kýlý+9
+130	Yarý Ay Kýlý Kýlý+0
+131	Yarý Ay Kýlý Kýlý+1
+132	Yarý Ay Kýlý Kýlý+2
+133	Yarý Ay Kýlý Kýlý+3
+134	Yarý Ay Kýlý Kýlý+4
+135	Yarý Ay Kýlý Kýlý+5
+136	Yarý Ay Kýlý Kýlý+6
+137	Yarý Ay Kýlý Kýlý+7
+138	Yarý Ay Kýlý Kýlý+8
+139	Yarý Ay Kýlý Kýlý+9
+140	Muharebe Kýlýcý+0
+141	Muharebe Kýlýcý+1
+142	Muharebe Kýlýcý+2
+143	Muharebe Kýlýcý+3
+144	Muharebe Kýlýcý+4
+145	Muharebe Kýlýcý+5
+146	Muharebe Kýlýcý+6
+147	Muharebe Kýlýcý+7
+148	Muharebe Kýlýcý+8
+149	Muharebe Kýlýcý+9
+150	Hayalet Fang Blade+0
+151	Hayalet Fang Blade+1
+152	Hayalet Fang Blade+2
+153	Hayalet Fang Blade+3
+154	Hayalet Fang Blade+4
+155	Hayalet Fang Blade+5
+156	Hayalet Fang Blade+6
+157	Hayalet Fang Blade+7
+158	Hayalet Fang Blade+8
+159	Hayalet Fang Blade+9
+160	Nymph Kýlýcý+0
+161	Nymph Kýlýcý+1
+162	Nymph Kýlýcý+2
+163	Nymph Kýlýcý+3
+164	Nymph Kýlýcý+4
+165	Nymph Kýlýcý+5
+166	Nymph Kýlýcý+6
+167	Nymph Kýlýcý+7
+168	Nymph Kýlýcý+8
+169	Nymph Kýlýcý+9
+170	Kýlýcý+0
+171	Kýlýcý+1
+172	Kýlýcý+2
+173	Kýlýcý+3
+174	Kýlýcý+4
+175	Kýlýcý+5
+176	Kýlýcý+6
+177	Kýlýcý+7
+178	Kýlýcý+8
+179	Kýlýcý+9
+180	Zehirli Kýlýcý+0
+181	Zehirli Kýlýcý+1
+182	Zehirli Kýlýcý+2
+183	Zehirli Kýlýcý+3
+184	Zehirli Kýlýcý+4
+185	Zehirli Kýlýcý+5
+186	Zehirli Kýlýcý+6
+187	Zehirli Kýlýcý+7
+188	Zehirli Kýlýcý+8
+189	Zehirli Kýlýcý+9
+190	Aslan Kýlýcý+0
+191	Aslan Kýlýcý+1
+192	Aslan Kýlýcý+2
+193	Aslan Kýlýcý+3
+194	Aslan Kýlýcý+4
+195	Aslan Kýlýcý+5
+196	Aslan Kýlýcý+6
+197	Aslan Kýlýcý+7
+198	Aslan Kýlýcý+8
+199	Aslan Kýlýcý+9
+200	Edge Blade+0
+201	Edge Blade+1
+202	Edge Blade+2
+203	Edge Blade+3
+204	Edge Blade+4
+205	Edge Blade+5
+206	Edge Blade+6
+207	Edge Blade+7
+208	Edge Blade+8
+209	Edge Blade+9
+210	Deadly Blade+0
+211	Deadly Blade+1
+212	Deadly Blade+2
+213	Deadly Blade+3
+214	Deadly Blade+4
+215	Deadly Blade+5
+216	Deadly Blade+6
+217	Deadly Blade+7
+218	Deadly Blade+8
+219	Deadly Blade+9
+220	Ay Kýlýcý+0
+221	Ay Kýlýcý+1
+222	Ay Kýlýcý+2
+223	Ay Kýlýcý+3
+224	Ay Kýlýcý+4
+225	Ay Kýlýcý+5
+226	Ay Kýlýcý+6
+227	Ay Kýlýcý+7
+228	Ay Kýlýcý+8
+229	Ay Kýlýcý+9
+230	Cennete+0
+231	Cennete+1
+232	Cennete+2
+233	Cennete+3
+234	Cennete+4
+235	Cennete+5
+236	Cennete+6
+237	Cennete+7
+238	Cennete+8
+239	Cennete+9
+240	Exorcism Kýlýcý+0
+241	Exorcism Kýlýcý+1
+242	Exorcism Kýlýcý+2
+243	Exorcism Kýlýcý+3
+244	Exorcism Kýlýcý+4
+245	Exorcism Kýlýcý+5
+246	Exorcism Kýlýcý+6
+247	Exorcism Kýlýcý+7
+248	Exorcism Kýlýcý+8
+249	Exorcism Kýlýcý+9
+250	Þeytan Býçak+0
+251	Þeytan Býçak+1
+252	Þeytan Býçak+2
+253	Þeytan Býçak+3
+254	Þeytan Býçak+4
+255	Þeytan Býçak+5
+256	Þeytan Býçak+6
+257	Þeytan Býçak+7
+258	Þeytan Býçak+8
+259	Þeytan Býçak+9
+260	Baron Kýlý+0
+261	Baron Kýlý+1
+262	Baron Kýlý+2
+263	Baron Kýlý+3
+264	Baron Kýlý+4
+265	Baron Kýlý+5
+266	Baron Kýlý+6
+267	Baron Kýlý+7
+268	Baron Kýlý+8
+269	Baron Kýlý+9
+270	Triton Kýlý+0
+271	Triton Kýlý+1
+272	Triton Kýlý+2
+273	Triton Kýlý+3
+274	Triton Kýlý+4
+275	Triton Kýlý+5
+276	Triton Kýlý+6
+277	Triton Kýlý+7
+278	Triton Kýlý+8
+279	Triton Kýlý+9
+280	Kutsal Kýlýnç+0
+281	Kutsal Kýlýnç+1
+282	Kutsal Kýlýnç+2
+283	Kutsal Kýlýnç+3
+284	Kutsal Kýlýnç+4
+285	Kutsal Kýlýnç+5
+286	Kutsal Kýlýnç+6
+287	Kutsal Kýlýnç+7
+288	Kutsal Kýlýnç+8
+289	Kutsal Kýlýnç+9
+290	Full Moon Sword+0
+291	Full Moon Sword+1
+292	Full Moon Sword+2
+293	Full Moon Sword+3
+294	Full Moon Sword+4
+295	Full Moon Sword+5
+296	Full Moon Sword+6
+297	Full Moon Sword+7
+298	Full Moon Sword+8
+299	Full Moon Sword+9
+460	Rune Kýlý +0
+461	Rune Kýlý +1
+462	Rune Kýlý +2
+463	Rune Kýlý +3
+464	Rune Kýlý +4
+465	Rune Kýlý +5
+466	Rune Kýlý +6
+467	Rune Kýlý +7
+468	Rune Kýlý +8
+469	Rune Kýlý +9
+470	Dragon Tooth Blade +0
+471	Dragon Tooth Blade +1
+472	Dragon Tooth Blade +2
+473	Dragon Tooth Blade +3
+474	Dragon Tooth Blade +4
+475	Dragon Tooth Blade +5
+476	Dragon Tooth Blade +6
+477	Dragon Tooth Blade +7
+478	Dragon Tooth Blade +8
+479	Dragon Tooth Blade +9
+1000	Hançer+0
+1001	Hançer+1
+1002	Hançer+2
+1003	Hançer+3
+1004	Hançer+4
+1005	Hançer+5
+1006	Hançer+6
+1007	Hançer+7
+1008	Hançer+8
+1009	Hançer+9
+1010	Cobra Dagger+0
+1011	Cobra Dagger+1
+1012	Cobra Dagger+2
+1013	Cobra Dagger+3
+1014	Cobra Dagger+4
+1015	Cobra Dagger+5
+1016	Cobra Dagger+6
+1017	Cobra Dagger+7
+1018	Cobra Dagger+8
+1019	Cobra Dagger+9
+1020	Scisor Dagger+0
+1021	Scisor Dagger+1
+1022	Scisor Dagger+2
+1023	Scisor Dagger+3
+1024	Scisor Dagger+4
+1025	Scisor Dagger+5
+1026	Scisor Dagger+6
+1027	Scisor Dagger+7
+1028	Scisor Dagger+8
+1029	Scisor Dagger+9
+1030	Lucky Býçaðý+0
+1031	Lucky Býçaðý+1
+1032	Lucky Býçaðý+2
+1033	Lucky Býçaðý+3
+1034	Lucky Býçaðý+4
+1035	Lucky Býçaðý+5
+1036	Lucky Býçaðý+6
+1037	Lucky Býçaðý+7
+1038	Lucky Býçaðý+8
+1039	Lucky Býçaðý+9
+1040	Cat Bite Býçaðý+0
+1041	Cat Bite Býçaðý+1
+1042	Cat Bite Býçaðý+2
+1043	Cat Bite Býçaðý+3
+1044	Cat Bite Býçaðý+4
+1045	Cat Bite Býçaðý+5
+1046	Cat Bite Býçaðý+6
+1047	Cat Bite Býçaðý+7
+1048	Cat Bite Býçaðý+8
+1049	Cat Bite Býçaðý+9
+1050	Devil Maske Dagger+0
+1051	Devil Maske Dagger+1
+1052	Devil Maske Dagger+2
+1053	Devil Maske Dagger+3
+1054	Devil Maske Dagger+4
+1055	Devil Maske Dagger+5
+1056	Devil Maske Dagger+6
+1057	Devil Maske Dagger+7
+1058	Devil Maske Dagger+8
+1059	Devil Maske Dagger+9
+1060	Devil Fist Dagger+0
+1061	Devil Fist Dagger+1
+1062	Devil Fist Dagger+2
+1063	Devil Fist Dagger+3
+1064	Devil Fist Dagger+4
+1065	Devil Fist Dagger+5
+1066	Devil Fist Dagger+6
+1067	Devil Fist Dagger+7
+1068	Devil Fist Dagger+8
+1069	Devil Fist Dagger+9
+1070	Bloody Dagger+0
+1071	Bloody Dagger+1
+1072	Bloody Dagger+2
+1073	Bloody Dagger+3
+1074	Bloody Dagger+4
+1075	Bloody Dagger+5
+1076	Bloody Dagger+6
+1077	Bloody Dagger+7
+1078	Bloody Dagger+8
+1079	Bloody Dagger+9
+1080	Rib Býçaðý+0
+1081	Rib Býçaðý+1
+1082	Rib Býçaðý+2
+1083	Rib Býçaðý+3
+1084	Rib Býçaðý+4
+1085	Rib Býçaðý+5
+1086	Rib Býçaðý+6
+1087	Rib Býçaðý+7
+1088	Rib Býçaðý+8
+1089	Rib Býçaðý+9
+1090	Chakram+0
+1091	Chakram+1
+1092	Chakram+2
+1093	Chakram+3
+1094	Chakram+4
+1095	Chakram+5
+1096	Chakram+6
+1097	Chakram+7
+1098	Chakram+8
+1099	Chakram+9
+1100	Dragon Býçaðý+0
+1101	Dragon Býçaðý+1
+1102	Dragon Býçaðý+2
+1103	Dragon Býçaðý+3
+1104	Dragon Býçaðý+4
+1105	Dragon Býçaðý+5
+1106	Dragon Býçaðý+6
+1107	Dragon Býçaðý+7
+1108	Dragon Býçaðý+8
+1109	Dragon Býçaðý+9
+1110	Lightning Býçaðý+0
+1111	Lightning Býçaðý+1
+1112	Lightning Býçaðý+2
+1113	Lightning Býçaðý+3
+1114	Lightning Býçaðý+4
+1115	Lightning Býçaðý+5
+1116	Lightning Býçaðý+6
+1117	Lightning Býçaðý+7
+1118	Lightning Býçaðý+8
+1119	Lightning Býçaðý+9
+1120	Siamese Býçaðý+0
+1121	Siamese Býçaðý+1
+1122	Siamese Býçaðý+2
+1123	Siamese Býçaðý+3
+1124	Siamese Býçaðý+4
+1125	Siamese Býçaðý+5
+1126	Siamese Býçaðý+6
+1127	Siamese Býçaðý+7
+1128	Siamese Býçaðý+8
+1129	Siamese Býçaðý+9
+1130	Devil Wing Chakram+0
+1131	Devil Wing Chakram+1
+1132	Devil Wing Chakram+2
+1133	Devil Wing Chakram+3
+1134	Devil Wing Chakram+4
+1135	Devil Wing Chakram+5
+1136	Devil Wing Chakram+6
+1137	Devil Wing Chakram+7
+1138	Devil Wing Chakram+8
+1139	Devil Wing Chakram+9
+1140	Saw Tooth Býçaðý+0
+1141	Saw Tooth Býçaðý+1
+1142	Saw Tooth Býçaðý+2
+1143	Saw Tooth Býçaðý+3
+1144	Saw Tooth Býçaðý+4
+1145	Saw Tooth Býçaðý+5
+1146	Saw Tooth Býçaðý+6
+1147	Saw Tooth Býçaðý+7
+1148	Saw Tooth Býçaðý+8
+1149	Saw Tooth Býçaðý+9
+1150	Sunlight Býçaðý+0
+1151	Sunlight Býçaðý+1
+1152	Sunlight Býçaðý+2
+1153	Sunlight Býçaðý+3
+1154	Sunlight Býçaðý+4
+1155	Sunlight Býçaðý+5
+1156	Sunlight Býçaðý+6
+1157	Sunlight Býçaðý+7
+1158	Sunlight Býçaðý+8
+1159	Sunlight Býçaðý+9
+1160	Rivulet Býçaðý+0
+1161	Rivulet Býçaðý+1
+1162	Rivulet Býçaðý+2
+1163	Rivulet Býçaðý+3
+1164	Rivulet Býçaðý+4
+1165	Rivulet Býçaðý+5
+1166	Rivulet Býçaðý+6
+1167	Rivulet Býçaðý+7
+1168	Rivulet Býçaðý+8
+1169	Rivulet Býçaðý+9
+1170	Black Leaf Dirk+0
+1171	Black Leaf Dirk+1
+1172	Black Leaf Dirk+2
+1173	Black Leaf Dirk+3
+1174	Black Leaf Dirk+4
+1175	Black Leaf Dirk+5
+1176	Black Leaf Dirk+6
+1177	Black Leaf Dirk+7
+1178	Black Leaf Dirk+8
+1179	Black Leaf Dirk+9
+1340	Beþ Element Blade +0
+1341	Beþ Element Blade +1
+1342	Beþ Element Blade +2
+1343	Beþ Element Blade +3
+1344	Beþ Element Blade +4
+1345	Beþ Element Blade +5
+1346	Beþ Element Blade +6
+1347	Beþ Element Blade +7
+1348	Beþ Element Blade +8
+1349	Beþ Element Blade +9
+2000	Yay+0
+2001	Yay+1
+2002	Yay+2
+2003	Yay+3
+2004	Yay+4
+2005	Yay+5
+2006	Yay+6
+2007	Yay+7
+2008	Yay+8
+2009	Yay+9
+2010	Uzun Uzun Bow+0
+2011	Uzun Uzun Bow+1
+2012	Uzun Uzun Bow+2
+2013	Uzun Uzun Bow+3
+2014	Uzun Uzun Bow+4
+2015	Uzun Uzun Bow+5
+2016	Uzun Uzun Bow+6
+2017	Uzun Uzun Bow+7
+2018	Uzun Uzun Bow+8
+2019	Uzun Uzun Bow+9
+2020	Kompozit Bow+0
+2021	Kompozit Bow+1
+2022	Kompozit Bow+2
+2023	Kompozit Bow+3
+2024	Kompozit Bow+4
+2025	Kompozit Bow+5
+2026	Kompozit Bow+6
+2027	Kompozit Bow+7
+2028	Kompozit Bow+8
+2029	Kompozit Bow+9
+2030	Savaþ Bow+0
+2031	Savaþ Bow+1
+2032	Savaþ Bow+2
+2033	Savaþ Bow+3
+2034	Savaþ Bow+4
+2035	Savaþ Bow+5
+2036	Savaþ Bow+6
+2037	Savaþ Bow+7
+2038	Savaþ Bow+8
+2039	Savaþ Bow+9
+2040	Atback Long Bow+0
+2041	Atback Long Bow+1
+2042	Atback Long Bow+2
+2043	Atback Long Bow+3
+2044	Atback Long Bow+4
+2045	Atback Long Bow+5
+2046	Atback Long Bow+6
+2047	Atback Long Bow+7
+2048	Atback Long Bow+8
+2049	Atback Long Bow+9
+2050	Atback Battle Bow+0
+2051	Atback Battle Bow+1
+2052	Atback Battle Bow+2
+2053	Atback Battle Bow+3
+2054	Atback Battle Bow+4
+2055	Atback Battle Bow+5
+2056	Atback Battle Bow+6
+2057	Atback Battle Bow+7
+2058	Atback Battle Bow+8
+2059	Atback Battle Bow+9
+2060	Bakýrlý+0
+2061	Bakýrlý+1
+2062	Bakýrlý+2
+2063	Bakýrlý+3
+2064	Bakýrlý+4
+2065	Bakýrlý+5
+2066	Bakýrlý+6
+2067	Bakýrlý+7
+2068	Bakýrlý+8
+2069	Bakýrlý+9
+2070	Black Ruin Bow+0
+2071	Black Ruin Bow+1
+2072	Black Ruin Bow+2
+2073	Black Ruin Bow+3
+2074	Black Ruin Bow+4
+2075	Black Ruin Bow+5
+2076	Black Ruin Bow+6
+2077	Black Ruin Bow+7
+2078	Black Ruin Bow+8
+2079	Black Ruin Bow+9
+2080	Kýrmýzý Göz+0
+2081	Kýrmýzý Göz+1
+2082	Kýrmýzý Göz+2
+2083	Kýrmýzý Göz+3
+2084	Kýrmýzý Göz+4
+2085	Kýrmýzý Göz+5
+2086	Kýrmýzý Göz+6
+2087	Kýrmýzý Göz+7
+2088	Kýrmýzý Göz+8
+2089	Kýrmýzý Göz+9
+2090	Thorn Leaf Bow+0
+2091	Thorn Leaf Bow+1
+2092	Thorn Leaf Bow+2
+2093	Thorn Leaf Bow+3
+2094	Thorn Leaf Bow+4
+2095	Thorn Leaf Bow+5
+2096	Thorn Leaf Bow+6
+2097	Thorn Leaf Bow+7
+2098	Thorn Leaf Bow+8
+2099	Thorn Leaf Bow+9
+2100	Bull's Horn Bow+0
+2101	Bull's Horn Bow+1
+2102	Bull's Horn Bow+2
+2103	Bull's Horn Bow+3
+2104	Bull's Horn Bow+4
+2105	Bull's Horn Bow+5
+2106	Bull's Horn Bow+6
+2107	Bull's Horn Bow+7
+2108	Bull's Horn Bow+8
+2109	Bull's Horn Bow+9
+2110	Unicorn Bow+0
+2111	Unicorn Bow+1
+2112	Unicorn Bow+2
+2113	Unicorn Bow+3
+2114	Unicorn Bow+4
+2115	Unicorn Bow+5
+2116	Unicorn Bow+6
+2117	Unicorn Bow+7
+2118	Unicorn Bow+8
+2119	Unicorn Bow+9
+2120	Dev Kanatlar Bow+0
+2121	Dev Kanatlar Bow+1
+2122	Dev Kanatlar Bow+2
+2123	Dev Kanatlar Bow+3
+2124	Dev Kanatlar Bow+4
+2125	Dev Kanatlar Bow+5
+2126	Dev Kanatlar Bow+6
+2127	Dev Kanatlar Bow+7
+2128	Dev Kanatlar Bow+8
+2129	Dev Kanatlar Bow+9
+2130	Ýlahi Nisicot Bow+0
+2131	Ýlahi Nisicot Bow+1
+2132	Ýlahi Nisicot Bow+2
+2133	Ýlahi Nisicot Bow+3
+2134	Ýlahi Nisicot Bow+4
+2135	Ýlahi Nisicot Bow+5
+2136	Ýlahi Nisicot Bow+6
+2137	Ýlahi Nisicot Bow+7
+2138	Ýlahi Nisicot Bow+8
+2139	Ýlahi Nisicot Bow+9
+2140	Sarý Ejder+0
+2141	Sarý Ejder+1
+2142	Sarý Ejder+2
+2143	Sarý Ejder+3
+2144	Sarý Ejder+4
+2145	Sarý Ejder+5
+2146	Sarý Ejder+6
+2147	Sarý Ejder+7
+2148	Sarý Ejder+8
+2149	Sarý Ejder+9
+2150	Hornbow+0
+2151	Hornbow+1
+2152	Hornbow+2
+2153	Hornbow+3
+2154	Hornbow+4
+2155	Hornbow+5
+2156	Hornbow+6
+2157	Hornbow+7
+2158	Hornbow+8
+2159	Hornbow+9
+2160	Dev Þeytan Bow+0
+2161	Dev Þeytan Bow+1
+2162	Dev Þeytan Bow+2
+2163	Dev Þeytan Bow+3
+2164	Dev Þeytan Bow+4
+2165	Dev Þeytan Bow+5
+2166	Dev Þeytan Bow+6
+2167	Dev Þeytan Bow+7
+2168	Dev Þeytan Bow+8
+2169	Dev Þeytan Bow+9
+2170	Crow Steel Bow+0
+2171	Crow Steel Bow+1
+2172	Crow Steel Bow+2
+2173	Crow Steel Bow+3
+2174	Crow Steel Bow+4
+2175	Crow Steel Bow+5
+2176	Crow Steel Bow+6
+2177	Crow Steel Bow+7
+2178	Crow Steel Bow+8
+2179	Crow Steel Bow+9
+2180	Blue Dragon Bow+0
+2181	Blue Dragon Bow+1
+2182	Blue Dragon Bow+2
+2183	Blue Dragon Bow+3
+2184	Blue Dragon Bow+4
+2185	Blue Dragon Bow+5
+2186	Blue Dragon Bow+6
+2187	Blue Dragon Bow+7
+2188	Blue Dragon Bow+8
+2189	Blue Dragon Bow+9
+2190	Hayalet Crossbow+0
+2191	Hayalet Crossbow+1
+2192	Hayalet Crossbow+2
+2193	Hayalet Crossbow+3
+2194	Hayalet Crossbow+4
+2195	Hayalet Crossbow+5
+2196	Hayalet Crossbow+6
+2197	Hayalet Crossbow+7
+2198	Hayalet Crossbow+8
+2199	Hayalet Crossbow+9
+2370	Phoenix Bow +0
+2371	Phoenix Bow +1
+2372	Phoenix Bow +2
+2373	Phoenix Bow +3
+2374	Phoenix Bow +4
+2375	Phoenix Bow +5
+2376	Phoenix Bow +6
+2377	Phoenix Bow +7
+2378	Phoenix Bow +8
+2379	Phoenix Bow +9
+3000	Glaive+0
+3001	Glaive+1
+3002	Glaive+2
+3003	Glaive+3
+3004	Glaive+4
+3005	Glaive+5
+3006	Glaive+6
+3007	Glaive+7
+3008	Glaive+8
+3009	Glaive+9
+3010	Spear Spear+0
+3011	Spear Spear+1
+3012	Spear Spear+2
+3013	Spear Spear+3
+3014	Spear Spear+4
+3015	Spear Spear+5
+3016	Spear Spear+6
+3017	Spear Spear+7
+3018	Spear Spear+8
+3019	Spear Spear+9
+3020	Guillotine Blade+0
+3021	Guillotine Blade+1
+3022	Guillotine Blade+2
+3023	Guillotine Blade+3
+3024	Guillotine Blade+4
+3025	Guillotine Blade+5
+3026	Guillotine Blade+6
+3027	Guillotine Blade+7
+3028	Guillotine Blade+8
+3029	Guillotine Blade+9
+3030	Örümcek Spear+0
+3031	Örümcek Spear+1
+3032	Örümcek Spear+2
+3033	Örümcek Spear+3
+3034	Örümcek Spear+4
+3035	Örümcek Spear+5
+3036	Örümcek Spear+6
+3037	Örümcek Spear+7
+3038	Örümcek Spear+8
+3039	Örümcek Spear+9
+3040	Gisarme+0
+3041	Gisarme+1
+3042	Gisarme+2
+3043	Gisarme+3
+3044	Gisarme+4
+3045	Gisarme+5
+3046	Gisarme+6
+3047	Gisarme+7
+3048	Gisarme+8
+3049	Gisarme+9
+3050	Savaþ Scythe+0
+3051	Savaþ Scythe+1
+3052	Savaþ Scythe+2
+3053	Savaþ Scythe+3
+3054	Savaþ Scythe+4
+3055	Savaþ Scythe+5
+3056	Savaþ Scythe+6
+3057	Savaþ Scythe+7
+3058	Savaþ Scythe+8
+3059	Savaþ Scythe+9
+3060	Savaþ+0
+3061	Savaþ+1
+3062	Savaþ+2
+3063	Savaþ+3
+3064	Savaþ+4
+3065	Savaþ+5
+3066	Savaþ+6
+3067	Savaþ+7
+3068	Savaþ+8
+3069	Savaþ+9
+3070	Halberd+0
+3071	Halberd+1
+3072	Halberd+2
+3073	Halberd+3
+3074	Halberd+4
+3075	Halberd+5
+3076	Halberd+6
+3077	Halberd+7
+3078	Halberd+8
+3079	Halberd+9
+3080	Dev Axe+0
+3081	Dev Axe+1
+3082	Dev Axe+2
+3083	Dev Axe+3
+3084	Dev Axe+4
+3085	Dev Axe+5
+3086	Dev Axe+6
+3087	Dev Axe+7
+3088	Dev Axe+8
+3089	Dev Axe+9
+3090	Glacial Pick+0
+3091	Glacial Pick+1
+3092	Glacial Pick+2
+3093	Glacial Pick+3
+3094	Glacial Pick+4
+3095	Glacial Pick+5
+3096	Glacial Pick+6
+3097	Glacial Pick+7
+3098	Glacial Pick+8
+3099	Glacial Pick+9
+3100	12 Ruh Kýlý Kýlý Kýlý Kýlý+0
+3101	12 Ruh Kýlý Kýlý Kýlý Kýlý+1
+3102	12 Ruh Kýlý Kýlý Kýlý Kýlý+2
+3103	12 Ruh Kýlý Kýlý Kýlý Kýlý+3
+3104	12 Ruh Kýlý Kýlý Kýlý Kýlý+4
+3105	12 Ruh Kýlý Kýlý Kýlý Kýlý+5
+3106	12 Ruh Kýlý Kýlý Kýlý Kýlý+6
+3107	12 Ruh Kýlý Kýlý Kýlý Kýlý+7
+3108	12 Ruh Kýlý Kýlý Kýlý Kýlý+8
+3109	12 Ruh Kýlý Kýlý Kýlý Kýlý+9
+3110	Kurtuluþ Blade+0
+3111	Kurtuluþ Blade+1
+3112	Kurtuluþ Blade+2
+3113	Kurtuluþ Blade+3
+3114	Kurtuluþ Blade+4
+3115	Kurtuluþ Blade+5
+3116	Kurtuluþ Blade+6
+3117	Kurtuluþ Blade+7
+3118	Kurtuluþ Blade+8
+3119	Kurtuluþ Blade+9
+3120	Aslan Slayer+0
+3121	Aslan Slayer+1
+3122	Aslan Slayer+2
+3123	Aslan Slayer+3
+3124	Aslan Slayer+4
+3125	Aslan Slayer+5
+3126	Aslan Slayer+6
+3127	Aslan Slayer+7
+3128	Aslan Slayer+8
+3129	Aslan Slayer+9
+3130	Partisan+0
+3131	Partisan+1
+3132	Partisan+2
+3133	Partisan+3
+3134	Partisan+4
+3135	Partisan+5
+3136	Partisan+6
+3137	Partisan+7
+3138	Partisan+8
+3139	Partisan+9
+3140	Elektromanyetik Blade+0
+3141	Elektromanyetik Blade+1
+3142	Elektromanyetik Blade+2
+3143	Elektromanyetik Blade+3
+3144	Elektromanyetik Blade+4
+3145	Elektromanyetik Blade+5
+3146	Elektromanyetik Blade+6
+3147	Elektromanyetik Blade+7
+3148	Elektromanyetik Blade+8
+3149	Elektromanyetik Blade+9
+3150	Soul Stealing Blade+0
+3151	Soul Stealing Blade+1
+3152	Soul Stealing Blade+2
+3153	Soul Stealing Blade+3
+3154	Soul Stealing Blade+4
+3155	Soul Stealing Blade+5
+3156	Soul Stealing Blade+6
+3157	Soul Stealing Blade+7
+3158	Soul Stealing Blade+8
+3159	Soul Stealing Blade+9
+3160	Grudge Kýlý+0
+3161	Grudge Kýlý+1
+3162	Grudge Kýlý+2
+3163	Grudge Kýlý+3
+3164	Grudge Kýlý+4
+3165	Grudge Kýlý+5
+3166	Grudge Kýlý+6
+3167	Grudge Kýlý+7
+3168	Grudge Kýlý+8
+3169	Grudge Kýlý+9
+3170	Sarý Ejder Slayer+0
+3171	Sarý Ejder Slayer+1
+3172	Sarý Ejder Slayer+2
+3173	Sarý Ejder Slayer+3
+3174	Sarý Ejder Slayer+4
+3175	Sarý Ejder Slayer+5
+3176	Sarý Ejder Slayer+6
+3177	Sarý Ejder Slayer+7
+3178	Sarý Ejder Slayer+8
+3179	Sarý Ejder Slayer+9
+3180	Blue Dragon Slayer+0
+3181	Blue Dragon Slayer+1
+3182	Blue Dragon Slayer+2
+3183	Blue Dragon Slayer+3
+3184	Blue Dragon Slayer+4
+3185	Blue Dragon Slayer+5
+3186	Blue Dragon Slayer+6
+3187	Blue Dragon Slayer+7
+3188	Blue Dragon Slayer+8
+3189	Blue Dragon Slayer+9
+3190	Solar Blade +0
+3191	Solar Blade +1
+3192	Solar Blade +2
+3193	Solar Blade +3
+3194	Solar Blade +4
+3195	Solar Blade +5
+3196	Solar Blade +6
+3197	Solar Blade +7
+3198	Solar Blade +8
+3199	Solar Blade +9
+3200	Dragon God Blade+0
+3201	Dragon God Blade+1
+3202	Dragon God Blade+2
+3203	Dragon God Blade+3
+3204	Dragon God Blade+4
+3205	Dragon God Blade+5
+3206	Dragon God Blade+6
+3207	Dragon God Blade+7
+3208	Dragon God Blade+8
+3209	Dragon God Blade+9
+3210	Red Iron Blade+0
+3211	Red Iron Blade+1
+3212	Red Iron Blade+2
+3213	Red Iron Blade+3
+3214	Red Iron Blade+4
+3215	Red Iron Blade+5
+3216	Red Iron Blade+6
+3217	Red Iron Blade+7
+3218	Red Iron Blade+8
+3219	Red Iron Blade+9
+4000	Amija+0
+4001	Amija+1
+4002	Amija+2
+4003	Amija+3
+4004	Amija+4
+4005	Amija+5
+4006	Amija+6
+4007	Amija+7
+4008	Amija+8
+4009	Amija+9
+4010	Dokuz Býçak+0
+4011	Dokuz Býçak+1
+4012	Dokuz Býçak+2
+4013	Dokuz Býçak+3
+4014	Dokuz Býçak+4
+4015	Dokuz Býçak+5
+4016	Dokuz Býçak+6
+4017	Dokuz Býçak+7
+4018	Dokuz Býçak+8
+4019	Dokuz Býçak+9
+4020	Kýsa Býçak+0
+4021	Kýsa Býçak+1
+4022	Kýsa Býçak+2
+4023	Kýsa Býçak+3
+4024	Kýsa Býçak+4
+4025	Kýsa Býçak+5
+4026	Kýsa Býçak+6
+4027	Kýsa Býçak+7
+4028	Kýsa Býçak+8
+4029	Kýsa Býçak+9
+4030	Ay Twin Dagger+0
+4031	Ay Twin Dagger+1
+4032	Ay Twin Dagger+2
+4033	Ay Twin Dagger+3
+4034	Ay Twin Dagger+4
+4035	Ay Twin Dagger+5
+4036	Ay Twin Dagger+6
+4037	Ay Twin Dagger+7
+4038	Ay Twin Dagger+8
+4039	Ay Twin Dagger+9
+4040	Soulless Býçak+0
+4041	Soulless Býçak+1
+4042	Soulless Býçak+2
+4043	Soulless Býçak+3
+4044	Soulless Býçak+4
+4045	Soulless Býçak+5
+4046	Soulless Býçak+6
+4047	Soulless Býçak+7
+4048	Soulless Býçak+8
+4049	Soulless Býçak+9
+5000	Bakýr Bell+0
+5001	Bakýr Bell+1
+5002	Bakýr Bell+2
+5003	Bakýr Bell+3
+5004	Bakýr Bell+4
+5005	Bakýr Bell+5
+5006	Bakýr Bell+6
+5007	Bakýr Bell+7
+5008	Bakýr Bell+8
+5009	Bakýr Bell+9
+5010	Silver Bell+0
+5011	Silver Bell+1
+5012	Silver Bell+2
+5013	Silver Bell+3
+5014	Silver Bell+4
+5015	Silver Bell+5
+5016	Silver Bell+6
+5017	Silver Bell+7
+5018	Silver Bell+8
+5019	Silver Bell+9
+5020	Golden Bell+0
+5021	Golden Bell+1
+5022	Golden Bell+2
+5023	Golden Bell+3
+5024	Golden Bell+4
+5025	Golden Bell+5
+5026	Golden Bell+6
+5027	Golden Bell+7
+5028	Golden Bell+8
+5029	Golden Bell+9
+5030	Jade Bell+0
+5031	Jade Bell+1
+5032	Jade Bell+2
+5033	Jade Bell+3
+5034	Jade Bell+4
+5035	Jade Bell+5
+5036	Jade Bell+6
+5037	Jade Bell+7
+5038	Jade Bell+8
+5039	Jade Bell+9
+5040	Çeþme Bell+0
+5041	Çeþme Bell+1
+5042	Çeþme Bell+2
+5043	Çeþme Bell+3
+5044	Çeþme Bell+4
+5045	Çeþme Bell+5
+5046	Çeþme Bell+6
+5047	Çeþme Bell+7
+5048	Çeþme Bell+8
+5049	Çeþme Bell+9
+5050	Apricot Bell+0
+5051	Apricot Bell+1
+5052	Apricot Bell+2
+5053	Apricot Bell+3
+5054	Apricot Bell+4
+5055	Apricot Bell+5
+5056	Apricot Bell+6
+5057	Apricot Bell+7
+5058	Apricot Bell+8
+5059	Apricot Bell+9
+5060	Magical Bell+0
+5061	Magical Bell+1
+5062	Magical Bell+2
+5063	Magical Bell+3
+5064	Magical Bell+4
+5065	Magical Bell+5
+5066	Magical Bell+6
+5067	Magical Bell+7
+5068	Magical Bell+8
+5069	Magical Bell+9
+5070	Golden Bug Bell+0
+5071	Golden Bug Bell+1
+5072	Golden Bug Bell+2
+5073	Golden Bug Bell+3
+5074	Golden Bug Bell+4
+5075	Golden Bug Bell+5
+5076	Golden Bug Bell+6
+5077	Golden Bug Bell+7
+5078	Golden Bug Bell+8
+5079	Golden Bug Bell+9
+5080	Steel Bug Bell+0
+5081	Steel Bug Bell+1
+5082	Steel Bug Bell+2
+5083	Steel Bug Bell+3
+5084	Steel Bug Bell+4
+5085	Steel Bug Bell+5
+5086	Steel Bug Bell+6
+5087	Steel Bug Bell+7
+5088	Steel Bug Bell+8
+5089	Steel Bug Bell+9
+5090	Thunder Bird Bell+0
+5091	Thunder Bird Bell+1
+5092	Thunder Bird Bell+2
+5093	Thunder Bird Bell+3
+5094	Thunder Bird Bell+4
+5095	Thunder Bird Bell+5
+5096	Thunder Bird Bell+6
+5097	Thunder Bird Bell+7
+5098	Thunder Bird Bell+8
+5099	Thunder Bird Bell+9
+5100	Cennet ve Dünya Bell+0
+5101	Cennet ve Dünya Bell+1
+5102	Cennet ve Dünya Bell+2
+5103	Cennet ve Dünya Bell+3
+5104	Cennet ve Dünya Bell+4
+5105	Cennet ve Dünya Bell+5
+5106	Cennet ve Dünya Bell+6
+5107	Cennet ve Dünya Bell+7
+5108	Cennet ve Dünya Bell+8
+5109	Cennet ve Dünya Bell+9
+5110	Antik Çað Bell+0
+5111	Antik Çað Bell+1
+5112	Antik Çað Bell+2
+5113	Antik Çað Bell+3
+5114	Antik Çað Bell+4
+5115	Antik Çað Bell+5
+5116	Antik Çað Bell+6
+5117	Antik Çað Bell+7
+5118	Antik Çað Bell+8
+5119	Antik Çað Bell+9
+5120	Banyo+0
+5121	Banyo+1
+5122	Banyo+2
+5123	Banyo+3
+5124	Banyo+4
+5125	Banyo+5
+5126	Banyo+6
+5127	Banyo+7
+5128	Banyo+8
+5129	Banyo+9
+5130	Grim Reaper Bell+0
+5131	Grim Reaper Bell+1
+5132	Grim Reaper Bell+2
+5133	Grim Reaper Bell+3
+5134	Grim Reaper Bell+4
+5135	Grim Reaper Bell+5
+5136	Grim Reaper Bell+6
+5137	Grim Reaper Bell+7
+5138	Grim Reaper Bell+8
+5139	Grim Reaper Bell+9
+5140	Dragon Bell+0
+5141	Dragon Bell+1
+5142	Dragon Bell+2
+5143	Dragon Bell+3
+5144	Dragon Bell+4
+5145	Dragon Bell+5
+5146	Dragon Bell+6
+5147	Dragon Bell+7
+5148	Dragon Bell+8
+5149	Dragon Bell+9
+5150	Merhaba+0
+5151	Merhaba+1
+5152	Merhaba+2
+5153	Merhaba+3
+5154	Merhaba+4
+5155	Merhaba+5
+5156	Merhaba+6
+5157	Merhaba+7
+5158	Merhaba+8
+5159	Merhaba+9
+5330	Dragon Jaw Bell+0
+5331	Dragon Jaw Bell+1
+5332	Dragon Jaw Bell+2
+5333	Dragon Jaw Bell+3
+5334	Dragon Jaw Bell+4
+5335	Dragon Jaw Bell+5
+5336	Dragon Jaw Bell+6
+5337	Dragon Jaw Bell+7
+5338	Dragon Jaw Bell+8
+5339	Dragon Jaw Bell+9
+5340	Dragon Ghost Bell +0
+5341	Dragon Ghost Bell +1
+5342	Dragon Ghost Bell +2
+5343	Dragon Ghost Bell +3
+5344	Dragon Ghost Bell +4
+5345	Dragon Ghost Bell +5
+5346	Dragon Ghost Bell +6
+5347	Dragon Ghost Bell +7
+5348	Dragon Ghost Bell +8
+5349	Dragon Ghost Bell +9
+7000	Yelpaze+0
+7001	Yelpaze+1
+7002	Yelpaze+2
+7003	Yelpaze+3
+7004	Yelpaze+4
+7005	Yelpaze+5
+7006	Yelpaze+6
+7007	Yelpaze+7
+7008	Yelpaze+8
+7009	Yelpaze+9
+7010	Iron Fan+0
+7011	Iron Fan+1
+7012	Iron Fan+2
+7013	Iron Fan+3
+7014	Iron Fan+4
+7015	Iron Fan+5
+7016	Iron Fan+6
+7017	Iron Fan+7
+7018	Iron Fan+8
+7019	Iron Fan+9
+7020	Black Tiger Fan+0
+7021	Black Tiger Fan+1
+7022	Black Tiger Fan+2
+7023	Black Tiger Fan+3
+7024	Black Tiger Fan+4
+7025	Black Tiger Fan+5
+7026	Black Tiger Fan+6
+7027	Black Tiger Fan+7
+7028	Black Tiger Fan+8
+7029	Black Tiger Fan+9
+7030	Crane Wing Fan+0
+7031	Crane Wing Fan+1
+7032	Crane Wing Fan+2
+7033	Crane Wing Fan+3
+7034	Crane Wing Fan+4
+7035	Crane Wing Fan+5
+7036	Crane Wing Fan+6
+7037	Crane Wing Fan+7
+7038	Crane Wing Fan+8
+7039	Crane Wing Fan+9
+7040	Peacock Fan+0
+7041	Peacock Fan+1
+7042	Peacock Fan+2
+7043	Peacock Fan+3
+7044	Peacock Fan+4
+7045	Peacock Fan+5
+7046	Peacock Fan+6
+7047	Peacock Fan+7
+7048	Peacock Fan+8
+7049	Peacock Fan+9
+7050	Aquatic Fan+0
+7051	Aquatic Fan+1
+7052	Aquatic Fan+2
+7053	Aquatic Fan+3
+7054	Aquatic Fan+4
+7055	Aquatic Fan+5
+7056	Aquatic Fan+6
+7057	Aquatic Fan+7
+7058	Aquatic Fan+8
+7059	Aquatic Fan+9
+7060	Stone Fan+0
+7061	Stone Fan+1
+7062	Stone Fan+2
+7063	Stone Fan+3
+7064	Stone Fan+4
+7065	Stone Fan+5
+7066	Stone Fan+6
+7067	Stone Fan+7
+7068	Stone Fan+8
+7069	Stone Fan+9
+7070	Ocean Fan Fan+0
+7071	Ocean Fan Fan+1
+7072	Ocean Fan Fan+2
+7073	Ocean Fan Fan+3
+7074	Ocean Fan Fan+4
+7075	Ocean Fan Fan+5
+7076	Ocean Fan Fan+6
+7077	Ocean Fan Fan+7
+7078	Ocean Fan Fan+8
+7079	Ocean Fan Fan+9
+7080	Fant Fan+0
+7081	Fant Fan+1
+7082	Fant Fan+2
+7083	Fant Fan+3
+7084	Fant Fan+4
+7085	Fant Fan+5
+7086	Fant Fan+6
+7087	Fant Fan+7
+7088	Fant Fan+8
+7089	Fant Fan+9
+7090	Phoenix Fan+0
+7091	Phoenix Fan+1
+7092	Phoenix Fan+2
+7093	Phoenix Fan+3
+7094	Phoenix Fan+4
+7095	Phoenix Fan+5
+7096	Phoenix Fan+6
+7097	Phoenix Fan+7
+7098	Phoenix Fan+8
+7099	Phoenix Fan+9
+7100	Triple Fant+0
+7101	Triple Fant+1
+7102	Triple Fant+2
+7103	Triple Fant+3
+7104	Triple Fant+4
+7105	Triple Fant+5
+7106	Triple Fant+6
+7107	Triple Fant+7
+7108	Triple Fant+8
+7109	Triple Fant+9
+7110	Eyebrow Fan+0
+7111	Eyebrow Fan+1
+7112	Eyebrow Fan+2
+7113	Eyebrow Fan+3
+7114	Eyebrow Fan+4
+7115	Eyebrow Fan+5
+7116	Eyebrow Fan+6
+7117	Eyebrow Fan+7
+7118	Eyebrow Fan+8
+7119	Eyebrow Fan+9
+7120	Sun Fan Fan+0
+7121	Sun Fan Fan+1
+7122	Sun Fan Fan+2
+7123	Sun Fan Fan+3
+7124	Sun Fan Fan+4
+7125	Sun Fan Fan+5
+7126	Sun Fan Fan+6
+7127	Sun Fan Fan+7
+7128	Sun Fan Fan+8
+7129	Sun Fan Fan+9
+7130	Cennete kuþ Fant+0
+7131	Cennete kuþ Fant+1
+7132	Cennete kuþ Fant+2
+7133	Cennete kuþ Fant+3
+7134	Cennete kuþ Fant+4
+7135	Cennete kuþ Fant+5
+7136	Cennete kuþ Fant+6
+7137	Cennete kuþ Fant+7
+7138	Cennete kuþ Fant+8
+7139	Cennete kuþ Fant+9
+7140	Kurtuluþ Fant Fan+0
+7141	Kurtuluþ Fant Fan+1
+7142	Kurtuluþ Fant Fan+2
+7143	Kurtuluþ Fant Fan+3
+7144	Kurtuluþ Fant Fan+4
+7145	Kurtuluþ Fant Fan+5
+7146	Kurtuluþ Fant Fan+6
+7147	Kurtuluþ Fant Fan+7
+7148	Kurtuluþ Fant Fan+8
+7149	Kurtuluþ Fant Fan+9
+7150	Ecstasy Fan+0
+7151	Ecstasy Fan+1
+7152	Ecstasy Fan+2
+7153	Ecstasy Fan+3
+7154	Ecstasy Fan+4
+7155	Ecstasy Fan+5
+7156	Ecstasy Fan+6
+7157	Ecstasy Fan+7
+7158	Ecstasy Fan+8
+7159	Ecstasy Fan+9
+7160	Sonbahar Rüzgar Fan Fan+0
+7161	Sonbahar Rüzgar Fan Fan+1
+7162	Sonbahar Rüzgar Fan Fan+2
+7163	Sonbahar Rüzgar Fan Fan+3
+7164	Sonbahar Rüzgar Fan Fan+4
+7165	Sonbahar Rüzgar Fan Fan+5
+7166	Sonbahar Rüzgar Fan Fan+6
+7167	Sonbahar Rüzgar Fan Fan+7
+7168	Sonbahar Rüzgar Fan Fan+8
+7169	Sonbahar Rüzgar Fan Fan+9
+7170	Sekiz Trigram Fan+0
+7171	Sekiz Trigram Fan+1
+7172	Sekiz Trigram Fan+2
+7173	Sekiz Trigram Fan+3
+7174	Sekiz Trigram Fan+4
+7175	Sekiz Trigram Fan+5
+7176	Sekiz Trigram Fan+6
+7177	Sekiz Trigram Fan+7
+7178	Sekiz Trigram Fan+8
+7179	Sekiz Trigram Fan+9
+7180	Lying Dragon Fan+0
+7181	Lying Dragon Fan+1
+7182	Lying Dragon Fan+2
+7183	Lying Dragon Fan+3
+7184	Lying Dragon Fan+4
+7185	Lying Dragon Fan+5
+7186	Lying Dragon Fan+6
+7187	Lying Dragon Fan+7
+7188	Lying Dragon Fan+8
+7189	Lying Dragon Fan+9
+7190	Þeytan Fan Fan+0
+7191	Þeytan Fan Fan+1
+7192	Þeytan Fan Fan+2
+7193	Þeytan Fan Fan+3
+7194	Þeytan Fan Fan+4
+7195	Þeytan Fan Fan+5
+7196	Þeytan Fan Fan+6
+7197	Þeytan Fan Fan+7
+7198	Þeytan Fan Fan+8
+7199	Þeytan Fan Fan+9
+7200	Lance Lance Lance+0
+7201	Lance Lance Lance+1
+7202	Lance Lance Lance+2
+7203	Lance Lance Lance+3
+7204	Lance Lance Lance+4
+7205	Lance Lance Lance+5
+7206	Lance Lance Lance+6
+7207	Lance Lance Lance+7
+7208	Lance Lance Lance+8
+7209	Lance Lance Lance+9
+7370	Lying Dragon Fan+0
+7371	Lying Dragon Fan+1
+7372	Lying Dragon Fan+2
+7373	Lying Dragon Fan+3
+7374	Lying Dragon Fan+4
+7375	Lying Dragon Fan+5
+7376	Lying Dragon Fan+6
+7377	Lying Dragon Fan+7
+7378	Lying Dragon Fan+8
+7379	Lying Dragon Fan+9
+8000	Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok
+8001	Banyo
+8002	Stone Ok
+8003	Demir Okçu
+8004	Çelik Okçu
+8005	Silver Arrow
+8006	Ateþ Ok
+8007	Zehir Ok
+8008	Buz Oksu
+8009	Öpmüþ Oklar
+9001	Nahan Armour+5
+9002	Tanma Armour+5
+9003	Jinhon Armour+5
+9004	Chung Armour+5
+9501	Kýlýç+5
+9502	Kýsa Kýlýcý+5
+9503	Kýsa Ok+5
+9504	Uzun Kýlýç+5
+9505	Büyük Fan Fan+5
+11000	Wolf Armour
+11010	Vahþi Boar Armour
+11020	Ayý Armour
+11030	Tiger Armour
+11200	Monk Plak Armour+0
+11201	Monk Plak Armour+1
+11202	Monk Plak Armour+2
+11203	Monk Plak Armour+3
+11204	Monk Plak Armour+4
+11205	Monk Plak Armour+5
+11206	Monk Plak Armour+6
+11207	Monk Plak Armour+7
+11208	Monk Plak Armour+8
+11209	Monk Plak Armour+9
+11210	Demir Plak Armour+0
+11211	Demir Plak Armour+1
+11212	Demir Plak Armour+2
+11213	Demir Plak Armour+3
+11214	Demir Plak Armour+4
+11215	Demir Plak Armour+5
+11216	Demir Plak Armour+6
+11217	Demir Plak Armour+7
+11218	Demir Plak Armour+8
+11219	Demir Plak Armour+9
+11220	Tiger Plak Armour+0
+11221	Tiger Plak Armour+1
+11222	Tiger Plak Armour+2
+11223	Tiger Plak Armour+3
+11224	Tiger Plak Armour+4
+11225	Tiger Plak Armour+5
+11226	Tiger Plak Armour+6
+11227	Tiger Plak Armour+7
+11228	Tiger Plak Armour+8
+11229	Tiger Plak Armour+9
+11230	Aslan Pla Armour+0
+11231	Aslan Pla Armour+1
+11232	Aslan Pla Armour+2
+11233	Aslan Pla Armour+3
+11234	Aslan Pla Armour+4
+11235	Aslan Pla Armour+5
+11236	Aslan Pla Armour+6
+11237	Aslan Pla Armour+7
+11238	Aslan Pla Armour+8
+11239	Aslan Pla Armour+9
+11240	Lethal Pla Armour+0
+11241	Lethal Pla Armour+1
+11242	Lethal Pla Armour+2
+11243	Lethal Pla Armour+3
+11244	Lethal Pla Armour+4
+11245	Lethal Pla Armour+5
+11246	Lethal Pla Armour+6
+11247	Lethal Pla Armour+7
+11248	Lethal Pla Armour+8
+11249	Lethal Pla Armour+9
+11250	Dragon Pla Armour+0
+11251	Dragon Pla Armour+1
+11252	Dragon Pla Armour+2
+11253	Dragon Pla Armour+3
+11254	Dragon Pla Armour+4
+11255	Dragon Pla Armour+5
+11256	Dragon Pla Armour+6
+11257	Dragon Pla Armour+7
+11258	Dragon Pla Armour+8
+11259	Dragon Pla Armour+9
+11260	Scale Plate Armour+0
+11261	Scale Plate Armour+1
+11262	Scale Plate Armour+2
+11263	Scale Plate Armour+3
+11264	Scale Plate Armour+4
+11265	Scale Plate Armour+5
+11266	Scale Plate Armour+6
+11267	Scale Plate Armour+7
+11268	Scale Plate Armour+8
+11269	Scale Plate Armour+9
+11270	Altýn Plak Armour+0
+11271	Altýn Plak Armour+1
+11272	Altýn Plak Armour+2
+11273	Altýn Plak Armour+3
+11274	Altýn Plak Armour+4
+11275	Altýn Plak Armour+5
+11276	Altýn Plak Armour+6
+11277	Altýn Plak Armour+7
+11278	Altýn Plak Armour+8
+11279	Altýn Plak Armour+9
+11280	Dragon God Armour+0
+11281	Dragon God Armour+1
+11282	Dragon God Armour+2
+11283	Dragon God Armour+3
+11284	Dragon God Armour+4
+11285	Dragon God Armour+5
+11286	Dragon God Armour+6
+11287	Dragon God Armour+7
+11288	Dragon God Armour+8
+11289	Dragon God Armour+9
+11290	Black Steel Armour+0
+11291	Black Steel Armour+1
+11292	Black Steel Armour+2
+11293	Black Steel Armour+3
+11294	Black Steel Armour+4
+11295	Black Steel Armour+5
+11296	Black Steel Armour+6
+11297	Black Steel Armour+7
+11298	Black Steel Armour+8
+11299	Black Steel Armour+9
+11300	Malleability
+11301	Malleability
+11302	Ýyi Endurance
+11303	Weak Armour
+11304	Düþman Duvar
+11305	Zeka
+11306	Askerler
+11307	Üstün Ayakkabý Ayakkabýlarý
+11308	Düþmanlarýn Enfeksiyonu
+11309	Diðer Düþmanlar
+11400	Azure Suit+0
+11401	Azure Suit+1
+11402	Azure Suit+2
+11403	Azure Suit+3
+11404	Azure Suit+4
+11405	Azure Suit+5
+11406	Azure Suit+6
+11407	Azure Suit+7
+11408	Azure Suit+8
+11409	Azure Suit+9
+11410	Ivory Suit+0
+11411	Ivory Suit+1
+11412	Ivory Suit+2
+11413	Ivory Suit+3
+11414	Ivory Suit+4
+11415	Ivory Suit+5
+11416	Ivory Suit+6
+11417	Ivory Suit+7
+11418	Ivory Suit+8
+11419	Ivory Suit+9
+11420	Crimson Suit+0
+11421	Crimson Suit+1
+11422	Crimson Suit+2
+11423	Crimson Suit+3
+11424	Crimson Suit+4
+11425	Crimson Suit+5
+11426	Crimson Suit+6
+11427	Crimson Suit+7
+11428	Crimson Suit+8
+11429	Crimson Suit+9
+11430	Red Ant Suit+0
+11431	Red Ant Suit+1
+11432	Red Ant Suit+2
+11433	Red Ant Suit+3
+11434	Red Ant Suit+4
+11435	Red Ant Suit+5
+11436	Red Ant Suit+6
+11437	Red Ant Suit+7
+11438	Red Ant Suit+8
+11439	Red Ant Suit+9
+11440	Ant Lion Suit+0
+11441	Ant Lion Suit+1
+11442	Ant Lion Suit+2
+11443	Ant Lion Suit+3
+11444	Ant Lion Suit+4
+11445	Ant Lion Suit+5
+11446	Ant Lion Suit+6
+11447	Ant Lion Suit+7
+11448	Ant Lion Suit+8
+11449	Ant Lion Suit+9
+11450	Ninja Suit+0
+11451	Ninja Suit+1
+11452	Ninja Suit+2
+11453	Ninja Suit+3
+11454	Ninja Suit+4
+11455	Ninja Suit+5
+11456	Ninja Suit+6
+11457	Ninja Suit+7
+11458	Ninja Suit+8
+11459	Ninja Suit+9
+11460	Genç Ejderha Suit+0
+11461	Genç Ejderha Suit+1
+11462	Genç Ejderha Suit+2
+11463	Genç Ejderha Suit+3
+11464	Genç Ejderha Suit+4
+11465	Genç Ejderha Suit+5
+11466	Genç Ejderha Suit+6
+11467	Genç Ejderha Suit+7
+11468	Genç Ejderha Suit+8
+11469	Genç Ejderha Suit+9
+11470	Killer Wind Suit+0
+11471	Killer Wind Suit+1
+11472	Killer Wind Suit+2
+11473	Killer Wind Suit+3
+11474	Killer Wind Suit+4
+11475	Killer Wind Suit+5
+11476	Killer Wind Suit+6
+11477	Killer Wind Suit+7
+11478	Killer Wind Suit+8
+11479	Killer Wind Suit+9
+11480	Fuchsia Suit+0
+11481	Fuchsia Suit+1
+11482	Fuchsia Suit+2
+11483	Fuchsia Suit+3
+11484	Fuchsia Suit+4
+11485	Fuchsia Suit+5
+11486	Fuchsia Suit+6
+11487	Fuchsia Suit+7
+11488	Fuchsia Suit+8
+11489	Fuchsia Suit+9
+11490	Black Wind Suit+0
+11491	Black Wind Suit+1
+11492	Black Wind Suit+2
+11493	Black Wind Suit+3
+11494	Black Wind Suit+4
+11495	Black Wind Suit+5
+11496	Black Wind Suit+6
+11497	Black Wind Suit+7
+11498	Black Wind Suit+8
+11499	Black Wind Suit+9
+11500	Gang-Ma
+11501	Zung-Seon
+11502	Chung-Zin
+11503	Ho-Young
+11504	Genç-Seon
+11505	Su-Sin
+11506	O-Gyo
+11507	Bi-Pung
+11508	Zeok-Hyounn
+11509	Ho-Gu
+11600	Requiem Plate Armour+0
+11601	Requiem Plate Armour+1
+11602	Requiem Plate Armour+2
+11603	Requiem Plate Armour+3
+11604	Requiem Plate Armour+4
+11605	Requiem Plate Armour+5
+11606	Requiem Plate Armour+6
+11607	Requiem Plate Armour+7
+11608	Requiem Plate Armour+8
+11609	Requiem Plate Armour+9
+11610	Fýrtýna Plak Armour+0
+11611	Fýrtýna Plak Armour+1
+11612	Fýrtýna Plak Armour+2
+11613	Fýrtýna Plak Armour+3
+11614	Fýrtýna Plak Armour+4
+11615	Fýrtýna Plak Armour+5
+11616	Fýrtýna Plak Armour+6
+11617	Fýrtýna Plak Armour+7
+11618	Fýrtýna Plak Armour+8
+11619	Fýrtýna Plak Armour+9
+11620	Misfortune Armour+0
+11621	Misfortune Armour+1
+11622	Misfortune Armour+2
+11623	Misfortune Armour+3
+11624	Misfortune Armour+4
+11625	Misfortune Armour+5
+11626	Misfortune Armour+6
+11627	Misfortune Armour+7
+11628	Misfortune Armour+8
+11629	Misfortune Armour+9
+11630	Hayalet Plak Armour+0
+11631	Hayalet Plak Armour+1
+11632	Hayalet Plak Armour+2
+11633	Hayalet Plak Armour+3
+11634	Hayalet Plak Armour+4
+11635	Hayalet Plak Armour+5
+11636	Hayalet Plak Armour+6
+11637	Hayalet Plak Armour+7
+11638	Hayalet Plak Armour+8
+11639	Hayalet Plak Armour+9
+11640	Yin ve Yang Armour+0
+11641	Yin ve Yang Armour+1
+11642	Yin ve Yang Armour+2
+11643	Yin ve Yang Armour+3
+11644	Yin ve Yang Armour+4
+11645	Yin ve Yang Armour+5
+11646	Yin ve Yang Armour+6
+11647	Yin ve Yang Armour+7
+11648	Yin ve Yang Armour+8
+11649	Yin ve Yang Armour+9
+11650	Mystic Plate Armour+0
+11651	Mystic Plate Armour+1
+11652	Mystic Plate Armour+2
+11653	Mystic Plate Armour+3
+11654	Mystic Plate Armour+4
+11655	Mystic Plate Armour+5
+11656	Mystic Plate Armour+6
+11657	Mystic Plate Armour+7
+11658	Mystic Plate Armour+8
+11659	Mystic Plate Armour+9
+11660	Fog Pla Armour+0
+11661	Fog Pla Armour+1
+11662	Fog Pla Armour+2
+11663	Fog Pla Armour+3
+11664	Fog Pla Armour+4
+11665	Fog Pla Armour+5
+11666	Fog Pla Armour+6
+11667	Fog Pla Armour+7
+11668	Fog Pla Armour+8
+11669	Fog Pla Armour+9
+11670	Hayalet Maske Armour+0
+11671	Hayalet Maske Armour+1
+11672	Hayalet Maske Armour+2
+11673	Hayalet Maske Armour+3
+11674	Hayalet Maske Armour+4
+11675	Hayalet Maske Armour+5
+11676	Hayalet Maske Armour+6
+11677	Hayalet Maske Armour+7
+11678	Hayalet Maske Armour+8
+11679	Hayalet Maske Armour+9
+11680	Ruh Plak Armour+0
+11681	Ruh Plak Armour+1
+11682	Ruh Plak Armour+2
+11683	Ruh Plak Armour+3
+11684	Ruh Plak Armour+4
+11685	Ruh Plak Armour+5
+11686	Ruh Plak Armour+6
+11687	Ruh Plak Armour+7
+11688	Ruh Plak Armour+8
+11689	Ruh Plak Armour+9
+11690	Magic Plate Armour+0
+11691	Magic Plate Armour+1
+11692	Magic Plate Armour+2
+11693	Magic Plate Armour+3
+11694	Magic Plate Armour+4
+11695	Magic Plate Armour+5
+11696	Magic Plate Armour+6
+11697	Magic Plate Armour+7
+11698	Magic Plate Armour+8
+11699	Magic Plate Armour+9
+11700	Gang-Ryoung-Gab
+11701	Geuk-Hon-Gab
+11702	Ha-An-Gab
+11703	Bi-Sang-Gab
+11704	Ya-Sang-Gab
+11705	Noe-Un-Gab
+11706	Zeok-Sang-Gab
+11707	Heuk-Gui-Gab
+11708	Ma-Sin-Gab
+11709	Ma-Ryoung-Sin-Gab
+11800	Crimson Giyim+0
+11801	Crimson Giyim+1
+11802	Crimson Giyim+2
+11803	Crimson Giyim+3
+11804	Crimson Giyim+4
+11805	Crimson Giyim+5
+11806	Crimson Giyim+6
+11807	Crimson Giyim+7
+11808	Crimson Giyim+8
+11809	Crimson Giyim+9
+11810	Turquoise Giyim+0
+11811	Turquoise Giyim+1
+11812	Turquoise Giyim+2
+11813	Turquoise Giyim+3
+11814	Turquoise Giyim+4
+11815	Turquoise Giyim+5
+11816	Turquoise Giyim+6
+11817	Turquoise Giyim+7
+11818	Turquoise Giyim+8
+11819	Turquoise Giyim+9
+11820	Pembe Giyim+0
+11821	Pembe Giyim+1
+11822	Pembe Giyim+2
+11823	Pembe Giyim+3
+11824	Pembe Giyim+4
+11825	Pembe Giyim+5
+11826	Pembe Giyim+6
+11827	Pembe Giyim+7
+11828	Pembe Giyim+8
+11829	Pembe Giyim+9
+11830	Amorous Giyim+0
+11831	Amorous Giyim+1
+11832	Amorous Giyim+2
+11833	Amorous Giyim+3
+11834	Amorous Giyim+4
+11835	Amorous Giyim+5
+11836	Amorous Giyim+6
+11837	Amorous Giyim+7
+11838	Amorous Giyim+8
+11839	Amorous Giyim+9
+11840	Cennete+0
+11841	Cennete+1
+11842	Cennete+2
+11843	Cennete+3
+11844	Cennete+4
+11845	Cennete+5
+11846	Cennete+6
+11847	Cennete+7
+11848	Cennete+8
+11849	Cennete+9
+11850	Güneþ Giyim+0
+11851	Güneþ Giyim+1
+11852	Güneþ Giyim+2
+11853	Güneþ Giyim+3
+11854	Güneþ Giyim+4
+11855	Güneþ Giyim+5
+11856	Güneþ Giyim+6
+11857	Güneþ Giyim+7
+11858	Güneþ Giyim+8
+11859	Güneþ Giyim+9
+11860	Ahlakiliðin Giyim+0
+11861	Ahlakiliðin Giyim+1
+11862	Ahlakiliðin Giyim+2
+11863	Ahlakiliðin Giyim+3
+11864	Ahlakiliðin Giyim+4
+11865	Ahlakiliðin Giyim+5
+11866	Ahlakiliðin Giyim+6
+11867	Ahlakiliðin Giyim+7
+11868	Ahlakiliðin Giyim+8
+11869	Ahlakiliðin Giyim+9
+11870	Tatlý Kedi Elbise Giy+0
+11871	Tatlý Kedi Elbise Giy+1
+11872	Tatlý Kedi Elbise Giy+2
+11873	Tatlý Kedi Elbise Giy+3
+11874	Tatlý Kedi Elbise Giy+4
+11875	Tatlý Kedi Elbise Giy+5
+11876	Tatlý Kedi Elbise Giy+6
+11877	Tatlý Kedi Elbise Giy+7
+11878	Tatlý Kedi Elbise Giy+8
+11879	Tatlý Kedi Elbise Giy+9
+11880	Barones Dress+0
+11881	Barones Dress+1
+11882	Barones Dress+2
+11883	Barones Dress+3
+11884	Barones Dress+4
+11885	Barones Dress+5
+11886	Barones Dress+6
+11887	Barones Dress+7
+11888	Barones Dress+8
+11889	Barones Dress+9
+11890	Black Giyim+0
+11891	Black Giyim+1
+11892	Black Giyim+2
+11893	Black Giyim+3
+11894	Black Giyim+4
+11895	Black Giyim+5
+11896	Black Giyim+6
+11897	Black Giyim+7
+11898	Black Giyim+8
+11899	Black Giyim+9
+11901	Tuxedo
+11902	Tuxedo
+11903	Düðün Elbisesi
+11904	Düðün Elbisesi
+11911	Tuxedo
+11912	Tuxedo
+11913	Düðün Elbisesi
+11914	Düðün Elbisesi
+11951	Monk Plak Armour
+11952	Azure Suit
+11953	Requiem Plate Armour
+11954	Crimson Giyim
+11971	Hwang Armour
+11972	Red Hwang Armour
+11973	Zin-Hwang Armour
+11974	Sang-Hwang Armour
+12000	Aqua Giyim+0
+12001	Aqua Giyim+1
+12002	Aqua Giyim+2
+12003	Aqua Giyim+3
+12004	Aqua Giyim+4
+12005	Aqua Giyim+5
+12006	Aqua Giyim+6
+12007	Aqua Giyim+7
+12008	Aqua Giyim+8
+12009	Aqua Giyim+9
+12010	Blue Steel Armour +0
+12011	Blue Steel Armour +1
+12012	Blue Steel Armour +2
+12013	Blue Steel Armour +3
+12014	Blue Steel Armour +4
+12015	Blue Steel Armour +5
+12016	Blue Steel Armour +6
+12017	Blue Steel Armour +7
+12018	Blue Steel Armour +8
+12019	Blue Steel Armour +9
+12020	Blue Dragon Suit +0
+12021	Blue Dragon Suit +1
+12022	Blue Dragon Suit +2
+12023	Blue Dragon Suit +3
+12024	Blue Dragon Suit +4
+12025	Blue Dragon Suit +5
+12026	Blue Dragon Suit +6
+12027	Blue Dragon Suit +7
+12028	Blue Dragon Suit +8
+12029	Blue Dragon Suit +9
+12030	Aura Plak Armour +0
+12031	Aura Plak Armour +1
+12032	Aura Plak Armour +2
+12033	Aura Plak Armour +3
+12034	Aura Plak Armour +4
+12035	Aura Plak Armour +5
+12036	Aura Plak Armour +6
+12037	Aura Plak Armour +7
+12038	Aura Plak Armour +8
+12039	Aura Plak Armour +9
+12040	Dragon Giyim +0
+12041	Dragon Giyim +1
+12042	Dragon Giyim +2
+12043	Dragon Giyim +3
+12044	Dragon Giyim +4
+12045	Dragon Giyim +5
+12046	Dragon Giyim +6
+12047	Dragon Giyim +7
+12048	Dragon Giyim +8
+12049	Dragon Giyim +9
+12200	Geleneksel Helmet+0
+12201	Geleneksel Helmet+1
+12202	Geleneksel Helmet+2
+12203	Geleneksel Helmet+3
+12204	Geleneksel Helmet+4
+12205	Geleneksel Helmet+5
+12206	Geleneksel Helmet+6
+12207	Geleneksel Helmet+7
+12208	Geleneksel Helmet+8
+12209	Geleneksel Helmet+9
+12220	Demir Helmet+0
+12221	Demir Helmet+1
+12222	Demir Helmet+2
+12223	Demir Helmet+3
+12224	Demir Helmet+4
+12225	Demir Helmet+5
+12226	Demir Helmet+6
+12227	Demir Helmet+7
+12228	Demir Helmet+8
+12229	Demir Helmet+9
+12240	Hayalet Maske Sallet+0
+12241	Hayalet Maske Sallet+1
+12242	Hayalet Maske Sallet+2
+12243	Hayalet Maske Sallet+3
+12244	Hayalet Maske Sallet+4
+12245	Hayalet Maske Sallet+5
+12246	Hayalet Maske Sallet+6
+12247	Hayalet Maske Sallet+7
+12248	Hayalet Maske Sallet+8
+12249	Hayalet Maske Sallet+9
+12260	Korku Maskesi +0
+12261	Korku Maskesi +1
+12262	Korku Maskesi +2
+12263	Korku Maskesi +3
+12264	Korku Maskesi +4
+12265	Korku Maskesi +5
+12266	Korku Maskesi +6
+12267	Korku Maskesi +7
+12268	Korku Maskesi +8
+12269	Korku Maskesi +9
+12280	Savaþ Usta Helmet +0
+12281	Savaþ Usta Helmet +1
+12282	Savaþ Usta Helmet +2
+12283	Savaþ Usta Helmet +3
+12284	Savaþ Usta Helmet +4
+12285	Savaþ Usta Helmet +5
+12286	Savaþ Usta Helmet +6
+12287	Savaþ Usta Helmet +7
+12288	Savaþ Usta Helmet +8
+12289	Savaþ Usta Helmet +9
+12340	Deri+0
+12341	Deri+1
+12342	Deri+2
+12343	Deri+3
+12344	Deri+4
+12345	Deri+5
+12346	Deri+6
+12347	Deri+7
+12348	Deri+8
+12349	Deri+9
+12360	Zincir+0
+12361	Zincir+1
+12362	Zincir+2
+12363	Zincir+3
+12364	Zincir+4
+12365	Zincir+5
+12366	Zincir+6
+12367	Zincir+7
+12368	Zincir+8
+12369	Zincir+9
+12380	Steel Hood+0
+12381	Steel Hood+1
+12382	Steel Hood+2
+12383	Steel Hood+3
+12384	Steel Hood+4
+12385	Steel Hood+5
+12386	Steel Hood+6
+12387	Steel Hood+7
+12388	Steel Hood+8
+12389	Steel Hood+9
+12390	Orc Hood +0
+12391	Orc Hood +1
+12392	Orc Hood +2
+12393	Orc Hood +3
+12394	Orc Hood +4
+12395	Orc Hood +5
+12396	Orc Hood +6
+12397	Orc Hood +7
+12398	Orc Hood +8
+12399	Orc Hood +9
+12400	Spider Hood +0
+12401	Spider Hood +1
+12402	Spider Hood +2
+12403	Spider Hood +3
+12404	Spider Hood +4
+12405	Spider Hood +5
+12406	Spider Hood +6
+12407	Spider Hood +7
+12408	Spider Hood +8
+12409	Spider Hood +9
+12480	Bloody Helmet+0
+12481	Bloody Helmet+1
+12482	Bloody Helmet+2
+12483	Bloody Helmet+3
+12484	Bloody Helmet+4
+12485	Bloody Helmet+5
+12486	Bloody Helmet+6
+12487	Bloody Helmet+7
+12488	Bloody Helmet+8
+12489	Bloody Helmet+9
+12500	Mocking Helmet+0
+12501	Mocking Helmet+1
+12502	Mocking Helmet+2
+12503	Mocking Helmet+3
+12504	Mocking Helmet+4
+12505	Mocking Helmet+5
+12506	Mocking Helmet+6
+12507	Mocking Helmet+7
+12508	Mocking Helmet+8
+12509	Mocking Helmet+9
+12520	Castle Helmet+0
+12521	Castle Helmet+1
+12522	Castle Helmet+2
+12523	Castle Helmet+3
+12524	Castle Helmet+4
+12525	Castle Helmet+5
+12526	Castle Helmet+6
+12527	Castle Helmet+7
+12528	Castle Helmet+8
+12529	Castle Helmet+9
+12530	Horned Helmet +0
+12531	Horned Helmet +1
+12532	Horned Helmet +2
+12533	Horned Helmet +3
+12534	Horned Helmet +4
+12535	Horned Helmet +5
+12536	Horned Helmet +6
+12537	Horned Helmet +7
+12538	Horned Helmet +8
+12539	Horned Helmet +9
+12540	Büyüyü +0
+12541	Büyüyü +1
+12542	Büyüyü +2
+12543	Büyüyü +3
+12544	Büyüyü +4
+12545	Büyüyü +5
+12546	Büyüyü +6
+12547	Büyüyü +7
+12548	Büyüyü +8
+12549	Büyüyü +9
+12620	Monk Hat+0
+12621	Monk Hat+1
+12622	Monk Hat+2
+12623	Monk Hat+3
+12624	Monk Hat+4
+12625	Monk Hat+5
+12626	Monk Hat+6
+12627	Monk Hat+7
+12628	Monk Hat+8
+12629	Monk Hat+9
+12640	Phoenix Hat+0
+12641	Phoenix Hat+1
+12642	Phoenix Hat+2
+12643	Phoenix Hat+3
+12644	Phoenix Hat+4
+12645	Phoenix Hat+5
+12646	Phoenix Hat+6
+12647	Phoenix Hat+7
+12648	Phoenix Hat+8
+12649	Phoenix Hat+9
+12660	Güneþ ýþýðý Hat+0
+12661	Güneþ ýþýðý Hat+1
+12662	Güneþ ýþýðý Hat+2
+12663	Güneþ ýþýðý Hat+3
+12664	Güneþ ýþýðý Hat+4
+12665	Güneþ ýþýðý Hat+5
+12666	Güneþ ýþýðý Hat+6
+12667	Güneþ ýþýðý Hat+7
+12668	Güneþ ýþýðý Hat+8
+12669	Güneþ ýþýðý Hat+9
+12670	Kardinal'in Hatlarý +0
+12671	Kardinal'in Hatlarý +1
+12672	Kardinal'in Hatlarý +2
+12673	Kardinal'in Hatlarý +3
+12674	Kardinal'in Hatlarý +4
+12675	Kardinal'in Hatlarý +5
+12676	Kardinal'in Hatlarý +6
+12677	Kardinal'in Hatlarý +7
+12678	Kardinal'in Hatlarý +8
+12679	Kardinal'in Hatlarý +9
+12680	Ruh Shard Hat +0
+12681	Ruh Shard Hat +1
+12682	Ruh Shard Hat +2
+12683	Ruh Shard Hat +3
+12684	Ruh Shard Hat +4
+12685	Ruh Shard Hat +5
+12686	Ruh Shard Hat +6
+12687	Ruh Shard Hat +7
+12688	Ruh Shard Hat +8
+12689	Ruh Shard Hat +9
+13000	Savaþ Shield+0
+13001	Savaþ Shield+1
+13002	Savaþ Shield+2
+13003	Savaþ Shield+3
+13004	Savaþ Shield+4
+13005	Savaþ Shield+5
+13006	Savaþ Shield+6
+13007	Savaþ Shield+7
+13008	Savaþ Shield+8
+13009	Savaþ Shield+9
+13020	Pentagon Shield+0
+13021	Pentagon Shield+1
+13022	Pentagon Shield+2
+13023	Pentagon Shield+3
+13024	Pentagon Shield+4
+13025	Pentagon Shield+5
+13026	Pentagon Shield+6
+13027	Pentagon Shield+7
+13028	Pentagon Shield+8
+13029	Pentagon Shield+9
+13040	Black Round Shield+0
+13041	Black Round Shield+1
+13042	Black Round Shield+2
+13043	Black Round Shield+3
+13044	Black Round Shield+4
+13045	Black Round Shield+5
+13046	Black Round Shield+6
+13047	Black Round Shield+7
+13048	Black Round Shield+8
+13049	Black Round Shield+9
+13060	Falcon Shield+0
+13061	Falcon Shield+1
+13062	Falcon Shield+2
+13063	Falcon Shield+3
+13064	Falcon Shield+4
+13065	Falcon Shield+5
+13066	Falcon Shield+6
+13067	Falcon Shield+7
+13068	Falcon Shield+8
+13069	Falcon Shield+9
+13080	Tiger Shield+0
+13081	Tiger Shield+1
+13082	Tiger Shield+2
+13083	Tiger Shield+3
+13084	Tiger Shield+4
+13085	Tiger Shield+5
+13086	Tiger Shield+6
+13087	Tiger Shield+7
+13088	Tiger Shield+8
+13089	Tiger Shield+9
+13100	Aslan Edge Shield+0
+13101	Aslan Edge Shield+1
+13102	Aslan Edge Shield+2
+13103	Aslan Edge Shield+3
+13104	Aslan Edge Shield+4
+13105	Aslan Edge Shield+5
+13106	Aslan Edge Shield+6
+13107	Aslan Edge Shield+7
+13108	Aslan Edge Shield+8
+13109	Aslan Edge Shield+9
+13120	Dragon Scale Shield+0
+13121	Dragon Scale Shield+1
+13122	Dragon Scale Shield+2
+13123	Dragon Scale Shield+3
+13124	Dragon Scale Shield+4
+13125	Dragon Scale Shield+5
+13126	Dragon Scale Shield+6
+13127	Dragon Scale Shield+7
+13128	Dragon Scale Shield+8
+13129	Dragon Scale Shield+9
+13140	Titan Shield+0
+13141	Titan Shield+1
+13142	Titan Shield+2
+13143	Titan Shield+3
+13144	Titan Shield+4
+13145	Titan Shield+5
+13146	Titan Shield+6
+13147	Titan Shield+7
+13148	Titan Shield+8
+13149	Titan Shield+9
+13160	Üç Ýmparator+0
+13161	Üç Ýmparator+1
+13162	Üç Ýmparator+2
+13163	Üç Ýmparator+3
+13164	Üç Ýmparator+4
+13165	Üç Ýmparator+5
+13166	Üç Ýmparator+6
+13167	Üç Ýmparator+7
+13168	Üç Ýmparator+8
+13169	Üç Ýmparator+9
+13180	Parlak Shield+0
+13181	Parlak Shield+1
+13182	Parlak Shield+2
+13183	Parlak Shield+3
+13184	Parlak Shield+4
+13185	Parlak Shield+5
+13186	Parlak Shield+6
+13187	Parlak Shield+7
+13188	Parlak Shield+8
+13189	Parlak Shield+9
+13190	Pentagon Shield+0
+13191	Pentagon Shield+1
+13192	Pentagon Shield+2
+13193	Pentagon Shield+3
+13194	Pentagon Shield+4
+13195	Pentagon Shield+5
+13196	Pentagon Shield+6
+13197	Pentagon Shield+7
+13198	Pentagon Shield+8
+13199	Pentagon Shield+9
+13200	Black Round Shield+0
+13201	Black Round Shield+1
+13202	Black Round Shield+2
+13203	Black Round Shield+3
+13204	Black Round Shield+4
+13205	Black Round Shield+5
+13206	Black Round Shield+6
+13207	Black Round Shield+7
+13208	Black Round Shield+8
+13209	Black Round Shield+9
+14000	Duþlu kumaþlar+0
+14001	Duþlu kumaþlar+1
+14002	Duþlu kumaþlar+2
+14003	Duþlu kumaþlar+3
+14004	Duþlu kumaþlar+4
+14005	Duþlu kumaþlar+5
+14006	Duþlu kumaþlar+6
+14007	Duþlu kumaþlar+7
+14008	Duþlu kumaþlar+8
+14009	Duþlu kumaþlar+9
+14020	Bakýr Elbisesi+0
+14021	Bakýr Elbisesi+1
+14022	Bakýr Elbisesi+2
+14023	Bakýr Elbisesi+3
+14024	Bakýr Elbisesi+4
+14025	Bakýr Elbisesi+5
+14026	Bakýr Elbisesi+6
+14027	Bakýr Elbisesi+7
+14028	Bakýr Elbisesi+8
+14029	Bakýr Elbisesi+9
+14040	Gümüþ+0
+14041	Gümüþ+1
+14042	Gümüþ+2
+14043	Gümüþ+3
+14044	Gümüþ+4
+14045	Gümüþ+5
+14046	Gümüþ+6
+14047	Gümüþ+7
+14048	Gümüþ+8
+14049	Gümüþ+9
+14060	Altýn Elbise+0
+14061	Altýn Elbise+1
+14062	Altýn Elbise+2
+14063	Altýn Elbise+3
+14064	Altýn Elbise+4
+14065	Altýn Elbise+5
+14066	Altýn Elbise+6
+14067	Altýn Elbise+7
+14068	Altýn Elbise+8
+14069	Altýn Elbise+9
+14080	Jade Wear+0
+14081	Jade Wear+1
+14082	Jade Wear+2
+14083	Jade Wear+3
+14084	Jade Wear+4
+14085	Jade Wear+5
+14086	Jade Wear+6
+14087	Jade Wear+7
+14088	Jade Wear+8
+14089	Jade Wear+9
+14100	Joy Dress+0
+14101	Joy Dress+1
+14102	Joy Dress+2
+14103	Joy Dress+3
+14104	Joy Dress+4
+14105	Joy Dress+5
+14106	Joy Dress+6
+14107	Joy Dress+7
+14108	Joy Dress+8
+14109	Joy Dress+9
+14120	Pearl Jewel+0
+14121	Pearl Jewel+1
+14122	Pearl Jewel+2
+14123	Pearl Jewel+3
+14124	Pearl Jewel+4
+14125	Pearl Jewel+5
+14126	Pearl Jewel+6
+14127	Pearl Jewel+7
+14128	Pearl Jewel+8
+14129	Pearl Jewel+9
+14140	Beyaz Altýn Elbise+0
+14141	Beyaz Altýn Elbise+1
+14142	Beyaz Altýn Elbise+2
+14143	Beyaz Altýn Elbise+3
+14144	Beyaz Altýn Elbise+4
+14145	Beyaz Altýn Elbise+5
+14146	Beyaz Altýn Elbise+6
+14147	Beyaz Altýn Elbise+7
+14148	Beyaz Altýn Elbise+8
+14149	Beyaz Altýn Elbise+9
+14160	Kristal Kristal Kristal+0
+14161	Kristal Kristal Kristal+1
+14162	Kristal Kristal Kristal+2
+14163	Kristal Kristal Kristal+3
+14164	Kristal Kristal Kristal+4
+14165	Kristal Kristal Kristal+5
+14166	Kristal Kristal Kristal+6
+14167	Kristal Kristal Kristal+7
+14168	Kristal Kristal Kristal+8
+14169	Kristal Kristal Kristal+9
+14180	Amethyst Dress+0
+14181	Amethyst Dress+1
+14182	Amethyst Dress+2
+14183	Amethyst Dress+3
+14184	Amethyst Dress+4
+14185	Amethyst Dress+5
+14186	Amethyst Dress+6
+14187	Amethyst Dress+7
+14188	Amethyst Dress+8
+14189	Amethyst Dress+9
+14200	Cennetin Çayýr Giyer+0
+14201	Cennetin Çayýr Giyer+1
+14202	Cennetin Çayýr Giyer+2
+14203	Cennetin Çayýr Giyer+3
+14204	Cennetin Çayýr Giyer+4
+14205	Cennetin Çayýr Giyer+5
+14206	Cennetin Çayýr Giyer+6
+14207	Cennetin Çayýr Giyer+7
+14208	Cennetin Çayýr Giyer+8
+14209	Cennetin Çayýr Giyer+9
+14220	Soul Crystal Wear+0
+14221	Soul Crystal Wear+1
+14222	Soul Crystal Wear+2
+14223	Soul Crystal Wear+3
+14224	Soul Crystal Wear+4
+14225	Soul Crystal Wear+5
+14226	Soul Crystal Wear+6
+14227	Soul Crystal Wear+7
+14228	Soul Crystal Braclet+8
+14229	Soul Crystal Wear+9
+14500	Ruby Lay+0
+14501	Ruby Lay+1
+14502	Ruby Lay+2
+14503	Ruby Lay+3
+14504	Ruby Lay+4
+14505	Ruby Lay+5
+14506	Ruby Lay+6
+14507	Ruby Lay+7
+14508	Ruby Lay+8
+14509	Ruby Lay+9
+14520	Garnet Wear+0
+14521	Garnet Wear+1
+14522	Garnet Wear+2
+14523	Garnet Wear+3
+14524	Garnet Wear+4
+14525	Garnet Wear+5
+14526	Garnet Wear+6
+14527	Garnet Wear+7
+14528	Garnet Wear+8
+14529	Garnet Wear+9
+14540	Zirdi+0
+14541	Zirdi+1
+14542	Zirdi+2
+14543	Zirdi+3
+14544	Zirdi+4
+14545	Zirdi+5
+14546	Zirdi+6
+14547	Zirdi+7
+14548	Zirdi+8
+14549	Zirdi+9
+14560	Saf Elbise+0
+14561	Saf Elbise+1
+14562	Saf Elbise+2
+14563	Saf Elbise+3
+14564	Saf Elbise+4
+14565	Saf Elbise+5
+14566	Saf Elbise+6
+14567	Saf Elbise+7
+14568	Saf Elbise+8
+14569	Saf Elbise+9
+15000	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+0
+15001	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+1
+15002	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+2
+15003	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+3
+15004	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+4
+15005	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+5
+15006	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+6
+15007	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+7
+15008	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+8
+15009	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+9
+15020	Banyo Ayakkabýsý+0
+15021	Banyo Ayakkabýsý+1
+15022	Banyo Ayakkabýsý+2
+15023	Banyo Ayakkabýsý+3
+15024	Banyo Ayakkabýsý+4
+15025	Banyo Ayakkabýsý+5
+15026	Banyo Ayakkabýsý+6
+15027	Banyo Ayakkabýsý+7
+15028	Banyo Ayakkabýsý+8
+15029	Banyo Ayakkabýsý+9
+15040	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+0
+15041	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+1
+15042	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+2
+15043	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+3
+15044	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+4
+15045	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+5
+15046	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+6
+15047	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+7
+15048	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+8
+15049	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+9
+15060	Altýn Threaded Shoes+0
+15061	Altýn Threaded Shoes+1
+15062	Altýn Threaded Shoes+2
+15063	Altýn Threaded Shoes+3
+15064	Altýn Threaded Shoes+4
+15065	Altýn Threaded Shoes+5
+15066	Altýn Threaded Shoes+6
+15067	Altýn Threaded Shoes+7
+15068	Altýn Threaded Shoes+8
+15069	Altýn Threaded Shoes+9
+15080	Deri+0
+15081	Deri+1
+15082	Deri+2
+15083	Deri+3
+15084	Deri+4
+15085	Deri+5
+15086	Deri+6
+15087	Deri+7
+15088	Deri+8
+15089	Deri+9
+15100	Altýn Ayakkabý Altýn Ayakkabý+0
+15101	Altýn Ayakkabý Altýn Ayakkabý+1
+15102	Altýn Ayakkabý Altýn Ayakkabý+2
+15103	Altýn Ayakkabý Altýn Ayakkabý+3
+15104	Altýn Ayakkabý Altýn Ayakkabý+4
+15105	Altýn Ayakkabý Altýn Ayakkabý+5
+15106	Altýn Ayakkabý Altýn Ayakkabý+6
+15107	Altýn Ayakkabý Altýn Ayakkabý+7
+15108	Altýn Ayakkabý Altýn Ayakkabý+8
+15109	Altýn Ayakkabý Altýn Ayakkabý+9
+15120	Bronz Bot+0
+15121	Bronz Bot+1
+15122	Bronz Bot+2
+15123	Bronz Bot+3
+15124	Bronz Bot+4
+15125	Bronz Bot+5
+15126	Bronz Bot+6
+15127	Bronz Bot+7
+15128	Bronz Bot+8
+15129	Bronz Bot+9
+15140	Jade Ayakkabý+0
+15141	Jade Ayakkabý+1
+15142	Jade Ayakkabý+2
+15143	Jade Ayakkabý+3
+15144	Jade Ayakkabý+4
+15145	Jade Ayakkabý+5
+15146	Jade Ayakkabý+6
+15147	Jade Ayakkabý+7
+15148	Jade Ayakkabý+8
+15149	Jade Ayakkabý+9
+15160	Ecstasy Ayakkabýlarý+0
+15161	Ecstasy Ayakkabýlarý+1
+15162	Ecstasy Ayakkabýlarý+2
+15163	Ecstasy Ayakkabýlarý+3
+15164	Ecstasy Ayakkabýlarý+4
+15165	Ecstasy Ayakkabýlarý+5
+15166	Ecstasy Ayakkabýlarý+6
+15167	Ecstasy Ayakkabýlarý+7
+15168	Ecstasy Ayakkabýlarý+8
+15169	Ecstasy Ayakkabýlarý+9
+15180	Nimbus Boots+0
+15181	Nimbus Boots+1
+15182	Nimbus Boots+2
+15183	Nimbus Boots+3
+15184	Nimbus Boots+4
+15185	Nimbus Boots+5
+15186	Nimbus Boots+6
+15187	Nimbus Boots+7
+15188	Nimbus Boots+8
+15189	Nimbus Boots+9
+15200	Phoenix Ayakkabý+0
+15201	Phoenix Ayakkabý+1
+15202	Phoenix Ayakkabý+2
+15203	Phoenix Ayakkabý+3
+15204	Phoenix Ayakkabý+4
+15205	Phoenix Ayakkabý+5
+15206	Phoenix Ayakkabý+6
+15207	Phoenix Ayakkabý+7
+15208	Phoenix Ayakkabý+8
+15209	Phoenix Ayakkabý+9
+15220	Fire Bird Ayakkabý Ayakkabý+0
+15221	Fire Bird Ayakkabý Ayakkabý+1
+15222	Fire Bird Ayakkabý Ayakkabý+2
+15223	Fire Bird Ayakkabý Ayakkabý+3
+15224	Fire Bird Ayakkabý Ayakkabý+4
+15225	Fire Bird Ayakkabý Ayakkabý+5
+15226	Fire Bird Ayakkabý Ayakkabý+6
+15227	Fire Bird Ayakkabý Ayakkabý+7
+15228	Fire Bird Ayakkabý Ayakkabý+8
+15229	Fire Bird Ayakkabý Ayakkabý+9
+15240	Dragon Skin Ayakkabý+0
+15241	Dragon Skin Ayakkabý+1
+15242	Dragon Skin Ayakkabý+2
+15243	Dragon Skin Ayakkabý+3
+15244	Dragon Skin Ayakkabý+4
+15245	Dragon Skin Ayakkabý+5
+15246	Dragon Skin Ayakkabý+6
+15247	Dragon Skin Ayakkabý+7
+15248	Dragon Skin Ayakkabý+8
+15249	Dragon Skin Ayakkabý+9
+15370	Euphoria Ayakkabýlarý +0
+15371	Euphoria Ayakkabýlarý +1
+15372	Euphoria Ayakkabýlarý +2
+15373	Euphoria Ayakkabýlarý +3
+15374	Euphoria Ayakkabýlarý +4
+15375	Euphoria Ayakkabýlarý +5
+15376	Euphoria Ayakkabýlarý +6
+15377	Euphoria Ayakkabýlarý +7
+15378	Euphoria Ayakkabýlarý +8
+15379	Euphoria Ayakkabýlarý +9
+15390	Glory Boots +0
+15391	Glory Boots +1
+15392	Glory Boots +2
+15393	Glory Boots +3
+15394	Glory Boots +4
+15395	Glory Boots +5
+15396	Glory Boots +6
+15397	Glory Boots +7
+15398	Glory Boots +8
+15399	Glory Boots +9
+15410	Qilin Ayakkabýlarý +0
+15411	Qilin Ayakkabýlarý +1
+15412	Qilin Ayakkabýlarý +2
+15413	Qilin Ayakkabýlarý +3
+15414	Qilin Ayakkabýlarý +4
+15415	Qilin Ayakkabýlarý +5
+15416	Qilin Ayakkabýlarý +6
+15417	Qilin Ayakkabýlarý +7
+15418	Qilin Ayakkabýlarý +8
+15419	Qilin Ayakkabýlarý +9
+15430	Kingfisher Ayakkabý +0
+15431	Kingfisher Ayakkabý +1
+15432	Kingfisher Ayakkabý +2
+15433	Kingfisher Ayakkabý +3
+15434	Kingfisher Ayakkabý +4
+15435	Kingfisher Ayakkabý +5
+15436	Kingfisher Ayakkabý +6
+15437	Kingfisher Ayakkabý +7
+15438	Kingfisher Ayakkabý +8
+15439	Kingfisher Ayakkabý +9
+16000	Altýný sarýnýr, sarýnýr+0
+16001	Altýný sarýnýr, sarýnýr+1
+16002	Altýný sarýnýr, sarýnýr+2
+16003	Altýný sarýnýr, sarýnýr+3
+16004	Altýný sarýnýr, sarýnýr+4
+16005	Altýný sarýnýr, sarýnýr+5
+16006	Altýný sarýnýr, sarýnýr+6
+16007	Altýný sarýnýr, sarýnýr+7
+16008	Altýný sarýnýr, sarýnýr+8
+16009	Altýný sarýnýr, sarýnýr+9
+16020	Bakýr kolye+0
+16021	Bakýr kolye+1
+16022	Bakýr kolye+2
+16023	Bakýr kolye+3
+16024	Bakýr kolye+4
+16025	Bakýr kolye+5
+16026	Bakýr kolye+6
+16027	Bakýr kolye+7
+16028	Bakýr kolye+8
+16029	Bakýr kolye+9
+16040	Gümüþ Gümüþ+0
+16041	Gümüþ Gümüþ+1
+16042	Gümüþ Gümüþ+2
+16043	Gümüþ Gümüþ+3
+16044	Gümüþ Gümüþ+4
+16045	Gümüþ Gümüþ+5
+16046	Gümüþ Gümüþ+6
+16047	Gümüþ Gümüþ+7
+16048	Gümüþ Gümüþ+8
+16049	Gümüþ Gümüþ+9
+16060	Altýn Altýn Altýn Altýn+0
+16061	Altýn Altýn Altýn Altýn+1
+16062	Altýn Altýn Altýn Altýn+2
+16063	Altýn Altýn Altýn Altýn+3
+16064	Altýn Altýn Altýn Altýn+4
+16065	Altýn Altýn Altýn Altýn+5
+16066	Altýn Altýn Altýn Altýn+6
+16067	Altýn Altýn Altýn Altýn+7
+16068	Altýn Altýn Altýn Altýn+8
+16069	Altýn Altýn Altýn Altýn+9
+16080	Jade,+0
+16081	Jade,+1
+16082	Jade,+2
+16083	Jade,+3
+16084	Jade,+4
+16085	Jade,+5
+16086	Jade,+6
+16087	Jade,+7
+16088	Jade,+8
+16089	Jade,+9
+16100	Disco+0
+16101	Disco+1
+16102	Disco+2
+16103	Disco+3
+16104	Disco+4
+16105	Disco+5
+16106	Disco+6
+16107	Disco+7
+16108	Disco+8
+16109	Disco+9
+16120	Pearl kolye+0
+16121	Pearl kolye+1
+16122	Pearl kolye+2
+16123	Pearl kolye+3
+16124	Pearl kolye+4
+16125	Pearl kolye+5
+16126	Pearl kolye+6
+16127	Pearl kolye+7
+16128	Pearl kolye+8
+16129	Pearl kolye+9
+16140	Beyaz Altýn Altýn+0
+16141	Beyaz Altýn Altýn+1
+16142	Beyaz Altýn Altýn+2
+16143	Beyaz Altýn Altýn+3
+16144	Beyaz Altýn Altýn+4
+16145	Beyaz Altýn Altýn+5
+16146	Beyaz Altýn Altýn+6
+16147	Beyaz Altýn Altýn+7
+16148	Beyaz Altýn Altýn+8
+16149	Beyaz Altýn Altýn+9
+16160	Kristal kolye+0
+16161	Kristal kolye+1
+16162	Kristal kolye+2
+16163	Kristal kolye+3
+16164	Kristal kolye+4
+16165	Kristal kolye+5
+16166	Kristal kolye+6
+16167	Kristal kolye+7
+16168	Kristal kolye+8
+16169	Kristal kolye+9
+16180	Amethyststst kolye+0
+16181	Amethyststst kolye+1
+16182	Amethyststst kolye+2
+16183	Amethyststst kolye+3
+16184	Amethyststst kolye+4
+16185	Amethyststst kolye+5
+16186	Amethyststst kolye+6
+16187	Amethyststst kolye+7
+16188	Amethyststst kolye+8
+16189	Amethyststst kolye+9
+16200	Cennetin Çayýrsý+0
+16201	Cennetin Çayýrsý+1
+16202	Cennetin Çayýrsý+2
+16203	Cennetin Çayýrsý+3
+16204	Cennetin Çayýrsý+4
+16205	Cennetin Çayýrsý+5
+16206	Cennetin Çayýrsý+6
+16207	Cennetin Çayýrsý+7
+16208	Cennetin Çayýrsý+8
+16209	Cennetin Çayýrsý+9
+16220	Soul Crystal+0
+16221	Soul Crystal+1
+16222	Soul Crystal+2
+16223	Soul Crystal+3
+16224	Soul Crystal+4
+16225	Soul Crystal+5
+16226	Soul Crystal+6
+16227	Soul Crystal+7
+16228	Soul Crystal+8
+16229	Soul Crystal+9
+16500	Ruby kolye+0
+16501	Ruby kolye+1
+16502	Ruby kolye+2
+16503	Ruby kolye+3
+16504	Ruby kolye+4
+16505	Ruby kolye+5
+16506	Ruby kolye+6
+16507	Ruby kolye+7
+16508	Ruby kolye+8
+16509	Ruby kolye+9
+16520	Garnet+0
+16521	Garnet+1
+16522	Garnet+2
+16523	Garnet+3
+16524	Garnet+4
+16525	Garnet+5
+16526	Garnet+6
+16527	Garnet+7
+16528	Garnet+8
+16529	Garnet+9
+16540	Zirnli+0
+16541	Zirnli+1
+16542	Zirnli+2
+16543	Zirnli+3
+16544	Zirnli+4
+16545	Zirnli+5
+16546	Zirnli+6
+16547	Zirnli+7
+16548	Zirnli+8
+16549	Zirnli+9
+16560	Saflýk+0
+16561	Saflýk+1
+16562	Saflýk+2
+16563	Saflýk+3
+16564	Saflýk+4
+16565	Saflýk+5
+16566	Saflýk+6
+16567	Saflýk+7
+16568	Saflýk+8
+16569	Saflýk+9
+17000	Kulaklarýný koparýr+0
+17001	Kulaklarýný koparýr+1
+17002	Kulaklarýný koparýr+2
+17003	Kulaklarýný koparýr+3
+17004	Kulaklarýný koparýr+4
+17005	Kulaklarýný koparýr+5
+17006	Kulaklarýný koparýr+6
+17007	Kulaklarýný koparýr+7
+17008	Kulaklarýný koparýr+8
+17009	Kulaklarýný koparýr+9
+17020	Bakýr Earrings+0
+17021	Bakýr Earrings+1
+17022	Bakýr Earrings+2
+17023	Bakýr Earrings+3
+17024	Bakýr Earrings+4
+17025	Bakýr Earrings+5
+17026	Bakýr Earrings+6
+17027	Bakýr Earrings+7
+17028	Bakýr Earrings+8
+17029	Bakýr Earrings+9
+17040	Silver Earrings+0
+17041	Silver Earrings+1
+17042	Silver Earrings+2
+17043	Silver Earrings+3
+17044	Silver Earrings+4
+17045	Silver Earrings+5
+17046	Silver Earrings+6
+17047	Silver Earrings+7
+17048	Silver Earrings+8
+17049	Silver Earrings+9
+17060	Altýn Kulaklarý+0
+17061	Altýn Kulaklarý+1
+17062	Altýn Kulaklarý+2
+17063	Altýn Kulaklarý+3
+17064	Altýn Kulaklarý+4
+17065	Altýn Kulaklarý+5
+17066	Altýn Kulaklarý+6
+17067	Altýn Kulaklarý+7
+17068	Altýn Kulaklarý+8
+17069	Altýn Kulaklarý+9
+17080	Jade Earrings+0
+17081	Jade Earrings+1
+17082	Jade Earrings+2
+17083	Jade Earrings+3
+17084	Jade Earrings+4
+17085	Jade Earrings+5
+17086	Jade Earrings+6
+17087	Jade Earrings+7
+17088	Jade Earrings+8
+17089	Jade Earrings+9
+17100	Arif Earrings+0
+17101	Arif Earrings+1
+17102	Arif Earrings+2
+17103	Arif Earrings+3
+17104	Arif Earrings+4
+17105	Arif Earrings+5
+17106	Arif Earrings+6
+17107	Arif Earrings+7
+17108	Arif Earrings+8
+17109	Arif Earrings+9
+17120	Pearl Earrings+0
+17121	Pearl Earrings+1
+17122	Pearl Earrings+2
+17123	Pearl Earrings+3
+17124	Pearl Earrings+4
+17125	Pearl Earrings+5
+17126	Pearl Earrings+6
+17127	Pearl Earrings+7
+17128	Pearl Earrings+8
+17129	Pearl Earrings+9
+17140	Beyaz Altýn Kulaklarý+0
+17141	Beyaz Altýn Kulaklarý+1
+17142	Beyaz Altýn Kulaklarý+2
+17143	Beyaz Altýn Kulaklarý+3
+17144	Beyaz Altýn Kulaklarý+4
+17145	Beyaz Altýn Kulaklarý+5
+17146	Beyaz Altýn Kulaklarý+6
+17147	Beyaz Altýn Kulaklarý+7
+17148	Beyaz Altýn Kulaklarý+8
+17149	Beyaz Altýn Kulaklarý+9
+17160	Kristal Earrings+0
+17161	Kristal Earrings+1
+17162	Kristal Earrings+2
+17163	Kristal Earrings+3
+17164	Kristal Earrings+4
+17165	Kristal Earrings+5
+17166	Kristal Earrings+6
+17167	Kristal Earrings+7
+17168	Kristal Earrings+8
+17169	Kristal Earrings+9
+17180	Amethyst Earrings+0
+17181	Amethyst Earrings+1
+17182	Amethyst Earrings+2
+17183	Amethyst Earrings+3
+17184	Amethyst Earrings+4
+17185	Amethyst Earrings+5
+17186	Amethyst Earrings+6
+17187	Amethyst Earrings+7
+17188	Amethyst Earrings+8
+17189	Amethyst Earrings+9
+17200	Cennetin Çayýr Kulaklarý+0
+17201	Cennetin Çayýr Kulaklarý+1
+17202	Cennetin Çayýr Kulaklarý+2
+17203	Cennetin Çayýr Kulaklarý+3
+17204	Cennetin Çayýr Kulaklarý+4
+17205	Cennetin Çayýr Kulaklarý+5
+17206	Cennetin Çayýr Kulaklarý+6
+17207	Cennetin Çayýr Kulaklarý+7
+17208	Cennetin Çayýr Kulaklarý+8
+17209	Cennetin Çayýr Kulaklarý+9
+17220	Ruh Kristal Earrings+0
+17221	Ruh Kristal Earrings+1
+17222	Ruh Kristal Earrings+2
+17223	Ruh Kristal Earrings+3
+17224	Ruh Kristal Earrings+4
+17225	Ruh Kristal Earrings+5
+17226	Ruh Kristal Earrings+6
+17227	Ruh Kristal Earrings+7
+17228	Ruh Kristal Earrings+8
+17229	Ruh Kristal Earrings+9
+17500	Ruby Earrings+0
+17501	Ruby Earrings+1
+17502	Ruby Earrings+2
+17503	Ruby Earrings+3
+17504	Ruby Earrings+4
+17505	Ruby Earrings+5
+17506	Ruby Earrings+6
+17507	Ruby Earrings+7
+17508	Ruby Earrings+8
+17509	Ruby Earrings+9
+17520	Garnet Earrings+0
+17521	Garnet Earrings+1
+17522	Garnet Earrings+2
+17523	Garnet Earrings+3
+17524	Garnet Earrings+4
+17525	Garnet Earrings+5
+17526	Garnet Earrings+6
+17527	Garnet Earrings+7
+17528	Garnet Earrings+8
+17529	Garnet Earrings+9
+17540	Zehirli Kulaklar+0
+17541	Zehirli Kulaklar+1
+17542	Zehirli Kulaklar+2
+17543	Zehirli Kulaklar+3
+17544	Zehirli Kulaklar+4
+17545	Zehirli Kulaklar+5
+17546	Zehirli Kulaklar+6
+17547	Zehirli Kulaklar+7
+17548	Zehirli Kulaklar+8
+17549	Zehirli Kulaklar+9
+17560	Saf Earrings+0
+17561	Saf Earrings+1
+17562	Saf Earrings+2
+17563	Saf Earrings+3
+17564	Saf Earrings+4
+17565	Saf Earrings+5
+17566	Saf Earrings+6
+17567	Saf Earrings+7
+17568	Saf Earrings+8
+17569	Saf Earrings+9
+18000	Linen Kemer +0
+18001	Linen Kemer +1
+18002	Linen Kemer +2
+18003	Linen Kemer +3
+18004	Linen Kemer +4
+18005	Linen Kemer +5
+18006	Linen Kemer +6
+18007	Linen Kemer +7
+18008	Linen Kemer +8
+18009	Linen Kemer +9
+18010	Deri Kemeri +0
+18011	Deri Kemeri +1
+18012	Deri Kemeri +2
+18013	Deri Kemeri +3
+18014	Deri Kemeri +4
+18015	Deri Kemeri +5
+18016	Deri Kemeri +6
+18017	Deri Kemeri +7
+18018	Deri Kemeri +8
+18019	Deri Kemeri +9
+18020	Magnificent Kemer +0
+18021	Magnificent Kemer +1
+18022	Magnificent Kemer +2
+18023	Magnificent Kemer +3
+18024	Magnificent Kemer +4
+18025	Magnificent Kemer +5
+18026	Magnificent Kemer +6
+18027	Magnificent Kemer +7
+18028	Magnificent Kemer +8
+18029	Magnificent Kemer +9
+18030	Bilgelik +0
+18031	Bilgelik +1
+18032	Bilgelik +2
+18033	Bilgelik +3
+18034	Bilgelik +4
+18035	Bilgelik +5
+18036	Bilgelik +6
+18037	Bilgelik +7
+18038	Bilgelik +8
+18039	Bilgelik +9
+18040	King's Kemer +0
+18041	King's Kemer +1
+18042	King's Kemer +2
+18043	King's Kemer +3
+18044	King's Kemer +4
+18045	King's Kemer +5
+18046	King's Kemer +6
+18047	King's Kemer +7
+18048	King's Kemer +8
+18049	King's Kemer +9
+18050	Shadow Belt +0
+18051	Shadow Belt +1
+18052	Shadow Belt +2
+18053	Shadow Belt +3
+18054	Shadow Belt +4
+18055	Shadow Belt +5
+18056	Shadow Belt +6
+18057	Shadow Belt +7
+18058	Shadow Belt +8
+18059	Shadow Belt +9
+18060	Rune Kemer +0
+18061	Rune Kemer +1
+18062	Rune Kemer +2
+18063	Rune Kemer +3
+18064	Rune Kemer +4
+18065	Rune Kemer +5
+18066	Rune Kemer +6
+18067	Rune Kemer +7
+18068	Rune Kemer +8
+18069	Rune Kemer +9
+18070	Büyük Ayý Kuþaðý +0
+18071	Büyük Ayý Kuþaðý +1
+18072	Büyük Ayý Kuþaðý +2
+18073	Büyük Ayý Kuþaðý +3
+18074	Büyük Ayý Kuþaðý +4
+18075	Büyük Ayý Kuþaðý +5
+18076	Büyük Ayý Kuþaðý +6
+18077	Büyük Ayý Kuþaðý +7
+18078	Büyük Ayý Kuþaðý +8
+18079	Büyük Ayý Kuþaðý +9
+18080	Ruhlar Kuþaðý +0
+18081	Ruhlar Kuþaðý +1
+18082	Ruhlar Kuþaðý +2
+18083	Ruhlar Kuþaðý +3
+18084	Ruhlar Kuþaðý +4
+18085	Ruhlar Kuþaðý +5
+18086	Ruhlar Kuþaðý +6
+18087	Ruhlar Kuþaðý +7
+18088	Ruhlar Kuþaðý +8
+18089	Ruhlar Kuþaðý +9
+18900	Kýrmýzý Alev Taþ
+20000	Þeytanýn Horn Armour+0
+20001	Þeytanýn Horn Armour+1
+20002	Þeytanýn Horn Armour+2
+20003	Þeytanýn Horn Armour+3
+20004	Þeytanýn Horn Armour+4
+20005	Þeytanýn Horn Armour+5
+20006	Þeytanýn Horn Armour+6
+20007	Þeytanýn Horn Armour+7
+20008	Þeytanýn Horn Armour+8
+20009	Þeytanýn Horn Armour+9
+20250	Dragon Rider Suit+0
+20251	Dragon Rider Suit+1
+20252	Dragon Rider Suit+2
+20253	Dragon Rider Suit+3
+20254	Dragon Rider Suit+4
+20255	Dragon Rider Suit+5
+20256	Dragon Rider Suit+6
+20257	Dragon Rider Suit+7
+20258	Dragon Rider Suit+8
+20259	Dragon Rider Suit+9
+20500	Bone Plad Armour+0
+20501	Bone Plad Armour+1
+20502	Bone Plad Armour+2
+20503	Bone Plad Armour+3
+20504	Bone Plad Armour+4
+20505	Bone Plad Armour+5
+20506	Bone Plad Armour+6
+20507	Bone Plad Armour+7
+20508	Bone Plad Armour+8
+20509	Bone Plad Armour+9
+20750	Altýn Giyim+0
+20751	Altýn Giyim+1
+20752	Altýn Giyim+2
+20753	Altýn Giyim+3
+20754	Altýn Giyim+4
+20755	Altýn Giyim+5
+20756	Altýn Giyim+6
+20757	Altýn Giyim+7
+20758	Altýn Giyim+8
+20759	Altýn Giyim+9
+22000	Town Scroll
+22001	Þehire geri dön
+22010	Yerin Arkasý
+22011	Yerin Arkasý
+22020	Paper Paper Paper Paper
+22030	Teleport Scroll
+22040	Life Scroll
+22050	Incarnation Scroll
+25040	Selam
+25041	Magic Stone
+25100	Ruh Stone Scroll
+27001	Red Potion (S)
+27002	Red Potion (M)
+27003	Red Potion (L)
+27004	Blue Potion (S)
+27005	Blue Potion (M)
+27006	Blue Potion (L)
+27051	Red Potion (S)
+27052	Blue Potion (S)
+27053	Yeþil Potion (S)
+27054	Mor Potion (S)
+27100	Yeþil Potion (S)
+27101	Yeþil Potion (M)
+27102	Yeþil Potion (L)
+27103	Mor Potion (S)
+27104	Mor Potion (M)
+27105	Mor Potion (L)
+27110	Yeþil Potion (S)
+27111	Yeþil Potion (M)
+27112	Yeþil Potion (L)
+27113	Mor Potion (S)
+27114	Mor Potion (M)
+27115	Mor Potion (L)
+27116	Pink Potion (S)
+27117	Pink Potion (M)
+27118	Pink Potion (L)
+27119	Sky Blue Potion (S)
+27120	Sky Blue Potion (M)
+27121	Sky Blue Potion (L)
+27400	Fishing Fishing+1
+27410	Fishing Fishing+2
+27420	Fishing Fishing+3
+27430	Fishing Fishing+4
+27440	Fishing Fishing+5
+27450	Fishing Fishing+6
+27460	Fishing Fishing+7
+27470	Fishing Fishing+8
+27480	Fishing Fishing+9
+27490	Fishing Fishing+10
+27500	Fishing Fishing+11
+27510	Fishing Fishing+12
+27520	Fishing Fishing+13
+27530	Fishing Fishing+14
+27540	Fishing Fishing+15
+27550	Fishing Fishing+16
+27560	Fishing Fishing+17
+27570	Fishing Fishing+18
+27580	Fishing Fishing+19
+27590	Fishing Fishing+20
+27600	Bonfire
+27610	Fishing Mermer
+27620	Balýklar
+27799	Balýklar
+27800	Paste Paste Paste
+27801	Worm
+27802	Minnow
+27803	Zander
+27804	Mandarin Fish
+27805	Büyük Zander
+27806	Carp
+27807	Salmon
+27808	Grass Carp
+27809	Brook Trout
+27810	Eel
+27811	Rainbow Trout
+27812	Nehri
+27813	Rudd
+27814	Perch
+27815	Tenchi
+27816	Catfish
+27817	Loach
+27818	Lotus Fish
+27819	Tatlýlýk
+27820	Smelt
+27821	Shiri
+27822	Ayna Carp
+27823	Goldfish
+27833	Dead Zander
+27834	Dead Mandarin Fish
+27835	Büyük Zander
+27836	Dead Carp
+27837	Dead Salmon
+27838	Dead Grass Carp
+27839	Dead Brook Trout
+27840	Dead Eel
+27841	Dead Rainbow Trout
+27842	Dead River Trout
+27843	Ölü Rudd
+27844	Dead Perch
+27845	Dead Tenchi
+27846	Dead Catfish
+27847	Dead Loach
+27848	Dead Lotus Fish
+27849	Dead Sweet Fish Fish Fish
+27850	Dead Smelt
+27851	Dead Shiri
+27852	Dead Mirror Carp
+27853	Dead Goldfish
+27863	Zander
+27864	Grilled Mandarin Fish
+27865	Büyük Zander
+27866	Grilled Carp
+27867	Grilled Salmon
+27868	Grilled Grass Carp
+27869	Grilled Brook Trout
+27870	Etli Eel
+27871	Grilled Rainbow Trout
+27872	Grilled River Trout
+27873	Rudd
+27874	Kamýþ Perch
+27875	Tenchi
+27876	Tarif Kedi
+27877	Loach
+27878	Lotus Fish
+27879	Tatlýbalýk
+27880	Smelt
+27881	Kadili
+27882	Grilled Mirror Carp
+27883	Altýnbalýk
+27987	Clam
+27988	Hazine Haritasý
+27989	Metin Stones için Þef
+27990	Stone Of Stone
+27991	Su Taþý
+27992	Beyaz Ýnci
+27993	Blue Pearl
+27994	Kan-Kýz
+27995	Þiþe Boþ
+27996	Þiþe Zehir
+27997	Vitality Mermer
+27998	Alchemy Pouch
+27999	Ruh Stone Pouch
+28000	Katliamýnýn Taþý+0
+28004	Paranoia'nýn Taþý+0
+28008	Travmanýn Taþý+0
+28012	Aptallýk Taþý+0
+28030	Taþýn+0
+28031	Ölümcül Taþ+0
+28032	Cooldown'un Taþý+0
+28033	Savaþçýlara karþý taþ+0
+28034	Ninjalara karþý taþ+0
+28035	Suras'a karþý taþ+0
+28036	Shamans'a karþý taþ+0
+28037	Canavarlarýn Taþý+0
+28038	Evasion Stone Of Evasion+0
+28039	Ducking Stone Of Ducking+0
+28040	Büyülü+0
+28041	Vitality Stone Of Vitality+0
+28042	Savunmanýn Taþý+0
+28043	Taþ+0
+28100	Katliamýnýn Taþý+0
+28104	Paranoia'nýn Taþý+0
+28108	Travmanýn Taþý+0
+28112	Aptallýk Taþý+1
+28130	Taþýn+1
+28131	Ölümcül Taþ+1
+28132	Cooldown'un Taþý+1
+28133	Savaþçýlara karþý taþ+1
+28134	Ninjalara karþý taþ+1
+28135	Suras'a karþý taþ+1
+28136	Shamans'a karþý taþ+1
+28137	Canavarlarýn Taþý+1
+28138	Evasion Stone Of Evasion+1
+28139	Ducking Stone Of Ducking+1
+28140	Büyülü+1
+28141	Vitality Stone Of Vitality+1
+28142	Savunmanýn Taþý+1
+28143	Taþ+1
+28200	Katliamýnýn Taþý+2
+28204	Paranoia'nýn Taþý+2
+28208	Travmanýn Taþý+2
+28212	Aptallýk Taþý+2
+28230	Taþýn+2
+28231	Ölümcül Taþ+2
+28232	Cooldown'un Taþý+2
+28233	Savaþçýlara karþý taþ+2
+28234	Ninjalara karþý taþ+2
+28235	Suras'a karþý taþ+2
+28236	Shamans'a karþý taþ+2
+28237	Canavarlarýn Taþý+2
+28238	Evasion Stone Of Evasion+2
+28239	Ducking Stone Of Ducking+2
+28240	Büyülü+2
+28241	Vitality Stone Of Vitality+2
+28242	Savunmanýn Taþý+2
+28243	Taþ+2
+28300	Katliamýnýn Taþý+0
+28304	Paranoia'nýn Taþý+0
+28308	Travmanýn Taþý+0
+28312	Aptallýk Taþý+3
+28330	Taþýn+3
+28331	Ölümcül Taþ+3
+28332	Cooldown'un Taþý+3
+28333	Savaþçýlara karþý taþ+3
+28334	Ninjalara karþý taþ+3
+28335	Suras'a karþý taþ+3
+28336	Shamans'a karþý taþ+3
+28337	Canavarlarýn Taþý+3
+28338	Evasion Stone Of Evasion+3
+28339	Ducking Stone Of Ducking+3
+28340	Büyülü+3
+28341	Vitality Stone Of Vitality+3
+28342	Savunmanýn Taþý+3
+28343	Taþ+3
+28400	Katliamýnýn Taþý+0
+28404	Paranoia'nýn Taþý+0
+28408	Travmanýn Taþý+0
+28412	Stupitdity Stone Of Stupitdity+4
+28430	Taþýn+4
+28431	Ölümcül Taþ+4
+28432	Cooldown'un Taþý+4
+28433	Savaþçýlara karþý taþ+4
+28434	Ninjalara karþý taþ+4
+28435	Suras'a karþý taþ+4
+28436	Shamans'a karþý taþ+4
+28437	Canavarlarýn Taþý+4
+28438	Evasion Stone Of Evasion+4
+28439	Ducking Stone Of Ducking+4
+28440	Büyülü+4
+28441	Vitality Stone Of Vitality+4
+28442	Savunmanýn Taþý+4
+28443	Taþ+4
+28500	Katliamýnýn Taþý+0
+28504	Paranoia'nýn Taþý+0
+28508	Travmanýn Taþý+5
+28512	Aptallýk Taþý+5
+28530	Taþýn+5
+28531	Ölümcül Taþ+5
+28532	Cooldown'un Taþý+5
+28533	Savaþçýlara karþý taþ+5
+28534	Ninjalara karþý taþ+5
+28535	Suras'a karþý taþ+5
+28536	Shamans'a karþý taþ+5
+28537	Canavarlarýn Taþý+5
+28538	Evasion Stone Of Evasion+5
+28539	Ducking Stone Of Ducking+5
+28540	Büyülü+5
+28541	Vitality Stone Of Vitality+5
+28542	Savunmanýn Taþý+5
+28543	Taþ+5
+28600	Taþýn+6
+28601	Ölümcül Taþ+6
+28602	Cooldown'un Taþý+6
+28603	Savaþçýlara karþý taþ+6
+28604	Ninjalara karþý taþ+6
+28605	Suras'a karþý taþ+6
+28606	Shamans'a karþý taþ+6
+28607	Canavarlarýn Taþý+6
+28608	Evasion Stone Of Evasion+6
+28609	Ducking Stone Of Ducking+6
+28610	Büyülü+6
+28611	Vitality Stone Of Vitality+6
+28612	Savunmanýn Taþý+6
+28613	Taþ+6
+28630	Aqua Stone Yaygýn+5
+28631	Aqua Stone Deathblow+5
+28632	Aqua Stone Cooldown+5
+28633	Aqua Stone Savaþçýlarý+5
+28634	Aqua Stone Ninjas+5
+28635	Aqua Stone Suras+5
+28636	Aqua Stone Shamans+5
+28637	Aqua Stone Monsters+5
+28638	Aqua Stone Evasion+5
+28639	Aqua Stone Ducking+5
+28640	Aqua Stone Magic Magic+5
+28641	Aqua Stone Vitality+5
+28642	Aqua Stone Savunma+5
+28643	Aqua Stone Haste+5
+28700	Taþýn+7
+28701	Ölümcül Taþ+7
+28702	Cooldown'un Taþý+7
+28703	Savaþçýlara karþý taþ+7
+28704	Ninjalara karþý taþ+7
+28705	Suras'a karþý taþ+7
+28706	Shamans'a karþý taþ+7
+28707	Canavarlarýn Taþý+7
+28708	Evasion Stone Of Evasion+7
+28709	Ducking Stone Of Ducking+7
+28710	Büyülü+7
+28711	Vitality Stone Of Vitality+7
+28712	Savunmanýn Taþý+7
+28713	Taþ+7
+28730	Aqua Stone Yaygýn+7
+28731	Aqua Stone Deathblow+7
+28732	Aqua Stone Cooldown+7
+28733	Aqua Stone Savaþçýlarý+7
+28734	Aqua Stone Ninjas+7
+28735	Aqua Stone Suras+7
+28736	Aqua Stone Shamans+7
+28737	Aqua Stone Monsters+7
+28738	Aqua Stone Evasion+7
+28739	Aqua Stone Ducking+7
+28740	Aqua Stone Magic Magic+7
+28741	Aqua Stone Vitality+7
+28742	Aqua Stone Savunma+7
+28743	Aqua Stone Haste+7
+28800	Taþýn+8
+28801	Ölümcül Taþ+8
+28802	Cooldown'un Taþý+8
+28803	Savaþçýlara karþý taþ+8
+28804	Ninjalara karþý taþ+8
+28805	Suras'a karþý taþ+8
+28806	Shamans'a karþý taþ+8
+28807	Canavarlarýn Taþý+8
+28808	Evasion Stone Of Evasion+8
+28809	Ducking Stone Of Ducking+8
+28810	Büyülü+8
+28811	Vitality Stone Of Vitality+8
+28812	Savunmanýn Taþý+8
+28813	Taþ+8
+28830	Aqua Stone Yaygýn+8
+28831	Aqua Stone Deathblow+8
+28832	Aqua Stone Cooldown+8
+28833	Aqua Stone Savaþçýlarý+8
+28834	Aqua Stone Ninjas+8
+28835	Aqua Stone Suras+8
+28836	Aqua Stone Shamans+8
+28837	Aqua Stone Monsters+8
+28838	Aqua Stone Evasion+8
+28839	Aqua Stone Ducking+8
+28840	Aqua Stone Magic Magic+8
+28841	Aqua Stone Vitality+8
+28842	Aqua Stone Savunma+8
+28843	Aqua Stone Haste+8
+28900	Taþýn+9
+28901	Ölümcül Taþ+9
+28902	Cooldown'un Taþý+9
+28903	Savaþçýlara karþý taþ+9
+28904	Ninjalara karþý taþ+9
+28905	Suras'a karþý taþ+9
+28906	Shamans'a karþý taþ+9
+28907	Canavarlarýn Taþý+9
+28908	Evasion Stone Of Evasion+9
+28909	Ducking Stone Of Ducking+9
+28910	Büyülü+9
+28911	Vitality Stone Of Vitality+9
+28912	Savunmanýn Taþý+9
+28913	Taþ+9
+28930	Aqua Stone Yaygýn+9
+28931	Aqua Stone Deathblow+9
+28932	Aqua Stone Cooldown+9
+28933	Aqua Stone Savaþçýlarý+9
+28934	Aqua Stone Ninjas+9
+28935	Aqua Stone Suras+9
+28936	Aqua Stone Shamans+9
+28937	Aqua Stone Monsters+9
+28938	Aqua Stone Evasion+9
+28939	Aqua Stone Ducking+9
+28940	Aqua Stone Magic Magic+9
+28941	Aqua Stone Vitality+9
+28942	Aqua Stone Savunma+9
+28943	Aqua Stone Haste+9
+28960	Kýrýk Taþýn
+29001	Scallop
+29002	Blue Scallop
+29003	Sarý Scallop
+29004	Red Scallop
+29005	Green Scallop
+29006	Sarý Tartar
+29007	Blue Tartar
+29008	Mavi Kutsal Su
+29009	Sarý Kutsal Su
+29010	Red Holy Water
+29011	Yeþil Kutsal Su
+29012	Karanlýk Tanrý'nýn Kýrmýzý Eli
+29013	Karanlýk Sarý El Tanrý
+29014	Allah'ýn Eline
+29015	Karanlýk Yeþil Tanrý
+29101	Pickaxe+0
+29102	Pickaxe+1
+29103	Pickaxe+2
+29104	Pickaxe+3
+29105	Pickaxe+4
+29106	Pickaxe+5
+29107	Pickaxe+6
+29108	Pickaxe+7
+29109	Pickaxe+8
+29110	Pickaxe+9
+30000	Barley
+30001	Mektup Mektup
+30002	Fried Sausage
+30003	Domuz Nose
+30004	Vahþi Boar Tooth
+30005	Kýrýk Armour
+30006	Orc Tooth
+30007	Orc Amulet
+30008	Esoteric Primer
+30009	Bilinmeyen Týp
+30010	Ayý Gall
+30011	Ball Ball Ball Ball
+30012	Þarap Þiþesi
+30013	Liquor Jug
+30014	Yine de
+30015	Þeytanýn Keepsake
+30016	Þeytanýn Gemleri
+30017	Ornamental Saçpin
+30018	Kýrmýzý Saçband
+30019	Flaming Mane
+30020	Peach Seed
+30021	Gem parça
+30022	Yýlan Tail
+30023	Beyaz Kaplan Hide
+30024	Attail
+30025	Örümcek'in Zehir Sack
+30026	Wolf Intestine
+30027	Wolf Fur
+30028	Wolf Claw
+30029	Wolf Liver
+30030	Rusty Blade
+30031	Ya da
+30032	Siyah Üniforma
+30033	Kýrýk Porlü
+30034	Beyaz Saçband
+30035	Yüz Krem
+30036	Mystic Herb
+30037	Tiger Claw
+30038	Tiger Hide
+30039	Fabric
+30040	Leaf Leaf
+30041	Shiriken
+30042	Tiger Fang
+30043	Bean Bean
+30044	Clay Clay
+30045	Akrep
+30046	Akrep
+30047	Curse Book
+30048	Buz Buzunun Bir Parça
+30049	Buz Katili Bali Horn
+30050	Buz Mermeri
+30051	Bilinmeyen Talisman
+30052	Bayrak Bayrak Bayrak Bayrak
+30053	Ayý Foot Skin Skin Skin Skin Skin
+30054	Düðün Ring
+30055	Akrep Claw
+30056	Örümcek Web
+30057	Örümcek Gözler
+30058	Örümcek Yumurta Sack
+30059	Örümcek Bacaklarý
+30060	Frog Tongue
+30061	Frog's Legs
+30062	Týp Bowling
+30063	Cilt Týp
+30064	Sharp Stone
+30065	Çan
+30066	Hot Pepper
+30067	Yýlanlar
+30068	Tofu Steak
+30069	Wolf Claw+
+30070	Wolf Fur+
+30071	Ayý Gall+
+30072	Bear Foot Skin+
+30073	Beyaz Saçband+
+30074	Siyah Üniforma+
+30075	Shiriken+
+30076	Orc Amulet+
+30077	Orc Tooth+
+30078	Esoteric Primer+
+30079	Bilinmeyen Talisman+
+30080	Curse Book+
+30081	Scorpion Tail+
+30082	Yýlan Tail++
+30083	Bilinmeyen Týp +
+30084	Bilinmeyen Talisman+
+30085	Fabric+
+30086	Þeytan'ýn Keepsake+
+30087	Þeytan'ýn Gem+
+30088	Buz+
+30089	Amai Fur+
+30090	Buz Mermeri+
+30091	Savaþçýnýn Sembolü
+30092	Vahþi'in Çýðsý
+30093	Lucky Pouch
+30094	Lucky Pouch
+30095	Lucky Pouch
+30096	Lucky Pouch
+30097	Lucky Wallet
+30098	Lucky Pouch
+30099	Lucky Pouch
+30100	Lucky Pouch
+30101	Ariyoung'un Düðünü
+30102	Golden Axe
+30103	Altýn Orc Tooth
+30104	Çöl Örümcek Web
+30105	Akrep
+30106	Yu-Rang için Týp
+30107	Orc Fang
+30108	Seramik Enamel
+30109	Çöl Örümcek Web
+30110	Huahn-Soydan Mektup
+30111	Stinger Scorpion Tail
+30112	Eel
+30113	Esoteric Kutsal Kitap
+30114	Plague
+30115	Plague Cure
+30116	Frog's Legs
+30117	Mektup Mektup
+30118	Þeytan'ýn Jewellery Box
+30119	Çan
+30120	Bir Map
+30121	Bir Map
+30122	Bir Map
+30123	Bir Map
+30124	Bir Map
+30125	Bir Map
+30126	Bir Map
+30127	Bir Map
+30128	Bir Map
+30129	Sürücünün emri
+30130	Þiþe Boþ
+30131	Blacksmith'ten Mektup
+30132	Uriel'in Kitabý
+30133	Çiçek Ayakkabýlarý
+30134	Uriel'in Paketi
+30135	Ariyoung'dan Mektup
+30136	Lavishly Decorated Bow
+30137	Maymun kaný
+30138	Çöl kumu
+30139	Ya da
+30140	Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread
+30141	Jewellery
+30142	Mektup Mektup
+30143	Medicinal Herbs
+30144	Tiger Liver
+30145	B ayrýca Týp
+30146	Chunk Buz
+30147	Temple ? 
+30148	Temple
+30149	Buz Kremi Syrup
+30150	Daily Page
+30151	Wolf Pelt
+30152	Týp Týp Týp
+30153	Çiçekler
+30154	Gizli Temple Book
+30155	Mirine'nin Yýkýmlarý
+30156	Gizli Temple Book
+30157	Ok
+30158	Rice Kek
+30159	Giysiler
+30160	Duyuru
+30161	Koca'nýn Spear
+30162	Bir Örümcekin Gözü
+30163	Cotten Wool
+30164	Cursebook Çevirisi
+30165	Zelkova
+30166	Tugyi'nin Tabletleri
+30167	Red Ghost Tree Branch
+30168	Liderlerin Notlarý
+30169	Kanlý Çiçek
+30170	Orange-Coloured Flower
+30171	Fragrant Sarý Çiçek
+30172	Noble Bunch of Çiçekler
+30173	Mu-Rang Fur
+30174	Ayý Paw
+30175	Diamond-core Balina Spear
+30176	Shimmering Tiger Fur
+30177	Musk Petrol
+30178	Glyph Stone
+30179	Seslendiren Anahtar
+30180	Dragon God Amulet
+30181	Page Page Page Page Page
+30182	Efsanevi Günlüðü
+30183	Sombre Maske Ahþap
+30184	Bewitched Ashes
+30185	Siyah Buz
+30186	Fossilized Tear
+30187	Kandan Çýkýn
+30188	Obsidian
+30189	Baljit-Elvedin'in Çayrs
+30190	Kan Taþ
+30191	Kan Taþ
+30192	Plant Sap
+30193	Parmak Bones
+30194	Orc Club
+30195	Sandart Sand
+30196	Þeytanýn Ashes
+30197	Magic Seeds
+30198	Su Kristali
+30199	Blue Crystal
+30201	Vengeance Ring
+30202	Tanaka'nýn Kulaklarý
+30203	Kristal Kristal Kristal Kristal Kristal Kristal Kristal Kristal
+30204	Kristal Kristal Kristalin Parçasý
+30205	Üretim Malzeme
+30210	Gemstone'un bir parçasý
+30211	Gemstone'un bir parçasý
+30212	Gemstone'un bir parçasý
+30213	Gemstone'un bir parçasý
+30214	Gemstone'un bir parçasý
+30215	Gemstone'un bir parçasý
+30216	Gemstone'un bir parçasý
+30217	Gemstone'un bir parçasý
+30218	Gemstone'un bir parçasý
+30219	Gemstone'un bir parçasý
+30220	Jinunggyi'nin Ruh Stone
+30221	Temple Soul Stone
+30222	Sagyi'nin Ruh Stone
+30223	Aurtumryu'nun Ruh Stone
+30224	Gyimok'un Ruh Stone
+30225	Tugyi'nin Ruh Stone
+30226	Orman Ruhu Taþ
+30227	Liderlerin Ruh Stone
+30228	Beran-Setaou Soul Stone
+30251	Erkekvolence Jewel
+30252	Bilgelik
+30253	Loyalty Jewel
+30254	NoNAme
+30265	Takým Madalyasý (1)
+30266	2. Sezon 2.
+30267	Takýmlarý (3)
+30268	Takýmlarý (4)
+30269	Takým Madalyasý (5)
+30270	Dragon Stone Shard
+30300	Bilinmeyen Eski Göðüs
+30301	Sa-Gui Tower Map
+30302	Zin-Sa-Gui Tower Map Map
+30303	Bong-In Key
+30304	Zin-Bong-In Key
+30311	Ruh Kristal Anahtar Anahtar
+30312	Grimace Totem
+30315	NoNAme
+30316	NoNAme
+30317	NoNAme
+30318	NoNAme
+30319	Kunken Head
+30320	Kunken Head
+30321	Halloween
+30322	Magic Wand
+30323	Jack O'Lantern Maske Kartý
+30324	Arachnids Key
+30325	Arachnids Key
+30326	Örümcek Kraliçe'nin Zehiri
+30327	Arachnids
+30329	Golden Cog Wheel
+30330	Maat Stone
+30500	Ruby Engraving Býçaðý
+30501	Altýn Clasp
+30502	Ruby Dekorasyon
+30503	Amethyst Engraving Býçaðý
+30504	Silver Clasp
+30505	Emerald Dekorasyon
+30506	Saf Engraving Býçaðý
+30507	Bronz Clasp
+30508	Saf Dekorasyon
+30509	Blue Dragon Steel
+30510	Grand Epaulette
+30511	Red Fabric
+30512	Red Dragon Steel
+30513	Noble Epaulette
+30514	Violet Fabric
+30515	Mor Dragon Steel
+30516	Antik Eaulette
+30517	Golden Fabric
+30518	Altýn Ökücü
+30519	Golden Hook
+30520	Gold Buckle
+30521	Ring Element
+30522	Zincir Linki
+30523	Jewellery Element
+30524	Flame Stone
+30525	Buz Alevi Taþ
+30526	NoNAme
+30527	NoNAme
+30528	NoNAme
+30529	NoNAme
+30530	NoNAme
+30531	NoNAme
+30532	NoNAme
+30533	NoNAme
+30534	NoNAme
+30535	NoNAme
+30536	NoNAme
+30537	NoNAme
+30538	NoNAme
+30539	NoNAme
+30540	NoNAme
+30541	NoNAme
+30542	NoNAme
+30543	NoNAme
+30544	NoNAme
+30545	NoNAme
+30546	NoNAme
+30547	NoNAme
+30548	NoNAme
+30549	NoNAme
+30550	Blue Kemer
+30551	NoNAme
+30552	NoNAme
+30553	NoNAme
+30554	NoNAme
+30555	NoNAme
+30556	NoNAme
+30557	NoNAme
+30558	NoNAme
+30559	NoNAme
+30560	NoNAme
+30561	NoNAme
+30562	NoNAme
+30563	NoNAme
+30564	NoNAme
+30565	NoNAme
+30566	NoNAme
+30567	NoNAme
+30568	NoNAme
+30569	NoNAme
+30570	NoNAme
+30571	NoNAme
+30572	NoNAme
+30573	NoNAme
+30574	NoNAme
+30575	NoNAme
+30576	NoNAme
+30577	NoNAme
+30578	NoNAme
+30579	NoNAme
+30580	NoNAme
+30581	NoNAme
+30582	NoNAme
+30583	NoNAme
+30584	NoNAme
+30585	NoNAme
+30586	NoNAme
+31001	Yazýnýn kopyalanmasý
+31002	Eski Doküman
+31003	Antidote
+31004	Halland Tree Gum
+31005	Blue Crystal Essence
+31006	Kýrmýzý Cehennem Kulü
+31007	Volcanic Earth
+31008	Cennetin Çayýr
+31009	Gnoll Letter
+31010	Red Thief Letter Letter
+31011	NoNAme
+31012	NoNAme
+31013	Kaðýt
+31014	NoNAme
+31015	Kaptan Hooks' Letter
+31016	Lee Chung's Letter
+31017	Ölmüþ Mektup
+31018	Carapax
+31019	Carapax Toz
+31020	Rock Flower Root
+31021	NoNAme
+31022	Oin Scale
+31023	NoNAme
+31024	Manticore Deri
+31025	NoNAme
+31026	Crustacean Armour
+31027	Güzel Sand
+31028	Clay Brick
+31029	Ýç Iþýk Ýç Iþýk Ýç Iþýk Ýç Iþýk
+31030	Ýç Iþýk Ýç Iþýk Ýç Iþýk Ýç Iþýk
+31031	Millennium Essence
+31032	Leviathan Pearls
+31033	Þef Cape
+31034	Devs' Totem
+31035	Black Stone
+31036	Black Gold
+31037	Deri Bag
+31038	Kutsal Yer
+31039	Coin Bag
+31040	Altýn Madalyasý
+31041	Fossil Dünya
+31042	Triton Spear
+31043	Lemures Tablet
+31044	NoNAme
+31045	NoNAme
+31046	NoNAme
+31047	NoNAme
+31048	NoNAme
+31049	NoNAme
+31050	NoNAme
+31051	NoNAme
+31052	NoNAme
+31053	NoNAme
+31054	NoNAme
+31055	NoNAme
+31056	NoNAme
+31057	NoNAme
+31058	NoNAme
+31059	NoNAme
+31060	NoNAme
+31061	NoNAme
+31062	NoNAme
+31063	NoNAme
+31064	NoNAme
+31065	NoNAme
+31066	NoNAme
+31067	NoNAme
+31068	NoNAme
+31069	NoNAme
+31070	NoNAme
+31071	NoNAme
+31072	NoNAme
+31073	Gold Hunter'ýn Bandosu
+31074	Rive,
+31075	Barb Dress
+31076	Sun Herbs
+31077	Foundation Stone Toz Toz Toz
+31078	Saf Lumen
+31079	Yak-Hwan'a Mektup
+31080	Flame King Blood
+31081	Siyah Madde
+31082	Magma Ring
+31083	Samael
+31084	Nimbus Tincture
+31085	NoNAme
+31086	NoNAme
+31087	NoNAme
+31088	NoNAme
+31089	NoNAme
+31090	NoNAme
+31091	Flame King Blood
+31092	NoNAme
+35000	Medicinal Herbs+
+35001	Tiger Liver+
+38001	VIP-Ana
+38002	Mezarola_ticket_today
+38003	Mezarola_ticket_tomorrow
+38004	Mezarola_reroll
+38005	MezarolaPP_spin
+38006	Momo-Reroll
+38010	Yang Paket
+38050	Güç Göðüs
+38051	Royal Tiger Crystal
+38052	Krallarýn Götürü
+38053	Ebedi Kýþ
+38054	Çöl Fýrtýnasý
+38055	Whelp Box
+38056	Tatil
+38057	Kuzey Kuzey'in Göðüsleri
+38100	Power Snack (7 gün)
+38101	Power Snack (15 gün)
+38102	Power Snack (30 gün)
+38200	Rufus Seal
+38201	Rufus Seal
+39001	Magic Stone
+39002	Deneyim Ring
+39003	Peach Flower Wine
+39004	Selam olsun
+39005	Magic Copper Ore
+39006	Cesur Cape
+39007	Blacksmith Handbook
+39008	Exorcism Scroll
+39009	Skill reset Document
+39010	Saldýrýnýn Yokluðu+10
+39011	Yaþama Saygý
+39012	Büyüyü (Bin)
+39013	Dragon'un selamý
+39014	Savaþýn Arkasý
+39015	Karasmith'in Taþý
+39016	Magic Iron Ore
+39017	Dragon God Life
+39018	Dragon God Attack
+39019	Dragon God Intelligence
+39020	Dragon God Savunma
+39021	Dragon God Support
+39022	Dragon Scroll
+39023	Araþtýrmacýnýn Elixir
+39024	Eleþtirel Grev
+39025	Leonard Strike
+39026	Hýzlandýrmasý
+39027	Stone Handbook
+39028	Enchant Item
+39029	Dondurucun
+39030	Yoðun okuma
+39031	Haste'nin
+39032	Yaþam Meyvesi
+39033	Düzeltme
+39034	At Sugar Horse Sugar Horse
+39035	Cam of insights
+39036	Rüzgar Ayakkabýlarý
+39037	Sun Elixir (S)
+39038	Sun Elixir (M)
+39039	Sun Elixir (L)
+39040	Ay Elixir (S)
+39041	Ay Elixir (M)
+39042	Ay Elixir (L)
+39043	Yerin Arkasý
+40001	Bilinmeyen Altýn Ring
+40002	Levi's Ring
+40003	Thor's Ring
+40004	Eek'in Ring
+40005	Seslendirme Bell
+40006	Vahþi Teslimat Receipt
+40007	Mektuptan Mektup
+41001	Tavþan Kostümü (kahve)
+41002	Bunny Kostüm (kahve)
+41003	Desert Warrior (M)
+41004	Desert Warrior (F)
+41005	Olym. Fencing Outfit (M)
+41006	Olym. Fencing Outfit (F)
+41007	GER Outfit (M)
+41008	GER Dýþlama (F)
+41009	TUR Fencing Outfit (M)
+41010	TUR Fencing Outfit (F)
+41011	BRA Fencing Outfit (M)
+41012	BRA Fencing Outfit (F)
+41013	Olym. Football Outfit (M)
+41014	Olym. Football Outfit (F)
+41015	GER Football Outfit (M)
+41016	GER Football Outfit (F)
+41017	TUR Football Outfit (M)
+41018	TUR Football Outfit (F)
+41019	BRA Football Outfit (M)
+41020	BRA Football Outfit (F)
+41021	Olym. Boxing Outfit (M)
+41022	Olym. Boxing Outfit (F)
+41023	GER Boxing Outfit (M)
+41024	GER Boxing Outfit (F)
+41025	TUR Boxing Outfit (M)
+41026	TUR Boxing Outfit (F)
+41027	BRA Boxing Outfit (M)
+41028	BRA Boxing Outfit (F)
+41029	Desert Warrior (M,Bonus)
+41030	Desert Warrior (F,Bonus)
+41031	Olym. Fencing Outfit (M)
+41032	Olym. Fencing Outfit (F)
+41033	GER Outfit (M)
+41034	GER Dýþlama (F)
+41035	TUR Fencing Outfit (M)
+41036	TUR Fencing Outfit (F)
+41037	BRA Fencing Outfit (M)
+41038	BRA Fencing Outfit (F)
+41039	Olym. Football Outfit (M)
+41040	Olym. Football Outfit (F)
+41041	GER Football Outfit (M)
+41042	GER Football Outfit (F)
+41043	TUR Football Outfit (M)
+41044	TUR Football Outfit (F)
+41045	BRA Football Outfit (M)
+41046	BRA Football Outfit (F)
+41047	Olym. Boxing Outfit (M)
+41048	Olym. Boxing Outfit (F)
+41049	GER Boxing Outfit (M)
+41050	GER Boxing Outfit (F)
+41051	TUR Boxing Outfit (M)
+41052	TUR Boxing Outfit (F)
+41053	BRA Boxing Outfit (M)
+41054	BRA Boxing Outfit (F)
+41055	[M)
+41056	[F)
+41057	ITA Fencing Outfit (M)
+41058	ITA Fencing Outfit (F)
+41059	POL Fencing Outfit (M)
+41060	POL Fencing Outfit (F)
+41061	ROU Fencing Outfit (M)
+41062	ROU Fencing Outfit (F)
+41063	ESP Fencing Outfit (M)
+41064	ESP Fencing Oufit (F)
+41065	FRA Football Outfit (M)
+41066	[F)
+41067	ITA Football Outfit (M)
+41068	ITA Football Outfit (F)
+41069	POL Football Outfit (M)
+41070	POL Football Outfit (F)
+41071	ROU Futbolu (M)
+41072	ROU Futbolu (F)
+41073	ESP Football Outfit (M)
+41074	ESP Football Outfit (F)
+41075	Uzgarlýk (M)
+41076	Utanç (F)
+41077	ITA Boxing Outfit (M)
+41078	ITA Boxing Outfit (F)
+41079	POL Boxing Outfit (M)
+41080	POL Boxing Outfit (F)
+41081	ROU Boxing Outfit (M)
+41082	ROU Boxing Outfit (F)
+41083	ESP Boxing Outfit (M)
+41084	ESP Boxing Outfit (F)
+41085	[M)
+41086	[F)
+41087	ITA Fencing Outfit (M)
+41088	ITA Fencing Outfit (F)
+41089	POL Fencing Outfit (M)
+41090	POL Fencing Outfit (F)
+41091	ROU Fencing Outfit (M)
+41092	ROU Fencing Outfit (F)
+41093	ESP Fencing Outfit (M)
+41094	ESP Fencing Outfit (F)
+41095	FRA Football Outfit (M)
+41096	[F)
+41097	ITA Football Outfit (M)
+41098	ITA Football Outfit (F)
+41099	POL Football Outfit (M)
+41100	POL Football Outfit (F)
+41101	ROU Futbolu (M)
+41102	ROU Futbolu (F)
+41103	ESP Football Outfit (M)
+41104	ESP Football Outfit (F)
+41105	Uzgarlýk (M)
+41106	Utanç (F)
+41107	ITA Boxing Outfit (M)
+41108	ITA Boxing Outfit (F)
+41109	POL Boxing Outfit (M)
+41110	POL Boxing Outfit (F)
+41111	ROU Boxing Outfit (M)
+41112	ROU Boxing Outfit (F)
+41113	ESP Boxing Outfit (M)
+41114	ESP Boxing Outfit (F)
+41117	Musketeer Kostüm
+41118	Maid Üniforma
+41119	Salsa Suit
+41120	Salsa Dress
+41121	Gentleman's Suit
+41122	Cocktail Dress
+41125	Candy Tuxedo
+41126	Sesi
+41129	Musketeer Kostüm +
+41130	Maid Üniforma +
+41131	Salsa Suit +
+41132	Salsa Dress +
+41133	Gentleman's Suit + Suit +
+41134	Cocktail Dress +
+41135	Candy Tuxedo (Bonus)
+41136	Candy Dress (Bonus)
+41137	Noel Kostümü (kýrmýzý)
+41138	Noel Elbisesi (kýrmýzý)
+41139	Noel Kostümü (yeþil)
+41140	Noel Elbisesi (yeþil)
+41141	Noel Kostümü (kara)
+41142	Noel Elbisesi (kara)
+41143	Reindeer Kostüm (M)
+41144	Reindeer Kostüm (F)
+41145	Noel Kostüm+ (kýrmýzý)
+41146	Noel Elbise+ (kýrmýzý)
+41147	Noel Kostüm+ (grn.)
+41148	Noel Elbise+ (yeþil)
+41149	Noel Kostüm+ (blk.)
+41150	Noel Elbise+ (kara)
+41151	Reindeer Kostüm+ (M)
+41152	Reindeer Kostüm+ (F)
+41153	AC Miryang (M)
+41154	AC Miryang (F)
+41155	AFC Yayang (M)
+41156	AFC Yayang (F)
+41157	RSC Yýlan alaný (M)
+41158	RSC Snakefield (F)
+41159	Yongan FC (M)
+41160	Yongan FC (F)
+41161	FC Bakra (M)
+41162	FC Bakra (F)
+41163	FC Bokjung (M)
+41164	FC Bokjung (F)
+41165	FC Bavyera Hwang (M)
+41166	FC Bavyera Hwang (F)
+41167	Borussia Chunjo (M)
+41168	Borussia Chunjo (F)
+41169	SC Doyyum (M)
+41170	SC Doyyum (F)
+41171	Hasun Dong FC (M)
+41172	Hasun Dong FC (F)
+41173	CFR Dragon Fire 07 (M)
+41174	CFR Dragon Fire 07 (F)
+41175	Daeyami FC (M)
+41176	Daeyami FC (F)
+41177	GNK Kuahlo Dong (M)
+41178	GNK Kuahlo Dong (F)
+41179	1927 Imha (M)
+41180	1927 Imha (F)
+41181	FC Ice Land (M)
+41182	FC Ice Land (F)
+41183	FC Gumsan (M)
+41184	FC Gumsan (F)
+41185	Galawaryong (M)
+41186	Galawaryong (F)
+41187	Juventus Yongbi (M)
+41188	Juventus Yongbi (F)
+41189	OSC Lungsam (M)
+41190	OSC Lungsam (F)
+41191	Doyyumhwan CF (M)
+41192	Doyyumhwan CF (F)
+41193	Nephrite City FC (M)
+41194	Nephrite City FC (F)
+41195	Shinsoo United (M)
+41196	Shinsoo United (F)
+41197	Dragon Valley SC (M)
+41198	Dragon Valley SC (F)
+41199	Thunder Daðlarý FC (M)
+41200	Thunder Daðlarý FC (F)
+41201	Pisaungmoo Saint Hwang (M)
+41202	Pyungmoo Saint Hwang (F)
+41203	Gerçek Sohan (M)
+41204	Gerçek Sohan (F)
+41205	FC Jinno 04 (M)
+41206	FC Jinno 04 (F)
+41207	FC Sangsun Dong (M)
+41208	FC Sangsun Dong (F)
+41209	SL Jungsun Dong (M)
+41210	SL Jungsun Dong (F)
+41211	Spartak Jungrang (M)
+41212	Spartak Jungrang (F)
+41213	Fireland CF (M)
+41214	Fireland CF (F)
+41215	FC St. Seungryong (M)
+41216	FC St. Seungryong (F)
+41217	AC Miryang+ (M)
+41218	AC Miryang+ (F)
+41219	AFC Yayang+ (M)
+41220	AFC Yayang+ (F)
+41221	RSC Snakefield+ (M)
+41222	RSC Snakefield+ (F)
+41223	Yongan FC+ (M)
+41224	Yongan FC+ (F)
+41225	FC Bakra + (M)
+41226	FC Bakra + (F)
+41227	FC Bokjung + (M)
+41228	FC Bokjung + (F)
+41229	FC Bavyera Hwang+ (M)
+41230	FC Bavyera Hwang+ (F)
+41231	Borussia Chunjo + (M)
+41232	Borussia Chunjo + (F)
+41233	SC Doyyum+ (M)
+41234	SC Doyyum+ (F)
+41235	Hasun Dong FC+ (M)
+41236	Hasun Dong FC+ (F)
+41237	CFR Dragon Fire 07 + (M)
+41238	CFR Dragon Fire 07 + (F)
+41239	Daeyami FC+ (M)
+41240	Daeyami FC+ (F)
+41241	GNK Kuahlo Dong + (M)
+41242	GNK Kuahlo Dong + (F)
+41243	1927 Imha + (M)
+41244	1927 Imha+ (F)
+41245	FC Buz Arazi+ (M)
+41246	FC Buz Arazi+ (F)
+41247	FC Gumsan+ (M)
+41248	FC Gumsan+ (F)
+41249	Galawaryong + (M)
+41250	Galawaryong + (F)
+41251	Juventus Yongbi+ (M)
+41252	Juventus Yongbi+ (F)
+41253	OSC Lungsam+ (M)
+41254	OSC Lungsam+ (F)
+41255	Doyyumhwan CF + (M)
+41256	Doyyumhwan CF + (F)
+41257	Nephrite City FC+ (M)
+41258	Nephrite City FC+ (F)
+41259	Shinsoo United + (M)
+41260	Shinsoo United + (F)
+41261	Dragon Valley SC + (M)
+41262	Dragon Valley SC + (F)
+41263	Thunder Daðlarý FC+ (M)
+41264	Thunder Daðlarý FC+ (F)
+41265	Pisaungmoo Saint Hwang+ (M)
+41266	Pyungmoo Saint Hwang+ (F)
+41267	Gerçek Sohan+ (M)
+41268	Gerçek Sohan+ (F)
+41269	FC Jinno 04 + (M)
+41270	FC Jinno 04 + (F)
+41271	FC Sangsun Dong + (M)
+41272	FC Sangsun Dong + (F)
+41273	SL Jungsun Dong + (M)
+41274	SL Jungsun Dong + (F)
+41275	Spartak Jungrang+ (M)
+41276	Spartak Jungrang+ (F)
+41277	Fireland CF+ (M)
+41278	Fireland CF+ (F)
+41279	FC St. Seungryong + (M)
+41280	FC St. Seungryong + (F)
+41291	Tavþan Kostümü (kara)
+41292	Tavþan Kostümü (mavi)
+41293	Tavþan Kostümü (yeþil)
+41294	Tavþan Kostümü (pink)
+41295	Bunny Kostüm (kara)
+41296	Bunny Kostüm (mavi)
+41297	Bunny Kostüm (yeþil)
+41298	Bunny Kostüm (pink)
+41299	Tavþan Kostüm+ (kara)
+41300	Tavþan Kostüm+ (mavi)
+41301	Tavþan Kostüm+ (yeþil)
+41302	Tavþan Kostüm+ (pink)
+41303	Bunny Kostüm+ (kara)
+41304	Bunny Kostüm+ (mavi)
+41305	Bunny Kostüm+ (yeþil)
+41306	Bunny Kostüm+ (pink)
+41307	Cobra Outfit (m)
+41308	Cobra Outfit (f)
+41309	Cobra Outfit+ (m)
+41310	Cobra Outfit+ (f)
+41311	Desert Warrior (M, blk)
+41312	Desert Warrior (F, blk)
+41313	Desert Warrior+ (M, blk)
+41314	Desert Warrior+ (F, blk)
+41315	Azrael'in Armour (m)
+41316	Azrael'in Armour (f)
+41317	Azrael'in Armour+ (m)
+41318	Azrael'in Armour+ (f)
+41319	   ? 
+41320	Candy Jack Suit (m)
+41321	Candy Jack Dress (f)
+41322	Candy Jack Suit + (m)
+41323	Candy Jack Dress+ (f)
+45001	Bunny Ears (brown)
+45002	Tavþan Kulaklarý (kahve)
+45003	Headdress (M)
+45004	Headdress (F)
+45005	LotoShosi (M)
+45006	Saç stili (F)
+45007	(M)
+45008	Futbol Saçlarý GER (F)
+45009	Dreadlocks (M)
+45010	Saç Saçý (F)
+45011	Headdress (M)
+45012	Headdress (F)
+45013	LotoShosi (M)
+45014	Saç stili (F)
+45015	(M)
+45016	Futbol Saçlarý GER (F)
+45017	Dreadlocks (M)
+45018	Saç Saçý (F)
+45019	Saç Saç Saçý (F)
+45020	Saç BRA (F)
+45021	Olimpik Saç (F)
+45022	Saç Saç Saçý (F)
+45023	Saç ITA (F)
+45024	Saç Saç POL (F)
+45025	Saç Saçý ROU (F)
+45026	Saçlarý ESP (F)
+45027	Futbol Saçý TUR (F)
+45028	Futbol Saçlarý (F)
+45029	Olym. Futbol Saç (F)
+45030	Futbol Saçlarý (F)
+45031	Futbol Saçý ITA (F)
+45032	Futbol Saçlarý POL (F)
+45033	Futbol Saçý ROU (F)
+45034	Futbol Saç ESP (F)
+45035	Saç Saç Saçý (F)
+45036	Saç BRA (F)
+45037	Olym. Boxing Hair (F)
+45038	Saç Saç Saçý (F)
+45039	Saç ITA (F)
+45040	Saç Saç POL (F)
+45041	Saç Saçý ROU (F)
+45042	Saçlarý ESP (F)
+45043	Futbol Saçý TUR (F)
+45044	Futbol Saçlarý (F)
+45045	Olym. Futbol Saç (F)
+45046	Futbol Saçlarý (F)
+45047	Futbol Saçý ITA (F)
+45048	Futbol Saçlarý POL (F)
+45049	Futbol Saçý ROU (F)
+45050	Futbol Saç ESP (F)
+45053	Musketeer Saç stili
+45054	Maid Bonnet
+45055	Mini Mohawk
+45056	Salsa Bun
+45057	Bogart Fedora
+45058	Çiçek Saç stili
+45061	Riley Maske
+45062	Riley Maske
+45065	Musketeer Saç tarzý +
+45066	Maid Bonnet +
+45067	Mini Mohawk +
+45068	Salsa Bun +
+45069	Bogart Fedora +
+45070	Çiçek Saç tarzý +
+45073	Candy Maske (Bonus)
+45074	Candy Maske (Bonus)
+45075	Noel Hat (kýrmýzý)
+45076	Noel Hat (yeþil)
+45077	Noel Hat (kara)
+45078	Elf Hat
+45079	Reindeer Head (M)
+45080	Reindeer Head (F)
+45081	Noel Hat+ (kýrmýzý)
+45082	Noel Hat+ (yeþil)
+45083	Noel Hat+ (kara)
+45084	Elf Hat+
+45085	Reindeer Head+ (M)
+45086	Reindeer Head+ (F)
+45087	Bandana (beyaz)
+45088	Bandana (beyaz)
+45089	Bandana (kara)
+45090	Bandana (kara)
+45091	Bandana (yellow)
+45092	Bandana (yellow)
+45093	Bandana (orange)
+45094	Bandana (orange)
+45095	Bandana (mavi)
+45096	Bandana (mavi)
+45097	Bandana+ (beyaz)
+45098	Bandana+ (beyaz)
+45099	Bandana+ (kara)
+45100	Bandana+ (kara)
+45101	Bandana+ (yellow)
+45102	Bandana+ (yellow)
+45103	Bandana+ (orange)
+45104	Bandana+ (orange)
+45105	Bandana+ (mavi)
+45106	Bandana+ (mavi)
+45119	Tavþan Kulaklarý (kara)
+45120	Tavþan Kulaklarý (mavi)
+45121	Tavþan Kulaklarý (yeþil)
+45122	Tavþan Kulaklarý (pink)
+45123	Bunny Ears (kara)
+45124	Bunny Ears (mavi)
+45125	Bunny Ears (yeþil)
+45126	Bunny Ears (pink)
+45127	Tavþan Kulaklarý+ (kara)
+45128	Tavþan Kulaklarý+ (mavi)
+45129	Tavþan Kulaklarý+ (yeþil)
+45130	Tavþan Kulaklarý+ (pink)
+45131	Bunny Ears+ (kara)
+45132	Bunny Ears+ (mavi)
+45133	Bunny Ears+ (yeþil)
+45134	Bunny Ears+ (pink)
+45135	Cobra Saçstyle (m)
+45136	Cobra Saçstyle (f)
+45137	Cobra Saçstyle+ (m)
+45138	Cobra Saçstyle+ (f)
+45139	Tengu Maske
+45140	Venedik Maske
+45141	Kifwebe Maske
+45142	Maya Maske
+45143	Tengu Maske+
+45144	Venedik Maske+
+45145	Kifwebe Maske+
+45146	Maya Maske+
+45147	Black Turban (M)
+45148	Black Turban (F)
+45149	Black Turban+ (M)
+45150	Black Turban+ (F)
+45151	Azrael'in Helmet (m)
+45152	Azrael'in Helmet (f)
+45153	Azrael'in Helmet+ (m)
+45154	Azrael'in Helmet+ (f)
+45155	       
+45156	Candy Jack Head (m)
+45157	Candy Jack Head (f)
+45158	Candy Jack Head+ (m)
+45159	Candy Jack Head+ (f)
+50001	Lucky Book Lucky Book
+50002	Gold Ring
+50003	Skill reset Document
+50004	Event Proleksiyon
+50005	At Riding Bileti
+50006	Gold Treasure Chest
+50007	Gümüþ Hazine
+50008	Altýn Anahtar
+50009	Silver Key
+50010	Stoklama
+50011	Moonlight Treasure Chest
+50012	Gold Treasure Chest+
+50013	Gümüþ Hazinesi Göðüs+
+50014	Altýn Anahtar+
+50015	Silver Key+
+50016	Bean Paste
+50017	Sugar Paste
+50018	Meyve Pastei
+50019	Tatlý Rice
+50020	Bean Kek
+50021	Þeker Kek
+50022	Meyve Keki
+50023	Para Pouch
+50024	Gül Gül Gül Gül Gül Gül Gül Gül Gül
+50025	Çikolata Çikolata Çikolata
+50026	Coins
+50027	Lottery Ticket
+50028	24k Gold Ring
+50029	18k Gold Ring
+50030	14k Gold Ring
+50031	Gül Gül Gül Gül Gül Gül Gül Gül Gül
+50032	Candy Candy Candy Candy
+50033	Gizemli Göðüs
+50034	Puzzle Box
+50035	Hediye (yellow)
+50036	Hediye (violet)
+50037	Hexagonal Hazinesi Göðüs
+50038	Bronz Sertifika
+50039	Gümüþ Sertifika
+50040	Altýn Sertifika
+50041	Hediye Parcel
+50042	Kahramanlarýn Altýn Madalyasý
+50050	At Madalyasý
+50051	At Picture At Picture At Picture At Picture At Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture
+50052	Silahlý At Kitabý
+50053	Askeri At Kitabý
+50054	Hay Hay
+50055	Carrot
+50056	Red BTC
+50057	Kolay Maymunlarýn Herb
+50058	Normal Maymunlarýn Herb
+50059	Hard Monkeys'in Herb
+50060	Atlý At
+50061	At Taming Manual
+50062	Manual
+50067	Evrimin Arkasý
+50068	Mutation
+50070	Þef Orc's Box
+50071	Esoteric Leader's Box
+50072	Hayalet Lider'in Kutusu
+50073	Queen Spider Box
+50074	Dev Spider Box
+50075	Dev Plague Carrier Box
+50076	Çöl Tortoise
+50077	Dokuz Tails' Chest
+50078	Sarý Kaplan'ýn Göðüsleri
+50079	Flame King's Chest
+50080	Red Dragon'un Göðüsleri
+50081	Þeytan King'in Göðüsleri
+50082	Grim Reaper's Chest
+50083	At Riding Bileti
+50084	Anahtar Taþ
+50085	Tohum Tohumu
+50086	Moon Kek
+50087	Mung Bean Rice Kek
+50088	Mugwort Rice Kek
+50089	Anahtar Taþ
+50090	Fox dokuz Kutu o' Tails
+50091	Goldfish Sushi
+50092	Carp Sushi
+50093	Salmon Sushi
+50094	Catfish Sushi
+50095	Riley
+50096	Futbol Futbol Futbol
+50100	Ateþ Crackers
+50101	Ateþ Crackers
+50102	Ateþ Crackers
+50103	Ateþ Crackers
+50104	Ateþ Crackers
+50105	Ateþ Crackers
+50106	Noel Ateþ Cracker
+50107	Çin Ateþ Cracker
+50108	Fireworks Top
+50109	RedAV Box
+50110	Pompraj Box
+50111	Sarým
+50112	Iþýk
+50113	Green Disco Box
+50114	Blue Disco Box
+50115	Crimson
+50116	Silah Deðiþimi Hediye
+50117	Jewellery Box
+50118	NoNAme
+50119	NoNAme
+50120	Demir Alket
+50121	Iron Box
+50122	Demir Göðüs
+50123	NoNAme
+50124	Rotten Box Ahþap Kutu
+50125	Gizemli Göðüs
+50126	Gizemli Göðüs
+50127	Gizemli Z Box
+50128	Gizemli Kutu Kutusu
+50129	Gizemli Amethyst Box
+50130	Olimpik Göðüs
+50131	Gizemli Citrine Box
+50132	Gizemli Ruby Box
+50133	Gizemli Z Box
+50134	Gizemli Kutu Kutusu
+50135	Gizemli Amethyst Box
+50136	Gizemli Topaz Box
+50137	Gizemli Citrine Box
+50150	Ruby Key
+50151	Emerald Keyif
+50152	Saf Anahtar
+50153	Amethyst Key
+50154	Topaz Key
+50155	Citrine Key Key
+50156	Elmas Anahtar
+50160	Paskalya Yumurtasý
+50161	Paskalya Yumurtasý
+50162	Paskalya Yumurtasý
+50163	Paskalya Yumurtasý
+50164	Paskalya Yumurtasý
+50165	Paskalya Yumurtasý
+50166	Paskalya Yumurtasý
+50167	Paskalya Yumurtasý
+50168	Paskalya Yumurtasý
+50169	Paskalya Yumurtasý
+50170	Paskalya Yumurtasý
+50171	Paskalya Yumurtasý
+50172	Paskalya Yumurtasý
+50173	Paskalya Yumurtasý
+50174	Paskalya Yumurtasý
+50175	Paskalya Yumurtasý
+50176	Paskalya Yumurtasý
+50177	Paskalya Yumurtasý
+50178	Paskalya Yumurtasý
+50179	Paskalya Yumurtasý
+50180	Boþluk
+50181	Paskalya Yumurtalarý ile birlikte
+50182	Selam olsun
+50183	Tatlýlar
+50184	NoNAme
+50185	NoNAme
+50186	Azrael'in Göðüsleri
+50187	Apprentice Chest I
+50188	Apprentice Chest II
+50189	Apprentice Chest III
+50190	Uzman Göðüs Ikinci
+50191	Uzman Göðüs II
+50192	Uzman Göðüs III
+50193	Usta Göðüs I
+50194	Usta Göðüs II
+50195	Master Chest III
+50196	Büyük Usta Göðüs
+50197	NoNAme
+50198	NoNAme
+50199	NoNAme
+50200	GGGGGGG
+50201	Bouquet
+50202	Bouquet
+50212	Apprentice Chest I
+50213	Apprentice Chest I
+50215	Halloween Chest
+50216	Þarap
+50249	Triumph'in göðüsleri
+50252	 ? 
+50253	NoNAme
+50254	Karanlýk
+50255	Corlorannis (Rough)
+50256	 ?   ?   ?   ? 
+50257	 ?   ?   ?   ? 
+50258	Corlorannis (Antique)
+50259	Corlorennis (Legendary)
+50260	Corlorannis (Rough)
+50300	Skill Book Skill
+50301	Sun Zi Art of War
+50302	Wu zi War of War
+50303	WeiLiao Zi Savaþ Sanatý
+50304	Combo Mastery
+50305	Combo Master Book
+50306	Combo
+50307	Misyon Kitabý (Kolay)
+50308	Misyon Kitabý (Normal)
+50309	Misyon Kitabý (Hard)
+50310	Misyon Kitabý (Expert)
+50311	Shinsoo Linguistics
+50312	Chunjo Linguistics
+50313	Jinno Linguistics
+50314	Polymorph Book
+50315	Geliþmiþ Polymorph Book
+50316	Master Polymorph Book
+50317	Misyon Kitabý (Test)
+50318	Misyon Kitabý (Kolay)
+50319	Misyon Kitabý (Normal)
+50320	Misyon Kitabý (Hard)
+50321	Misyon Kitabý (Expert)
+50322	Dönüþüm Rol Rol Rol Rol
+50401	Üç- Yolu Cut Manual
+50402	Kýlýç
+50403	Berserk Manual
+50404	Kýlýcý El Kitabý
+50405	Dash
+50416	Silah Elleri
+50417	Bash Manual
+50418	Pounding Manualing
+50419	Güçlü Vücut
+50420	Kýlýç
+50431	Ambush Manual
+50432	Hýzlý Saldýrý
+50433	Demiryolu Dagger Manual
+50434	Disguise Manual
+50435	Zehirli Bulut
+50446	Yeniden canlayýcý Shot Manual
+50447	Ok El Duþ
+50448	Yangýn Rehberi
+50449	Feather Walk
+50450	Zehirli Ok
+50461	Parmak Eli
+50462	Dragon Swirl Manual
+50463	Enchanted Blade Manual
+50464	Korku
+50465	Enchanted Armour Manual
+50466	El Kitabý
+50476	Dark Strike
+50477	Flame Strike
+50478	Flame Spirit
+50479	Dark Protection
+50480	Ruh El Kitabý
+50481	Dark Orb Manual
+50491	Uçan Talismanlý
+50492	Atýþlý Ejderha
+50493	Dragon's Roar Manual
+50494	Selam olsun
+50495	Manual
+50496	Dragon'un Yardým Kýlavuzu
+50506	Lightning Manual
+50507	Summon Lightning Manual
+50508	Lightning Claw Manual
+50509	Cure
+50510	Swift Manualness
+50511	Kýlavuz
+50512	Rainbow Stone
+50513	Soul Stone
+50600	Madencilik Kýlavuzu
+50601	Elmas Taþ
+50602	Amber Stone
+50603	Fossil Trunk
+50604	Copper Ore
+50605	Silver Ore
+50606	Altýn Ore
+50607	Jade Ore
+50608	Arif Ore
+50609	Pearl'ýn bir parçasý
+50610	Beyaz Altýn Ore
+50611	Kristal Ore
+50612	Amethyst Ore
+50613	Cennetin Çayr Eyre
+50614	Ruh Kristal Ore
+50615	Ruby Ore
+50616	Garnet Ore
+50617	Zührü Ore
+50618	Saf Ore
+50621	Elmas Elmas Elmas
+50622	Amber Amber
+50623	Fossil Wood
+50624	Bakýr
+50625	Silver Silver
+50626	Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn
+50627	Jade
+50628	Videos
+50629	Pearl Pearl
+50630	Beyaz Altýn
+50631	Kristal Kristal Kristal Kristal Kristal Kristal Kristal Kristal
+50632	Amethystst
+50633	Cennetin Çayr
+50634	Ruh Kristali
+50635	Ruby
+50636	Garnet
+50637	Zührü Zührü
+50638	Saf
+50701	Peach Blossom
+50702	Bellflower
+50703	Kaki Çiçeði
+50704	Gango Root
+50705	Lilac
+50706	Tue Fungus
+50707	Alp Gül
+50708	Mulberry
+50709	Dandelion
+50710	Butle
+50711	Tarih Tarihi
+50712	Sam-Zi Plant
+50721	Peach Blossom
+50722	Bellflower
+50723	Kaki Çiçeði
+50724	Gango Root
+50725	Lilac
+50726	Tue Fungus
+50727	Alp Gül
+50728	Mulberry
+50729	Dandelion
+50730	Butle
+50731	Tarih Tarihi
+50732	Sam-Zi Plant
+50801	Peach Blossom
+50802	Bellflower Juice
+50803	Kaki Çiçeði
+50804	Gango Root Juice
+50805	Lilac Juice
+50806	Tue Fungal Temizlik
+50807	Alp Gül Juice
+50808	Mulberry Juice
+50809	Dandelion Juice
+50810	Butle Juice
+50811	Tarih
+50812	Sam-Zi Plant
+50813	Sim Water
+50814	Dok Water
+50815	Bo Water
+50816	Genç Su
+50817	Zin Water
+50818	SamBo Water
+50819	Mong Water
+50820	Hwal Water
+50821	Red Dew
+50822	Pink Dew
+50823	Sarý Dew
+50824	Green Dew
+50825	Blue Dew
+50826	Beyaz Dew
+50901	Þiþe Boþ
+50902	Yeni baþlayanlar için yeniden giriþ
+50903	Recipe
+50904	Uzman Recipe
+50905	Sim Water için yeniden kayýt
+50906	Dok Water için yeniden kayýt
+50907	Bo Water için yeniden kayýt
+50908	Genç Su için Tekrar Etmek
+50909	Zin Water için yeniden kayýt
+50910	Hwal Water için yeniden kayýt
+51001	Enerji Fragment
+51002	Enerji Kristali
+51501	Corlorannis (Rough)
+51502	Corlorannis (Rough)
+51503	Cor Draconis (Normal)
+51504	 ?   ?  (Noble)
+51505	Corlorannis (Precious)
+51506	Cor Draconis (Mystical)
+51507	 ?   ?   ?   ? 
+51508	 ?   ?   ?   ? 
+51509	Corlorannis (Antique)
+51510	Corlorennis (Legendary)
+51511	Cor Diamas
+51512	Cor Rubinum
+51513	Cor Jadeit
+51514	Cor Saphirum
+51515	Cor Granatum
+51516	Cor Atrum
+51517	Cor Diamas (Normal)
+51518	Cor Rubinum (Normal)
+51519	Cor Jadeit (Normal)
+51520	Cor Saphirum (Normal)
+51521	Cor Granatum (Normal)
+51522	Cor Atrum (Normal)
+51523	Cor Diamas (Noble)
+51524	Cor Rubinum (Noble)
+51525	Cor Jadeit (Noble)
+51526	Cor Saphirum (Noble)
+51527	Cor Granatum (Noble)
+51528	Cor Atrum (Noble)
+51529	Cor Diamas (Precious)
+51530	Cor Rubinum (Precious)
+51531	Cor Jadeit (Precious)
+51532	Cor Saphirum (Precious)
+51533	Cor Granatum (Precious)
+51534	Cor Atrum (Precious)
+51535	Cor Diamas (Flawless)
+51536	Cor Rubinum (Flawless)
+51537	Cor Jadeit (Flawless)
+51538	Cor Saphirum (Flawless)
+51539	Cor Granatum (Flawless)
+51540	Cor Atrum (Flawless)
+51541	Cor Draconis (Glowing)
+51542	Cor Diamas (Glowing)
+51543	Cor Rubinum (Glowing)
+51544	Cor Jadeit (Glowing)
+51545	Cor Saphirum (Glowing)
+51546	Cor Granatum (Glowing)
+51547	Cor Atrum (Glowing)
+51548	 ?   ?   ?   ?   ? 
+51549	 ?   ?   ?   ?   ? 
+51550	Cor Diamas (Eternal)
+51551	Cor Rubinum (Eternal)
+51552	Cor Jadeit (Eternal)
+51553	Cor Saphirum (Eternal)
+51554	Cor Granatum (Eternal)
+51555	Cor Atrum (Eternal)
+51556	Cor Diamas (Mystical)
+51557	Cor Rubinum (Mystical)
+51558	Cor Jadeit (Mystical)
+51559	Cor Saphirum (Mystical)
+51560	Cor Granatum (Mystical)
+51561	Cor Atrum (Mystical)
+51562	Corrajnis (Epic)
+51563	Cor Diamas (Epic)
+51564	Cor Rubinum (Epic)
+51565	Cor Jadeit (Epic)
+51566	Cor Saphirum (Epic)
+51567	Cor Granatum (Epic)
+51568	Cor Atrum (Epic)
+51569	Corlorannis (Divine)
+51570	Cor Diamas (Divine)
+51571	Cor Rubinum (Divine)
+51572	Cor Jadeit (Divine)
+51573	Cor Saphirum (Divine)
+51574	Cor Granatum (Divine)
+51575	Cor Atrum (Divine)
+51576	Cor Draconis+ (Normal)
+51577	Cor Diamas+ (Normal)
+51578	Cor Rubinum + (Normal)
+51579	Cor Jadeit+ (Normal)
+51580	Cor Saphirum+ (Normal)
+51581	Cor Granatum + (Normal)
+51582	Cor Atrum+ (Normal)
+51583	Cor Draconis+ (Noble)
+51584	Cor Diamas+ (Noble)
+51585	Cor Rubinum + (Noble)
+51586	Cor Jadeit+ (Noble)
+51587	Cor Saphirum+ (Noble)
+51588	Cor Granatum+ (Noble)
+51589	Cor Atrum+ (Noble)
+51590	Cor Draconis+ (Precious)
+51591	Cor Diamas+ (Precious)
+51592	Cor Rubinum + (Precious)
+51593	Cor Jadeit+ (Precious)
+51594	Cor Saphirum+ (Precious)
+51595	Cor Granatum+ (Precious)
+51596	Cor Atrum+ (Precious)
+51597	 ?   ?   ?   ? 
+51598	Cor Diamas+ (Flawless)
+51599	Cor Rubinum + (Flawless)
+51600	Cor Jadeit+ (Flawless)
+51601	Cor Saphirum+ (Flawless)
+51602	Cor Granatum+ (Flawless)
+51603	Cor Atrum+ (Flawless)
+51604	Cor Draconis+ (Glowing)
+51605	Cor Diamas+ (Glowing)
+51606	Cor Rubinum + (Glowing)
+51607	Cor Jadeit + (Glowing)
+51608	Cor Saphirum+ (Glowing)
+51609	Cor Granatum+ (Glowing)
+51610	Cor Atrum+ (Glowing)
+51611	Cor Draconis+ (Eternal)
+51612	Cor Diamas+ (Eternal)
+51613	Cor Rubinum + (Eternal)
+51614	Cor Jadeit+ (Eternal)
+51615	Cor Saphirum+ (Eternal)
+51616	Cor Granatum+ (Eternal)
+51617	Cor Atrum+ (Eternal)
+51618	Cor Draconis+ (Mystical)
+51619	Cor Diamas+ (Mystical)
+51620	Cor Rubinum + (Mystical)
+51621	Cor Jadeit+ (Mystical)
+51622	Cor Saphirum+ (Mystical)
+51623	Cor Granatum+ (Mystical)
+51624	Cor Atrum+ (Mystical)
+51625	Cor Draconis+ (Epic)
+51626	Cor Diamas+ (Epic)
+51627	Cor Rubinum + (Epic)
+51628	Cor Jadeit+ (Epic)
+51629	Cor Saphirum+ (Epic)
+51630	Cor Granatum+ (Epic)
+51631	Cor Atrum+ (Epic)
+51632	Cor Draconis+ (Divine)
+51633	Cor Diamas+ (Divine)
+51634	Cor Rubinum + (Divine)
+51635	Cor Jadeit+ (Divine)
+51636	Cor Saphirum+ (Divine)
+51637	Cor Granatum+ (Divine)
+51638	Cor Atrum+ (Divine)
+51639	Dragon Chest
+51640	Dragon Chest+
+51641	Dragon Chest+ (Coloured)
+51642	Dragon Chest (Coloured)
+51643	Noble Dragon Chest
+51644	Noble Dragon Chest+
+51645	N. Dragon Cht + (Coloured)
+51646	N. Dragon Cht (Coloured)
+52001	Genç Vahþi Boar (Seal)
+52002	Genç Vahþi Boar (Seal)
+52003	Genç Vahþi Boar (Seal)
+52004	Genç Vahþi Boar (Seal)
+52005	Genç Vahþi Boar (Seal)
+52006	Vahþi Boar (Seal)
+52007	Vahþi Boar (Seal)
+52008	Vahþi Boar (Seal)
+52009	Vahþi Boar (Seal)
+52010	Vahþi Boar (Seal)
+52011	Vali Wild Boar (Seal)
+52012	Vali Wild Boar (Seal)
+52013	Vali Wild Boar (Seal)
+52014	Vali Wild Boar (Seal)
+52015	Vali Wild Boar (Seal)
+52016	Genç Kurt (Seal)
+52017	Genç Kurt (Seal)
+52018	Genç Kurt (Seal)
+52019	Genç Kurt (Seal)
+52020	Genç Kurt (Seal)
+52021	Vahþi Kurt (Seal)
+52022	Vahþi Kurt (Seal)
+52023	Vahþi Kurt (Seal)
+52024	Vahþi Kurt (Seal)
+52025	Vahþi Kurt (Seal)
+52026	Valiant Wolf (Seal)
+52027	Valiant Wolf (Seal)
+52028	Valiant Wolf (Seal)
+52029	Valiant Wolf (Seal)
+52030	Valiant Wolf (Seal)
+52031	Genç Aslan (Seal)
+52032	Genç Aslan (Seal)
+52033	Genç Aslan (Seal)
+52034	Genç Aslan (Seal)
+52035	Genç Aslan (Seal)
+52036	Vahþi Aslan (Seal)
+52037	Vahþi Aslan (Seal)
+52038	Vahþi Aslan (Seal)
+52039	Vahþi Aslan (Seal)
+52040	Vahþi Aslan (Seal)
+52041	Vali Aslan (Seal)
+52042	Vali Aslan (Seal)
+52043	Vali Aslan (Seal)
+52044	Vali Aslan (Seal)
+52045	Vali Aslan (Seal)
+52046	Genç Tiger (Seal)
+52047	Genç Tiger (Seal)
+52048	Genç Tiger (Seal)
+52049	Genç Tiger (Seal)
+52050	Genç Tiger (Seal)
+52051	Vahþi Kaplan (Seal)
+52052	Vahþi Kaplan (Seal)
+52053	Vahþi Kaplan (Seal)
+52054	Vahþi Kaplan (Seal)
+52055	Vahþi Kaplan (Seal)
+52056	Valiant Tiger (Seal)
+52057	Valiant Tiger (Seal)
+52058	Valiant Tiger (Seal)
+52059	Valiant Tiger (Seal)
+52060	Valiant Tiger (Seal)
+52061	Genç Reindeer (Seal)
+52062	Genç Reindeer (Seal)
+52063	Genç Reindeer (Seal)
+52064	Genç Reindeer (Seal)
+52065	Genç Reindeer (Seal)
+52066	Vahþi Reindeer (Seal)
+52067	Vahþi Reindeer (Seal)
+52068	Vahþi Reindeer (Seal)
+52069	Vahþi Reindeer (Seal)
+52070	Vahþi Reindeer (Seal)
+52071	Valici Reindeer (Seal)
+52072	Valici Reindeer (Seal)
+52073	Valici Reindeer (Seal)
+52074	Valici Reindeer (Seal)
+52075	Valici Reindeer (Seal)
+52076	Genç Reindeer (Seal)
+52077	Genç Reindeer (Seal)
+52078	Genç Reindeer (Seal)
+52079	Genç Reindeer (Seal)
+52080	Genç Reindeer (Seal)
+52081	Vahþi Reindeer (Seal)
+52082	Vahþi Reindeer (Seal)
+52083	Vahþi Reindeer (Seal)
+52084	Vahþi Reindeer (Seal)
+52085	Vahþi Reindeer (Seal)
+52086	Valici Reindeer (Seal)
+52087	Valici Reindeer (Seal)
+52088	Valici Reindeer (Seal)
+52089	Valici Reindeer (Seal)
+52090	Valici Reindeer (Seal)
+52091	Genç Dragor Seal
+52092	Genç Dragor Seal
+52093	Genç Dragor Seal
+52094	Genç Dragor Seal
+52095	Genç Dragor Seal
+52096	Vahþi Dragor Seal
+52097	Vahþi Dragor Seal
+52098	Vahþi Dragor Seal
+52099	Vahþi Dragor Seal
+52100	Vahþi Dragor Seal
+52101	Cesur Dragor Seal
+52102	Cesur Dragor Seal
+52103	Cesur Dragor Seal
+52104	Cesur Dragor Seal
+52105	Cesur Dragor Seal
+52701	Aslan Sertifikasý
+52702	Tiger Sertifika
+52703	Vahþi Boar Sertifikasý
+52704	Wolf Sertifika
+52705	Reindeer Sertifikasý (m)
+52706	Reindeer Sertifikasý (f)
+52707	Dragor Sertifikasý
+53001	Fire Phoenix
+53002	Genç Reindeer Seal
+53003	Buzul
+53005	Bebeðim Azrael
+53006	Bebek Azrael (altýn)
+53007	Bambi
+53008	Knuud
+53009	Sim
+53010	Leonidas
+53011	Khan Seal
+53012	Porky
+53013	Rufus Seal
+53014	Mini-Executor Seal
+53015	Mini-Executor Seal (altýn)
+53016	Boney
+53017	Jade Phoenix Seal
+53501	NoNAme
+53502	Genç Reindeer Chest
+53503	Buz Hok
+53504	NoNAme
+53505	NoNAme
+53506	NoNAme
+53507	  ?        
+53508	  ?        
+53509	  ?        
+53510	  ?        
+53511	  ?        
+53512	  ?        
+53513	  ?        
+53514	  ?        
+53515	  ?        
+53516	Kemik Göðüs
+53517	Jade Cage
+60001	Gall
+60002	Storage Guard'dan Not
+60003	Kahraman sembolü
+69000	Bash Secret
+69010	Chi Secret
+69020	Hayalet Grev Gizli
+69030	Saldýrý Grev Gizliliði
+69040	Ambush Secret
+69050	Ok Gizli
+69060	Tüylü
+69070	Hýzlý Saldýrý Gizli
+69080	Karanlýk Grev Gizli
+69090	Dragon Swirl Gizli
+69100	Cennet ve Dünya Gizliliði
+69110	Enchanted Blade Gizli
+69120	Uçan Talisman Gizli
+69130	Dörek Gizli
+69140	Dragon'un Gizli Yardýmý
+69150	Selam olsun
+70001	Tanrýça' Doll
+70002	Üçüncü El
+70003	Liderin Kitabý
+70004	Diligence
+70005	Deneyim Ring
+70006	Dilim
+70007	Warp Ring
+70008	Beyaz Bayrak
+70009	Hazine
+70010	Depolama Bileti
+70011	Þiþenin Yükseltilmesi
+70012	tanrýça
+70013	Dev Tanrýça Çayr
+70014	Kan Pill
+70015	Ucuz Fýrça
+70016	Hint Armband
+70017	Precious Armband
+70018	Phoenix Earrings
+70019	Millionaire'in kolyesi
+70020	Peach Flower Wine
+70021	Angel'ýn selamý
+70022	Bera'nýn Kalpleri
+70023	Bilge Adam Cane
+70024	Selam olsun
+70025	Dignity Ring
+70026	Vanishing Mirror
+70027	Blacksmith's Memo
+70028	Bilge Adam'ýn Memo
+70029	Red Quill
+70030	Red Monocle
+70031	Fencing Pamphlet
+70032	Ýki el Kýlýcý
+70033	Bir el Kýlýcý
+70034	Dagger Handbook
+70035	Magic Copper Ore
+70036	Öðrenci Memo
+70037	Unutulma Kitabý
+70038	Cesur Cape
+70039	Blacksmith Handbook
+70040	Yac Stubbornness
+70041	Fist of Disciple
+70042	Þeytanýn Splinter
+70043	Hýrsýzýn Glove'ý
+70044	Karanlýk Lord'un Horn
+70045	Karanlýk Lord'un Fang
+70046	Dragon God's Grail
+70047	Dil Ring (Sample)
+70048	Fugitive's Cape
+70049	Lucy's Ring
+70050	Sage King'in sembolü
+70051	Sage King's Glove
+70052	Charm of Karma1
+70053	Charm of Karma2
+70054	Charm3
+70056	Pomegranate Juice+
+70057	Cesur Cape
+70058	Teleportation Ring
+70101	Providence Book of Providence
+70102	Zen Bean
+70103	Sutra
+70104	Polymorph Mermer
+70105	Polymorph Mermer
+70106	Polymorph Mermer
+70107	Polymorph Mermer
+70201	Çamaþýrlarý
+70202	Beyaz Saç Dye
+70203	Sarýþýn Saç Dye
+70204	Kýrmýzý Saç Dye
+70205	Brown Saç Dye
+70206	Siyah Saç Dye
+70207	Çamaþýrlarý
+70208	Brown Dye
+70251	Red Herb
+70252	Blue Herb
+70253	Green Herb
+70254	Mor Herb
+70301	Ring Katýlýmý
+70302	Düðün Ring
+71001	Exorcism Scroll
+71002	Durum Tamamý
+71003	Skill reset Document
+71004	Ejderha Madalyasý
+71005	Dilim
+71006	Dilim
+71007	Dilim
+71008	Balýklar
+71009	Depolama
+71010	Üçüncü El
+71011	Emotion Maske
+71012	Liderin Kitabý
+71013	Firework
+71014	Saldýrýnýn Yokluðu+10
+71015	Deneyim Ring
+71016	Hýrsýzlýk
+71017	Lucky Madalyasý
+71018	Yaþama Saygý
+71019	Büyüyü (Bin)
+71020	Dragon'un selamý
+71021	Savaþýn Arkasý
+71022	Zekanýn geri dönüþü
+71023	Vitality Return of Vitality
+71024	Return of Strength
+71025	Karasmith'in Taþý
+71026	Magic Iron Ore
+71027	Dragon God Life
+71028	Dragon God Attack
+71029	Dragon God Intelligence
+71030	Dragon God Savunma
+71031	Dragon God Support
+71032	Dragon Scroll
+71033	Emotion Maske
+71034	Saldýrýnýn Yokluðu +15
+71035	Araþtýrmacýnýn Elixir
+71036	Baþ Orc
+71037	Sayfanýn Adý:
+71038	Sayfanýn Adý: Queen Spider
+71039	Sayfanýn - Tortoise
+71040	- Scroll King
+71041	Sayfa - Dokuz Tails
+71042	- Þeytan Kral
+71043	Sayfayý Býrak - Tiger Ghost
+71044	Eleþtirel Grev
+71045	Leonard Strike
+71047	Ruh Stone Tincture
+71048	Modification Charm
+71049	Silk Sche
+71050	Hýzlandýrmasý
+71054	Krallýðýn Tincture
+71055	Ýsimin Ýncelenmesi
+71056	Cennetin
+71057	Fossil Trunk O'nun taþ.
+71058	Bakýr Lode
+71059	Silver Lode
+71060	Gold Lode
+71061	Jade Lode'nin Taþý
+71062	Stone of Disco Lode
+71063	Clams Stone Of Clams
+71064	Beyaz Altýn Ayý
+71065	Kristal Lode Taþ
+71066	Amethyst Lode
+71067	Cennetin Ode's Stone Of Heaven's Ode
+71068	Lovers
+71069	Harmony'nin Kulaklarýný
+71070	Aþk
+71071	Aþkýn Ayýrmalarý
+71072	Harmony Elbiseleri
+71073	Aþkýn rengi
+71074	Harmony'nin kolyesi
+71075	Saç Dye (Beyaz)
+71076	Saç Dye (Blonde)
+71077	Hari Dye (Red)
+71078	Saç Dye (Kahkadar)
+71079	Saç Dye (Black)
+71080	Metin Stone (L)
+71081	Metin Stone (N)
+71082	Metin Stone (H)
+71083	Stone Handbook
+71084	Enchant Item
+71085	Dondurucun
+71086	Seviye Up Quest(20~29)
+71087	Seviye Up Quest (30~39)
+71088	Misyon Kitabý (Kolay)
+71089	Misyon Kitabý (Normal)
+71090	Misyon Kitabý (Hard)
+71091	Ticaretin Zenginliði
+71092	Polymorph Book
+71093	Polymorph Mermer
+71094	Yoðun okuma
+71095	Geç bilet bilet bilet
+71096	Geçti Tablet
+71099	Baþarýya Sahip Ring of Successor
+71100	Lore Change
+71101	Haste'nin
+71102	NoNAme
+71103	Re distributionion (VIT)
+71104	Re distributionion (INT)
+71105	Re distributionion (STR)
+71106	Re distributionion (DEX)
+71107	Yaþam Meyvesi
+71108	Pomegranate Juice
+71109	Düzeltme
+71110	At Sugar Horse Sugar Horse
+71113	Cam of insights
+71114	Vahþi Boar Seal (yellow)
+71115	Vahþi Boar Seal (mavi)
+71116	Wolf Seal (yellow)
+71117	Wolf Seal (mavi)
+71118	Tiger (yellow)
+71119	Tiger (mavi)
+71120	Aslan (sarý)
+71121	Aslan (mavi)
+71122	NoNAme
+71123	Dragon Scales
+71124	Beyaz Aslan
+71125	Vahþi Savaþ Boar Seal
+71126	Wolf Seal
+71127	Fýrtýna
+71128	Savaþ Aslan Seal
+71129	Dragon Claw
+71130	Geç bilet bilet bilet
+71131	NoNAme
+71132	NoNAme
+71133	NoNAme
+71134	NoNAme
+71135	Ay Ring
+71136	Lolly
+71137	Royal Tiger Seal (mavi)
+71138	Royal Tiger Seal (kýrmýzý)
+71139	Royal Tiger Seal (altýn)
+71140	Royal Tiger Seal (yeþil)
+71141	Royal Tiger Seal (grey)
+71142	Royal Tiger Seal (beyaz)
+71143	Ring of Joy
+71144	Noel Göðüs
+71145	Ebedi Aþkýn Biri
+71146	Cupid'in Göðüs (pink)
+71147	Cupid'in Göðüs (mavi)
+71148	Ring of Will Power
+71149	Deadly Power Ring
+71150	Sihirli Yumurta
+71151	Yeþil Büyü
+71152	Yeþil Kuvvet
+71153	Bilgelik
+71154	NoNAme
+71155	NoNAme
+71156	NoNAme
+71157	NoNAme
+71158	Kahramanýn Madalyasý
+71159	Milon's Chest
+71160	Athena's Chest
+71161	Equus Porphyreus
+71164	Hadi
+71165	Polarprepre
+71166	Armoured Panda Seal
+71171	Unicorn Seal
+71172	Nightmare Seal
+72001	Deneyim Ring
+72002	Deneyim Ring
+72003	Deneyim Ring
+72004	Hýrsýzlýk
+72005	Hýrsýzlýk
+72006	Hýrsýzlýk
+72007	Silk Sche
+72008	Silk Sche
+72009	Silk Sche
+72010	Lovebird Feather
+72011	Lovebird Feather
+72012	Lovebird Feather
+72013	Balýklar
+72014	Balýklar
+72015	Balýklar
+72016	Üçüncü El
+72017	Üçüncü El
+72018	Üçüncü El
+72019	Depolama
+72020	Depolama
+72021	Depolama
+72022	Lucky Gold Coin
+72023	Lucky Gold Coin
+72024	Lucky Gold Coin
+72025	Eleþtirel Grev
+72026	Eleþtirel Grev
+72027	Eleþtirel Grev
+72028	Emotion Maske
+72029	Emotion Maske
+72030	Emotion Maske
+72031	Dragon God Attack
+72032	Dragon God Attack
+72033	Dragon God Attack
+72034	Dragon God Savunma
+72035	Dragon God Savunma
+72036	Dragon God Savunma
+72037	Dragon God Life
+72038	Dragon God Life
+72039	Dragon God Life
+72040	Dragon God Intelligence
+72041	Dragon God Intelligence
+72042	Dragon God Intelligence
+72043	Liderin Kitabý
+72044	Liderin Kitabý
+72045	Liderin Kitabý
+72046	Eleþtirel Þans
+72047	Criticial Chance
+72048	Eleþtirel Þans
+72049	Ring of Experience
+72050	Ring of Experience
+72301	Selam
+72302	NoNAme
+72303	NoNAme
+72304	NoNAme
+72305	NoNAme
+72306	NoNAme
+72307	NoNAme
+72308	Magic Copper Ore
+72309	NoNAme
+72310	NoNAme
+72311	NoNAme
+72312	NoNAme
+72313	NoNAme
+72314	NoNAme
+72501	Deneyim Ring (iCafe)
+72502	Hýrsýzýn Glove (iCafe)
+72701	Rüzgar Ayakkabýlarý
+72702	Rüzgar Ayakkabýlarý + (ticaretable)
+72703	Tiger Bone Earring
+72704	Dragon Bone Earring
+72705	Tiger Bone Stone
+72706	Dragon Bone Dress
+72709	Tiger Bone Earring
+72710	Dragon Bone Earring
+72711	Tiger Bone Stone
+72712	Dragon Bone Dress
+72723	Sun Elixir (S)
+72724	Sun Elixir (M)
+72725	Sun Elixir (L)
+72726	Sun Elixir (E)
+72727	Ay Elixir (S)
+72728	Ay Elixir (M)
+72729	Ay Elixir (L)
+72730	Ay Elixir (E)
+73001	Trendy Saç stili (Red)
+73002	Trendy Saç stili (Iþýk)
+73003	Trendy Saç stili (Mavi)
+73004	Trendy Saç stili (Kahkaha)
+73005	Bandanna
+73006	Bandanna
+73007	Bandanna
+73008	Bandanna
+73009	Uzun Saç (Black)
+73010	Uzun Saç (Red)
+73011	Uzun Saç (Kahkaha)
+73012	Uzun Saç (Green)
+73251	Luckytail (Kahkaha)
+73252	Luckytail (Green)
+73253	Luckytail (Mavi)
+73254	Luckytail (Light)
+73255	Omuz uzunluðu (Red)
+73256	Omuz uzunluðu (Kahkadar)
+73257	Omuz uzunluðu (Iþýk)
+73258	Omuz uzunluðu (Purple)
+73259	Kýsa Saç (Red)
+73260	Kýsa Saç (Mavi)
+73261	Kýsa Saç (Black)
+73262	Kýsa Saç (Blonde)
+73501	Sporty Haircut (Light)
+73502	Sporty Haircut (Kahkadar)
+73503	Sporty Haircut (Blonde)
+73504	Sporty Haircut (Green)
+73505	Charisma Saç (Beyaz)
+73506	Charisma Saç (Red)
+73507	Charisma Saç (Black)
+73508	Charisma Saç (Purple)
+73509	Long Plait (Beyaz)
+73510	Long Plait (Mavi)
+73511	Long Plait (Black)
+73512	Long Plait (Kahkadar)
+73751	Saç stili (Kahkaha)
+73752	Saç stili (kara)
+73753	Saç stili (Mavi)
+73754	Saç stili (Iþýk)
+73755	Med. Uzunluk Saç (Kahkaha)
+73756	Med. Uzunluk Saç (Black)
+73757	Med.Length Saç (Blonde)
+73758	Med.Length Saç (Purple)
+73759	Eski Saç stili (Kahkaha)
+73760	Eski Saç stili (Iþýk)
+73761	Eski Saç stili (Purple)
+73762	Eski Saç stili (Red)
+74001	Trendy Saç stili (Red)
+74002	Trendy Saç stili (Iþýk)
+74003	Trendy Saç stili (Mavi)
+74004	Trendy Saç stili (Kahkaha)
+74005	Headband (Red)
+74006	Headband (Brown plaid)
+74007	Headband (Mavi)
+74008	Headband (Green plaid)
+74009	Uzun Saç (Black)
+74010	Uzun Saç (Red)
+74011	Uzun Saç (Kahkaha)
+74012	Uzun Saç (Green)
+74013	Savaþçý Afro (Male)
+74014	Savaþçý Afro (Male)
+74015	Savaþçý Samurai Helm (M)
+74016	Savaþçý Samurai Helm (M)
+74017	Savaþçý Fez (M)
+74018	Savaþçý Keffiyeh (M)
+74019	Savaþçý Turban (M)
+74020	Jack O' Savaþçýsý (m)
+74251	Luckytail (Kahkaha)
+74252	Luckytail (Green)
+74253	Luckytail (Mavi)
+74254	Luckytail (Light)
+74255	Omuz uzunluðu (Red)
+74256	Omuz uzunluðu (Kahkadar)
+74257	Omuz uzunluðu (Iþýk)
+74258	Omuz uzunluðu (Purple)
+74259	Kýsa Saç (Red)
+74260	Kýsa Saç (Mavi)
+74261	Kýsa Saç (Black)
+74262	Kýsa Saç (Blonde)
+74263	Ninja Afro (Female)
+74264	Ninja Afro (Female)
+74265	Ninja Flower Hat (F)
+74266	Ninja Flower Hat (F)
+74267	Ninja Headscarf (F)
+74268	Ninja Desert House (F)
+74269	Ninja Turban (F)
+74270	Jack O' Ninja (f)
+74501	Sporty Hairstyle (Beyaz)
+74502	Sporty Hairstyle (Brown)
+74503	Sporty Hairstyle(Blonde)
+74504	Sporty Hairstyle (Green)
+74505	Charisma Saç (Beyaz)
+74506	Charisma Saç (Red)
+74507	Charisma Saç (Black)
+74508	Charisma Saç (Purple)
+74509	Long Plait (Beyaz)
+74510	Long Plait (Mavi)
+74511	Long Plait (Black)
+74512	Long Plait (Kahkadar)
+74513	Sura Afro (Male)
+74514	Sura Afro (Male)
+74515	Sura Samurai Helmet (M)
+74516	Sura Samurai Helmet (M)
+74517	Sura Fez (M)
+74518	Sura Keffiyeh (M)
+74519	Sura Turban (M)
+74520	Jack O' Sura (m)
+74751	Saç stili (Kahkaha)
+74752	Saç stili (Black)
+74753	Saç stili (Mavi)
+74754	Saç stili (Iþýk)
+74755	Med.Length Saç (Kahkadar)
+74756	Med. Uzunluk Saç (Black)
+74757	Med.Length Saç (Blonde)
+74758	Med.Length Saç (Purple)
+74759	Eski Saç stili (Kahkaha)
+74760	Eski Saç stili (Blonde)
+74761	Eski Saç stili (Purple)
+74762	Eski Saç stili (Red)
+74763	Shaman Afro (Female)
+74764	Shaman Afro (Female)
+74765	Shaman Flower Hat (F)
+74766	Shaman Flower Hat (F)
+74767	Shaman Headscarf (F)
+74768	Shaman DesertIGHT (F)
+74769	Shaman Turban (F)
+74770	Jack O' Shaman (f)
+75001	Trendy Saç stili (Red)
+75002	Trendy Saç stili (Iþýk)
+75003	Trendy Saç stili (Mavi)
+75004	Trendy Saç stili (Kahkaha)
+75005	Headband (Brown)
+75006	Headband (Blonde)
+75007	Headband (Mavi)
+75008	Headband (Green)
+75009	Uzun Saç (Black)
+75010	Uzun Saç (Red)
+75011	Uzun Saç (Kahkaha)
+75012	Uzun Saç (Green)
+75013	Savaþçý Afro (Female)
+75014	Savaþçý Afro (Female)
+75015	Savaþçý Çiçek Hat (F)
+75016	Savaþçý Çiçek Hat (F)
+75017	Savaþçý Headscarf (F)
+75018	Savaþçý Çölü (F)
+75019	Savaþçý Turban (F)
+75020	Jack O' Savaþçýsý (f)
+75201	Luckytail (Kahkaha)
+75202	Luckytail (Green)
+75203	Luckytail (Mavi)
+75204	Luckytail (Light)
+75205	Omuz uzunluðu (Red)
+75206	Omuz uzunluðu (Kahkadar)
+75207	Omuz uzunluðu (Iþýk)
+75208	Omuz uzunluðu (Purple)
+75209	Kýsa Saç (Red)
+75210	Kýsa Saç (Mavi)
+75211	Kýsa Saç (Black)
+75212	Kýsa Saç (Blonde)
+75213	Ninja Afro (Male)
+75214	Ninja Afro (Male)
+75215	Ninja Samurai Helmet (M)
+75216	Ninja Samurai Helmet (M)
+75217	Ninja Fez (M)
+75218	Ninja Keffiyeh (M)
+75219	Ninja Turban (M)
+75220	Jack O' Ninja (m)
+75401	Sporty Hairstyle (Light)
+75402	Sporty Hairstyle (Brown)
+75403	Sporty Hairstyle(Blonde)
+75404	Sporty Hairstyle (Green)
+75405	Charisma Style (Beyaz)
+75406	Charisma Style (Red)
+75407	Charisma Style (Black)
+75408	Charisma Style (Purple)
+75409	Long Plait (Beyaz)
+75410	Long Plait (Mavi)
+75411	Long Plait (Black)
+75412	Long Plait (Kahkadar)
+75413	Sura Afro (Female)
+75414	Sura Afro (Female)
+75415	Sura Flower Hat (F)
+75416	Sura Flower Hat (F)
+75417	Sura Headscarf (F)
+75418	Sura Desertwater (F)
+75419	Sura Turban (F)
+75420	Jack O' Sura (f)
+75601	Akýllý Saç stili (Kahkaha)
+75602	Akýllý Saç stili (Black)
+75603	Akýllý Saç stili (Mavi)
+75604	Akýllý Saç stili (Iþýk)
+75605	Med. Uzunluk Saç (Kahkaha)
+75606	Med. Uzunluk Saç (Black)
+75607	Med.Length Saç (Blonde)
+75608	Med.Length Saç (Purple)
+75609	Eski Saç stili (Kahkaha)
+75610	Eski Saç stili (Iþýk)
+75611	Eski Saç stili (Purple)
+75612	Eski Saç stili (Red)
+75613	Shaman Afro (M)
+75614	Shaman Afro (M)
+75615	Shaman Samurai Helm (M)
+75616	Shaman Samurai Helm (M)
+75617	Shaman Fez (M)
+75618	Shaman Keffiyeh (M)
+75619	Shaman Turban (M)
+75620	Jack O' Shaman (m)
+76000	Peach Flower Wine
+76001	Durum Tamamý
+76002	Kunken Head
+76003	Haste'nin
+76004	Ay Elixir (S)
+76005	Ay Elixir (M)
+76006	Metin Stones için Þef
+76007	Cesur Cape
+76008	Ejderha Madalyasý
+76009	Dragon Scroll
+76010	Kan Taþ
+76011	Liderin Kitabý
+76012	Hýzlandýrmasý
+76013	Dondurucu (b)
+76014	Enchant Item (b)
+76015	Selam olsun
+76016	Selam
+76017	Saldýrýnýn Yokluðu +10
+76018	Saldýrýnýn Yokluðu +15
+76019	Geç bilet bilet bilet
+76020	Araþtýrmacýnýn Elixir
+76021	Sun Elixir (S)
+76022	Sun Elixir (M)
+76023	Yeþil Büyü
+76024	Yeþil Kuvvet
+80001	Para Pouch
+80002	Blank Paper Blank
+80003	Silver Bar (50.000 Yang)
+80004	Silver Bar (100,000 Yang)
+80005	Gold Bar (500,000 Yang)
+80006	Gold Bar (1Million Yang)
+80007	Gold Bar (2Million Yang)
+80008	Altýnýn En Ýyileri
+80014	DR Voucher (100)
+80015	DR Voucher (500)
+80016	DR Voucher (1000)
+80017	DR Voucher (50)
+90001	Boþ su Þiþesi
+90002	Su Þiþesi
+90003	Kristal Kristal Kristal Kristal Kristal Kristal Kristal Kristal
+90004	Gem Gem
+90005	Su Taþý
+90006	Ruh Stone
+90007	Mineral Mineral Mineral Mineral
+90010	Foundation Stone Stone
+90011	Trunk
+90012	Plywood
+90013	NoNAme
+100000	Zaman Elixir (S)
+100001	Zaman Elixir (M)
+100002	Zaman Elixir (L)
+100100	Dragon Tongs
+100200	Zaman Zamanlý
+100300	Green Dragon Bean
+100400	Blue Dragon Bean
+100500	Pink Dragon Bean
+110000~110099	kaba Dragon Diamond Diamond
+110100~110199	kaba Dragon Diamond Diamond
+110200~110299	kaba Dragon Diamond Diamond
+110300~110399	kaba Dragon Diamond Diamond
+110400~110499	kaba Dragon Diamond Diamond
+111000~111099	Cut Dragon Diamond Diamond Diamond Diamond Diamond
+111100~111199	Cut Dragon Diamond Diamond Diamond Diamond Diamond
+111200~111299	Cut Dragon Diamond Diamond Diamond Diamond Diamond
+111300~111399	Cut Dragon Diamond Diamond Diamond Diamond Diamond
+111400~111499	Cut Dragon Diamond Diamond Diamond Diamond Diamond
+112000~112099	Nadir Ejderha Elmas Elmas
+112100~112199	Nadir Ejderha Elmas Elmas
+112200~112299	Nadir Ejderha Elmas Elmas
+112300~112399	Nadir Ejderha Elmas Elmas
+112400~112499	Nadir Ejderha Elmas Elmas
+113000~113099	Antik Ejderha Elmas Elmas
+113100~113199	Antik Ejderha Elmas Elmas
+113200~113299	Antik Ejderha Elmas Elmas
+113300~113399	Antik Ejderha Elmas Elmas
+113400~113499	Antik Ejderha Elmas Elmas
+114000~114099	Efsanevi Ejderha Elmas Elmas Elmas
+114100~114199	Efsanevi Ejderha Elmas Elmas Elmas
+114200~114299	Efsanevi Ejderha Elmas Elmas Elmas
+114300~114399	Efsanevi Ejderha Elmas Elmas Elmas
+114400~114499	Efsanevi Ejderha Elmas Elmas Elmas
+120000~120099	kaba Dragon Ruby
+120100~120199	kaba Dragon Ruby
+120200~120299	kaba Dragon Ruby
+120300~120399	kaba Dragon Ruby
+120400~120499	kaba Dragon Ruby
+121000~121099	Cut Dragon Ruby Ruby
+121100~121199	Cut Dragon Ruby Ruby
+121200~121299	Cut Dragon Ruby Ruby
+121300~121399	Cut Dragon Ruby Ruby
+121400~121499	Cut Dragon Ruby Ruby
+122000~122099	Nadir Ejderha Ruby
+122100~122199	Nadir Ejderha Ruby
+122200~122299	Nadir Ejderha Ruby
+122300~122399	Nadir Ejderha Ruby
+122400~122499	Nadir Ejderha Ruby
+123000~123099	Antik Ejderha Ruby
+123100~123199	Antik Ejderha Ruby
+123200~123299	Antik Ejderha Ruby
+123300~123399	Antik Ejderha Ruby
+123400~123499	Antik Ejderha Ruby
+124000~124099	Efsanevi Ejderha Ruby
+124100~124199	Efsanevi Ejderha Ruby
+124200~124299	Efsanevi Ejderha Ruby
+124300~124399	Efsanevi Ejderha Ruby
+124400~124499	Efsanevi Ejderha Ruby
+130000~130099	kaba Dragon Jade
+130100~130199	kaba Dragon Jade
+130200~130299	kaba Dragon Jade
+130300~130399	kaba Dragon Jade
+130400~130499	kaba Dragon Jade
+131000~131099	Cut Dragon Jade
+131100~131199	Cut Dragon Jade
+131200~131299	Cut Dragon Jade
+131300~131399	Cut Dragon Jade
+131400~131499	Cut Dragon Jade
+132000~132099	Nadir Dragon Jade
+132100~132199	Nadir Dragon Jade
+132200~132299	Nadir Dragon Jade
+132300~132399	Nadir Dragon Jade
+132400~132499	Nadir Dragon Jade
+133000~133099	Antik Ejderha Jade
+133100~133199	Antik Ejderha Jade
+133200~133299	Antik Ejderha Jade
+133300~133399	Antik Ejderha Jade
+133400~133499	Antik Ejderha Jade
+134000~134099	Efsanevi Ejderha Jade
+134100~134199	Efsanevi Ejderha Jade
+134200~134299	Efsanevi Ejderha Jade
+134300~134399	Efsanevi Ejderha Jade
+134400~134499	Efsanevi Ejderha Jade
+140000~140099	kaba Dragon Sapphire
+140100~140199	kaba Dragon Sapphire
+140200~140299	kaba Dragon Sapphire
+140300~140399	kaba Dragon Sapphire
+140400~140499	kaba Dragon Sapphire
+141000~141099	Cut Dragon
+141100~141199	Cut Dragon
+141200~141299	Cut Dragon
+141300~141399	Cut Dragon
+141400~141499	Cut Dragon
+142000~142099	Nadir Ejderha
+142100~142199	Nadir Ejderha
+142200~142299	Nadir Ejderha
+142300~142399	Nadir Ejderha
+142400~142499	Nadir Ejderha
+143000~143099	Antik Ejderha
+143100~143199	Antik Ejderha
+143200~143299	Antik Ejderha
+143300~143399	Antik Ejderha
+143400~143499	Antik Ejderha
+144000~144099	Efsanevi EjderhaSapphire
+144100~144199	Efsanevi EjderhaSapphire
+144200~144299	Efsanevi EjderhaSapphire
+144300~144399	Efsanevi EjderhaSapphire
+144400~144499	Efsanevi EjderhaSapphire
+150000~150099	Kaba Ejder Garnet
+150100~150199	Kaba Ejder Garnet
+150200~150299	Kaba Ejder Garnet
+150300~150399	Kaba Ejder Garnet
+150400~150499	Kaba Ejder Garnet
+151000~151099	Cut Dragon Garnet
+151100~151199	Cut Dragon Garnet
+151200~151299	Cut Dragon Garnet
+151300~151399	Cut Dragon Garnet
+151400~151499	Cut Dragon Garnet
+152000~152099	Nadir Dragon Garnet
+152100~152199	Nadir Dragon Garnet
+152200~152299	Nadir Dragon Garnet
+152300~152399	Nadir Dragon Garnet
+152400~152499	Nadir Dragon Garnet
+153000~153099	Antik Ejder Garnet
+153100~153199	Antik Ejder Garnet
+153200~153299	Antik Ejder Garnet
+153300~153399	Antik Ejder Garnet
+153400~153499	Antik Ejder Garnet
+154000~154099	Efsanevi Ejderha Garnet
+154100~154199	Efsanevi Ejderha Garnet
+154200~154299	Efsanevi Ejderha Garnet
+154300~154399	Efsanevi Ejderha Garnet
+154400~154499	Efsanevi Ejderha Garnet
+160000~160099	Kaba Ejder Onyx
+160100~160199	Kaba Ejder Onyx
+160200~160299	Kaba Ejder Onyx
+160300~160399	Kaba Ejder Onyx
+160400~160499	Kaba Ejder Onyx
+161000~161099	Cut Dragon Onyx
+161100~161199	Cut Dragon Onyx
+161200~161299	Cut Dragon Onyx
+161300~161399	Cut Dragon Onyx
+161400~161499	Cut Dragon Onyx
+162000~162099	Nadir Dragon Onyx
+162100~162199	Nadir Dragon Onyx
+162200~162299	Nadir Dragon Onyx
+162300~162399	Nadir Dragon Onyx
+162400~162499	Nadir Dragon Onyx
+163000~163099	Antik Ejderha Onyx
+163100~163199	Antik Ejderha Onyx
+163200~163299	Antik Ejderha Onyx
+163300~163399	Antik Ejderha Onyx
+163400~163499	Antik Ejderha Onyx
+164000~164099	Efsanevi Ejderha Onyx
+164100~164199	Efsanevi Ejderha Onyx
+164200~164299	Efsanevi Ejderha Onyx
+164300~164399	Efsanevi Ejderha Onyx
+164400~164499	Efsanevi Ejderha Onyx
+71051	Bewitch Item
+71052	Selam

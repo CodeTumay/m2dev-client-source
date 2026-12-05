@@ -48,11 +48,12 @@ sealed class PatchWindow : Form
             if (!completed) { e.Cancel = true; Stop.Cancel(); cancel.Enabled = false; }
         };
         Controls.AddRange(new Control[] { label, log, detail, progress, cancel });
+        UiLanguage.Apply(this);
     }
 
     public void Say(string message)
     {
-        log.Items.Add(message);
+        log.Items.Add(UiLanguage.Text(message));
         log.TopIndex = log.Items.Count - 1;
     }
 
@@ -518,6 +519,6 @@ static class ClientUpdater
             try { Process.Start(new ProcessStartInfo(launcher) { WorkingDirectory = root, UseShellExecute = false }).Dispose(); }
             catch { File.Replace(backup, launcher, null); throw; }
         }
-        catch (Exception e) { MessageBox.Show(e.Message, GameBrand.Name + " Güncelleme"); }
+        catch (Exception e) { MessageBox.Show(UiLanguage.Text(e.Message), UiLanguage.Text(GameBrand.Name + " Güncelleme")); }
     }
 }

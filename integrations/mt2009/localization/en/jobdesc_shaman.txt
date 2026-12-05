@@ -1,0 +1,13 @@
+[DELAY?value;0]
+The?shamans are?very?smart and[ENTER]
+?They?use?powerful?spells.[ENTER]
+and?magic.?During the?battle and[ENTER]
+in support of?their?own[ENTER]
+?friends of?their?mystical[ENTER]
+?spells are?very?helpful.[ENTER]
+By?specialization[ENTER]
+Shamans can?either?increase[ENTER]
+Your?offensive?force, or[ENTER]
+?improve your?skills[ENTER]
+?healing and?spells[ENTER]
+?supporting.
