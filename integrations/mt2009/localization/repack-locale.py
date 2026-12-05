@@ -265,6 +265,20 @@ for path in out.rglob("*.py"):
     if data != updated:
         path.write_bytes(updated)
 
+# The shop search works even when the optional rankings window is not registered.
+game = out / "root/game.py"
+game_data = game.read_bytes()
+ranking_call = b'\t\tself.interface.GetInterfaceWindow("GlobalRankingsManager").Open()'
+line_end = b"\r\n" if b"\r\n" in game_data else b"\n"
+guarded_call = line_end.join((
+    b'\t\trankings = self.interface.GetInterfaceWindow("GlobalRankingsManager")',
+    b"\t\tif rankings is not None:",
+    b"\t\t\trankings.Open()",
+))
+if game_data.count(ranking_call) != 1:
+    raise RuntimeError("Unexpected MT2009 F5 handler")
+game.write_bytes(game_data.replace(ranking_call, guarded_call, 1))
+
 for name in ("root", "locale"):
     subprocess.run([str(tool), "--nolog", "--parallel", "-p", name], cwd=out, check=True)
     for ext in (".index", ".data"):
