@@ -1,5 +1,10 @@
 [
   {
+    "version": "Sürüm 19",
+    "title": "Metin2 Origins · Golden Age",
+    "description": "Yeni oyun ve sunucu adları istemciye ve portala yansıtıldı."
+  },
+  {
     "version": "Sürüm 18",
     "title": "Yenilenen patcher",
     "description": "Yeni görünüm, sürüm notları ve iki dilde oyun ayarları."
@@ -8,10 +13,5 @@
     "version": "Sürüm 17",
     "title": "Ayarlar açılış düzeltmesi",
     "description": "Eski ses düzeyleri otomatik onarılıyor."
-  },
-  {
-    "version": "Sürüm 16",
-    "title": "Özgün ayar aracı",
-    "description": "Ayarlar oyunun kendi penceresinde açılıyor."
   }
 ]

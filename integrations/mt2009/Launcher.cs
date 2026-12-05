@@ -18,13 +18,14 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Web.Script.Serialization;
 
-[assembly: AssemblyTitle("Aervyron Launcher")]
-[assembly: AssemblyProduct("Aervyron")]
-[assembly: AssemblyDescription("Aervyron oyun başlatıcısı")]
+[assembly: AssemblyTitle("Metin2 Origins Launcher")]
+[assembly: AssemblyProduct("Metin2 Origins")]
+[assembly: AssemblyDescription("Metin2 Origins — Golden Age oyun başlatıcısı")]
 
 static class GameBrand
 {
-    public const string Name = "Aervyron";
+    public const string Name = "Metin2 Origins";
+    public const string Server = "Golden Age";
 }
 
 sealed class GameBridge : IDisposable
@@ -149,7 +150,7 @@ sealed class LauncherForm : Form
     static readonly uint UpdateExitMessage = RegisterWindowMessage("Aervyron.Launcher.UpdateExit");
     public LauncherForm(string[] args)
     {
-        this.args=args;Text=GameBrand.Name+" | MT2009";ClientSize=new Size(920,530);FormBorderStyle=FormBorderStyle.FixedDialog;
+        this.args=args;Text=GameBrand.Name+" | "+GameBrand.Server;ClientSize=new Size(920,530);FormBorderStyle=FormBorderStyle.FixedDialog;
         MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;Font=new Font("Segoe UI",10);
         BackColor=Color.FromArgb(24,21,19);ForeColor=Color.FromArgb(244,232,213);
         Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
@@ -174,9 +175,12 @@ sealed class LauncherForm : Form
                 paint.Graphics.FillRectangle(shade,hero.ClientRectangle);
         };
         hero.Disposed+=delegate { if(banner!=null)banner.Dispose(); };
-        var era=new Label {Text="MT2009",Font=new Font("Segoe UI",11,FontStyle.Bold),ForeColor=Color.FromArgb(234,190,126),BackColor=Color.Transparent,AutoSize=true,Location=new Point(29,272)};
-        var title=new Label {Text="AERVYRON",Font=new Font("Georgia",36,FontStyle.Bold),ForeColor=Color.FromArgb(255,241,215),BackColor=Color.Transparent,AutoSize=true,Location=new Point(25,300)};
-        hero.Controls.AddRange(new Control[]{era,title});
+        var title=HeroText(GameBrand.Name.ToUpperInvariant(),"Georgia",31,27,197,Color.FromArgb(255,241,215));
+        var server=HeroText(GameBrand.Server.ToUpperInvariant(),"Georgia",24,30,254,Color.FromArgb(234,190,126));
+        var era=HeroText("2009","Georgia",15,31,298,Color.FromArgb(255,241,215));
+        var levels=HeroText("LEVEL 1 — 99","Segoe UI",10,32,329,Color.FromArgb(244,224,192));
+        var motto=HeroText("RETURN TO THE GOLDEN DAYS","Segoe UI",10,32,353,Color.FromArgb(234,190,126));
+        hero.Controls.AddRange(new Control[]{title,server,era,levels,motto});
         var sidebar=new Panel {Bounds=new Rectangle(559,0,361,402),BackColor=Color.FromArgb(33,28,25)};
         var languageLabel=new Label {Text="Oyun dili",AutoSize=true,Location=new Point(22,26),ForeColor=Color.FromArgb(205,193,179)};
         languages.SetBounds(232,20,105,27);
@@ -240,6 +244,12 @@ sealed class LauncherForm : Form
             trayMenu.Dispose();
         };
         for(int i=0;i<args.Length-1;i++)if(args[i]=="--ready-file")readyFile=Path.GetFullPath(args[i+1]);
+    }
+
+    static Label HeroText(string text,string family,float size,int x,int y,Color color)
+    {
+        return new Label {Text=text,Font=new Font(family,size,FontStyle.Bold),ForeColor=color,
+            BackColor=Color.Transparent,AutoSize=true,Location=new Point(x,y)};
     }
 
     static void StyleButton(Button button,Rectangle bounds,string caption,bool primary)

@@ -281,6 +281,8 @@ game.write_bytes(game_data.replace(ranking_call, guarded_call, 1))
 
 subprocess.run([sys.executable, str(Path(__file__).with_name("apply-localization.py")), str(out)], check=True)
 
+subprocess.run([sys.executable, str(Path(__file__).parent.parent / "apply-brand.py"), str(out)], check=True)
+
 for name in ("root", "locale"):
     subprocess.run([str(tool), "--nolog", "--parallel", "-p", name], cwd=out, check=True)
     for ext in (".index", ".data"):
