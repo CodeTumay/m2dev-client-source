@@ -623,9 +623,9 @@ static class Program
     [STAThread] static void Main(string[] args)
     {
         int parent;
-        if (args.Length==2 && args[0]=="--replace-launcher" && int.TryParse(args[1],out parent))
+        if (args.Length==3 && args[0]=="--replace-launcher" && int.TryParse(args[1],out parent))
         {
-            ClientUpdater.ReplaceLauncher(parent);
+            ClientUpdater.ReplaceLauncher(parent,args[2]);
             return;
         }
         bool created;

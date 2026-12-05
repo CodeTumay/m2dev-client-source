@@ -135,6 +135,22 @@ static class ClientUpdater
     static string Data(string work, string path) { return SafePath(work, Key(path) + ".new"); }
     static string Backup(string work, string path) { return SafePath(work, Key(path) + ".old"); }
 
+    static string LauncherPath(string root, string filename)
+    {
+        if (string.IsNullOrEmpty(filename) || filename.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0
+            || !string.Equals(Path.GetExtension(filename), ".exe", StringComparison.OrdinalIgnoreCase))
+            throw new IOException("Başlatıcının dosya adı geçersiz.");
+        return SafePath(root, filename);
+    }
+
+    static bool InstalledFileMatches(string root, Entry file)
+    {
+        var target = file.path == "Launcher.exe"
+            ? LauncherPath(root, Path.GetFileName(Application.ExecutablePath))
+            : SafePath(root, file.path);
+        return Matches(target, file);
+    }
+
     static bool Matches(string file, Entry entry)
     {
         var info = new FileInfo(file);
@@ -275,7 +291,7 @@ static class ClientUpdater
     public static bool RequiresUpdate(string root, Manifest installed, Manifest latest)
     {
         if (installed == null)
-            return latest.files.Any(file => !Matches(SafePath(root, file.path), file));
+            return latest.files.Any(file => !InstalledFileMatches(root, file));
 
         var previous = installed.files.ToDictionary(file => file.path, StringComparer.OrdinalIgnoreCase);
         return latest.files.Any(file => {
@@ -400,13 +416,16 @@ static class ClientUpdater
             {
                 if (!(error is HttpRequestException) && (!(error is IOException) || error.Message != "GitHub yanıtı: HTTP 404")) throw;
                 stop.ThrowIfCancellationRequested();
-                manifest = Parse(File.ReadAllText(SafePath(root, "client-update-mt2009.json")));
-                if (manifest.files.Any(file => !Matches(SafePath(root, file.path), file)))
+                var localManifest = SafePath(root, "client-update-mt2009.json");
+                if (!File.Exists(localManifest))
+                    throw new IOException("GitHub sürümü alınamadı. İlk kurulum için bağlantıyı kontrol edip tekrar dene.", error);
+                manifest = Parse(File.ReadAllText(localManifest));
+                if (manifest.files.Any(file => !InstalledFileMatches(root, file)))
                     throw new IOException("Kurulu Mt2009 paketinin SHA-256 kontrolü başarısız.");
             }
             await EnsureBase(root, work, http, window, stop);
             window.Say("Sürüm: " + manifest.version);
-            var changed = await Task.Run(() => manifest.files.Where(f => !Matches(SafePath(root, f.path), f)).ToArray(), stop);
+            var changed = await Task.Run(() => manifest.files.Where(file => !InstalledFileMatches(root, file)).ToArray(), stop);
             var launcher = changed.FirstOrDefault(f => f.path == "Launcher.exe");
             // Install the launcher first, so new protocol support is active before game files are applied.
             if (launcher != null) changed = new[] { launcher };
@@ -436,7 +455,8 @@ static class ClientUpdater
                 File.Copy(Application.ExecutablePath, helper);
                 string ticket = SafePath(work, "launcher.json");
                 WriteJson(ticket, launcher);
-                Process.Start(new ProcessStartInfo(helper, "--replace-launcher " + Process.GetCurrentProcess().Id) {
+                var filename = Path.GetFileName(Application.ExecutablePath);
+                Process.Start(new ProcessStartInfo(helper, "--replace-launcher " + Process.GetCurrentProcess().Id + " \"" + filename + "\"") {
                     UseShellExecute = false, WorkingDirectory = root
                 }).Dispose();
                 return true;
@@ -473,15 +493,15 @@ static class ClientUpdater
         }
     }
 
-    public static void ReplaceLauncher(int pid)
+    public static void ReplaceLauncher(int pid, string filename)
     {
         string helper = Application.ExecutablePath;
         string work = Path.GetDirectoryName(helper);
         if (Path.GetFileName(work) != WorkName || !Regex.IsMatch(Path.GetFileName(helper), @"\Arestart-[a-f0-9]{32}\.exe\z")) return;
         string root = Directory.GetParent(work).FullName;
-        string launcher = SafePath(root, "Launcher.exe");
         try
         {
+            string launcher = LauncherPath(root, filename);
             try
             {
                 using (var parent = Process.GetProcessById(pid))
