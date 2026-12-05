@@ -2032,7 +2032,7 @@
 70002	Third Hand	A hand which picks up Yang automatically.
 70003	Book of the Leader	One of the seven war strategy books. Provided the leader of a group has this book on them, all their group members will receive 30% more experience points.
 70004	Medal of Diligence	Reward for your hard work. Gives you 20% more experience points during combat.
-70005	Experience Ring	You collect 50% more experience points during a battle.
+70005	Experience Ring	Gain 50% more experience in combat.
 70006	Language Ring	This ring was crafted for diplomacy in the ancient era. Use it to talk to people from other kingdoms.
 70007	The Ring of Undisclosement	 Once it's on your hand, your being will lose its way in the shadows, hiding its level from the curious eyes of the world.
 70008	White Flag	A white flag that indicates surrender.
@@ -2097,7 +2097,7 @@
 71012	Book of the Leader	While the leader of a group is equipped with this book, all members will gain 30% more Experience points.
 71013	Firework	Rocket that lights up the sky for all players.
 71014	Attack Speed Potion +10	Increases attack speed by 10% for 30 minutes.
-71015	Experience Ring	You collect 50% more experience points while fighting.
+71015	Experience Ring	Gain 50% more experience in combat.
 71016	Thief's Gloves	Doubles the probability of looting items.
 71017	Lucky Medal	Doubles the probability of looting Yang by 50%.
 71018	Blessing of Life	A blessing with which your HP are immediately recovered to 100%.

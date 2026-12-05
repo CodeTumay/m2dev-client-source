@@ -162,6 +162,20 @@ for language, encoding, expected in (
         ("Silahçı", "Zırhçı", "Satıcı") if language == "tr" else
         ("Weapon Dealer", "Armour Dealer", "General Store Merchant")
     )
+    desc_rows = {row[0]: row[1:3] for line in
+                 (locale / language / "itemdesc.txt").read_text(encoding=encoding).splitlines()
+                 if len(row := line.split("\t")) >= 3}
+    for ring_id in ("70005", "71015"):
+        assert desc_rows[ring_id] == (["Tecrübe Yüzüğü", "Savaşırken %50 daha fazla tecrübe kazanırsın."]
+                                      if language == "tr" else
+                                      ["Experience Ring", "Gain 50% more experience in combat."])
+    assert interface["PLAYER_STATS_RESET_SESSION"] == ("Oturumu sıfırla" if language == "tr" else "Reset session")
+    if language == "tr":
+        skill_rows = {fields[0]: fields for line in
+                      (locale / language / "skilldesc.txt").read_text(encoding=encoding).splitlines()
+                      if (fields := line.split("\t"))[0] in ("49", "110")}
+        assert skill_rows["49"][17] % 15 == "Hareket Hızı +15"
+        assert skill_rows["110"][17] % 15 == "Hareket Hızı +15%"
     assert interface["SHOP_GET_YANG"] == ("Yang çek" if language == "tr" else "Withdraw Yang")
     assert interface["SHOP_YANG_QUEST"] % ("50", "fixture")
 

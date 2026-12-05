@@ -2032,7 +2032,7 @@
 70002	Üçüncü El	Yanglarý otomatik olarak toplayan bir el.
 70003	Liderin Kitabý	7 Savaþ stratejisi kitabýndan biri. Grup lideri kullandýðýnda üyeler %30 daha fazla deneyim kazanýr.
 70004	Çalýþkanlýk Madalyasý	Çalýþtýðýn gün kazandýðýn ödül. Savaþýrken %20 tecrübe puaný daha kazandýrýyor.
-70005	Deneyim Ring	You collect 50% more experience points during a battle.
+70005	Tecrübe Yüzüðü	Savaþýrken %50 daha fazla tecrübe kazanýrsýn.
 70006	Lisan Yüzüðü	Eski devirlerin diplomasi yüzüðüdür. Kullanýldýðýnda baþka krallýklardan insanlarla konuþulabilir.
 70007	Undisclosement'in yüzüðü	 Elinizdeyken, senin gölgelerde yolunu kaybedecek, dünyanýn meraklý gözlerinden seviyesini gizleyecek.
 70008	Beyaz Bayrak	Beyaz bayrak teslim olmayý gösterir.
@@ -2097,7 +2097,7 @@
 71012	Liderin Kitabý	Grup lideri tarafýndan kullanýldýgýnda, grup lideri ve üyelerine %30 EXP yükler.
 71013	Havai Fiþekler	Havai fiþekler kutlamalar sýrasýnda gökyüzünü süsler.
 71014	Saldýrý Hýzý Ýksiri +10	Saldýrý hýzýný 30 dakika boyunca %10 artýrýr.
-71015	Tecrübe yüzüðü	You collect 50% more experience points while fighting.
+71015	Tecrübe Yüzüðü	Savaþýrken %50 daha fazla tecrübe kazanýrsýn.
 71016	Hýrsýzýn eldivenleri	Eþya elde etme þansýný iki katýna çýkarýr.
 71017	Þans madalyasý	Yang'ý %50'ye kadar yaðma olasýlýðý.
 71018	Yaþam Kutsamasý	HP'ni anýnda %100 yenileyen bir kutsama.
