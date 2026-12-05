@@ -1,0 +1,17 @@
+[
+  {
+    "version": "Sürüm 18",
+    "title": "Yenilenen patcher",
+    "description": "Yeni görünüm, sürüm notları ve iki dilde oyun ayarları."
+  },
+  {
+    "version": "Sürüm 17",
+    "title": "Ayarlar açılış düzeltmesi",
+    "description": "Eski ses düzeyleri otomatik onarılıyor."
+  },
+  {
+    "version": "Sürüm 16",
+    "title": "Özgün ayar aracı",
+    "description": "Ayarlar oyunun kendi penceresinde açılıyor."
+  }
+]

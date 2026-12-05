@@ -128,8 +128,12 @@ sealed class GameBridge : IDisposable
 sealed class LauncherForm : Form
 {
     readonly Label status=new Label();readonly Button retry=new Button();readonly string[] args;
-    readonly Button play=new Button();readonly Button settings=new Button();
+    readonly Button play=new Button();readonly Button settings=new Button(), cancelUpdate=new Button();
     readonly ComboBox languages=new ComboBox { DropDownStyle=ComboBoxStyle.DropDownList };
+    readonly FlowLayoutPanel news=new FlowLayoutPanel();
+    readonly Panel progressTrack=new Panel(), progressFill=new Panel();
+    readonly Label progressCaption=new Label();
+    PatchWindow patchWindow;
     static readonly string[] localeIds={"tr","en"};
     bool configuring;
     readonly System.Windows.Forms.Timer updateTimer = new System.Windows.Forms.Timer { Interval = 60000 };
@@ -145,8 +149,9 @@ sealed class LauncherForm : Form
     static readonly uint UpdateExitMessage = RegisterWindowMessage("Aervyron.Launcher.UpdateExit");
     public LauncherForm(string[] args)
     {
-        this.args=args;Text=GameBrand.Name;ClientSize=new Size(430,149);FormBorderStyle=FormBorderStyle.FixedDialog;
+        this.args=args;Text=GameBrand.Name+" | MT2009";ClientSize=new Size(920,530);FormBorderStyle=FormBorderStyle.FixedDialog;
         MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;Font=new Font("Segoe UI",10);
+        BackColor=Color.FromArgb(24,21,19);ForeColor=Color.FromArgb(244,232,213);
         Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         tray.Icon=Icon;
         tray.Text=GameBrand.Name;
@@ -155,37 +160,76 @@ sealed class LauncherForm : Form
         tray.MouseDoubleClick+=delegate(object sender, MouseEventArgs e) {
             if(e.Button==MouseButtons.Left)RestoreLauncher();
         };
-        var title=new Label {Text="AERVYRON",Font=new Font("Georgia",22,FontStyle.Bold),Location=new Point(59,14),AutoSize=true};
-        var emblem=new PictureBox { Image=Icon.ToBitmap(),SizeMode=PictureBoxSizeMode.CenterImage };
-        emblem.SetBounds(17,14,34,40);
-        status.SetBounds(19,59,392,39);status.Text="Oyun dosyaları kontrol ediliyor…";
-        retry.SetBounds(19,102,113,31);retry.Text="Yeniden dene";retry.Visible=false;retry.Click+=async delegate { if (updateRetry) await CheckUpdates(); else await Start(); };
-        settings.SetBounds(185,102,84,31);settings.Text="Ayarlar";settings.Enabled=false;settings.Click+=async delegate { await OpenSettings(); };
-        play.SetBounds(278,102,133,31);play.Text="Oyunu başlat";play.Enabled=false;play.Click+=async delegate {
+        var hero=new Panel {Bounds=new Rectangle(0,0,559,402),BackColor=Color.FromArgb(38,30,25)};
+        Image banner=null;
+        using(var stream=typeof(LauncherForm).Assembly.GetManifestResourceStream("Aervyron.PatcherHero"))
+            if(stream!=null)using(var picture=Image.FromStream(stream))banner=new Bitmap(picture);
+        hero.Paint+=delegate(object sender,PaintEventArgs paint) {
+            if(banner==null)return;
+            float scale=Math.Max((float)hero.Width/banner.Width,(float)hero.Height/banner.Height);
+            float w=banner.Width*scale,h=banner.Height*scale;
+            paint.Graphics.InterpolationMode=System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
+            paint.Graphics.DrawImage(banner,new RectangleF((hero.Width-w)/2,(hero.Height-h)/2,w,h));
+            using(var shade=new System.Drawing.Drawing2D.LinearGradientBrush(hero.ClientRectangle,Color.FromArgb(195,20,15,13),Color.FromArgb(0,20,15,13),0f))
+                paint.Graphics.FillRectangle(shade,hero.ClientRectangle);
+        };
+        hero.Disposed+=delegate { if(banner!=null)banner.Dispose(); };
+        var era=new Label {Text="MT2009",Font=new Font("Segoe UI",11,FontStyle.Bold),ForeColor=Color.FromArgb(234,190,126),BackColor=Color.Transparent,AutoSize=true,Location=new Point(29,272)};
+        var title=new Label {Text="AERVYRON",Font=new Font("Georgia",36,FontStyle.Bold),ForeColor=Color.FromArgb(255,241,215),BackColor=Color.Transparent,AutoSize=true,Location=new Point(25,300)};
+        hero.Controls.AddRange(new Control[]{era,title});
+        var sidebar=new Panel {Bounds=new Rectangle(559,0,361,402),BackColor=Color.FromArgb(33,28,25)};
+        var languageLabel=new Label {Text="Oyun dili",AutoSize=true,Location=new Point(22,26),ForeColor=Color.FromArgb(205,193,179)};
+        languages.SetBounds(232,20,105,27);
+        languages.AccessibleName=languageLabel.Text;
+        var newsTitle=new Label {Text="Yenilikler",Font=new Font("Georgia",22,FontStyle.Bold),AutoSize=true,Location=new Point(19,65)};
+        news.SetBounds(21,115,319,266);
+        news.FlowDirection=FlowDirection.TopDown;
+        news.WrapContents=false;
+        sidebar.Controls.AddRange(new Control[]{languageLabel,languages,newsTitle,news});
+        DrawNotes(ClientUpdater.DefaultNotes);
+        status.SetBounds(24,421,532,28);status.AutoEllipsis=true;status.Text="Oyun dosyaları kontrol ediliyor…";
+        progressCaption.SetBounds(24,479,532,23);progressCaption.AutoEllipsis=true;
+        progressCaption.ForeColor=Color.FromArgb(189,175,159);
+        progressTrack.SetBounds(24,458,529,6);progressTrack.BackColor=Color.FromArgb(60,49,42);
+        progressFill.BackColor=Color.FromArgb(206,155,80);progressFill.Dock=DockStyle.Left;progressFill.Width=0;
+        progressTrack.Controls.Add(progressFill);
+        StyleButton(retry,new Rectangle(566,444,100,42),"Yeniden dene",false);
+        retry.Visible=false;retry.Click+=async delegate { if (updateRetry) await CheckUpdates(); else await Start(); };
+        StyleButton(cancelUpdate,retry.Bounds,"İptal",false);
+        cancelUpdate.Visible=false;
+        cancelUpdate.Click+=delegate {
+            var patch=patchWindow;
+            if(patch!=null) { patch.Stop.Cancel();cancelUpdate.Enabled=false; }
+        };
+        StyleButton(settings,new Rectangle(673,444,88,42),"Ayarlar",false);
+        settings.Enabled=false;settings.Click+=async delegate { await OpenSettings(); };
+        StyleButton(play,new Rectangle(768,444,128,42),"Oyunu başlat",true);
+        play.Enabled=false;play.Click+=async delegate {
             if(updatePending) await CheckUpdates();
             else await Start();
         };
-        var languageLabel=new Label {Text="Oyun dili",AutoSize=true,Location=new Point(245,24)};
-        languages.SetBounds(315,20,96,25);
-        languages.AccessibleName=languageLabel.Text;
         languages.Items.AddRange(new object[]{"Türkçe","English"});
         languages.SelectedIndex=ReadGameLanguage(AppDomain.CurrentDomain.BaseDirectory)=="en" ? 1 : 0;
         languages.SelectedIndexChanged+=delegate {
             try { SaveGameLanguage(AppDomain.CurrentDomain.BaseDirectory,SelectedGameLanguage()); }
             catch(Exception ex) { MessageBox.Show(this,ex.Message,"Oyun dili",MessageBoxButtons.OK,MessageBoxIcon.Warning); }
         };
-        Controls.AddRange(new Control[]{emblem,title,languageLabel,languages,status,retry,settings,play});
+        Controls.AddRange(new Control[]{hero,sidebar,status,progressTrack,progressCaption,cancelUpdate,retry,settings,play});
         AcceptButton=play;
         updateTimer.Tick+=async delegate { await LookForUpdate(); };
         Shown+=async delegate {
             if(Array.IndexOf(args,"--transport-only")>=0) await Start();
             else {
+                RefreshNotes();
                 await CheckUpdates();
                 if(!IsDisposed && !closing) updateTimer.Start();
             }
         };
         FormClosing+=delegate(object sender,FormClosingEventArgs e) {
-            if(updating || starting || configuring) { e.Cancel=true;return; }
+            if(updating || starting || configuring) {
+                if(updating && patchWindow!=null)patchWindow.Stop.Cancel();
+                e.Cancel=true;return;
+            }
             if(game!=null && !game.HasExited && !closing) { e.Cancel=true;SendToTray();return; }
             if(bridge!=null)bridge.Dispose();
         };
@@ -196,6 +240,52 @@ sealed class LauncherForm : Form
             trayMenu.Dispose();
         };
         for(int i=0;i<args.Length-1;i++)if(args[i]=="--ready-file")readyFile=Path.GetFullPath(args[i+1]);
+    }
+
+    static void StyleButton(Button button,Rectangle bounds,string caption,bool primary)
+    {
+        button.Bounds=bounds;button.Text=caption;button.FlatStyle=FlatStyle.Flat;
+        button.FlatAppearance.BorderColor=primary?Color.FromArgb(227,172,91):Color.FromArgb(111,87,66);
+        button.FlatAppearance.MouseOverBackColor=primary?Color.FromArgb(155,57,37):Color.FromArgb(64,48,39);
+        button.BackColor=primary?Color.FromArgb(123,42,28):Color.FromArgb(49,37,32);
+        button.ForeColor=Color.FromArgb(255,235,209);
+        button.Font=new Font("Segoe UI",10,FontStyle.Bold);
+    }
+
+    void DrawNotes(ClientUpdater.ReleaseNote[] releases)
+    {
+        while(news.Controls.Count>0)news.Controls[0].Dispose();
+        foreach(var release in releases.Take(3))
+        {
+            var card=new Panel {Size=new Size(319,81),Margin=new Padding(0,0,0,7),BackColor=Color.FromArgb(44,36,31)};
+            var mark=new Panel {Bounds=new Rectangle(0,0,3,81),BackColor=Color.FromArgb(151,101,55)};
+            var version=new Label {Text=release.version,Location=new Point(12,6),AutoSize=true,ForeColor=Color.FromArgb(228,176,111),Font=new Font("Segoe UI",9,FontStyle.Bold)};
+            var heading=new Label {Text=release.title,Bounds=new Rectangle(12,25,295,20),AutoEllipsis=true,Font=new Font("Segoe UI",10,FontStyle.Bold)};
+            var text=new Label {Text=release.description,Bounds=new Rectangle(12,46,295,32),ForeColor=Color.FromArgb(215,201,185),Font=new Font("Segoe UI",9)};
+            card.Controls.AddRange(new Control[]{mark,version,heading,text});
+            news.Controls.Add(card);
+        }
+    }
+
+    void SetPatchProgress(string file,long bytes,long total)
+    {
+        var fraction=total<=0?0:Math.Min(1,(double)bytes/total);
+        progressFill.Width=(int)Math.Round(progressTrack.Width*fraction);
+        progressCaption.Text=string.Format("{0}  ·  {1:N1} / {2:N1} MB  ·  {3:0%}",file,bytes/1048576.0,total/1048576.0,fraction);
+    }
+
+    async void RefreshNotes()
+    {
+        try
+        {
+            var releases=await ClientUpdater.LatestNotes();
+            if(!IsDisposed && !closing)DrawNotes(releases);
+        }
+        catch(IOException) { }
+        catch(HttpRequestException) { }
+        catch(ArgumentException) { }
+        catch(InvalidOperationException) { }
+        catch(OperationCanceledException) { }
     }
 
     string SelectedGameLanguage()
@@ -285,9 +375,9 @@ sealed class LauncherForm : Form
         return fields.Length>0 && fields[0].Equals("LANGUAGE",StringComparison.OrdinalIgnoreCase);
     }
 
-    static async Task RunNativeConfig(string root)
+    static async Task RunNativeConfig(string root,string language)
     {
-        string executable=await ClientUpdater.EnsureConfigTool(root);
+        string executable=await ClientUpdater.EnsureConfigTool(root,language);
         using(var config=new Process {
             StartInfo=new ProcessStartInfo(executable){WorkingDirectory=root,UseShellExecute=false},
             EnableRaisingEvents=true
@@ -316,7 +406,13 @@ sealed class LauncherForm : Form
             string root=AppDomain.CurrentDomain.BaseDirectory;
             WriteGameLanguage(root,SelectedGameLanguage());
             SetStatus("Oyun ayarları açılıyor…");
-            await RunNativeConfig(root);
+            await RunNativeConfig(root,SelectedGameLanguage());
+            var saved=File.ReadLines(Path.Combine(root,"game1.cfg")).LastOrDefault(IsLanguageSetting);
+            if(saved!=null)
+            {
+                var fields=saved.Split(new[]{' ','\t'},StringSplitOptions.RemoveEmptyEntries);
+                if(fields.Length==2)languages.SelectedIndex=fields[1].Equals("en",StringComparison.OrdinalIgnoreCase) ? 1 : 0;
+            }
             WriteGameLanguage(root,SelectedGameLanguage());
             SetStatus(previousStatus);
         }
@@ -431,16 +527,20 @@ sealed class LauncherForm : Form
         retry.Visible=false;
         string root=AppDomain.CurrentDomain.BaseDirectory;
         bool restart=false, recoverable=true;
-        var patch=new PatchWindow();
+        var patch=new PatchWindow(SetStatus,SetPatchProgress);
+        patchWindow=patch;
+        cancelUpdate.Visible=cancelUpdate.Enabled=true;
+        progressFill.Width=0;
+        progressCaption.Text="";
         try
         {
-            Hide();
-            patch.Show();
             ClientUpdater.Recover(root);
             restart=await ClientUpdater.Run(root,patch,manifest => installedManifest=manifest);
             updatePending=false;
             play.Text="Oyunu başlat";
             updateRetry=false;
+            progressFill.Width=progressTrack.Width;
+            progressCaption.Text="Oyun dosyaları güncel";
             SetStatus(restart ? "Başlatıcı yeniden açılıyor…" : "Oyun hazır.");
         }
         catch (Exception e)
@@ -456,7 +556,9 @@ sealed class LauncherForm : Form
         }
         finally
         {
-            patch.Finish();
+            cancelUpdate.Visible=false;
+            patchWindow=null;
+            patch.Dispose();
             updating=false;
         }
         if (restart) { closing=true;Close();return; }

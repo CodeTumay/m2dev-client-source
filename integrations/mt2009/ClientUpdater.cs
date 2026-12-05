@@ -14,55 +14,16 @@ using System.Threading.Tasks;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
-sealed class PatchWindow : Form
+sealed class PatchWindow : IDisposable
 {
-    readonly ListBox log = new ListBox();
-    readonly Label detail = new Label();
-    readonly ProgressBar progress = new ProgressBar();
-    readonly Button cancel = new Button();
+    readonly Action<string> showStatus;
+    readonly Action<string,long,long> showProgress;
     public readonly CancellationTokenSource Stop = new CancellationTokenSource();
-    bool completed;
-
-    public PatchWindow()
-    {
-        Text = GameBrand.Name + " Güncelleme";
-        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-        ClientSize = new Size(423, 312);
-        Font = new Font("Tahoma", 9);
-        FormBorderStyle = FormBorderStyle.FixedDialog;
-        StartPosition = FormStartPosition.CenterScreen;
-        MaximizeBox = false;
-        MinimizeBox = false;
-        var label = new Label { Text = "İstemci güncelleme günlüğü", AutoSize = true };
-        label.SetBounds(13, 13, 0, 0);
-        log.SetBounds(13, 35, 396, 174);
-        log.HorizontalScrollbar = true;
-        detail.SetBounds(13, 221, 396, 20);
-        detail.AutoEllipsis = true;
-        progress.SetBounds(13, 245, 396, 18);
-        progress.Style = ProgressBarStyle.Blocks;
-        cancel.Text = "İptal";
-        cancel.SetBounds(325, 274, 84, 26);
-        cancel.Click += delegate { Stop.Cancel(); cancel.Enabled = false; };
-        FormClosing += delegate(object sender, FormClosingEventArgs e) {
-            if (!completed) { e.Cancel = true; Stop.Cancel(); cancel.Enabled = false; }
-        };
-        Controls.AddRange(new Control[] { label, log, detail, progress, cancel });
-    }
-
-    public void Say(string message)
-    {
-        log.Items.Add(message);
-        log.TopIndex = log.Items.Count - 1;
-    }
-
-    public void Progress(string name, long bytes, long total)
-    {
-        progress.Value = total == 0 ? 0 : (int)(bytes * 100 / total);
-        detail.Text = string.Format("{0}  •  {1:N1} / {2:N1} MB", name, bytes / 1048576.0, total / 1048576.0);
-    }
-
-    public void Finish() { completed = true; Close(); Stop.Dispose(); }
+    public PatchWindow(Action<string> showStatus,Action<string,long,long> showProgress)
+    { this.showStatus=showStatus;this.showProgress=showProgress; }
+    public void Say(string message) { showStatus(message); }
+    public void Progress(string name,long bytes,long total) { showProgress(name,bytes,total); }
+    public void Dispose() { Stop.Dispose(); }
 }
 
 static class ClientUpdater
@@ -88,6 +49,39 @@ static class ClientUpdater
         public int schema { get; set; }
         public string version { get; set; }
         public Entry[] files { get; set; }
+    }
+
+    public sealed class ReleaseNote
+    {
+        public string version { get; set; }
+        public string title { get; set; }
+        public string description { get; set; }
+    }
+
+    public static readonly ReleaseNote[] DefaultNotes = {
+        new ReleaseNote {version="Sürüm 18",title="Yenilenen patcher",description="Yeni görünüm, sürüm notları ve iki dilde oyun ayarları."},
+        new ReleaseNote {version="Sürüm 17",title="Ayarlar açılış düzeltmesi",description="Eski ses düzeyleri otomatik onarılıyor."},
+        new ReleaseNote {version="Sürüm 16",title="Özgün ayar aracı",description="Ayarlar oyunun kendi penceresinde açılıyor."}
+    };
+
+    public static async Task<ReleaseNote[]> LatestNotes()
+    {
+        ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
+        using(var handler=new HttpClientHandler {AllowAutoRedirect=false,UseCookies=false,UseDefaultCredentials=false})
+        using(var http=CreateClient(handler))
+        using(var deadline=new CancellationTokenSource(TimeSpan.FromSeconds(8)))
+        using(var response=await Download(http,new Uri(Releases+"download/client-mt2009-stable/client-release-notes-mt2009.json"),deadline.Token))
+        using(var buffer=new MemoryStream())
+        {
+            await CopyDownload(response.Content,buffer,12*1024,null,deadline.Token);
+            var notes=Json.Deserialize<ReleaseNote[]>(System.Text.Encoding.UTF8.GetString(buffer.ToArray()));
+            if(notes==null || notes.Length!=3 || notes.Any(n=>n==null ||
+                string.IsNullOrWhiteSpace(n.version) || n.version.Length>24 ||
+                string.IsNullOrWhiteSpace(n.title) || n.title.Length>55 ||
+                string.IsNullOrWhiteSpace(n.description) || n.description.Length>95))
+                throw new IOException("Sürüm notları okunamadı.");
+            return notes;
+        }
     }
 
     public sealed class JournalEntry
@@ -314,18 +308,22 @@ static class ClientUpdater
         public string sha256 { get; set; }
     }
 
-    public static async Task<string> EnsureConfigTool(string root)
+    public static async Task<string> EnsureConfigTool(string root,string language)
     {
-        string target=SafePath(root,"config.exe");
-        if(File.Exists(target))return target;
-
+        bool english=language=="en";
+        string path=english?"config-en.exe":"config-tr.exe";
+        string hash=english
+            ?"825a5e0a2df66d9a16add8d896b766778e99ff028eb1d62158ddc07e7ad8ada1"
+            :"2c93120fdc524877fb2144edf80ca2b9737a1e0099b8af65541161976766025d";
         var entry=new Entry {
-            path="config.exe",
+            path=path,
             tag="client-mt2009-stable",
-            asset="config.exe-c6a01520f80db8b2",
-            size=3817784,
-            sha256="c6a01520f80db8b2e3477841cc014f0f38fe4bc3f4238974b68a50ff92025d4d"
+            asset=AssetName(path,hash),
+            size=3805696,
+            sha256=hash
         };
+        string target=SafePath(root,entry.asset+".exe");
+        if(Matches(target,entry))return target;
         string temporary=SafePath(root,"config-"+Guid.NewGuid().ToString("N")+".tmp");
         ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
         try
@@ -337,7 +335,8 @@ static class ClientUpdater
             using(var output=new FileStream(temporary,FileMode.CreateNew,FileAccess.Write,FileShare.None))
                 await CopyDownload(response.Content,output,entry.size,null,deadline.Token);
             if(!Matches(temporary,entry))throw new IOException("Oyunun ayar aracı doğrulanamadı.");
-            if(!File.Exists(target))File.Move(temporary,target);
+            if(File.Exists(target))File.Replace(temporary,target,null);
+            else File.Move(temporary,target);
             return target;
         }
         finally
