@@ -158,7 +158,7 @@ EXCHANGE_TITLE	Trade with %s
 EXCHANGE_TITLE_LEVEL	 Trade with %s (%d)
 FISHING_FAILURE	You lost the Bait.	
 FISHING_WRONG_PLACE	You cannot go fishing here.	
-ITEM_ROD_BAIT	 Bait: %s
+ITEM_ROD_BAIT	Bait: %s
 FOR_FEMALE	for female	
 FOR_MALE	for male	
 GAME_CANNOT_MINING	You cannot mine Ore while riding.	
@@ -281,7 +281,7 @@ LOGIN_CONNETING	You will be connected to the server...
 LOGIN_FAILURE_ALREAY	Your account is already connected.	
 LOGIN_FAILURE_BE_SAME_KEY	Registration problem.	
 LOGIN_FAILURE_BLOCK_ID	Your account is banned.	
-LOGIN_FAILURE_BLOCK_LOGIN	Please choose one of the other servers!
+LOGIN_FAILURE_BLOCK_LOGIN	This server is closed. Select another server.
 LOGIN_FAILURE_NOBILL	Your account had no play time.	
 LOGIN_FAILURE_NOT_AVAIL	Your account cannot be used.	
 LOGIN_FAILURE_NOT_EXIST_ID	Account name or password incorrect.
@@ -453,7 +453,7 @@ MUSIC_EMPTY_MUSIC_LIST	No Backgroundmusic.
 MUSIC_METIN2_DEFAULT_THEMA	Metin2 Standard music	
 MUSIC_NOT_SELECT_MUSIC	No Music file chosen.	
 NEEFD_REST	You must rest first.	
-NOT_YET_SUPPORT	Not yer supported	
+NOT_YET_SUPPORT	Not supported yet	
 OPTION_PVPMODE_CANNOT_SET_GUILD_MODE	You cannot activate Guild Mode when you do not belong to a Guild.	
 OPTION_PVPMODE_NOT_SUPPORT	You cannot choose this configuration in PvP Mode.	
 OPTION_PVPMODE_PROTECT	You need to have at least Level %d to be able to change the PvP Mode.	
@@ -485,7 +485,7 @@ PARTY_REQUEST_DENIED	Your request has been declined.
 PARTY_ROLE_ATTACKER	 Attacking Role:
 PARTY_ROLE_BERSERK	Berserker's role:
 PARTY_ROLE_BUFFER	 Blocking Role:
-PARTY_ROLE_SKILL_MASTER	The role of Master Um.:
+PARTY_ROLE_SKILL_MASTER	Skill master's role:
 PARTY_ROLE_TANKER	The Role of the Fighting in Convent:
 PARTY_ROLE_DEFENDER	The Defender's Role:
 PARTY_SET_ATTACKER	Constitute as Attacker.	
@@ -493,7 +493,7 @@ PARTY_SET_BERSERKER	Constitute as Berserker.
 PARTY_SET_BUFFER	Constitute as Blocker.	
 PARTY_SET_DEFENDER	Constitute as Defender.	
 PARTY_SET_NORMAL	Withdraw settings.	
-PARTY_SET_SKILL_MASTER	Constitute as Skill Master.	
+PARTY_SET_SKILL_MASTER	Assign as skill master	
 PARTY_SET_TANKER	Constitute as blade fighter.	
 PARTY_SKILL_ATTACKER	Base Attack Value Attacker +%.0f	
 PARTY_SKILL_BERSERKER	Attack Speed Berserker +%.0f	
@@ -512,8 +512,8 @@ PRIVATE_SHOP_CANNOT_SELL_ITEM	You cannot sell this item in a private shop.
 PRIVATE_SHOP_CLOSE_QUESTION	Do you want to close the private shop?
 PRIVATE_SHOP_INPUT_NAME_DIALOG_TITLE	Name of the private shop.
 PRIVATE_SHOP_INPUT_PRICE_DIALOG_TITLE	Price
-PRIVATE_SHOP_INPUT_EDIT_PRICE_DIALOG_TITLE	 Edit Price
-PRIVATE_SHOP_INPUT_EDIT_ALL_PRICE_DIALOG_TITLE	 Edit Mass Price
+PRIVATE_SHOP_INPUT_EDIT_PRICE_DIALOG_TITLE	Edit price
+PRIVATE_SHOP_INPUT_EDIT_ALL_PRICE_DIALOG_TITLE	Edit all prices
 PVP_LEVEL0	Chivalric	
 PVP_LEVEL1	Noble	
 PVP_LEVEL2	Good	
@@ -547,7 +547,7 @@ REFINE_DESTROY_WARNING_WITH_BONUS_PERCENT_2	but if you fail the Item could be de
 REFINE_DOWN_GRADE_WARNING	The Item could be down graded this way.	
 REFINE_DO_YOU_SEPARATE_METIN	Do you want to remove all available spirit stones?
 REFINE_FAILURE	You failed.	
-REFINE_FAILURE_CAN_NOT_ATTACH	%s cannot be included in that Item.	
+REFINE_FAILURE_CAN_NOT_ATTACH	%s cannot be attached to this item.	
 REFINE_FAILURE_EQUIP_ITEM	You cannot upgrade equipped Items.
 REFINE_FAILURE_METIN_INSEPARABLE_ITEM	No spirit stone can be taken away.	
 REFINE_FAILURE_NEED_BETTER_SCROLL	You need a better Advancement Scroll.	
@@ -603,7 +603,7 @@ SKILL_FLYING_TALISMAN	 Flying Talisman
 SKILL_FLYING_TALISMAN_DESC	Long-distance attack, it could spread to the opponents next door, a chance to slow down.
 SKILL_SHOOTING_DRAGON	The Firefighter Dragon
 SKILL_SHOOTING_DRAGON_DESC	A distance-area attack, he has a chance to set fire to the target. 
-SKILL_DRAGON_ROAR	Dragon Skid
+SKILL_DRAGON_ROAR	Dragon's Roar
 SKILL_DRAGON_ROAR_DESC	 Area attack, using it activates the Dragon Anger.
 SKILL_BLESSING	 Blessing
 SKILL_BLESSING_DESC	 Increases resistance to physical attacks. The possibility to buff another player. Bonus use on yourself.
@@ -613,9 +613,9 @@ SKILL_DRAGON_HELP	Dragon Help
 SKILL_DRAGON_HELP_DESC	 Increases chances of critical impact. Ability to buff another player. Bonus use on yourself.
 SKILL_LIGHTNING_THROW	 Lightning Throw
 SKILL_LIGHTNING_THROW_DESC	A high-range attack attacks one opponent, or a few standing next to one another.
-SKILL_SUMMON_LIGHTNING	 Lightning call
+SKILL_SUMMON_LIGHTNING	Summon Lightning
 SKILL_SUMMON_LIGHTNING_DESC	 Area attack, he has a chance of fainting his opponent.
-SKILL_LIGHTNING_CLAW	Thunder Claw
+SKILL_LIGHTNING_CLAW	Lightning Claw
 SKILL_LIGHTNING_CLAW_DESC	 It's triggering a chain reaction, attacking multiple targets.
 SKILL_CURE	 Treatment
 SKILL_CURE_DESC	 It immediately regenerates Life Points. Chance to remove negative effects. Absorption of injuries from monsters. Possible use on another player.
@@ -637,7 +637,7 @@ SKILL_DARK_ORB	The Dark Sphere
 SKILL_DARK_ORB_DESC	Long-distance attack on the enemy.
 SKILL_FINGER_STRIKE	 Finger impact
 SKILL_FINGER_STRIKE_DESC	An attack to bypass the enemy's defense.
-SKILL_DRAGON_SWIRL	Dragon Whirlpool
+SKILL_DRAGON_SWIRL	Dragon Swirl
 SKILL_DRAGON_SWIRL_DESC	He attacks all the opponents around him.
 SKILL_ENCHANTED_BLADE	The Magic Blade
 SKILL_ENCHANTED_BLADE_DESC	 Increases the physical damage and steals P.I. from the opponent. 
@@ -647,7 +647,7 @@ SKILL_ENCHANTED_ARMOR	The Magic Armor
 SKILL_ENCHANTED_ARMOR_DESC	 It increases defense and has a chance to reflect a physical blow.
 SKILL_DISPEL	Magic Distraction
 SKILL_DISPEL_DESC	 Removes all skills to support the opponent.
-SKILL_AMBUSH	Ambition
+SKILL_AMBUSH	Ambush
 SKILL_AMBUSH_DESC	 Area attack, the attack force can be increased by the ability to hide.
 SKILL_FAST_ATTACK	Quick Attack
 SKILL_FAST_ATTACK_DESC	Rapid area and teleporting attack. 
@@ -659,7 +659,7 @@ SKILL_POISON_CLOUD	 Poison Cloud
 SKILL_POISON_CLOUD_DESC	He has a chance of poisoning his opponent.
 SKILL_REPETITIVE_SHOT	 Repeated Shot
 SKILL_REPETITIVE_SHOT_DESC	 Shot a few shots in a row, chance of a piercing shot.
-SKILL_ARROW_SHOWER	Rain Shoot
+SKILL_ARROW_SHOWER	Arrow Shower
 SKILL_ARROW_SHOWER_DESC	 Throw a few shots into a few enemies.
 SKILL_FIRE_ARROW	Fire Arrow
 SKILL_FIRE_ARROW_DESC	 Area attack, arson risk.
@@ -686,7 +686,7 @@ SKILL_FISHMIND	Fishing Marble is active
 SKILL_SPRINT_AFFECT	 Traffic speed's much higher.
 AFFECT_HEAVEN_PROTECTION	The Celestial Shield
 AFFECT_DEBUFF_HEAVEN_PROTECTION	The Sky Shield can't be broadcast.
-AFFECT_FIRE_RAGE	Dragon Anger
+AFFECT_FIRE_RAGE	Dragon's Rage
 AFFECT_BLOODTHIRST	 Blood Thirst
 SKILL_GAMJI	Capture	
 SKILL_SWORD_AURA	Aura Sword
@@ -695,7 +695,7 @@ SKILL_WHIRLWIND	 Sword's vortex
 SKILL_WHIRLWIND_DESC	He attacks all the opponents around him.
 SKILL_BERSERK	Berserk
 SKILL_BERSERK_DESC	 Increases attack and movement rates and increases damage to opponents.
-SKILL_THREEWAY_CUT	Tripartite Cut
+SKILL_THREEWAY_CUT	Three-Way Cut
 SKILL_THREEWAY_CUT_DESC	 Three punches in a row.
 SKILL_CHARGE	 Charge
 SKILL_CHARGE_DESC	A quick attack with a chance to pass out.
@@ -740,7 +740,7 @@ SKILL_SINCHAK	SKILL_SINCHAK Not used anymore
 SKILL_SLEEP	Sleep	
 SKILL_SLOW	Slow	
 SKILL_STUN	Daze	
-SKILL_ROOT	 Ground
+SKILL_ROOT	Root
 SKILL_HEAL_ON_ATTACK	 Touch of Light
 SKILL_SUHO	Guard	
 SKILL_SUMMON_DESCRIPTION	Chance of the Evocation: %d%%	
@@ -844,7 +844,7 @@ TOOLTIP_APPLY_ITEM_DROP_BONUS	%d%% Chance to drop double the Items	SA
 TOOLTIP_APPLY_KILL_HP_RECOVER	%d%% Chance, to restore HP	SA
 TOOLTIP_APPLY_KILL_SP_RECOVER	%d%% Chance to restore SP	SA
 TOOLTIP_APPLY_MANA_BURN_PCT	%d%% chance to rob SP	SA
-TOOLTIP_APPLY_HIT_HP_RECOVERY	Life Thief +%d%%	SA
+TOOLTIP_APPLY_HIT_HP_RECOVERY	HP recovery on hit +%d%%	SA
 TOOLTIP_APPLY_MAX_HP_PCT	Max. HP +%d%%	SA
 TOOLTIP_APPLY_MAX_SP_PCT	Max. SP +%d%% 	SA
 TOOLTIP_APPLY_TERROR	The force of the enemy's attack -%d%% 	SA
@@ -900,7 +900,7 @@ TOOLTIP_CAST_SPEED	Casting Speed +%d%%	SA
 TOOLTIP_REAL_CAST_SPEED	The reduction of the charge of um. o %d%% 
 TOOLTIP_MAGIC_DAMAGE_BONUS	Magical Damage to Monsters +%d%% 
 TOOLTIP_MAGIC_DAMAGE_BONUS_PC	 Bonus Magical Damage +%d%% 
-TOOLTIP_MAGIC_BONUS_SP	 Bonus EP: %d 
+TOOLTIP_MAGIC_BONUS_SP	Bonus EP: %d
 TOOLTIP_CON	Vitality +%d	SA
 TOOLTIP_COSTUME_ATTR_BONUS	Costume bonus %d%% 	SA
 TOOLTIP_DEF_GRADE	Defence +%d	SA
@@ -942,7 +942,7 @@ TOOLTIP_ITEM_VERY_SLOW	Very slow
 TOOLTIP_ITEM_WEARABLE_JOB	[ Wearable ]
 TOOLTIP_LOTTERY_STEP_NUMBER	%d	
 TOOLTIP_LOTTO_NUMBER	Lucky Number: %d	
-TOOLTIP_MAGIC_ATTBONUS_PER	Magic attack +%d%%	SA
+TOOLTIP_MAGIC_ATTBONUS_PER	Magic Attack +%d%%	SA
 TOOLTIP_MAGIC_ATT_GRADE	Magical Attack Value +%d	SA
 TOOLTIP_MAGIC_DEF_GRADE	Magical Defence +%d	SA
 TOOLTIP_MALL_ATTBONUS	Attack Value +%d%%	SA
@@ -961,7 +961,7 @@ TOOLTIP_MALL_ITEMBONUS_P_STATIC	iCafe Chance of capturing Items plus %.1f%%	SA
 TOOLTIP_MALL_ITEMBONUS_STATIC	Doubles your chances of capturing items	SNA
 TOOLTIP_MALL_MARRIAGE_FAST	Lovepoints raise faster.	SNA
 TOOLTIP_MALL_SAFEBOX	Your Storeroom gets 2 storage rooms	SNA
-TOOLTIP_MALL_SHOP_PREMIUM	Premium Store	SNA
+TOOLTIP_MALL_SHOP_PREMIUM	Premium Shop	SNA
 TOOLTIP_MAX_HP	Max. HP +%d	SA
 TOOLTIP_MAX_HP_PCT	Max. HP +%d%%	SA
 TOOLTIP_MAX_SP	Max. SP +%d	SA
@@ -969,7 +969,7 @@ TOOLTIP_MAX_SP_PCT	Max. SP +%d%%	SA
 TOOLTIP_MAX_STAMINA	Max. Endurance +%d	SA
 TOOLTIP_MELEE_MAGIC_ATTBONUS_PER	Magic/melee attack +%d%%	SA
 TOOLTIP_MEMORIZED_POSITION	%s(%d, %d)	
-TOOLTIP_MEMORIZED_POSITION_ERROR	GPS ERROR(%d, %d)	
+TOOLTIP_MEMORIZED_POSITION_ERROR	Invalid saved location (%d, %d)	
 TOOLTIP_MOV_SPEED	Moving Speed %d%%	SA
 TOOLTIP_NECK	Necklace	
 TOOLTIP_NEED_ALL_SP	Needed SP: Max.	
@@ -1024,10 +1024,10 @@ TOOLTIP_POTION_TIME	Duration:
 TOOLTIP_POTION_GROUP	Group: %s
 TOOLTIP_POTION_GROUP_GENERAL_USE	General
 TOOLTIP_POTION_GROUP_BOOST	 Reinforcement (max. 5)
-TOOLTIP_POTION_GROUP_OFFENSIVE	 Offensive (max. 3)
+TOOLTIP_POTION_GROUP_OFFENSIVE	Offensive (max. 3)
 TOOLTIP_POTION_GROUP_DEFENSIVE	Defensive (max. 2)
 TOOLTIP_POTION_GROUP_FOOD	Food (max. 2)
-TOOLTIP_POTION_COOLDOWN	Re-use %s
+TOOLTIP_POTION_COOLDOWN	Reuse in %s
 TOOLTIP_REQUIREMENT_21_LEVEL	You must have reached Level 21.	
 TOOLTIP_REQUIREMENT_41_LEVEL	You must have reached Level 41.	
 TOOLTIP_REQUIREMENT_LEVEL	You must have reached Level %d.	
@@ -1064,7 +1064,7 @@ TOOLTIP_SKILL_DEFEND_BONUS	Resistance against Skill Damage %d%%	SA
 TOOLTIP_SKILL_DURATION	Duration: %d Sek.	
 TOOLTIP_SKILL_FORGET_BOOK_NAME	Band of Oblivion	
 TOOLTIP_SKILL_LEVEL	Current Level: %d	
-TOOLTIP_SKILL_LEVEL_MASTER	Current Level: %d (Master)	
+TOOLTIP_SKILL_LEVEL_MASTER	Current level: %d (Master)	
 TOOLTIP_SKILL_LEVEL_WITH_MAX	Current Level: %d (Max. %d)	
 TOOLTIP_SOCKET_EMPTY	Empty	
 TOOLTIP_SOCKET_REFINABLE_ITEM	[Item with Socket]	
@@ -1133,14 +1133,14 @@ SHOP_LOAD_CONFIG_QUESTION1_2	Do you want to restore the last setting of the stor
 SHOP_LOAD_CONFIG_QUESTION2_1	 Note: If items are changed in the equipment,
 SHOP_LOAD_CONFIG_QUESTION2_2	the store may have incorrect items. Continue?
 MALL_HP_BONUS_NAME	The Life of the Dragon God
-MALL_ATT_BONUS_NAME	 Attack of the Dragon God
+MALL_ATT_BONUS_NAME	Dragon God
 MALL_IQ_BONUS_NAME	The Intelligence of the Dragon God
 MALL_DEF_BONUS_NAME	The Defense of the Dragon God
 MALL_CRIT_BONUS_NAME	The Hand of Criticism
 MALL_PENET_BONUS_NAME	The Heart Hand
 MALL_EXP_BONUS_NAME	The Mystery of Wisdom
-TOOLTIP_POLYMORPH	 Polymorphia
-TOOLTIP_DELETE_AFFECT	 ?? Eshortcut/mright ?? e - remove effect
+TOOLTIP_POLYMORPH	Polymorph
+TOOLTIP_DELETE_AFFECT	|Eshortcut/mright|e Remove effect
 TOOLTIP_POINT_POLYMORPH	 Transformation into %s
 TOOLTIP_POINT_ATT_BONUS	 Attack +%d%%
 AFFECT_INFINITE	The effect never ends.
@@ -1152,67 +1152,67 @@ MASS_SELL_WARNING_ATTRIBUTE	A bonus item detected, continue?
 FISHING_GAME_TUTORIAL_QUESTION1	 Congratulations! Do you want to show a guide
 FISHING_GAME_TUTORIAL_QUESTION2	You're going to try to catch it again?
 TOOLTIP_ABSORB	 Absorption %d  rev.
-ITEMSHOP_NO_DESCRIPTION	Drive your mouse onto the object to see the description.
-ITEMSHOP_SEARCH_PLACEHOLDER	Search for items throughout the store
-ITEMSHOP_CATEGORY_ADD_COINS	 Charge the SM!
+ITEMSHOP_NO_DESCRIPTION	Hover over an item to read its description.
+ITEMSHOP_SEARCH_PLACEHOLDER	Search the Item Shop
+ITEMSHOP_CATEGORY_ADD_COINS	Get Dragon Coins
 ITEMSHOP_CATEGORY_SUBSCRIPTION	Premium Account
-ITEMSHOP_CATEGORY_TIMED	Flash offers
-ITEMSHOP_CATEGORY_FEATURED	 Recommended
-ITEMSHOP_CATEGORY_HAIR	 Hairdressing
-ITEMSHOP_CATEGORY_BOOSTERS	 Mixtures
-ITEMSHOP_CATEGORY_SCROLLS_AND_BOOKS	 Scrolls and books
-ITEMSHOP_CATEGORY_EQUIPMENT	 Equipment
-ITEMSHOP_CATEGORY_MARRIAGE	 Marriage
-ITEMSHOP_CATEGORY_VIP	VIPs
-ITEMSHOP_CATEGORY_DRAGON_MARK	Dragon Signs
-ITEMSHOP_CATEGORY_REFINE	 Processing
-ITEMSHOP_CATEGORY_DRAGON_VOUCHERS	 SM Buyers
+ITEMSHOP_CATEGORY_TIMED	Limited-Time Offers
+ITEMSHOP_CATEGORY_FEATURED	Featured
+ITEMSHOP_CATEGORY_HAIR	Hairstyles
+ITEMSHOP_CATEGORY_BOOSTERS	Boosters
+ITEMSHOP_CATEGORY_SCROLLS_AND_BOOKS	Scrolls and Books
+ITEMSHOP_CATEGORY_EQUIPMENT	Equipment
+ITEMSHOP_CATEGORY_MARRIAGE	Marriage
+ITEMSHOP_CATEGORY_VIP	VIP
+ITEMSHOP_CATEGORY_DRAGON_MARK	Dragon Marks
+ITEMSHOP_CATEGORY_REFINE	Upgrading
+ITEMSHOP_CATEGORY_DRAGON_VOUCHERS	Voucher Coupons
 ITEMSHOP_EVENT_HAPPYHOUR	Happy Hour
-ITEMSHOP_CHECK	 Check
-ITEMSHOP_SUBSCRIPTION_ITEM_DESCRIPTION	 Check the offer |cffffb62ePremium accounts|r,[ENTER] It's the best choice for most players.
-ITEMSHOP_TIME_EVENT_ITEM_DESCRIPTION	 Use |cff2b80ff instant offers|r![ENTER]The auctions shall last no later than |cff2b80ff%s|r[ENTER]Or until the supplies are exhausted.
-ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION	 It's happening now. |cffe093f5Happy Hour|rAs part of the event[ENTER]you get the charge when you charge |cffe093f5+%d%%|r More SM![ENTER] Event continues to |cffe093f5%s|r.
-ITEMSHOP_SEARCH_DRAGON_VOUCHER_DESC	You can quickly search all[ENTER] SM coupons on the player market.[ENTER] See where you can buy a coupon.
-ITEMSHOP_SEARCH_DRAGON_VOUCHER_TITLE	 Find the SM Coupons!
-ITEMSHOP_TIME_ITEM_EVENT_END	Auction completed
-ITEMSHOP_TIME_ACCOUNT_LIMIT	|cff0084ffLimit %d  purchases in the account.|r
-ITEMSHOP_TIME_PROGRESS_TOOLTIP	 Remaining %d%%  deposit.
+ITEMSHOP_CHECK	Check
+ITEMSHOP_SUBSCRIPTION_ITEM_DESCRIPTION	Explore the benefits of the |cffffb62ePremium Account|r.
+ITEMSHOP_TIME_EVENT_ITEM_DESCRIPTION	Explore |cff2b80fflimited-time offers|r.[ENTER]Available until |cff2b80ff%s|r[ENTER]or while supplies last.
+ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION	|cffe093f5Happy Hour|r is live.[ENTER]Get |cffe093f5+%d%%|r extra DC when you add funds.[ENTER]The event ends at |cffe093f5%s|r.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_DESC	Search player shops for available Dragon Coin vouchers.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_TITLE	Find Dragon Coin Vouchers
+ITEMSHOP_TIME_ITEM_EVENT_END	Offer ended
+ITEMSHOP_TIME_ACCOUNT_LIMIT	|cff0084ffPurchase limit per account: %d.|r
+ITEMSHOP_TIME_PROGRESS_TOOLTIP	%d%% of stock remaining
 OPEN_URL_INFO	Opens a link to the website.
-SUBSCRIPTION_PRES_TITLE1	 What is Premium Account?
-SUBSCRIPTION_PRES_TITLE2	 What benefits do I get?
-SUBSCRIPTION_PRES_DESC1	This is a way to regularly support the project, as well as the best package for the player,[ENTER]with the best price to the value you will receive, when you join premium players.
-SUBSCRIPTION_PRES_DESC2	The most important bonuses are:
-SUBSCRIPTION_PRES_DESC3	In addition, you will receive %d  other benefits.[ENTER](Invade the icon with your mouse to see the description)
-SUBSCRIPTION_PRES_DESC4	All this for 50 PLN per month!
-SUBSCRIPTION_BENEFIT_EXP	50% more experience
-SUBSCRIPTION_BENEFIT_DROP	Double chance of dropping items
-SUBSCRIPTION_BENEFIT_GOLD	Double chance for Yang's drop.
-SUBSCRIPTION_BENEFIT_CHANNEL	Access to Premium Channel[ENTER] It is possible to teleport your spouse to the Premium channel.
-SUBSCRIPTION_BENEFIT_PASSAGE	Free access to the V2 Spiders' dungeon.
-SUBSCRIPTION_BENEFIT_DEPOSIT	An additional 45 slots in the warehouse.
+SUBSCRIPTION_PRES_TITLE1	What is Premium?
+SUBSCRIPTION_PRES_TITLE2	What benefits do I get?
+SUBSCRIPTION_PRES_DESC1	A Premium Account includes the benefits below and helps support the game.
+SUBSCRIPTION_PRES_DESC2	Main benefits:
+SUBSCRIPTION_PRES_DESC3	Get %d additional benefits.[ENTER]Hover over an icon for details.
+SUBSCRIPTION_PRES_DESC4	50 PLN per month.
+SUBSCRIPTION_BENEFIT_EXP	50% more EXP
+SUBSCRIPTION_BENEFIT_DROP	Double the chance of item drops.
+SUBSCRIPTION_BENEFIT_GOLD	Double the chance of Yang drops.
+SUBSCRIPTION_BENEFIT_CHANNEL	Access the Premium channel.[ENTER]You can teleport your spouse to this channel.
+SUBSCRIPTION_BENEFIT_PASSAGE	Free access to Spider Dungeon Floor 2.
+SUBSCRIPTION_BENEFIT_DEPOSIT	45 extra storage slots.
 SUBSCRIPTION_BENEFIT_PICKUP	Automatically collects Yang.
-SUBSCRIPTION_BENEFIT_FISH	An additional chance to successfully fish.
-SUBSCRIPTION_BENEFIT_LOVE	Double regeneration of love points.
-SUBSCRIPTION_BENEFIT_EMOTION	Emotionalness is possible
-SUBSCRIPTION_BENEFIT_SHOP	 Additional 20 slots in the store[ENTER]The possibility of publishing the store up to 48h[ENTER] Editing the open store name[ENTER]He's missing the free-to-use store limit on the channel.
-SUBSCRIPTION_BENEFIT_ITEM_VIEW	The ability to send previews of items on chat.
-SUBSCRIPTION_BENEFIT_ONLY_SUB	 Only available for Premium
-SUBSCRIPTION_BUTTON	 Buy!
-ITEMSHOP_TASKBAR_TOOLTIP	 ItemShop
-ITEMSHOP_NO_AUCTIONS	 There are currently no instant offers.
-ITEMSHOP_BUY_BUTTON	 Buy %d (%s)
-ITEMSHOP_CONFIM_BUY	Do you want to buy %s (piece. %d ) for %s?
+SUBSCRIPTION_BENEFIT_FISH	Improves your chance of catching fish.
+SUBSCRIPTION_BENEFIT_LOVE	Love Points regenerate twice as fast.
+SUBSCRIPTION_BENEFIT_EMOTION	Unlocks additional emotes.
+SUBSCRIPTION_BENEFIT_SHOP	20 extra shop slots.[ENTER]List items for up to 48 hours.[ENTER]Rename your open shop.[ENTER]Exemption from the channel limit for free shops.
+SUBSCRIPTION_BENEFIT_ITEM_VIEW	Share item previews in chat.
+SUBSCRIPTION_BENEFIT_ONLY_SUB	Available with Premium only.
+SUBSCRIPTION_BUTTON	Buy Premium
+ITEMSHOP_TASKBAR_TOOLTIP	Item Shop
+ITEMSHOP_NO_AUCTIONS	There are no limited-time offers right now.
+ITEMSHOP_BUY_BUTTON	Buy %d (%s)
+ITEMSHOP_CONFIM_BUY	Buy %s ×%d for %s?
 TOOLTIP_ANTIFLAG_MYSHOP	Unable to trade in a store.
 TOOLTIP_ANTIFLAG_GIVE	Unable to pass on to other players.
 TOOLTIP_ANTIFLAG_NO_TRADE	Unable to trade with players.
-ITEMSHOP_TIME_AUCTION_START	 It starts behind %s
-ITEMSHOP_TIME_AUCTION_END	End of story. %s
-ITEMSHOP_MIN_LEVEL	 Required level to purchase: %d
+ITEMSHOP_TIME_AUCTION_START	Starts in %s
+ITEMSHOP_TIME_AUCTION_END	Ends in %s
+ITEMSHOP_MIN_LEVEL	Required level: %d
 SAVED_POSITION_TOOLTIP_INFO	 Preview of the saved location:
 SAVED_POSITION_MAP_PREVIEW_UNAVAILABLE	 Preview not available.
 TOOLTIP_REFINE_BONUS_ITEM_TYPE	 Subject type: %s
 REFINE_BONUS_ITEM_ALL	 Each
-REFINE_BONUS_ITEM_ARMOR	Armour, Shield, Helmet
+REFINE_BONUS_ITEM_ARMOR	Armor, shield, helmet
 REFINE_BONUS_ITEM_WEAPON	 Weapons
 REFINE_BONUS_ITEM_JEWELRY	 Jewelry
 REFINE_BONUS_USE_LEVEL	Max. level of the subject: %d
@@ -1221,7 +1221,7 @@ REFINE_BONUS_NO_GOLD	No costs, Yang.
 REFINE_BONUS_NO_ITEM	No improvements required.
 REFINE_BONUS_100_CHANCE	100% sAn improvement risk.
 FAST_STAT_ADD_TITLE	Quick handing of statistics
-TOOLTIP_FAST_STAT_ADD	 ?? Eshortcut/ctrl ?? e +  ?? Eshortcut/mleft ?? e - quick hand of statistics
+TOOLTIP_FAST_STAT_ADD	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Add stat points quickly
 CHANNEL_SWITCH_PREMIUM_ERROR	The specified channel is only available for Premium accounts.
 TOOLTIP_ARROW_DAMAGE_BONUS	 Attack value: %d
 TOOLTIP_ARROW_DAMAGE_REDUCTION	Max. damage reduction: %d%% (monsters) %d%%)
@@ -1237,32 +1237,32 @@ CRAFTING_ITEM_NOT_AVAILABLE	 Subject is unavailable.
 TOOLTIP_AFFECT_TEMPLE	The curse of the Temple; your mind is dulled by what; you are greatly losing your combat abilities.
 TOOLTIP_AFFECT_DEVILTOWER_DAMAGE	 Burning Darkness;The skin burns and breaks under the influence of dark energy; exposing you to greater injury.
 WHISPER_ANOTHER_EMPIRE_WARNING	The player is from another kingdom, without knowledge of the other language you will not communicate.
-HERB_CRAFT_CATEGORY_BOOST	Intensifiers
-HERB_CRAFT_CATEGORY_OFFENSIVE	 Offensive
+HERB_CRAFT_CATEGORY_BOOST	Boosters
+HERB_CRAFT_CATEGORY_OFFENSIVE	Offensive
 HERB_CRAFT_CATEGORY_DEFENSIVE	Defensive
 TOOLTIP_POTION_ST	 Strength Mixure
 TOOLTIP_POTION_HT	The Vityals Mix
-TOOLTIP_POTION_DX	A Mix of Skills
+TOOLTIP_POTION_DX	Dexterity Mixture
 TOOLTIP_POTION_IQ	 Intelligence Mix
 TOOLTIP_POTION_CRIT	A Critical Blow Mix
 TOOLTIP_POTION_PENET	The Scissor Scissor Mix
-TOOLTIP_POTION_RESIST_MAGIC	Magic Defense Mix
-TOOLTIP_POTION_MAX_HP	The Life Mix
+TOOLTIP_POTION_RESIST_MAGIC	Magic Defense Mixture
+TOOLTIP_POTION_MAX_HP	Vitality Mixture
 TOOLTIP_POTION_MAGIC_ATT_MOB	The Magic Force Mix
 TOOLTIP_POTION_ATT_GRADE	 Attack Mix
 TOOLTIP_POTION_DEF_GRADE	 Defence potion
-TOOLTIP_POTION_CAST_SPEED	The Speed of the Spell
-TOOLTIP_POTION_SKILL_DURATION	Durability Mix
+TOOLTIP_POTION_CAST_SPEED	Casting Speed Mixture
+TOOLTIP_POTION_SKILL_DURATION	Skill Duration Mixture
 TOOLTIP_POTION_HP_REGEN	The Life Regeneration Mix
 TOOLTIP_POTION_SP_REGEN	 Energy Regeneration Mix
 TOOLTIP_POTION_ST_REGEN	The Stamine Regeneration Mix
 TOOLTIP_POTION_ATTBONUS_HUMAN	Slayer's Mixture
 TOOLTIP_POTION_SKILL_DAMAGE_BONUS	The Power Mix
-TOOLTIP_POTION_RESIST_HUMAN	Dragon Slice Mix
+TOOLTIP_POTION_RESIST_HUMAN	Human Resistance Mixture
 TOOLTIP_POTION_SKILL_DEFEND	Insensitive Solution
-TOOLTIP_POTION_NORMAL_HIT_DEFEND	Immunity Mix
+TOOLTIP_POTION_NORMAL_HIT_DEFEND	Normal Hit Defense Mixture
 TOOLTIP_POTION_RESIST_NORMAL_DAMAGE	 Physical Resistance Mix
-TOOLTIP_POTION_LEARN	 Genius Mix
+TOOLTIP_POTION_LEARN	Learning Mixture
 TOOLTIP_POTION_NO_FAIL_TIME	You don't need rest in case of a failed science.
 TOOLTIP_POTION_NO_EXP	You're not getting experience.
 TOOLTIP_POTION_COLLECT_NO_FAIL_TIME	A biologist doesn't need time to analyze a sample of poor quality.
@@ -1292,23 +1292,23 @@ CONFIG_FONT_OPTION1	Small
 CONFIG_FONT_OPTION2	Medium
 CONFIG_FONT_OPTION3	Large
 PARAGRAPH	§
-CREDENTIALS_FILL	 Enter login and password to save them.
+CREDENTIALS_FILL	Enter your account name and password before saving.
 NAME_PROFANE_WORDS	The name contains prohibited words.
 SKILL_ASSASSIN_BLOODTHIRST	 Blood Thirst
 SKILL_ASSASSIN_BLOODTHIRST_DESC	 It activates after the attack with the ambush into a monster, increasing the force of the attack from daggers to monsters.
 SKILL_SHAMAN_HEAVEN_PROTECTION	The Celestial Shield
 SKILL_SHAMAN_HEAVEN_PROTECTION_DESC	 Activates with the use of um. Treatment. Absorbs injuries from monsters.
-SKILL_SHAMAN_FIRE_RAGE	Dragon Anger
+SKILL_SHAMAN_FIRE_RAGE	Dragon's Rage
 SKILL_SHAMAN_FIRE_RAGE_DESC	 Activates together with the use of the um. Dragon Skirt. Increases the strength of physical attack.
 INTRO_CREATE_ACTIVE_SKILLS_TITLE	 Active Skills
 INTRO_CREATE_OTHER	 Other
 ASSASSIN_ARCHER_DESCRIPTION	He can shoot at several targets at once.
 SHAMAN_DESCRIPTION	 Usage premium um. buffing on yourself.
 PLAYER_STATS_MONSTER	 Monsters killed
-PLAYER_STATS_BOSS	Defeat Bosses
-PLAYER_STATS_MINIBOSS	Defeat minibosses
+PLAYER_STATS_BOSS	Bosses defeated
+PLAYER_STATS_MINIBOSS	Minibosses defeated
 PLAYER_STATS_DUNGEON	Dungeons completed
-PLAYER_STATS_EMPIRE	Defeat players (opposite king.)
+PLAYER_STATS_EMPIRE	Players defeated from other kingdoms
 PLAYER_STATS_DUEL	 Matches Wins
 PLAYER_STATS_STONE	The Destroyed Gems of Metin
 PLAYER_STATS_MINING	Ores and their roots
@@ -1327,8 +1327,8 @@ PLAYER_STATS_REFINE_SUCCESS	 Successful improvements
 PLAYER_STATS_REFINE_FAIL_SMITH	 Burnt items at the Blacksmith's.
 PLAYER_STATS_QUESTBOOK	Quest books completed
 FLOATING_TEXT_END_AFFECT	The effect has passed: %s
-MINIMAP_STRECH	 Zoom
-MINIMAP_SHRINK	 Decrease
+MINIMAP_STRECH	Zoom in
+MINIMAP_SHRINK	Zoom out
 CHANNEL_STATUS_OFFLINE	 OFF
 CHANNEL_STATUS_RECOMMENDED	NORM
 CHANNEL_STATUS_BUSY	BUSY
@@ -1339,30 +1339,30 @@ MYSHOP_REOPEN_INPUT_PLACEHOLDER	Store name
 SHOP_EXPIRE_NOTIFY_GUEST	The store was closed or expired.
 SHOP_HAS_BEEN_EDITED	The store's offer was edited.
 PLAYER_SHOP_TITLE	Player Store %s
-QUICK_ADD_TO_MYSHOP	 ?? Eshortcut/mright ?? e - add to the store.
-QUICK_REMOVE_FROM_MYSHOP	Eshortcut/mleft ?? e - remove from the store.
-QUICK_EDIT_MYSHOP	Eshortcut/mright ?? e - edit the price.
-QUICK_EDIT_MYSHOP_SIMILAR	 ?? Eshortcut/ctrl ?? e +  ?? Eshortcut/mright ?? e - edit the price of similar.
-QUICK_BUY_SHOP	 ?? Eshortcut/mleft ?? e or  ?? Eshortcut/mright ?? e - buy the item.
-QUICK_BUY_ALL_SIMILAR	 ?? Eshortcut/ctrl ?? e +  ?? Eshortcut/mleft ?? e - buy all similar.
+QUICK_ADD_TO_MYSHOP	|Eshortcut/mright|e Add to shop
+QUICK_REMOVE_FROM_MYSHOP	|Eshortcut/mleft|e Remove from shop
+QUICK_EDIT_MYSHOP	|Eshortcut/mright|e Edit price
+QUICK_EDIT_MYSHOP_SIMILAR	|Eshortcut/ctrl|e + |Eshortcut/mright|e Change prices of matching items
+QUICK_BUY_SHOP	|Eshortcut/mleft|e or |Eshortcut/mright|e Buy item
+QUICK_BUY_ALL_SIMILAR	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Buy all matching items
 OFFLINE_SHOP_ESTIMATED_REVENUE	Net expected earnings:
 TOO_HIGH_SHOP_VALUE	The value of the store exceeds 2 billion Yang.
-FIRST_SHOUT_TIP	The WOLAJ chat only see players from your kingdom.[ENTER]Global chat is commercial chat (write |cffffd000@|r message)[ENTER] [ENTER] Attention![ENTER]The commercial chat is only for commercial offers.[ENTER] Other messages may be punished with a temporary chat blockade.
+FIRST_SHOUT_TIP	Shout is visible to players in your kingdom.[ENTER]Use |cffffd000@|r followed by your message for the global trade chat.[ENTER] [ENTER]Trade chat is for trade offers only.[ENTER]Other messages may result in a temporary chat restriction.
 TOOLTIP_TIPS_SPLIT_ITEM	{} + {}  separate objects.
-CHEQUE_SYSTEM_UNIT_CHEQUE	 Out
+CHEQUE_SYSTEM_UNIT_CHEQUE	Won
 CHEQUE_SYSTEM_UNIT_YANG	Yang
-CHEQUE_SYSTEM_CHEQUE	%s  Out
+CHEQUE_SYSTEM_CHEQUE	%s Won
 CHEQUE_SYSTEM_UNIT_WON	 Out
 TOOLTIP_FAST_PICKUP	Collect items from the ground 500% faster.
 HIDE_INTERFACE_TIP	 CTRL+TAB - Restore interface.
-ATTRIBUTE_LIST_OFFENSIVE	 Offensive
+ATTRIBUTE_LIST_OFFENSIVE	Offense
 ATTRIBUTE_LIST_OFFENSIVE_PLAYER	 Offensive (against the Players)
-ATTRIBUTE_LIST_OFFENSIVE_MONSTER	 Offensive (against Monsters)
-ATTRIBUTE_LIST_DEFENSIVE	Defensive
+ATTRIBUTE_LIST_OFFENSIVE_MONSTER	Offense against monsters
+ATTRIBUTE_LIST_DEFENSIVE	Defense
 ATTRIBUTE_LIST_DEFENSIVE_PLAYER	Defensive (against the Players)
-ATTRIBUTE_LIST_DEFENSIVE_MONSTER	Defensive (against Monsters)
+ATTRIBUTE_LIST_DEFENSIVE_MONSTER	Defense against monsters
 ATTRIBUTE_LIST_OTHER	 Other
-TOOLTIP_DEF_GRADE_CHARACTER_WINDOW	 Base Defense: %d (+%d%%  strengthening)
+TOOLTIP_DEF_GRADE_CHARACTER_WINDOW	Base defense: %d (+%d%% boost)
 CANNOT_SELL_ITEM_HERE	The dealer is not interested in this subject.
 SPECIAL_SHOP_LIMIT_LEVEL	 Required level to purchase: %d
 SPECIAL_SHOP_LIMIT_REPUTATION	Reputation required: %s
@@ -1370,7 +1370,7 @@ SPECIAL_SHOP_REQ_ITEMS	 Required items:
 REPUTATION_DESERT	Sons of the Desert
 REPUTATION_ORC_VALLEY	Royal Guards
 REPUTATION_SNAKE	Green Fangs
-REPUTATION_RANK0	 Neutral
+REPUTATION_RANK0	Neutral
 REPUTATION_RANK1	 Friendly
 REPUTATION_RANK2	 Respected
 REPUTATION_RANK3	Allied
@@ -1382,7 +1382,7 @@ POTION_RECHARGE_WRONG_ITEM	You can't add this item.
 POTION_RECHARGE_FIRST_AUTOPOTION	First add the potion.
 POTION_RECHARGE_NO_SLOTS	All the potions have been taken.
 POTION_RECHARGE_TOOLTIP	The potion is empty, go to Alchemist.
-SAVE_ACCOUNT_LOAD_SHORTCUT_TOOLTIP	|cfff0b324F%d|r - quick login.
+SAVE_ACCOUNT_LOAD_SHORTCUT_TOOLTIP	Quick login (|cfff0b324F%d|r)
 SPECIAL_SHOP_UPDATE_POPUP	The store's offer has changed.
 OFFLINE_SHOP_CANNOT_PLACE_ITEM_ON_ITEM	You can't put the subject on another subject.
 FISHING_POOL_BONUS	 Fishing pool bonus +%d
@@ -1392,53 +1392,53 @@ MAINTENANCE_DIALOG_DURATION	 Duration envisaged: |cffffaa21%s|r
 MAINTENANCE_WHISPER	The provision of a service interruption from one hour %s Duration %s.
 CAPTCHA_LEFT_LABEL	The remaining trials were: %d
 CAPTCHA_TIME_LABEL	The remaining: %s  seconds
-WHISPER_BAN	 Lock
-WHISPER_UNBAN	Unlock
+WHISPER_BAN	Block
+WHISPER_UNBAN	Unblock
 TOOLTIP_OPEN_SHOP_REQ_LEVEL	15th level required.
 TOOLTIP_OPEN_SHOP_REQ_MONSTER	800 monsters to be killed are required.
 TOOLTIP_ESCAPE_OPTION	 Use it when you're locked in the textures.
-TOOLTIP_SPRINT	 ?? Eshortcut/shift ?? e - activate
+TOOLTIP_SPRINT	|Eshortcut/shift|e Sprint
 CHANNEL_99	Special channel
 EXIT_GUILD_WAR_ASK	Do you want to leave the guild war?
 SHOP_SEARCH_CATEGORY_BOOKS	 Books
 SHOP_SEARCH_CATEGORY_REFINE	 Improvements
-SHOP_SEARCH_CATEGORY_DRAGON_VOCHER	 SM/Premium vouchers
+SHOP_SEARCH_CATEGORY_DRAGON_VOCHER	DC and premium vouchers
 SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_BODY	 Body Warrior
 SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_MENTAL	The Warrior of Mind
-SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER	 Ninja Blade
-SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER	 Ninja Arc
-SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_WP	Sura Master of Arms
-SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_BM	Sura Black Magic
-SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_DRAGON	Shaman Dragon
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER	Dagger Ninja
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER	Archery Ninja
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_WP	Weapon Sura
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_BM	Black Magic Sura
+SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_DRAGON	Dragon Shaman
 SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_HEALER	Shaman Treatment
 SHOP_SEARCH_CATEGORY_PASSIVE_SKILLS	The Book of Um. Passive
-SHOP_SEARCH_CATEGORY_SOUL_STONE	 Soulstones
+SHOP_SEARCH_CATEGORY_SOUL_STONE	Soul Stones
 SHOP_SEARCH_CATEGORY_REFINE_M1	M1
 SHOP_SEARCH_CATEGORY_REFINE_OATH	 Sweared
 SHOP_SEARCH_CATEGORY_REFINE_M2	M2
-SHOP_SEARCH_CATEGORY_REFINE_ORC	Valley
+SHOP_SEARCH_CATEGORY_REFINE_ORC	Orc Valley
 SHOP_SEARCH_CATEGORY_REFINE_DESERT1	 Desert I
-SHOP_SEARCH_CATEGORY_REFINE_DESERT2	 Desert II
+SHOP_SEARCH_CATEGORY_REFINE_DESERT2	Desert II
 SHOP_SEARCH_CATEGORY_REFINE_MOUNTAIN	Sohan
 SHOP_SEARCH_CATEGORY_REFINE_HWANG	Hwang
 SHOP_SEARCH_CATEGORY_REFINE_END	High Level
 SHOP_SEARCH_CATEGORY_REFINE_SPECIAL	Special
 SHOP_SEARCH_CATEGORY_REFINE_PEARL	Pearls
-SHOP_SEARCH_CATEGORY_HERBALISM	 Herbal
+SHOP_SEARCH_CATEGORY_HERBALISM	Herbalism
 SHOP_SEARCH_SUB_CATEGORY_HERBS_PRIMARY	 Basic Herbs
 SHOP_SEARCH_SUB_CATEGORY_HERBS_SPECIAL	Special Herbs
 SHOP_SEARCH_SUB_CATEGORY_POTION_NORMAL	 Simple Mixing
 SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE1	 Offensive juices
 SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE2	 Offensive waters
-SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3	 Offensive Rosy
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3	Offensive elixirs
 SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE1	Defensive juices
 SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE2	 Defense waters
-SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE3	Defensive Rosy
+SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE3	Defensive elixirs
 SHOP_SEARCH_SUB_CATEGORY_POTION_POWER1	Intensifier juices
 SHOP_SEARCH_SUB_CATEGORY_POTION_POWER2	Amplification waters
-SHOP_SEARCH_SUB_CATEGORY_POTION_POWER3	Intensification Rosy
+SHOP_SEARCH_SUB_CATEGORY_POTION_POWER3	Boosting elixirs
 SHOP_SEARCH_SUB_CATEGORY_POTION_OTHER	 Other Mixes
-SHOP_SEARCH_SUB_CATEGORY_AUTOPOTION	Autopots
+SHOP_SEARCH_SUB_CATEGORY_AUTOPOTION	Auto potions
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OFFENSIVE	 Offensive recipes
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_DEFENSIVE	Defensive recipes
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_POWER	Amplifying recipes
@@ -1452,8 +1452,8 @@ SHOP_SEARCH_CATEGORY_HORSE	 Horses
 SHOP_SEARCH_SUB_CATEGORY_HORSE_LEARN	 Training
 SHOP_SEARCH_SUB_CATEGORY_HORSE_OTHER	 Other
 SHOP_SEARCH_CATEGORY_MINING	 Mining
-SHOP_SEARCH_SUB_CATEGORY_MINING_ORE	 Rudy
-SHOP_SEARCH_SUB_CATEGORY_MINING_SMELT	Melts
+SHOP_SEARCH_SUB_CATEGORY_MINING_ORE	Ores
+SHOP_SEARCH_SUB_CATEGORY_MINING_SMELT	Refined ores
 SHOP_SEARCH_CATEGORY_POLYMARBLE	Marbles of Polymorphia
 SHOP_SEARCH_CATEGORY_SPECIAL_ITEMS	Special items
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_REFINE	 Processing
@@ -1464,13 +1464,13 @@ SHOP_SEARCH_SUB_CATEGORY_SPECIAL_OTHER	 Other
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_VOUCHER	Coupons
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_QUEST	 Missions
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_LOOTBOX	 Boxes and Keys
-SHOP_SEARCH_SUB_CATEGORY_ARMOR1	Armoured
-SHOP_SEARCH_SUB_CATEGORY_ARMOR2	 Shields
-SHOP_SEARCH_SUB_CATEGORY_ARMOR3	 Helmets
+SHOP_SEARCH_SUB_CATEGORY_ARMOR1	Armor
+SHOP_SEARCH_SUB_CATEGORY_ARMOR2	Shields
+SHOP_SEARCH_SUB_CATEGORY_ARMOR3	Helmets
 SHOP_SEARCH_SUB_CATEGORY_WEAPON1	One-handed
 SHOP_SEARCH_SUB_CATEGORY_WEAPON2	Two-handed
-SHOP_SEARCH_SUB_CATEGORY_WEAPON3	Shafts
-SHOP_SEARCH_SUB_CATEGORY_WEAPON4	 Bows
+SHOP_SEARCH_SUB_CATEGORY_WEAPON3	Two-handed weapons
+SHOP_SEARCH_SUB_CATEGORY_WEAPON4	Bows
 SHOP_SEARCH_SUB_CATEGORY_WEAPON5	Bells
 SHOP_SEARCH_SUB_CATEGORY_WEAPON6	Wind-up fans
 SHOP_SEARCH_SUB_CATEGORY_JEWELRY1	 Earrings
@@ -1488,14 +1488,14 @@ SHOP_SEARCH_CATEGORY_JEWELRY	 Jewelry
 SHOP_SEARCH_CATEGORY_JEWELRY_INFO	Search for jewelry and shoes.
 SHOP_SEARCH_CATEGORY_QUEST	 Missions
 SHOP_SERACH_SUB_QUEST_BIOLOGIST	Biologic Research
-HORSE_INVENTORY_UNLOCK_INFO	 Meet the requirements to unlock additional spaces.
-HORSE_INVENTORY_UNLOCK_LEVEL_REQ	 Required %d  Horse riding level
-HORSE_INVENTORY_LOCKED	 Reach 1 level of riding[ENTER]And talk to Stable.
+HORSE_INVENTORY_UNLOCK_INFO	Meet these requirements to unlock more slots.
+HORSE_INVENTORY_UNLOCK_LEVEL_REQ	Required horse level: %d
+HORSE_INVENTORY_LOCKED	Reach riding level 1[ENTER]then talk to the Stable Boy.
 AUTOSTACK_INVENTORY	All possible objects in the equipment are connected.
 CRAFTING_ATTR_CHANGER_INFO	 Look out![ENTER]The price of making changes is variable.[ENTER] Its price depends on the current state of the economy[ENTER]and is constantly monitored by the administration.
 ITEMSHOP_USE_VOUCHER_PLACEHOLDER	 Enter code...
-ITEMSHOP_CATEGORY_USE_VOUCHER	 Use voucher
-ITEMSHOP_USE_VOUCHER	 Use
+ITEMSHOP_CATEGORY_USE_VOUCHER	Redeem Voucher
+ITEMSHOP_USE_VOUCHER	Use
 USE_VOUCHER_SUCCESS	The coupon was successfully used!
 USE_VOUCHER_NO_CODE	 Invalid code.
 USE_VOUCHER_ALREADY_USED	The code's already been used.
@@ -1503,8 +1503,8 @@ USE_VOUCHER_TRY_AGAIN_LATER	 Try it later.
 SHOP_EDIT_MODE_ON	Store editing mode enabled.
 SHOP_EDIT_MODE_OFF	Store editing mode has been disabled.
 REPORT_PLAYER_REASON_HACK	 Other hacks/cheats
-REPORT_PLAYER_REASON_BOT	 Bot
-REPORT_PLAYER_REASON_FISHBOT	 Fishbot
+REPORT_PLAYER_REASON_BOT	Bot
+REPORT_PLAYER_REASON_FISHBOT	Fishing bot
 REPORT_PLAYER_REASON_INSULT	Challenges
 REPORT_PLAYER_SELECT_REASON	 Select the reason for the application.
 REPORT_DONE	 Thank you for your call!
@@ -1545,3 +1545,4 @@ UI_DEF_FONT_SMALL	Tahoma:9
 AERVYRON_TOOLTIP_VNUM	Item ID: %d
 AERVYRON_TOOLTIP_TYPE	Type: %d / %d
 AERVYRON_TOOLTIP_SOCKET	Sockets: %s
+AERVYRON_CREDENTIALS_INVALID	This saved account could not be read. Delete the entry and save the account again.

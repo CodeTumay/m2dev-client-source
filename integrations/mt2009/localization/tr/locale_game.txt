@@ -158,7 +158,7 @@ EXCHANGE_TITLE	Ticaretle Ticaretle Ticaret %s
 EXCHANGE_TITLE_LEVEL	 Ticaretle Ticaretle Ticaret %s (%d)
 FISHING_FAILURE	Yemi kaybettin.	
 FISHING_WRONG_PLACE	Burada balýk tutamazsýn.	
-ITEM_ROD_BAIT	 Bait: %s
+ITEM_ROD_BAIT	Yem: %s
 FOR_FEMALE	kadýn için	
 FOR_MALE	erkek için	
 GAME_CANNOT_MINING	At üstündeyken madencilik yapamazsýn.	
@@ -281,7 +281,7 @@ LOGIN_CONNETING	Lütfen bekle. Sunucuya baðlanýyorsun.
 LOGIN_FAILURE_ALREAY	Hesabýn zaten baðlý.	
 LOGIN_FAILURE_BE_SAME_KEY	Kayýt problemi	
 LOGIN_FAILURE_BLOCK_ID	Bu hesap engellendi.	
-LOGIN_FAILURE_BLOCK_LOGIN	Kapalý sunucu: Lütfen baþka server seç!
+LOGIN_FAILURE_BLOCK_LOGIN	Bu sunucu giriþe kapalý. Baþka bir sunucu seç.
 LOGIN_FAILURE_NOBILL	Bu hesabýn oyun süresi yok.	
 LOGIN_FAILURE_NOT_AVAIL	Bu hesap kullanýlamýyor.	
 LOGIN_FAILURE_NOT_EXIST_ID	Hesap ismi veya þifre yanlýþ.
@@ -453,7 +453,7 @@ MUSIC_EMPTY_MUSIC_LIST	Fon müziði yok.
 MUSIC_METIN2_DEFAULT_THEMA	Metin2 Standart Müziði	
 MUSIC_NOT_SELECT_MUSIC	Hiç Müzik dosyasý seçilmedi.	
 NEEFD_REST	Önce dinlenmelisin.	
-NOT_YET_SUPPORT	Desteklenmiyor	
+NOT_YET_SUPPORT	Henüz desteklenmiyor	
 OPTION_PVPMODE_CANNOT_SET_GUILD_MODE	Herhangi bir Loncada deðilken Lonca Modunu aktif edemezsiniz.	
 OPTION_PVPMODE_NOT_SUPPORT	PvP Modunda bu biçimi seçemezsiniz.	
 OPTION_PVPMODE_PROTECT	PvP-Modu'nu deðiþtirmek için ulaþmýþ olman gereken asgari seviye: %d.	
@@ -462,9 +462,9 @@ PARTY_BONUS_ATTACKER	Saldýrý Deðeri: +%d	SA
 PARTY_BONUS_BERSERKER	Saldýrý Hýzý: +%d	SA
 PARTY_BONUS_BUFFER	Beceri Süresi: +%d	SA
 PARTY_BONUS_DEFENDER	Savunma: +%d	SA
-PARTY_BONUS_EXP	Bonus EXP: %d%%	SA
+PARTY_BONUS_EXP	Ek EXP: %d%%	SA
 PARTY_BONUS_SKILL_MASTER	Canavarlarda Büyünün Güçleri: +%d%%	SA
-PARTY_BONUS_TANKER	Max. HP: +%d	SA
+PARTY_BONUS_TANKER	Maks. HP: +%d	SA
 PARTY_BREAK_UP	Grubu sil	
 PARTY_DO_YOU_ACCEPT	 grubunuza katýlmak istiyor.	
 PARTY_DO_YOU_JOIN	 seni bir gruba davet etti. Kabul et?
@@ -485,7 +485,7 @@ PARTY_REQUEST_DENIED	Baþvurun reddedildi.
 PARTY_ROLE_ATTACKER	 Rol Saldýrýsý:
 PARTY_ROLE_BERSERK	Berserker'in rolü:
 PARTY_ROLE_BUFFER	 Rol:
-PARTY_ROLE_SKILL_MASTER	Master Um'un rolü:
+PARTY_ROLE_SKILL_MASTER	Beceri ustasýnýn rolü:
 PARTY_ROLE_TANKER	Convent'da Mücadelenin Rolü:
 PARTY_ROLE_DEFENDER	Defenderýn Rolü:
 PARTY_SET_ATTACKER	Saldýrý gücü olarak belirle	
@@ -493,7 +493,7 @@ PARTY_SET_BERSERKER	Berserker olarak belirle.
 PARTY_SET_BUFFER	Tampon olarak belirle.	
 PARTY_SET_DEFENDER	Savunma gücü olarak belirle.	
 PARTY_SET_NORMAL	Geri Çekilme Ayarlarý.	
-PARTY_SET_SKILL_MASTER	Beceri Master i olarak ayarla.	
+PARTY_SET_SKILL_MASTER	Beceri ustasý olarak ata	
 PARTY_SET_TANKER	Yakýn Dövüþ Savasçýsý olarak belirle.	
 PARTY_SKILL_ATTACKER	Saldýrý gücü olarak temel saldýrý deðeri +%.0f	
 PARTY_SKILL_BERSERKER	Berserker saldýrý hýzý +%.0f	
@@ -512,8 +512,8 @@ PRIVATE_SHOP_CANNOT_SELL_ITEM	Bu eþyayý özel depoda satamazsýn.
 PRIVATE_SHOP_CLOSE_QUESTION	Özel depoyu kapatmak istiyor musun?
 PRIVATE_SHOP_INPUT_NAME_DIALOG_TITLE	Özel deponun ismi
 PRIVATE_SHOP_INPUT_PRICE_DIALOG_TITLE	Fiyat
-PRIVATE_SHOP_INPUT_EDIT_PRICE_DIALOG_TITLE	 Edit Price
-PRIVATE_SHOP_INPUT_EDIT_ALL_PRICE_DIALOG_TITLE	 Edit Mass Price
+PRIVATE_SHOP_INPUT_EDIT_PRICE_DIALOG_TITLE	Fiyatý deðiþtir
+PRIVATE_SHOP_INPUT_EDIT_ALL_PRICE_DIALOG_TITLE	Tüm fiyatlarý deðiþtir
 PVP_LEVEL0	Kahraman	
 PVP_LEVEL1	Soylu	
 PVP_LEVEL2	Ýyi	
@@ -547,7 +547,7 @@ REFINE_DESTROY_WARNING_WITH_BONUS_PERCENT_2	Hata vermesi durumunda nesne yok olu
 REFINE_DOWN_GRADE_WARNING	Eþyanýn arýndýrýlýrken deðeri düþebilir.	
 REFINE_DO_YOU_SEPARATE_METIN	Mevcut olan tüm zihin taþlarý çýkarýlsýn mý?
 REFINE_FAILURE	Tüh, olmadý. Beceremedik.	
-REFINE_FAILURE_CAN_NOT_ATTACH	%s Bu Item'ye dahil edilemez.	
+REFINE_FAILURE_CAN_NOT_ATTACH	%s bu eþyaya takýlamaz.	
 REFINE_FAILURE_EQUIP_ITEM	Kullanýlmakta olan nesneleri geliþtiremezsin.
 REFINE_FAILURE_METIN_INSEPARABLE_ITEM	Çýkarabileceðiniz zihin taþý yok.	
 REFINE_FAILURE_NEED_BETTER_SCROLL	Daha iyi bir yükseltme Rolesine ihtiyacýnýz var.	
@@ -603,7 +603,7 @@ SKILL_FLYING_TALISMAN	 Uçan Talisman
 SKILL_FLYING_TALISMAN_DESC	Uzun mesafe saldýrýsý, bir sonraki kapýdan gelen rakiplere yayýlabilir, yavaþlayacak bir þans.
 SKILL_SHOOTING_DRAGON	Firefighter Dragon
 SKILL_SHOOTING_DRAGON_DESC	Bir mesafe-bölgesel saldýrý, hedefe ateþ açma þansýna sahiptir. 
-SKILL_DRAGON_ROAR	Dragon Skid
+SKILL_DRAGON_ROAR	Ejderha Kükremesi
 SKILL_DRAGON_ROAR_DESC	 Alan saldýrýsý, Dragon Anger'i etkinleþtirir.
 SKILL_BLESSING	 Selam olsun
 SKILL_BLESSING_DESC	 Fiziksel saldýrýlara karþý direniþi arttýrýr. Baþka bir oyuncuyu gömme olasýlýðý. Bonus kendinizde kullanýr.
@@ -613,9 +613,9 @@ SKILL_DRAGON_HELP	Dragon Yardým
 SKILL_DRAGON_HELP_DESC	 Eleþtirel etki þansý artýrmak. Baþka bir oyuncuyu gömmek için yeteneði. Bonus kendinizde kullanýn.
 SKILL_LIGHTNING_THROW	 Lightning throw Lightning
 SKILL_LIGHTNING_THROW_DESC	Yüksek menzilli bir saldýrý bir rakibine veya bir baþkasýna bir sonraki birkaç kiþi.
-SKILL_SUMMON_LIGHTNING	 Lightning call
+SKILL_SUMMON_LIGHTNING	Þimþek Çaðýrma
 SKILL_SUMMON_LIGHTNING_DESC	 Alan saldýrýsý, rakibini zayýflatmak için bir þansý var.
-SKILL_LIGHTNING_CLAW	Thunder Claw
+SKILL_LIGHTNING_CLAW	Þimþek Pençesi
 SKILL_LIGHTNING_CLAW_DESC	 Bir zincir reaksiyonu tetikliyor, birden fazla hedefe saldýrýyor.
 SKILL_CURE	 Tedavi
 SKILL_CURE_DESC	 Hemen hayat Noktalarý yeniden üretilir. Olumsuz etkileri ortadan kaldýrmak için þans. canavarlardan yaralarýn bir baþka oyuncuda olasý kullanýmý.
@@ -637,7 +637,7 @@ SKILL_DARK_ORB	Karanlýk Sphere
 SKILL_DARK_ORB_DESC	Düþmana uzun mesafe saldýrýsý.
 SKILL_FINGER_STRIKE	 Parmak Etkisi
 SKILL_FINGER_STRIKE_DESC	Düþmanýn savunmasýný atlatmak için bir saldýrý.
-SKILL_DRAGON_SWIRL	Dragon Whirlpool
+SKILL_DRAGON_SWIRL	Ejderha Girdabý
 SKILL_DRAGON_SWIRL_DESC	O, etrafýndaki tüm muhalifleri saldýrýyor.
 SKILL_ENCHANTED_BLADE	Sihirli Býçak
 SKILL_ENCHANTED_BLADE_DESC	 Fiziksel hasarlarý artýrmak ve P.I.'yi rakipten çalýyor. 
@@ -647,7 +647,7 @@ SKILL_ENCHANTED_ARMOR	Sihirli Zýrh
 SKILL_ENCHANTED_ARMOR_DESC	 Savunmayý arttýrýr ve fiziksel bir darbeyi yansýtacak bir þansa sahiptir.
 SKILL_DISPEL	Büyüyü
 SKILL_DISPEL_DESC	 Rakipleri desteklemek için tüm yetenekleri ortadan kaldýrýr.
-SKILL_AMBUSH	Ambition
+SKILL_AMBUSH	Suikast
 SKILL_AMBUSH_DESC	 Alan saldýrýsý, saldýrý gücü saklanabilme yeteneði tarafýndan artýrýlabilir.
 SKILL_FAST_ATTACK	Hýzlý Saldýrý Hýzlý Saldýrý
 SKILL_FAST_ATTACK_DESC	Hýzlý alan ve teleporting saldýrýsý. 
@@ -659,7 +659,7 @@ SKILL_POISON_CLOUD	 Zehir Bulut
 SKILL_POISON_CLOUD_DESC	rakibini zehirleme þansý var.
 SKILL_REPETITIVE_SHOT	 Tekrar tekrarlanan Shot
 SKILL_REPETITIVE_SHOT_DESC	 Bir satýrda birkaç atýþ, bir piercing atýþ þansý.
-SKILL_ARROW_SHOWER	Rain Shoot
+SKILL_ARROW_SHOWER	Ok Yaðmuru
 SKILL_ARROW_SHOWER_DESC	 Birkaç atýþý birkaç düþmana atlayýn.
 SKILL_FIRE_ARROW	Ateþ Ok
 SKILL_FIRE_ARROW_DESC	 Alan saldýrýsý, arson riski.
@@ -686,24 +686,24 @@ SKILL_FISHMIND	Balýkçýlýk Küresi etkin
 SKILL_SPRINT_AFFECT	 Trafik hýzý çok daha yüksek.
 AFFECT_HEAVEN_PROTECTION	Celestial Shield
 AFFECT_DEBUFF_HEAVEN_PROTECTION	Sky Shield yayýnlanamaz.
-AFFECT_FIRE_RAGE	Dragon Anger
+AFFECT_FIRE_RAGE	Ejderha Öfkesi
 AFFECT_BLOODTHIRST	 Kan Thirst
 SKILL_GAMJI	Yakalama	
 SKILL_SWORD_AURA	Aura Kýlýcý
 SKILL_SWORD_AURA_DESC	 Saldýrýnýn gücünü artýrýyor.
 SKILL_WHIRLWIND	 Kýlýcýnýn vortex
 SKILL_WHIRLWIND_DESC	O, etrafýndaki tüm muhalifleri saldýrýyor.
-SKILL_BERSERK	Berserk
+SKILL_BERSERK	Öfke
 SKILL_BERSERK_DESC	 Saldýrý ve hareket oranlarý artýrmak ve rakiplere zarar verir.
-SKILL_THREEWAY_CUT	Tripartite Cut
+SKILL_THREEWAY_CUT	Üç Yönlü Kesme
 SKILL_THREEWAY_CUT_DESC	 Bir satýrda üç yumruk.
 SKILL_CHARGE	 Þarj
 SKILL_CHARGE_DESC	Çýkýþ þansý olan hýzlý bir saldýrý.
 SKILL_GEONGON	SKILL_GEONGON artýk kullanýlmadý	
 SKILL_GIGONG	Chi Dönüþü	
-SKILL_GRADE_NAME_GRAND_MASTER	%s Grand Master	
-SKILL_GRADE_NAME_MASTER	%s Master	
-SKILL_GRADE_NAME_PERFECT_MASTER	%s Perfect Master	
+SKILL_GRADE_NAME_GRAND_MASTER	%s Büyük Usta	
+SKILL_GRADE_NAME_MASTER	%s Usta	
+SKILL_GRADE_NAME_PERFECT_MASTER	%s Mükemmel Usta	
 SKILL_GROUP_ASSASSIN_1	Býçak	
 SKILL_GROUP_ASSASSIN_2	Ok	
 SKILL_GROUP_HORSE	Binicilik	
@@ -740,7 +740,7 @@ SKILL_SINCHAK	SKILL_SINCHAK artýk kullanýlmadý
 SKILL_SLEEP	Uyku	
 SKILL_SLOW	Yavaþ	
 SKILL_STUN	Sersemletme	
-SKILL_ROOT	 Ground
+SKILL_ROOT	Kökleme
 SKILL_HEAL_ON_ATTACK	 Iþýk Dokunuþu
 SKILL_SUHO	Koruma	
 SKILL_SUMMON_DESCRIPTION	Evokasyon Þansý: %d%%	
@@ -844,7 +844,7 @@ TOOLTIP_APPLY_ITEM_DROP_BONUS	%d%% Maddeleri ikiye katlamak için þans	SA
 TOOLTIP_APPLY_KILL_HP_RECOVER	%d%% Þans, HP'yi geri yüklemek	SA
 TOOLTIP_APPLY_KILL_SP_RECOVER	%d%% SPK'yi geri yükleme þansý	SA
 TOOLTIP_APPLY_MANA_BURN_PCT	%d%% SP SP'yi soymak için þans	SA
-TOOLTIP_APPLY_HIT_HP_RECOVERY	Life Thief +%d%%	SA
+TOOLTIP_APPLY_HIT_HP_RECOVERY	Vuruþta HP yenileme +%d%%	SA
 TOOLTIP_APPLY_MAX_HP_PCT	Max. HP +%d%%	SA
 TOOLTIP_APPLY_MAX_SP_PCT	Max. SP +%d%% 	SA
 TOOLTIP_APPLY_TERROR	Düþmanýn saldýrýsýnýn gücü -%d%% 	SA
@@ -900,7 +900,7 @@ TOOLTIP_CAST_SPEED	Döküm Hýz +%d%%	SA
 TOOLTIP_REAL_CAST_SPEED	(Bu, umursundan) sorumlu olanýn azaltýlmasý. %d%% 
 TOOLTIP_MAGIC_DAMAGE_BONUS	Canavarlara Sihirli Hasar +%d%% 
 TOOLTIP_MAGIC_DAMAGE_BONUS_PC	 Bonus Magical Hasar +%d%% 
-TOOLTIP_MAGIC_BONUS_SP	 Bonus EP: %d 
+TOOLTIP_MAGIC_BONUS_SP	Ek EP: %d
 TOOLTIP_CON	Canlýlýk +%d	SA
 TOOLTIP_COSTUME_ATTR_BONUS	Kostüm bonus %d%% 	SA
 TOOLTIP_DEF_GRADE	Savunma +%d	SA
@@ -942,7 +942,7 @@ TOOLTIP_ITEM_VERY_SLOW	Çok Yavaþ
 TOOLTIP_ITEM_WEARABLE_JOB	[ Giyilebilir ]
 TOOLTIP_LOTTERY_STEP_NUMBER	%d	
 TOOLTIP_LOTTO_NUMBER	Þans Numarasý: %d	
-TOOLTIP_MAGIC_ATTBONUS_PER	Magic Attack +%d%%	SA
+TOOLTIP_MAGIC_ATTBONUS_PER	Büyü Saldýrýsý +%d%%	SA
 TOOLTIP_MAGIC_ATT_GRADE	Büyülü Saldýrý Deðeri +%d	SA
 TOOLTIP_MAGIC_DEF_GRADE	Büyü Savunmasý +%d	SA
 TOOLTIP_MALL_ATTBONUS	Saldýrý Deðeri +%d%%	SA
@@ -961,7 +961,7 @@ TOOLTIP_MALL_ITEMBONUS_P_STATIC	ICafe Chance of catch Materials artý %.1f%%	SA
 TOOLTIP_MALL_ITEMBONUS_STATIC	Nesne düþürme þansý %200 arttý.	SNA
 TOOLTIP_MALL_MARRIAGE_FAST	Sevgi Puaný daha hýzlý artar.	SNA
 TOOLTIP_MALL_SAFEBOX	Depoya fazladan 2 oda daha eklenir	SNA
-TOOLTIP_MALL_SHOP_PREMIUM	Premium Store	SNA
+TOOLTIP_MALL_SHOP_PREMIUM	Premium Market	SNA
 TOOLTIP_MAX_HP	Max. HP +%d	SA
 TOOLTIP_MAX_HP_PCT	Max. HP +%d%%	SA
 TOOLTIP_MAX_SP	Max. SP +%d	SA
@@ -969,7 +969,7 @@ TOOLTIP_MAX_SP_PCT	Max. SP +%d%%	SA
 TOOLTIP_MAX_STAMINA	Max. Dayanýklýlýk +%d	SA
 TOOLTIP_MELEE_MAGIC_ATTBONUS_PER	Magic/melee saldýrýsý +%d%%	SA
 TOOLTIP_MEMORIZED_POSITION	%s(%d, %d)	
-TOOLTIP_MEMORIZED_POSITION_ERROR	GPS ERROR(%d, %d)	
+TOOLTIP_MEMORIZED_POSITION_ERROR	Kayýtlý konum geçersiz (%d, %d)	
 TOOLTIP_MOV_SPEED	Hýz Hýz Hýzý %d%%	SA
 TOOLTIP_NECK	Kolye	
 TOOLTIP_NEED_ALL_SP	Gereken SP: Max.	
@@ -999,7 +999,7 @@ TOOLTIP_PARTY_NEXT_SKILL_LEVEL	 Sonraki Seviye
 TOOLTIP_PARTY_TITLE_GRADE_UP	[Saldýrý/Savunma yükseltildi]	
 TOOLTIP_PARTY_TITLE_HEAL	[Yükleme]	
 TOOLTIP_PARTY_TITLE_INFO_BONUS_EXP	Daha fazlanýz olduðunda %d Grup üyeleri aldýðýnýz %d%% Bonus EXP .	
-TOOLTIP_PARTY_TITLE_MEMBER_BONUS_EXP	[Bonus EXP]	
+TOOLTIP_PARTY_TITLE_MEMBER_BONUS_EXP	[Ek EXP]	
 TOOLTIP_PARTY_TITLE_RECALL	[Çaðýr]	
 TOOLTIP_PARTY_TITLE_SET_ATTACKER	[Saldýrý Birimi olarak ayarla]	
 TOOLTIP_PARTY_TITLE_SET_TANKER	[Yakýn Dövüþ Savaþçýsý olarak belirle]	
@@ -1024,10 +1024,10 @@ TOOLTIP_POTION_TIME	Süre:
 TOOLTIP_POTION_GROUP	Grup: %s
 TOOLTIP_POTION_GROUP_GENERAL_USE	Genel
 TOOLTIP_POTION_GROUP_BOOST	 Dondurma (max. 5)
-TOOLTIP_POTION_GROUP_OFFENSIVE	 Offensive (max. 3)
-TOOLTIP_POTION_GROUP_DEFENSIVE	Defensive (max. 2)
+TOOLTIP_POTION_GROUP_OFFENSIVE	Saldýrý (en çok 3)
+TOOLTIP_POTION_GROUP_DEFENSIVE	Savunma (en çok 2)
 TOOLTIP_POTION_GROUP_FOOD	Gýda (max. 2)
-TOOLTIP_POTION_COOLDOWN	Re-use %s
+TOOLTIP_POTION_COOLDOWN	Tekrar kullaným: %s
 TOOLTIP_REQUIREMENT_21_LEVEL	21.Seviyeye ulaþmýþ olmalýsýn.	
 TOOLTIP_REQUIREMENT_41_LEVEL	41.Seviyeye ulaþmýþ olmalýsýn.	
 TOOLTIP_REQUIREMENT_LEVEL	%d.Seviyeye ulaþmýþ olmalýsýn.	
@@ -1064,7 +1064,7 @@ TOOLTIP_SKILL_DEFEND_BONUS	Zor Hasara Karþý Direniþ %d%%	SA
 TOOLTIP_SKILL_DURATION	Süre: %d sn.	
 TOOLTIP_SKILL_FORGET_BOOK_NAME	Unutkanlýðýn Kitabý	
 TOOLTIP_SKILL_LEVEL	Güncel Seviye: %d	
-TOOLTIP_SKILL_LEVEL_MASTER	Güncel Seviye: %d (Master)	
+TOOLTIP_SKILL_LEVEL_MASTER	Mevcut seviye: %d (Usta)	
 TOOLTIP_SKILL_LEVEL_WITH_MAX	Güncel Seviye: %d (Max. %d)	
 TOOLTIP_SOCKET_EMPTY	Boþ	
 TOOLTIP_SOCKET_REFINABLE_ITEM	[Slotlu Nesne]	
@@ -1123,7 +1123,7 @@ SHOP_NO_PREMIUM	Premium bir maðazaya sahip deðilsiniz.
 DURATION1	 Çok kýsa
 DURATION2	 Kýsa
 DURATION3	Orta
-DURATION4	Long
+DURATION4	Uzun
 DURATION5	 Çok uzun
 SHOP_DURATION_TOOLTIP_TEXT	 From %d ed %d  Saat
 SHOP_DURATION_TOOLTIP_TEXT2	 Over %d  Saat
@@ -1133,14 +1133,14 @@ SHOP_LOAD_CONFIG_QUESTION1_2	Maðazanýn son ayarýný geri yüklemek ister misiniz?
 SHOP_LOAD_CONFIG_QUESTION2_1	 Not: Ekipmanta eþyalar deðiþtirilirse,
 SHOP_LOAD_CONFIG_QUESTION2_2	Maðaza yanlýþ eþyalarý olabilir. devam et?
 MALL_HP_BONUS_NAME	Ejderha Tanrýsýnýn Hayatý
-MALL_ATT_BONUS_NAME	 Dragon God
+MALL_ATT_BONUS_NAME	Ejderha Tanrýsý
 MALL_IQ_BONUS_NAME	Ejderha Tanrýsý'nýn Zekasý
 MALL_DEF_BONUS_NAME	Ejderha Tanrýsýnýn Savunmasý
 MALL_CRIT_BONUS_NAME	Criticism’in Eli
 MALL_PENET_BONUS_NAME	Kalp Elleri
 MALL_EXP_BONUS_NAME	Bilgeliðin Gizemi
-TOOLTIP_POLYMORPH	 Polymorphia
-TOOLTIP_DELETE_AFFECT	 ? E 6:cut /mright? e - etki ortadan kaldýrmak?
+TOOLTIP_POLYMORPH	Dönüþüm
+TOOLTIP_DELETE_AFFECT	|Eshortcut/mright|e Etkiyi kaldýr
 TOOLTIP_POINT_POLYMORPH	 Dönüþüme Dönüþüm %s
 TOOLTIP_POINT_ATT_BONUS	 Saldýrý +%d%%
 AFFECT_INFINITE	Etkisi asla bitmiyor.
@@ -1152,67 +1152,67 @@ MASS_SELL_WARNING_ATTRIBUTE	Tanýmlanan bir bonus öðe devam ediyor mu?
 FISHING_GAME_TUTORIAL_QUESTION1	 Tebrikler! Bir rehber göstermek istiyor musunuz
 FISHING_GAME_TUTORIAL_QUESTION2	Tekrar yakalamaya çalýþacak mýsýn?
 TOOLTIP_ABSORB	 Absiyon %d  Geri dönüþ.
-ITEMSHOP_NO_DESCRIPTION	Mouse'ý açýklamayý görmek için nesneye sürükleyin.
-ITEMSHOP_SEARCH_PLACEHOLDER	Dükkan boyunca öðeleri arayýn
-ITEMSHOP_CATEGORY_ADD_COINS	 SM'yi þarj edin!
+ITEMSHOP_NO_DESCRIPTION	Açýklamasýný görmek için eþyanýn üzerine gel.
+ITEMSHOP_SEARCH_PLACEHOLDER	Nesne markette ara
+ITEMSHOP_CATEGORY_ADD_COINS	Ejderha Parasý Al
 ITEMSHOP_CATEGORY_SUBSCRIPTION	Premium Hesap
-ITEMSHOP_CATEGORY_TIMED	Flash teklifleri
-ITEMSHOP_CATEGORY_FEATURED	 Önerilen
-ITEMSHOP_CATEGORY_HAIR	 Saçmak
-ITEMSHOP_CATEGORY_BOOSTERS	 Mixtures
-ITEMSHOP_CATEGORY_SCROLLS_AND_BOOKS	 Sayfalar ve kitaplar
-ITEMSHOP_CATEGORY_EQUIPMENT	 Ekipman Ekipman
-ITEMSHOP_CATEGORY_MARRIAGE	 Evlilik Evlilik
-ITEMSHOP_CATEGORY_VIP	VIPs VIP
-ITEMSHOP_CATEGORY_DRAGON_MARK	Dragon Belirtileri
-ITEMSHOP_CATEGORY_REFINE	 Ýþleme
-ITEMSHOP_CATEGORY_DRAGON_VOUCHERS	 SM Alýcýlarý
-ITEMSHOP_EVENT_HAPPYHOUR	Mutlu Saatler Mutlu Saatler
-ITEMSHOP_CHECK	 Check
-ITEMSHOP_SUBSCRIPTION_ITEM_DESCRIPTION	 Teklifi kontrol edin |cffffb62ePremium hesaplar|r,[ENTER] Çoðu oyuncu için en iyi seçimdir.
-ITEMSHOP_TIME_EVENT_ITEM_DESCRIPTION	 Use |cff2b80ff anýnda teklifler|r![ENTER]Açýklanmalar daha sonra hiç bitmeyecek |cff2b80ff%s|r[ENTER]Ya da malzemeler tükeninceye kadar.
-ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION	 Þimdi oluyor. |cffe093f5Mutlu Saatler Mutlu Saatler|rEtkinliðin bir parçasý olarak[ENTER]Yükümlüyü þarj ettiðinizde |cffe093f5+%d%%|r Daha fazla SM![ENTER] Olay devam ediyor |cffe093f5%s|r.
-ITEMSHOP_SEARCH_DRAGON_VOUCHER_DESC	Hýzlý bir þekilde tüm arama yapabilirsiniz[ENTER] SM kuponlarý oyuncu pazarýnda.[ENTER] Bir kupon satýn alabileceðinizi görün.
-ITEMSHOP_SEARCH_DRAGON_VOUCHER_TITLE	 SM Kuponlarý bulun!
-ITEMSHOP_TIME_ITEM_EVENT_END	Auction tamamlandý
-ITEMSHOP_TIME_ACCOUNT_LIMIT	|cff0084ffLimit Limit %d  Hesapda alýþveriþ yapýn.|r
-ITEMSHOP_TIME_PROGRESS_TOOLTIP	 Kalanlar %d%%  depozito.
+ITEMSHOP_CATEGORY_TIMED	Süreli Teklifler
+ITEMSHOP_CATEGORY_FEATURED	Öne Çýkanlar
+ITEMSHOP_CATEGORY_HAIR	Saç Modelleri
+ITEMSHOP_CATEGORY_BOOSTERS	Güçlendiriciler
+ITEMSHOP_CATEGORY_SCROLLS_AND_BOOKS	Parþömenler ve Kitaplar
+ITEMSHOP_CATEGORY_EQUIPMENT	Ekipman
+ITEMSHOP_CATEGORY_MARRIAGE	Evlilik
+ITEMSHOP_CATEGORY_VIP	VIP
+ITEMSHOP_CATEGORY_DRAGON_MARK	Ejderha Ýþaretleri
+ITEMSHOP_CATEGORY_REFINE	Eþya Geliþtirme
+ITEMSHOP_CATEGORY_DRAGON_VOUCHERS	Kuponlar
+ITEMSHOP_EVENT_HAPPYHOUR	Mutlu Saatler
+ITEMSHOP_CHECK	Kontrol et
+ITEMSHOP_SUBSCRIPTION_ITEM_DESCRIPTION	|cffffb62ePremium Hesabýn|r avantajlarýný incele.
+ITEMSHOP_TIME_EVENT_ITEM_DESCRIPTION	|cff2b80ffSüreli teklifleri|r incele.[ENTER]Teklifler |cff2b80ff%s|r tarihine[ENTER]veya stoklar tükenene kadar geçerli.
+ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION	|cffe093f5Mutlu Saatler|r baþladý.[ENTER]Bakiye yüklerken |cffe093f5+%d%%|r ek EP kazan.[ENTER]Etkinlik |cffe093f5%s|r tarihinde sona erer.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_DESC	Satýþtaki EP kuponlarýný oyuncu pazarlarýnda ara.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_TITLE	EP Kuponu Bul
+ITEMSHOP_TIME_ITEM_EVENT_END	Teklif sona erdi
+ITEMSHOP_TIME_ACCOUNT_LIMIT	|cff0084ffHesap baþýna satýn alma sýnýrý: %d.|r
+ITEMSHOP_TIME_PROGRESS_TOOLTIP	Stokta %%%d kaldý
 OPEN_URL_INFO	Web sitesine bir baðlantý açýn.
-SUBSCRIPTION_PRES_TITLE1	 Premium Hesabý Nedir?
-SUBSCRIPTION_PRES_TITLE2	 Ne faydalarý alýyorum?
-SUBSCRIPTION_PRES_DESC1	Bu, projeyi düzenli olarak desteklemenin bir yoludur, ayný zamanda oyuncu için en iyi paket olarak,[ENTER]Alacaðýnýz deðere en iyi fiyatla, premium oyunculara katýldýðýnýzda.
-SUBSCRIPTION_PRES_DESC2	En önemli bonuslar þunlardýr:
-SUBSCRIPTION_PRES_DESC3	Ayrýca, alacaksýnýz %d  Diðer faydalar.[ENTER](Invade the icon with your fare to see the Description)
-SUBSCRIPTION_PRES_DESC4	Bütün bunlar ayda 50 PLN için!
-SUBSCRIPTION_BENEFIT_EXP	50% more experience
-SUBSCRIPTION_BENEFIT_DROP	Malzemelerin düþmesine Çift þans
-SUBSCRIPTION_BENEFIT_GOLD	Yang'ýn düþmesi için çift þans.
-SUBSCRIPTION_BENEFIT_CHANNEL	Premium Channel'a eriþim[ENTER] Eþinizi Premium kanalýna yönlendirmek mümkündür.
-SUBSCRIPTION_BENEFIT_PASSAGE	V2 Örümceklerin dungeon'a ücretsiz eriþim.
-SUBSCRIPTION_BENEFIT_DEPOSIT	Depoda ek 45 yuva.
-SUBSCRIPTION_BENEFIT_PICKUP	Yang otomatik toplanýr.
-SUBSCRIPTION_BENEFIT_FISH	Baþarýlý balýklarý baþarýlý bir þekilde geçirmek için ek bir þans.
-SUBSCRIPTION_BENEFIT_LOVE	Aþk puanlarýnýn çift yenilenmesi.
-SUBSCRIPTION_BENEFIT_EMOTION	Duygusallik mümkün
-SUBSCRIPTION_BENEFIT_SHOP	 Maðazada ek 20 yuva[ENTER]Dükkaný 48h'e kadar yayýnlama olasýlýðý[ENTER] Açýk maðaza adýný analiz etmek[ENTER]Kanalda ücretsiz kullaným maðaza limitini eksik.
-SUBSCRIPTION_BENEFIT_ITEM_VIEW	Kullanýcýya ait eþyalarýn önizlemelerini gönderme yeteneði.
-SUBSCRIPTION_BENEFIT_ONLY_SUB	 Sadece Premium için kullanýlabilir
-SUBSCRIPTION_BUTTON	 Satýn alýn!
-ITEMSHOP_TASKBAR_TOOLTIP	 1.
-ITEMSHOP_NO_AUCTIONS	 Þu anda hiçbir anlýk teklif yoktur.
-ITEMSHOP_BUY_BUTTON	 Satýn Al %d (%s)
-ITEMSHOP_CONFIM_BUY	Satýn almak istiyor musunuz %s (Bölüm. %d ) %s?
+SUBSCRIPTION_PRES_TITLE1	Premium Hesap Nedir?
+SUBSCRIPTION_PRES_TITLE2	Avantajlarý Neler?
+SUBSCRIPTION_PRES_DESC1	Premium Hesap, aþaðýdaki avantajlarý sunar ve oyunu desteklemeni saðlar.
+SUBSCRIPTION_PRES_DESC2	Baþlýca avantajlar:
+SUBSCRIPTION_PRES_DESC3	%d ek avantaj kazan.[ENTER]Ayrýntýlar için simgenin üzerine gel.
+SUBSCRIPTION_PRES_DESC4	Aylýk 50 PLN.
+SUBSCRIPTION_BENEFIT_EXP	%50 daha fazla EXP
+SUBSCRIPTION_BENEFIT_DROP	Eþya düþme þansý iki katýna çýkar.
+SUBSCRIPTION_BENEFIT_GOLD	Yang düþme þansý iki katýna çýkar.
+SUBSCRIPTION_BENEFIT_CHANNEL	Premium kanala eriþim saðlar.[ENTER]Eþini de bu kanala ýþýnlayabilirsin.
+SUBSCRIPTION_BENEFIT_PASSAGE	Örümcek Zindaný 2. kata ücretsiz giriþ.
+SUBSCRIPTION_BENEFIT_DEPOSIT	Depoda 45 ek yuva.
+SUBSCRIPTION_BENEFIT_PICKUP	Yangý otomatik toplar.
+SUBSCRIPTION_BENEFIT_FISH	Balýk yakalama þansýný artýrýr.
+SUBSCRIPTION_BENEFIT_LOVE	Aþk Puaný iki kat hýzlý yenilenir.
+SUBSCRIPTION_BENEFIT_EMOTION	Ek ifadeleri kullanmaný saðlar.
+SUBSCRIPTION_BENEFIT_SHOP	Pazarda 20 ek yuva.[ENTER]48 saate kadar pazar açabilirsin.[ENTER]Açýk pazarýnýn adýný deðiþtirebilirsin.[ENTER]Ücretsiz pazarlarýn kanal sýnýrýndan muaf olursun.
+SUBSCRIPTION_BENEFIT_ITEM_VIEW	Eþya önizlemelerini sohbette paylaþabilirsin.
+SUBSCRIPTION_BENEFIT_ONLY_SUB	Yalnýzca Premium Hesapta kullanýlabilir.
+SUBSCRIPTION_BUTTON	Premium Satýn Al
+ITEMSHOP_TASKBAR_TOOLTIP	Nesne Market
+ITEMSHOP_NO_AUCTIONS	Þu anda süreli teklif yok.
+ITEMSHOP_BUY_BUTTON	Satýn al %d (%s)
+ITEMSHOP_CONFIM_BUY	%s eþyasýndan %d adet, %s karþýlýðýnda alýnsýn mý?
 TOOLTIP_ANTIFLAG_MYSHOP	Bir maðazada ticaret yapmak için kullanýlabilir.
 TOOLTIP_ANTIFLAG_GIVE	Diðer oyunculara geçmek için güvenilmez.
 TOOLTIP_ANTIFLAG_NO_TRADE	Oyuncularla ticaret yapmak için kullanýlamaz.
-ITEMSHOP_TIME_AUCTION_START	 Arkaya baþlýyor %s
-ITEMSHOP_TIME_AUCTION_END	Hikayenin sonu. %s
-ITEMSHOP_MIN_LEVEL	 Satýn almak için gerekli seviye: %d
+ITEMSHOP_TIME_AUCTION_START	Baþlangýca kalan: %s
+ITEMSHOP_TIME_AUCTION_END	Bitiþe kalan: %s
+ITEMSHOP_MIN_LEVEL	Gerekli seviye: %d
 SAVED_POSITION_TOOLTIP_INFO	 Kurtarýlan yerin iliði:
 SAVED_POSITION_MAP_PREVIEW_UNAVAILABLE	 Mevcut deðil,
 TOOLTIP_REFINE_BONUS_ITEM_TYPE	 Konu türü: %s
 REFINE_BONUS_ITEM_ALL	 Her
-REFINE_BONUS_ITEM_ARMOR	Armour, Shield, Helmet
+REFINE_BONUS_ITEM_ARMOR	Zýrh, kalkan, kask
 REFINE_BONUS_ITEM_WEAPON	 Silahlar Silahlar
 REFINE_BONUS_ITEM_JEWELRY	 Maddeler
 REFINE_BONUS_USE_LEVEL	Max. konu seviyesi: %d
@@ -1221,7 +1221,7 @@ REFINE_BONUS_NO_GOLD	Hiçbir maliyet yok Yang.
 REFINE_BONUS_NO_ITEM	Gerekli iyileþtirmeler yok.
 REFINE_BONUS_100_CHANCE	100% sBir geliþme riski.
 FAST_STAT_ADD_TITLE	Ýstatistiksel elleme
-TOOLTIP_FAST_STAT_ADD	 ? E shortcut/ctrl? e +? Ekýcut/mleft?
+TOOLTIP_FAST_STAT_ADD	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Hýzlý stat puaný ekle
 CHANNEL_SWITCH_PREMIUM_ERROR	Belirtilen kanal sadece Premium hesaplar için mevcuttur.
 TOOLTIP_ARROW_DAMAGE_BONUS	 Saldýrý deðeri: %d
 TOOLTIP_ARROW_DAMAGE_REDUCTION	Max. hasar azaltma: %d%% (monsters) %d%%)
@@ -1237,32 +1237,32 @@ CRAFTING_ITEM_NOT_AVAILABLE	 Konu mevcut deðildir.
 TOOLTIP_AFFECT_TEMPLE	Tapýnaðýn laneti; zihniniz ne tarafýndan sýkýcý; savaþ yeteneklerini büyük ölçüde kaybediyorsunuz.
 TOOLTIP_AFFECT_DEVILTOWER_DAMAGE	 Yanan Karanlýk; Deri karanlýk enerjinin etkisi altýnda yanýlýr ve kýrýlýr; sizi daha büyük yaralanmaya maruz býrakýr.
 WHISPER_ANOTHER_EMPIRE_WARNING	Oyuncu baþka bir krallýktan, iletiþim kurmayacaksýnýz diðer dilden bilgi olmadan.
-HERB_CRAFT_CATEGORY_BOOST	Intensifiers
-HERB_CRAFT_CATEGORY_OFFENSIVE	 Offensive
-HERB_CRAFT_CATEGORY_DEFENSIVE	Defensive
+HERB_CRAFT_CATEGORY_BOOST	Güçlendiriciler
+HERB_CRAFT_CATEGORY_OFFENSIVE	Saldýrý
+HERB_CRAFT_CATEGORY_DEFENSIVE	Savunma
 TOOLTIP_POTION_ST	 Güçlü Mixure
 TOOLTIP_POTION_HT	Vityals Mix
-TOOLTIP_POTION_DX	Bir Beceri Mix of Skills
+TOOLTIP_POTION_DX	Çeviklik Karýþýmý
 TOOLTIP_POTION_IQ	 Zeka Mix
 TOOLTIP_POTION_CRIT	Eleþtirel bir Blow Mix
 TOOLTIP_POTION_PENET	Scissor Scisor Mix
-TOOLTIP_POTION_RESIST_MAGIC	Magic Defense Mix
-TOOLTIP_POTION_MAX_HP	The Life Mix
+TOOLTIP_POTION_RESIST_MAGIC	Büyü Savunmasý Karýþýmý
+TOOLTIP_POTION_MAX_HP	Can Karýþýmý
 TOOLTIP_POTION_MAGIC_ATT_MOB	Büyülü Güç Mix
 TOOLTIP_POTION_ATT_GRADE	 Saldýrý Mix
 TOOLTIP_POTION_DEF_GRADE	 Savunma potion
-TOOLTIP_POTION_CAST_SPEED	The Speed of the Spell
-TOOLTIP_POTION_SKILL_DURATION	Durability Mix
+TOOLTIP_POTION_CAST_SPEED	Büyü Hýzý Karýþýmý
+TOOLTIP_POTION_SKILL_DURATION	Beceri Süresi Karýþýmý
 TOOLTIP_POTION_HP_REGEN	The Life Rejenerasyon Mix
 TOOLTIP_POTION_SP_REGEN	 Enerji Yeniden Üretim Mix
 TOOLTIP_POTION_ST_REGEN	Stamin Rejenerasyon Mix
 TOOLTIP_POTION_ATTBONUS_HUMAN	Slayer'ýn Mixture
 TOOLTIP_POTION_SKILL_DAMAGE_BONUS	Güç Mix
-TOOLTIP_POTION_RESIST_HUMAN	Dragon Slice Mix
+TOOLTIP_POTION_RESIST_HUMAN	Ýnsanlara Karþý Dayanýklýlýk Karýþýmý
 TOOLTIP_POTION_SKILL_DEFEND	Hassas Çözüm
-TOOLTIP_POTION_NORMAL_HIT_DEFEND	Immunity Mix
+TOOLTIP_POTION_NORMAL_HIT_DEFEND	Normal Vuruþ Savunmasý Karýþýmý
 TOOLTIP_POTION_RESIST_NORMAL_DAMAGE	 Fiziksel Direniþ Mix
-TOOLTIP_POTION_LEARN	 Genius Mix
+TOOLTIP_POTION_LEARN	Öðrenme Karýþýmý
 TOOLTIP_POTION_NO_FAIL_TIME	Baþarýsýz bir bilim durumunda dinlenmeye gerek yok.
 TOOLTIP_POTION_NO_EXP	Deneyim almayamazsýn.
 TOOLTIP_POTION_COLLECT_NO_FAIL_TIME	Bir biyolog, fakir kalitede örneklerini analiz etmek için zamana ihtiyaç duymaz.
@@ -1292,23 +1292,23 @@ CONFIG_FONT_OPTION1	Küçük
 CONFIG_FONT_OPTION2	Orta
 CONFIG_FONT_OPTION3	Büyük
 PARAGRAPH	§
-CREDENTIALS_FILL	 Onlarý kurtarmak için giriþ ve þifre girin.
+CREDENTIALS_FILL	Kaydetmeden önce hesap adýný ve þifreni gir.
 NAME_PROFANE_WORDS	Adý yasak kelimeler içeriyor.
 SKILL_ASSASSIN_BLOODTHIRST	 Kan Thirst
 SKILL_ASSASSIN_BLOODTHIRST_DESC	 Saldýrýdan bir canavara kadar saldýrýdan sonra, saldýrýnýn kuvvetini canavarlara yükselterek güçlendiriyor.
 SKILL_SHAMAN_HEAVEN_PROTECTION	Celestial Shield
 SKILL_SHAMAN_HEAVEN_PROTECTION_DESC	 Activates with the use of um. Treatment. Absorbs hurt from Monster.
-SKILL_SHAMAN_FIRE_RAGE	Dragon Anger
+SKILL_SHAMAN_FIRE_RAGE	Ejderha Öfkesi
 SKILL_SHAMAN_FIRE_RAGE_DESC	 Activates, um. Dragon Skirt kullanýmý ile birlikte hareket eder. Fiziksel saldýrýnýn gücünü arttýrýr.
 INTRO_CREATE_ACTIVE_SKILLS_TITLE	 Aktif Beceriler
 INTRO_CREATE_OTHER	 Diðer
 ASSASSIN_ARCHER_DESCRIPTION	Bir zamanlar birkaç hedefle vurabilir.
 SHAMAN_DESCRIPTION	 Premium um. kendinize buffing.
 PLAYER_STATS_MONSTER	 Canavarlar öldürüldü
-PLAYER_STATS_BOSS	Defeat Bosses
-PLAYER_STATS_MINIBOSS	Defeat minibosses
+PLAYER_STATS_BOSS	Yenilen boss sayýsý
+PLAYER_STATS_MINIBOSS	Yenilen mini boss sayýsý
 PLAYER_STATS_DUNGEON	Tamamlanan zindanlar
-PLAYER_STATS_EMPIRE	Defeat oyuncularý (opposite kralý).
+PLAYER_STATS_EMPIRE	Yenilen rakip krallýk oyuncularý
 PLAYER_STATS_DUEL	 Eþler Wins
 PLAYER_STATS_STONE	Metinlerin Yok Edilmesi
 PLAYER_STATS_MINING	Ya da ve onlarýn kökleri
@@ -1327,8 +1327,8 @@ PLAYER_STATS_REFINE_SUCCESS	 Baþarýlý geliþmeler
 PLAYER_STATS_REFINE_FAIL_SMITH	 Blacksmith'in eþyalarýna yant.
 PLAYER_STATS_QUESTBOOK	Tamamlanan görev kitaplarý
 FLOATING_TEXT_END_AFFECT	Etkisi geçti: %s
-MINIMAP_STRECH	 Zoom
-MINIMAP_SHRINK	 Decrease
+MINIMAP_STRECH	Yakýnlaþtýr
+MINIMAP_SHRINK	Uzaklaþtýr
 CHANNEL_STATUS_OFFLINE	Bilinmeyen
 CHANNEL_STATUS_RECOMMENDED	Tavsiye edilen
 CHANNEL_STATUS_BUSY	Kalabalýk
@@ -1339,30 +1339,30 @@ MYSHOP_REOPEN_INPUT_PLACEHOLDER	Store name name
 SHOP_EXPIRE_NOTIFY_GUEST	Maðaza kapalý veya süresizdi.
 SHOP_HAS_BEEN_EDITED	Maðazanýn teklifi düzenlenmiþti.
 PLAYER_SHOP_TITLE	Oyuncu Maðaza %s
-QUICK_ADD_TO_MYSHOP	 ? E 6:cut/mright? e - maðazaya ekleyin.
-QUICK_REMOVE_FROM_MYSHOP	E 6:cut/mleft?? e - maðazadan kaldýr.
-QUICK_EDIT_MYSHOP	Ekýs/mright?? e - fiyatý düzenler.
-QUICK_EDIT_MYSHOP_SIMILAR	 ? E 6:cut/ctrl? e +? E 6:cut/mright? e - benzer fiyatý düzenler.
-QUICK_BUY_SHOP	 ? E 6:cut/mleft? e veya? E 6:cut/mright?? e - öðe satýn alýn.
-QUICK_BUY_ALL_SIMILAR	 ? E 6:cut/ctrl? e +? E 6:cut/mleft? e - tüm benzerleri satýn alýn.
+QUICK_ADD_TO_MYSHOP	|Eshortcut/mright|e Pazara ekle
+QUICK_REMOVE_FROM_MYSHOP	|Eshortcut/mleft|e Pazardan kaldýr
+QUICK_EDIT_MYSHOP	|Eshortcut/mright|e Fiyatý deðiþtir
+QUICK_EDIT_MYSHOP_SIMILAR	|Eshortcut/ctrl|e + |Eshortcut/mright|e Ayný eþyalarýn fiyatýný deðiþtir
+QUICK_BUY_SHOP	|Eshortcut/mleft|e veya |Eshortcut/mright|e Eþyayý satýn al
+QUICK_BUY_ALL_SIMILAR	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Ayný eþyalarýn tümünü satýn al
 OFFLINE_SHOP_ESTIMATED_REVENUE	Net beklenen kazanç:
 TOO_HIGH_SHOP_VALUE	Dükkanýn deðeri 2 milyar Yang'ý aþýyor.
-FIRST_SHOUT_TIP	WO ?? AJ sadece krallýðýnýzdan oyuncularý görür.[ENTER]Global chat ticari sohbet (Yazar |cffffd000@|r Mesaj)[ENTER] [ENTER] Dikkat![ENTER]Ticari sohbet sadece ticari teklifler içindir.[ENTER] Diðer mesajlar geçici bir sohbet ablukasý ile cezalandýrýlabilir.
+FIRST_SHOUT_TIP	Baðýrma mesajlarýný kendi krallýðýndaki oyuncular görür.[ENTER]Genel ticaret sohbeti için mesajýnýn baþýna |cffffd000@|r yaz.[ENTER] [ENTER]Ticaret sohbeti yalnýzca ticaret teklifleri içindir.[ENTER]Diðer mesajlar geçici sohbet kýsýtlamasýna yol açabilir.
 TOOLTIP_TIPS_SPLIT_ITEM	{} + {}  Ayrý nesneler.
-CHEQUE_SYSTEM_UNIT_CHEQUE	 Out
+CHEQUE_SYSTEM_UNIT_CHEQUE	Won
 CHEQUE_SYSTEM_UNIT_YANG	Yang
-CHEQUE_SYSTEM_CHEQUE	%s  Out
+CHEQUE_SYSTEM_CHEQUE	%s Won
 CHEQUE_SYSTEM_UNIT_WON	Won
 TOOLTIP_FAST_PICKUP	Yerdeki eþyalarý %500 daha hýzlý topla.
 HIDE_INTERFACE_TIP	 CTRL+TAB - Geri dönüþüm arayüzü.
-ATTRIBUTE_LIST_OFFENSIVE	 Offensive
+ATTRIBUTE_LIST_OFFENSIVE	Saldýrý
 ATTRIBUTE_LIST_OFFENSIVE_PLAYER	 Offensive (oyunculara karþý)
-ATTRIBUTE_LIST_OFFENSIVE_MONSTER	 Offensive (against Monsters)
-ATTRIBUTE_LIST_DEFENSIVE	Defensive
+ATTRIBUTE_LIST_OFFENSIVE_MONSTER	Canavarlara karþý saldýrý
+ATTRIBUTE_LIST_DEFENSIVE	Savunma
 ATTRIBUTE_LIST_DEFENSIVE_PLAYER	Defensive (oyunculara karþý)
-ATTRIBUTE_LIST_DEFENSIVE_MONSTER	Defensive (against Monsters)
+ATTRIBUTE_LIST_DEFENSIVE_MONSTER	Canavarlara karþý savunma
 ATTRIBUTE_LIST_OTHER	 Diðer
-TOOLTIP_DEF_GRADE_CHARACTER_WINDOW	 Base Defense: %d (+%d%%  Güçlendirme)
+TOOLTIP_DEF_GRADE_CHARACTER_WINDOW	Temel savunma: %d (+%d%% güçlendirme)
 CANNOT_SELL_ITEM_HERE	Satýcý bu konuyla ilgilenmiyor.
 SPECIAL_SHOP_LIMIT_LEVEL	 Satýn almak için gerekli seviye: %d
 SPECIAL_SHOP_LIMIT_REPUTATION	Tartýþma gerekli: %s
@@ -1370,7 +1370,7 @@ SPECIAL_SHOP_REQ_ITEMS	 Gerekli öðeler:
 REPUTATION_DESERT	Çölün Sonlarý
 REPUTATION_ORC_VALLEY	Kraliyet Muhafýzlarý
 REPUTATION_SNAKE	Yeþil Fangs
-REPUTATION_RANK0	 Neutral
+REPUTATION_RANK0	Tarafsýz
 REPUTATION_RANK1	 Dostu
 REPUTATION_RANK2	 Saygýdeðer saygýdeðer
 REPUTATION_RANK3	Müttefik
@@ -1382,7 +1382,7 @@ POTION_RECHARGE_WRONG_ITEM	Bu öðeyi ekleyemiyorsunuz.
 POTION_RECHARGE_FIRST_AUTOPOTION	Ýlk önce potion ekleyin.
 POTION_RECHARGE_NO_SLOTS	Tüm potlar alýndý.
 POTION_RECHARGE_TOOLTIP	Mumya boþ, Alchemist'e gidin.
-SAVE_ACCOUNT_LOAD_SHORTCUT_TOOLTIP	|cfff0b324F F%d|r - hýzlý giriþ.
+SAVE_ACCOUNT_LOAD_SHORTCUT_TOOLTIP	Hýzlý giriþ (|cfff0b324F%d|r)
 SPECIAL_SHOP_UPDATE_POPUP	Maðazanýn teklifi deðiþti.
 OFFLINE_SHOP_CANNOT_PLACE_ITEM_ON_ITEM	Konuyu baþka bir konu üzerine koyamazsýnýz.
 FISHING_POOL_BONUS	 Fishing havuzu bonus + +%d
@@ -1392,53 +1392,53 @@ MAINTENANCE_DIALOG_DURATION	 Süre öngörülebilir: |cffffaa21%s|r
 MAINTENANCE_WHISPER	Bir saat içinde bir servis kesintisinin saðlanmasý %s Süre %s.
 CAPTCHA_LEFT_LABEL	Kalan denemeler þunlardý: %d
 CAPTCHA_TIME_LABEL	Kalanlar: %s  saniye
-WHISPER_BAN	 Lock
-WHISPER_UNBAN	Unlock
+WHISPER_BAN	Engelle
+WHISPER_UNBAN	Engeli kaldýr
 TOOLTIP_OPEN_SHOP_REQ_LEVEL	15. seviye gerekli.
 TOOLTIP_OPEN_SHOP_REQ_MONSTER	Öldürülecek 800 canavar gereklidir.
 TOOLTIP_ESCAPE_OPTION	 Dokularda kilitliyken kullanýn.
-TOOLTIP_SPRINT	 ? E 6:cut / deðiþim? e - aktive
+TOOLTIP_SPRINT	|Eshortcut/shift|e Hýzlý koþ
 CHANNEL_99	Özel kanal
 EXIT_GUILD_WAR_ASK	Haild savaþý býrakmak ister misiniz?
 SHOP_SEARCH_CATEGORY_BOOKS	 Kitaplar
 SHOP_SEARCH_CATEGORY_REFINE	 Ýyileþtirmeler
-SHOP_SEARCH_CATEGORY_DRAGON_VOCHER	 SM/Premium kuponlar
+SHOP_SEARCH_CATEGORY_DRAGON_VOCHER	EP ve Premium kuponlarý
 SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_BODY	 Vücut Savaþçýsý
 SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_MENTAL	Zihin Savaþçýsý
-SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER	 Ninja Blade
-SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER	 Ninja Arc
-SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_WP	Sura Master of Arms
-SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_BM	Sura Black Magic
-SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_DRAGON	Shaman Dragon
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER	Býçakçý Ninja
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER	Okçu Ninja
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_WP	Büyülü Silah Sura
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_BM	Kara Büyü Sura
+SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_DRAGON	Ejderha Gücü Þamaný
 SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_HEALER	Shaman Tedavisi
 SHOP_SEARCH_CATEGORY_PASSIVE_SKILLS	Um Kitabý
-SHOP_SEARCH_CATEGORY_SOUL_STONE	 Soulstones
+SHOP_SEARCH_CATEGORY_SOUL_STONE	Ruh Taþlarý
 SHOP_SEARCH_CATEGORY_REFINE_M1	M1
 SHOP_SEARCH_CATEGORY_REFINE_OATH	 Yemin ederim
 SHOP_SEARCH_CATEGORY_REFINE_M2	M2
-SHOP_SEARCH_CATEGORY_REFINE_ORC	Valley
+SHOP_SEARCH_CATEGORY_REFINE_ORC	Ork Vadisi
 SHOP_SEARCH_CATEGORY_REFINE_DESERT1	 Çöl I
-SHOP_SEARCH_CATEGORY_REFINE_DESERT2	 Desert II
+SHOP_SEARCH_CATEGORY_REFINE_DESERT2	Çöl II
 SHOP_SEARCH_CATEGORY_REFINE_MOUNTAIN	Sohan
 SHOP_SEARCH_CATEGORY_REFINE_HWANG	Hwang
 SHOP_SEARCH_CATEGORY_REFINE_END	Yüksek Seviye
 SHOP_SEARCH_CATEGORY_REFINE_SPECIAL	Özel
-SHOP_SEARCH_CATEGORY_REFINE_PEARL	Pearls
-SHOP_SEARCH_CATEGORY_HERBALISM	 Herbal
+SHOP_SEARCH_CATEGORY_REFINE_PEARL	Ýnciler
+SHOP_SEARCH_CATEGORY_HERBALISM	Bitki Bilimi
 SHOP_SEARCH_SUB_CATEGORY_HERBS_PRIMARY	 Temel Herbs
 SHOP_SEARCH_SUB_CATEGORY_HERBS_SPECIAL	Özel Herbs
 SHOP_SEARCH_SUB_CATEGORY_POTION_NORMAL	 Basit Mix
 SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE1	 Offensive Waters
 SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE2	 Offensive sular
-SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3	 Offensive Rosy
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3	Saldýrý iksirleri
 SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE1	Defensive Waters
 SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE2	 Savunma sularý
-SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE3	Defensive Rosy
+SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE3	Savunma iksirleri
 SHOP_SEARCH_SUB_CATEGORY_POTION_POWER1	Intensifier Waters
 SHOP_SEARCH_SUB_CATEGORY_POTION_POWER2	Amplification sularý
-SHOP_SEARCH_SUB_CATEGORY_POTION_POWER3	Intensification Rosy
+SHOP_SEARCH_SUB_CATEGORY_POTION_POWER3	Güçlendirme iksirleri
 SHOP_SEARCH_SUB_CATEGORY_POTION_OTHER	 Diðer Mixes
-SHOP_SEARCH_SUB_CATEGORY_AUTOPOTION	Autopots
+SHOP_SEARCH_SUB_CATEGORY_AUTOPOTION	Otomatik iksirler
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OFFENSIVE	 Offensive tarifler
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_DEFENSIVE	Defensive tarifler
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_POWER	Amplating tarifler
@@ -1452,8 +1452,8 @@ SHOP_SEARCH_CATEGORY_HORSE	 Atlar
 SHOP_SEARCH_SUB_CATEGORY_HORSE_LEARN	 Eðitim
 SHOP_SEARCH_SUB_CATEGORY_HORSE_OTHER	 Diðer
 SHOP_SEARCH_CATEGORY_MINING	 Madencilik Madeni
-SHOP_SEARCH_SUB_CATEGORY_MINING_ORE	 Rudy
-SHOP_SEARCH_SUB_CATEGORY_MINING_SMELT	Melts
+SHOP_SEARCH_SUB_CATEGORY_MINING_ORE	Cevherler
+SHOP_SEARCH_SUB_CATEGORY_MINING_SMELT	Ýþlenmiþ cevherler
 SHOP_SEARCH_CATEGORY_POLYMARBLE	Polymorphia Mermerleri
 SHOP_SEARCH_CATEGORY_SPECIAL_ITEMS	Özel öðeler
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_REFINE	 Ýþleme
@@ -1464,14 +1464,14 @@ SHOP_SEARCH_SUB_CATEGORY_SPECIAL_OTHER	 Diðer
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_VOUCHER	Kuponlar
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_QUEST	 Misyonlar Misyonlar
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_LOOTBOX	 Kutular ve Anahtarlar
-SHOP_SEARCH_SUB_CATEGORY_ARMOR1	Armoured
-SHOP_SEARCH_SUB_CATEGORY_ARMOR2	 Shields
-SHOP_SEARCH_SUB_CATEGORY_ARMOR3	 Helmets
+SHOP_SEARCH_SUB_CATEGORY_ARMOR1	Zýrhlar
+SHOP_SEARCH_SUB_CATEGORY_ARMOR2	Kalkanlar
+SHOP_SEARCH_SUB_CATEGORY_ARMOR3	Kasklar
 SHOP_SEARCH_SUB_CATEGORY_WEAPON1	Bir el
 SHOP_SEARCH_SUB_CATEGORY_WEAPON2	Ýki el
-SHOP_SEARCH_SUB_CATEGORY_WEAPON3	Shafts
-SHOP_SEARCH_SUB_CATEGORY_WEAPON4	 Bows
-SHOP_SEARCH_SUB_CATEGORY_WEAPON5	Bells
+SHOP_SEARCH_SUB_CATEGORY_WEAPON3	Çift el silahlarý
+SHOP_SEARCH_SUB_CATEGORY_WEAPON4	Yaylar
+SHOP_SEARCH_SUB_CATEGORY_WEAPON5	Çanlar
 SHOP_SEARCH_SUB_CATEGORY_WEAPON6	Rüzgar hayranlarý
 SHOP_SEARCH_SUB_CATEGORY_JEWELRY1	 Kulaklarý
 SHOP_SEARCH_SUB_CATEGORY_JEWELRY2	 Ayakkabýlar
@@ -1488,14 +1488,14 @@ SHOP_SEARCH_CATEGORY_JEWELRY	 Maddeler
 SHOP_SEARCH_CATEGORY_JEWELRY_INFO	mücevher ve ayakkabýlar için arayýn.
 SHOP_SEARCH_CATEGORY_QUEST	 Misyonlar Misyonlar
 SHOP_SERACH_SUB_QUEST_BIOLOGIST	Biyolojik Araþtýrmalar
-HORSE_INVENTORY_UNLOCK_INFO	 Ek alanlarý kilidini açmak için gereklilikleri tanýþýn.
-HORSE_INVENTORY_UNLOCK_LEVEL_REQ	 Gerekli %d  At sürüþ seviyesi
-HORSE_INVENTORY_LOCKED	 1. binme seviyesine ulaþmak[ENTER]Ve Stable ile konuþun.
+HORSE_INVENTORY_UNLOCK_INFO	Yeni yuvalarý açmak için bu koþullarý tamamla.
+HORSE_INVENTORY_UNLOCK_LEVEL_REQ	Gerekli at seviyesi: %d
+HORSE_INVENTORY_LOCKED	Binicilik seviyeni 1'e çýkar[ENTER]ve Seyis'le konuþ.
 AUTOSTACK_INVENTORY	Ekipmandaki tüm olasý nesneler birbirine baðlýdýr.
 CRAFTING_ATTR_CHANGER_INFO	 Bak![ENTER]Deðiþiklikler yapma fiyatý deðiþkendir.[ENTER] Onun fiyatý, ekonominin mevcut durumuna baðlýdýr[ENTER]Ve sürekli olarak yönetim tarafýndan izleniyor.
 ITEMSHOP_USE_VOUCHER_PLACEHOLDER	 Kod girin...
-ITEMSHOP_CATEGORY_USE_VOUCHER	 Kullanýmý
-ITEMSHOP_USE_VOUCHER	 Use
+ITEMSHOP_CATEGORY_USE_VOUCHER	Kupon Kullan
+ITEMSHOP_USE_VOUCHER	Kullan
 USE_VOUCHER_SUCCESS	kupon baþarýyla kullanýldý!
 USE_VOUCHER_NO_CODE	 Invalid kodu.
 USE_VOUCHER_ALREADY_USED	Kod zaten kullanýlýyor.
@@ -1503,8 +1503,8 @@ USE_VOUCHER_TRY_AGAIN_LATER	 Daha sonra deneyin.
 SHOP_EDIT_MODE_ON	Maðaza düzenleme modu etkinleþtirdi.
 SHOP_EDIT_MODE_OFF	Maðaza düzenleme modu devreleri devre dýþý býrakýldý.
 REPORT_PLAYER_REASON_HACK	 Diðer hackler /
-REPORT_PLAYER_REASON_BOT	 Bot
-REPORT_PLAYER_REASON_FISHBOT	 Fishbot
+REPORT_PLAYER_REASON_BOT	Bot
+REPORT_PLAYER_REASON_FISHBOT	Balýk botu
 REPORT_PLAYER_REASON_INSULT	Meydanlar
 REPORT_PLAYER_SELECT_REASON	 Uygulamanýn nedeni seçin.
 REPORT_DONE	 Çaðrýnýz için teþekkür ederiz!
@@ -1545,3 +1545,4 @@ UI_DEF_FONT_SMALL	Tahoma:9
 AERVYRON_TOOLTIP_VNUM	Eþya kodu: %d
 AERVYRON_TOOLTIP_TYPE	Tür: %d / %d
 AERVYRON_TOOLTIP_SOCKET	Yuvalar: %s
+AERVYRON_CREDENTIALS_INVALID	Kayýtlý hesap okunamadý. Kaydý silip hesabý yeniden kaydet.

@@ -30,9 +30,9 @@ CHEQUE_SYSTEM_WON	%s
 DO_YOU_SELL_ITEM1	satmak istiyor musun %s For %s Yang?
 DO_YOU_SELL_ITEM2	satmak istiyor musun %s (%s ( Sayýlar) için %s Yang?
 CHEQUE_SYSTEM_DO_NOT_DROP_MONEY	Parayý býrakamazsýnýz.
-CHEQUE_SYSTEM_UNIT_CHEQUE	 Out
+CHEQUE_SYSTEM_UNIT_CHEQUE	Won
 CHEQUE_SYSTEM_UNIT_YANG	Yang
-CHEQUE_SYSTEM_CHEQUE	%s  Out
+CHEQUE_SYSTEM_CHEQUE	%s Won
 SHOP_NOT_ENOUGH_CHEQUE	Yeterli bir Won yok.
 SHOP_NOT_ENOUGH_MONEY_CHEQUE	Yeterli Won veya Yang yok.
 DO_YOU_BUY_ITEM1_CHEQUE	Satýn almak istiyor musunuz %s For %s  Kazandý ve %s Yang?

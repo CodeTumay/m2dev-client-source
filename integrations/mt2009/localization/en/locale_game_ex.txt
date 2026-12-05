@@ -30,9 +30,9 @@ CHEQUE_SYSTEM_WON	%s
 DO_YOU_SELL_ITEM1	Do you want to sell %s for %s Yang?
 DO_YOU_SELL_ITEM2	Do you want to sell %s (%s (numbers) for %s Yang?
 CHEQUE_SYSTEM_DO_NOT_DROP_MONEY	You can't drop money.
-CHEQUE_SYSTEM_UNIT_CHEQUE	 Out
+CHEQUE_SYSTEM_UNIT_CHEQUE	Won
 CHEQUE_SYSTEM_UNIT_YANG	Yang
-CHEQUE_SYSTEM_CHEQUE	%s  Out
+CHEQUE_SYSTEM_CHEQUE	%s Won
 SHOP_NOT_ENOUGH_CHEQUE	You don't have enough enough Won.
 SHOP_NOT_ENOUGH_MONEY_CHEQUE	You don't have enough Won or Yang.
 DO_YOU_BUY_ITEM1_CHEQUE	Do you want to buy %s for %s  Won and %s Yang?

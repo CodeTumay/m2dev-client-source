@@ -5,7 +5,7 @@
 100200	Tongs of Time	Sucks the time duration from the Dragon Stone.
 100300	Green Dragon Bean	The magical bean increases your Dragon Stone's level. The strengthening process may fail.
 100400	Blue Dragon Bean	The magical bean increases the chance of a successful improvement of the Dragon Stone by one level.
-100500	Pink Dragon Bean	The chance of a successful improvement of the Dragon Stone by one level increases by 10%.
+100500	Pink Dragon Bean	Increases the chance of successfully upgrading a Dragon Stone by 10%.
 11901	Tuxedo	A black suit for a man to wear at a wedding.
 11902	Tuxedo	A black suit for a man to wear at a wedding.
 11903	Wedding Dress	A special dress for a woman to wear at her wedding.
@@ -669,22 +669,22 @@
 39007	Blacksmith Handbook	The book is bound with the soul of an old blacksmith. It increases the chance of item improvement. This item is tradeable.
 39008	Exorcism Scroll	Will lift the curse of the evil spirit, if learning is not successful. With the help of this scroll you can read another document on the same day. This item is tradeable.
 39009	Skill Reset Document	This item allows you to redistribute the points in one of your skills. This item is tradeable.
-39010	Potion of Attack+10	Zwieksza twoja Szybkosc Ataku o 10% na okres 30 minut. Przedmiot ten jest zdatny do handlu.
+39010	Attack Speed Potion +10	Increases attack speed by 10% for 30 minutes. Tradeable.
 39011	Blessing of Life	A blessing with which your HP are immediately recovered to 100%. This item is tradeable.
 39012	Blessing of Magic	A blessing that regenerates all your SP immediately. This item is tradeable.
 39013	Blessing of the Dragon	A blessing with which your HP and SP are immediately recovered to 100%. This item is tradeable.
 39014	Scroll of War	Improvement of items will succeed (100%). Only works on items +0 to +3. This item is tradeable.
 39015	Stone of the Blacksmith	At the blacksmith's you can create a blacksmith handbook with the help of this stone and a blessing scroll. This item is tradeable.
 39016	Magic Iron Ore	This ore, when combined with a blessing scroll, enables the crafting of a dragon scroll at the blacksmiths. This item is tradeable.
-39017	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na okres 30 minut. Przedmiot ten jest zdatny do handlu.
-39018	Dragon God Attack	Zwieksza obrazenie jakie zadajesz podczas walki o 12-15% przez 30 min. Przedmiot ten jest zdatny do handlu.
-39019	Dragon God Intelligence	Zwieksza ilosc Punktów Energii o 20% przez 30 min. Przedmiot ten jest zdatny do handlu.
-39020	Dragon God Defence	Zmniejsza obrazenia jakie otrzymujesz podczas walki o 12-15% przez 30 min. Przedmiot ten jest zdatny do handlu.
+39017	Dragon God's Life	Increases maximum HP by 20% for 30 minutes. Tradeable.
+39018	Dragon God's Attack	Increases damage dealt by 12–15% for 30 minutes. Tradeable.
+39019	Dragon God's Intelligence	Increases maximum SP by 20% for 30 minutes. Tradeable.
+39020	Dragon God's Defense	Reduces damage taken by 12–15% for 30 minutes. Tradeable.
 39021	Dragon God Support	The vitality, strength, intelligence and dexterity of your character will temporarily quintuple. This item is tradeable.
 39022	Dragon Scroll	 Increases the chance to improve the subject by 10% i the object is not destroyed when the improvement fails. In case of failure, the quality of the object is reduced by 1 level. This object is commercially viable.
 39023	Researcher's Elixir	This elixir improves the quality of the research objects which you have collected, thereby increasing the likelihood that they will be accepted. This item is tradeable.
-39024	Critical Strike	Podnosi szanse na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut. Przedmiot ten jest zdatny do handlu.
-39025	Piercing Strike	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut. Przedmiot ten jest zdatny do handlu.
+39024	Critical Strike	Increases your critical hit chance by 20% for 10 minutes. Tradeable.
+39025	Piercing Strike	Increases your piercing hit chance by 20% for 10 minutes. Tradeable.
 39026	Potion of Speed	Boosts your motion speed by 60 for 30 minutes. This item is tradeable.
 39027	Stone Handbook	Removes all broken stones from an item. With that you will get another chance to improve your weapon or armour. This item is tradeable.
 39028	Enchant Item	Removes the bonuses from one of your items and adds new ones. This item is tradeable.
@@ -1504,16 +1504,16 @@
 50252	Cor Draconis	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50253		
 50254	Chest of Darkness	The weighty chest conceals the believed to be forgotten riches of the Dark Nation.
-50255	Cor Draconis (Rough)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
+50255	Cor Draconis (Rough)	A crystal dragon heart containing a Dragon Stone.
 50256	Cor Draconis (Cut)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50257	Cor Draconis (Rare)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50258	Cor Draconis (Antique)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50259	Cor Draconis (Legendary)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
-50260	Cor Draconis (Rough)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
+50260	Cor Draconis (Rough)	A crystal dragon heart containing a Dragon Stone.
 50263	Pergamin Ties	This agreement attaches the object of your choice to the soul of your character. These bonds prevent selling, trading, dropping and spelling the object.
 50264	Pergamin Interruptions	Cut the bond of the object to your soul.
 50265	Golden Football	The ball is round and golden.
-50300	Skill Book	Increases Master Skill Level
+50300	Skill Book	Raises a skill's Master level.
 50301	Sun Zi Art of War	One of the three books of war strategy - it increases its owner's leadership skills. The book disappears after being read.
 50302	Wu zi Art of War	One of the three books of war strategy - it increases its owner's leadership skills. The book disappears being read.
 50303	WeiLiao Zi Art of War	One of the three books of war strategy - it increases its owner's leadership skills. The book disappears after being read.
@@ -1524,12 +1524,12 @@
 50308	Mission Book (Normal)	Contains a normal mission, which will be rewarded upon successful completion.
 50309	Mission Book (Hard)	Contains a difficult mission, which will be rewarded upon successful completion.
 50310	Mission Book (Expert)	Contains an expert mission, which will be rewarded upon successful completion.
-50311	Shinsoo Linguistics	This textbook, made from bound tissue paper, allows you to understand the Shinsoo language, as soon as you have reached the master level.
-50312	Chunjo Linguistics	This textbook, made from bound tissue paper, allows you to understand the Chunjo language, as soon as you have reached the master level.
-50313	Jinno Linguistics	This textbook, made from bound tissue paper, allows you to understand the Jinno language, as soon as you have reached the master level.
+50311	Shinsoo Language Book	Learn to understand the Shinsoo language by mastering this skill.
+50312	Chunjo Language Book	Learn to understand the Chunjo language by mastering this skill.
+50313	Jinno Language Book	Learn to understand the Jinno language by mastering this skill.
 50314	Polymorph Book	Successfully studying this book increases your transformation skills. The book disappears after reading.
 50315	Advanced Polymorph Book	Successfully studying this book increases your transformation skills. It disappears after you have read it.
-50316	Master Polymorph Book	Successfully reading this book allows you an increase of your transformation skills. It disappears after you have read it.
+50316	Master Polymorph Book	Improves your Polymorph skill. The book is consumed when read.
 50401	Three-Way Cut Manual	Use this book to master the Three-Way Cut skill. The book disappears after reading.
 50402	Sword Spin Manual	Use this book to master the Sword Spin skill. The book disappears after reading.
 50403	Berserk Manual	Use this book to master the Berserk skill. The book disappears after reading.
@@ -1665,13 +1665,13 @@
 50810	Thistle Juice	A juice made from Dates that strengthens bones.
 50811	Date Extract	This is juice made from dates is nutritious and satiable.
 50812	Juice of Sam-Zi Plant	This is a juice made from the Sam-Zi plant and has a strengthening effect.
-50813	Sim Water	Mikstura sporzadzona z Soku Z Kwiatu Brzoskwini i Bzu. Zwieksza szanse na zadanie Przeszywajacego Ciosu o 10% na 3 minuty.
-50814	Dok Water	Mikstura sporzadzona z Soku Z Pokrzywy i Bzu. Zwieksza szanse na zadanie krytycznego ciosu o 10% na 3 minuty.
+50813	Sim Water	Increases piercing hit chance by 10% for 3 minutes. Made from peach blossom juice and lilac.
+50814	Dok Water	Increases critical hit chance by 10% for 3 minutes. Made from nettle juice and lilac.
 50815	Bo Water	This potion is made of kaki blossom juice and tue fungi. It strengthens your brain.
 50816	Young Water	This potion is made from Gango root juice and tue fungi. It strengthens your physical and mental performance.
 50817	Zin Water	A potion made from Sim Water and Alpine Roses, which increases your attack value by 50 points for 3 minutes.
 50818	SamBo Water	A potion made from Dok Water and Alpine Roses, which increases your defence by 70 points for 3 minutes.
-50819	Mong Water	Mikstura sporzadzona z Wody Bo i Morwy. Zwieksza twoja Obrone Magiczna o 10% na 3 minuty.
+50819	Mong Water	Increases magic defense by 10% for 3 minutes. Made from Bo Water and mulberry.
 50820	Hwal Water	A potion made from Young Water and Mulberries, which increases your attack speed by 3 points for 3 minutes.
 50901	Empty Bottle	Used to manufacture potions
 50902	Recipe for Beginners	An easy to get recipe which can also be done by greenhorns.
@@ -2096,7 +2096,7 @@
 71011	Emotion Mask	You can let you feelings run free with this mask.
 71012	Book of the Leader	While the leader of a group is equipped with this book, all members will gain 30% more Experience points.
 71013	Firework	Rocket that lights up the sky for all players.
-71014	Potion of Attack+10	Zwieksza twoja Szybkosc Ataku o 10% na okres 30 minut.
+71014	Attack Speed Potion +10	Increases attack speed by 10% for 30 minutes.
 71015	Experience Ring	You collect 50% more experience points while fighting.
 71016	Thief's Gloves	Doubles the probability of looting items.
 71017	Lucky Medal	Doubles the probability of looting Yang by 50%.
@@ -2109,14 +2109,14 @@
 71024	Return of Strength	Resets your Strength points back to basic level, so you can redistribute them.
 71025	Stone of the Blacksmith	At the blacksmith's you can create a blacksmith handbook with the help of this stone and a blessing scroll.
 71026	Magic Iron Ore	This ore, when combined with a blessing scroll, enables the crafting of a dragon scroll at the blacksmiths.
-71027	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na okres 30 minut.
-71028	Dragon God Attack	Zwieksza obrazenie jakie zadajesz podczas walki o 12-15% przez 30 min.
-71029	Dragon God Intelligence	Zwieksza ilosc Punktów Energii o 20% przez 30 min.
-71030	Dragon God Defence	Zmniejsza obrazenia jakie otrzymujesz podczas walki o 12-15% przez 30 min.
+71027	Dragon God's Life	Increases maximum HP by 20% for 30 minutes.
+71028	Dragon God's Attack	Increases damage dealt by 12–15% for 30 minutes.
+71029	Dragon God's Intelligence	Increases maximum SP by 20% for 30 minutes.
+71030	Dragon God's Defense	Reduces damage taken by 12–15% for 30 minutes.
 71031	Dragon God Support	The vitality, strength, intelligence and dexterity of your character will temporarily quintuple.
 71032	Dragon Scroll	 Increases the chance to improve the subject by 10% i the object is not destroyed when the upgrade fails. In case of failure, the quality of the object is reduced by 1 level.
 71033	Emotion Mask	You can let you feelings run free with this mask.
-71034	Potion of Attack +15	Zwieksza twoja Szybkosc Ataku o 15% na okres 30 minut. Efekt utrzymuje sie po smierci.
+71034	Attack Speed Potion +15	Increases attack speed by 15% for 30 minutes. The effect persists after death.
 71035	Researcher's Elixir	Improves the quality of the research objects which you have collected, thereby increasing the likelihood that they will be accepted.
 71036	Scroll - Chief Orc	Will summon an Orc Chieftain next to your Character. Beware! It is a Boss Monster!
 71037	Scroll - Leader	Will summon a Dark Leader next to your character. Beware! It is a Boss Monster!
@@ -2126,8 +2126,8 @@
 71041	Scroll - Nine Tails	Will summon a Nine tail next to your Character. Beware! It is a Boss Monster!
 71042	Scroll - Demon King	Will summon a Proud Demon King next to your character. Beware! It is a Boss Monster!
 71043	Scroll - Tiger Ghost	Makes a yellow tiger ghost appear next to your character. Be careful, it's a boss!
-71044	Critical Strike	Podnosi szanse na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.
-71045	Piercing Strike	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
+71044	Critical Strike	Increases your critical hit chance by 20% for 10 minutes.
+71045	Piercing Strike	Increases your piercing hit chance by 20% for 10 minutes.
 71047	Spirit Stone Tincture	Removes a Spirit Stone from one of your items.
 71048	Modification Charm	This charm can change the gender of your character.
 71049	Silk Bundle	With this bundle you can open a private shop for 10 days free of charge.
@@ -2149,7 +2149,7 @@
 71066	Stone of Amethyst Lode	Creates quartz crystal lode next to your character.
 71067	Stone of Heaven's Ode	Creates a tears of heaven lode next to your character.
 71068	Feather of Lovers	When it is equipped, a couple's love points will increase twice as fast.
-71069	Earrings of Harmony	Zwiekszaja szanse malzenstwa na zadanie Krytycznego i Przeszywajacego Uderzenia maksymalnie o 5% na 3 godziny, gdy sa noszone przez jednego z partnerów. Efekt przedmiotu zalezy od procentu Punktów Milosci. Jesli para posiada np. 50% Punktów Milosci, to maksymalny efekt zmniejsza sie o polowe.
+71069	Earrings of Harmony	Increase both spouses' critical and piercing hit chances by up to 5% for 3 hours while worn by one spouse. The bonus depends on Love Points.
 71070	Love Bracelet	 It increases the number of points of the Marriage Experience for 3 hours up to 20% when worn by one of the partners. The effect of the subject depends on the percentage of Love Points. If the couple has, for example, 50% Love Points, the maximum effect is reduced by half.
 71071	Earrings of Love	 It increases the chance of marriage to be hit critically for 3 hours by a maximum of 8% when worn by one of the partners. The effect of the object depends on the percentage of Love Points. If the couple has, for example, 50% Love Points, the maximum effect is reduced by half.
 71072	Harmony Bracelet	 It increases the value of the magic attack on marriage for 3 hours by a maximum of 10% when worn by one of the partners. The effect of the object depends on the percentage of Love Points. If the couple has, for example, 50% Love Points, the maximum effect is halved.
@@ -2267,7 +2267,7 @@
 71177	Leopard Seal	This seal summons your valiant Leopard.
 71178	 Moon Encyclopedia(m)	 Package containing 10 randomly selected books with skill instructions for the Licans.
 71179	 Moon Encyclopedia(d)	A package containing 25 randomly selected books with skill instructions for the Licans.
-72001	Experience Ring	Zwieksza otrzymywane Punkty Doswiadczenia o 50% przez 1 godzine.
+72001	Experience Ring	Increases EXP gained by 50% for one hour.
 72002	Experience Ring	 Increases the Experience Points received by 50% per 30 minutes.
 72003	Experience Ring	 Increases the Experience Points received by 50% per 2 hours.
 72004	Thief's Gloves	Doubles your chance of looting items for 10 hours.
@@ -2303,18 +2303,18 @@
 72034	Dragon God Defence	 Reduces injuries by 12% ~ 15% gYou're defending yourself.
 72035	Dragon God Defence	 Reduces injuries by 12% ~ 15% gYou're defending yourself.
 72036	Dragon God Defence	 Reduces injuries by 12% ~ 15% gYou're defending yourself.
-72037	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na 30 minut.
-72038	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na 30 minut.
-72039	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na 30 minut.
+72037	Dragon God's Life	Increases maximum HP by 20% for 30 minutes.
+72038	Dragon God's Life	Increases maximum HP by 20% for 30 minutes.
+72039	Dragon God's Life	Increases maximum HP by 20% for 30 minutes.
 72040	Dragon God Intelligence	 Increases the number of Energy Points by 20%. It works for 30 minutes.
 72041	Dragon God Intelligence	 Increases the number of Energy Points by 20%. It works for 30 minutes.
 72042	Dragon God Intelligence	 Increases the number of Energy Points by 20%. It works for 30 minutes.
 72043	Book of the Leader	When the group leader is equipped with it, it increases the experience points of group members and the leader by 30%.
 72044	Book of the Leader	When the group leader is equipped with it, it increases the experience points of group members and the leader by 30%.
 72045	Book of the Leader	When the party leader is equipped with it, it increases the experience point of group members and the leader by 30%.
-72046	Critical Chance	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
-72047	Criticial Chance	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
-72048	Critical Chance	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
+72046	Critical Chance	Increases your critical hit chance by 20% for 10 minutes.
+72047	Critical Chance	Increases your critical hit chance by 20% for 10 minutes.
+72048	Critical Chance	Increases your critical hit chance by 20% for 10 minutes.
 72301	Blessing Scroll	Reduces the risk of destroying an Item if the upgrade fails. The cost of this save is that the quality is reduced by 1 point.
 72302		
 72303		
@@ -2335,16 +2335,16 @@
 72702	Wind Shoes	 When you use them, the speed of your character's movement is increased by 30. Time passes even when you're logged out.
 72703	Tiger Bone Earring	Your attack value will be increased by 200 points for 2 hours (time only counts down while the item is being worn). The item is not tradeable.
 72704	Dragon Bone Earring	Your defence value will be increased by 200 points for 2 hours (time only counts down while the item is being worn). The item is not tradeable.
-72705	Tiger Bone Bracelet	Obrazenia twoich umiejetnosci wzrastaja na 2 godziny o 15% (czas uplywa, tylko gdy przedmiot jest zalozony). Przedmiot ten jest niezdatny do handlu.
+72705	Tiger Bone Bracelet	Increases skill damage by 15% for 2 hours. The timer runs only while equipped. Cannot be traded.
 72706	Dragon Bone Bracelet	Your defense against skills increases for 2 hours by 15% (time expires only when the object is established). This object is unfit for trade.
 72723	Sun Elixir (S)	Automatically refills your HP. Contains 1,000,000 HP.
 72724	Sun Elixir (M)	Automatically refills your HP. Contains 3,000,000 HP.
 72725	Sun Elixir (L)	Automatically refills your HP. Contains 7,000,000 HP.
-72726	Sun Elixir (E)	Automatically fills up HP. Contains 10,000,000 HP. This item is tradeable.
+72726	Sun Elixir (XL)	Automatically restores HP. Contains 10,000,000 HP. Tradeable.
 72727	Moon Elixir (S)	Automatically refills your SP. Contains 100,000 SP.
 72728	Moon Elixir (M)	Automatically refills your SP. Contains 300,000 SP.
 72729	Moon Elixir (L)	Automatically refills your SP. Contains 700,000 SP.
-72730	Moon Elixir (E)	Automatically fills up SP. Contains 1,000,000 SP. This item is tradeable.
+72730	Moon Elixir (XL)	Automatically restores SP. Contains 1,000,000 SP. Tradeable.
 73001	Trendy Hairstyle (Red)	A trendy hairstyle, that gives you a striking appearance.
 73002	Trendy Hairstyle (Light)	A trendy hairstyle, that gives you a striking appearance.
 73003	Trendy Hairstyle (Blue)	A trendy hairstyle, that gives you a striking appearance.
@@ -2609,8 +2609,8 @@
 76014	Enchant Item (b)	Removes the bonuses from one of your items and adds new ones. Item from the level chest, not tradeable.
 76015	Blessing Marble	Legendary blessed marble. When an item has four attributes, it adds another attribute. Not tradeable.
 76016	Blessing Scroll	Reduces the risk of destroying an Item if the upgrade fails. The cost of this save is that the quality is reduced by 1 point. Not tradeable.
-76017	Potion of Attack +10	Zwieksza Twoja Szybkosc Ataku o 10% na okres 30 minut. Niezdatna do handlu.
-76018	Potion of Attack +15	Zwieksza Twoja Szybkosc Ataku o 15% na okres 30 minut. Niezdatna do handlu.
+76017	Attack Speed Potion +10	Increases attack speed by 10% for 30 minutes. Cannot be traded.
+76018	Attack Speed Potion +15	Increases attack speed by 15% for 30 minutes. Cannot be traded.
 76019	Passage Ticket	If you give this ticket to the guard, you will be allowed to enter a new floor of the Spider Dungeon as well as the Red Dragon Fortress. Not tradeable.
 76020	Researcher's Elixir	Improves the quality of the research objects which you have collected, thereby increasing the likelihood that they will be accepted. Not tradeable.
 76021	Sun Elixir (S)	Automatically refills your HP. Contains 100,000 HP. Not tradeable.
@@ -2630,7 +2630,7 @@
 80016	DR Voucher (1000)	Voucher to the value of 1000 Dragon Coins. Item is tradeable.
 80017	DR Voucher (50)	Voucher to the value of 50 Dragon Coins. Item is tradeable.
 80018	 SM Buyer (250)	A 250-Dragon Coin coupon. This item is commercially viable.
-80019	  Delicate dress 	You can make a sash out of this material.
+80019	Delicate Dress	Use this material to make a sash.
 90000	 Certificate of Amendment	 Use the change certificate to remove bonuses from the sash.
 90001	Empty Water Bottle	A stable travel case to transport water - sadly it is empty right now.
 90002	Water Bottle	A stable travel case to transport water.
@@ -2643,17 +2643,17 @@
 90011	Trunk	Building Material for the Guild Building
 90012	Plywood	Building Material for the Guild Building
 90013		
-72101	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.
-72102	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72111	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72112	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72121	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72122	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72131	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72132	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72141	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72142	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
-72151	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72101	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.
+72102	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72111	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72112	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72121	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72122	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72131	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72132	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72141	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72142	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
+72151	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Log in again after purchase.	
 72161	Intuition Glass	 It allows you to show the item from your chat equipment.
 51782	 Genius Mix	 It increases the chances of successful learning by a multiplier of 1.75.
 51783	 Determination Mix	 It allows you to read the next book in case of unthinkable learning.
@@ -2707,7 +2707,7 @@
 50933	 Concept of Determination Mixure	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 50934	The Concept of the Staging Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 50935	 Formula Mix. Quick Analysis	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
-50936	The Concept of the Power Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50936	Power Mixture Recipe	Use it to improve your knowledge of this recipe.
 50937	The Dragon Scavengers' Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 50938	Red Mixture (S) Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 50939	Blue Mixture (S)	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
@@ -2715,8 +2715,8 @@
 50941	The recipe of the Prince's Elixir	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 50942	Braz formula	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 50943	The formula for Beige	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
-50944	 Recipe of the potion Sóocca ( ?? )	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
-50945	The recipe of the Prince's Elixir ( ?? )	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50944	Sun Elixir Recipe	Use it to improve your knowledge of this recipe.
+50945	Moon Elixir Recipe	Use it to improve your knowledge of this recipe.
 50946	 Recipe Elixir Sólca (D)	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 50947	The recipe of the Prince Elixir (D)	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
 30361	The Essence of Nature	A mystical substance to revive flora and forest fauna.
@@ -2740,7 +2740,7 @@
 8104	Steel Grotto	The exceptionally durable steel cave provides excellent penetration and is reliable in battles requiring maximum effectiveness.
 8105	Silver Grotto	The cave of pure silver, known for its effectiveness against magic beings. Archers use it to face the most powerful opponents.
 71282	Conscious Extractor	 It precisely pulls out the broken stone, leaving the rest intact.
-72199	Triumfu Pass	Opens the door to glory and power. Gives all Premium Account benefits for a period of 30 days. ?? The subject is capable of trading.
+72199	Triumph Pass	Grants all Premium Account benefits for 30 days. Tradeable.
 35003	 Tiger Stone	A stone with tiger power, key to rituals and protection.
 35004	The BOLO	An old parchment with a kill warrant activates missions after use.
 30373	The Book of Erudite	An ancient book, whose reading significantly increases knowledge and skills.

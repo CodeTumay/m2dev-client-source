@@ -5,7 +5,7 @@
 100200	Sürenin Kerpeteni	Bir ejderha taþýnýn süresini çeker alýr.
 100300	Yeþil Ejderha Fasulyesi	Büyülü fasulye, ejderha taþý seviyesini yükseltir. Güçlendirme baþarýsýz olabilir.
 100400	Mavi Ejderha Fasulyesi	Büyülü fasulye, ejderha taþýnýn bir seviye yükselmesi olasýlýðýný artýrýr.
-100500	Pembe Ejderha Fasulyesi	Dragon Stone'un baþarýlý bir þekilde iyileþtirilmesi þansý bir seviyenin %10 artýþýný arttýrýr.
+100500	Pembe Ejderha Fasulyesi	Ejderha taþýný bir üst seviyeye yükseltme þansýný %10 artýrýr.
 11901	Smokin	Bir erkek için bir düðünde giymek için siyah bir elbise.
 11902	Smokin	Bir erkek için bir düðünde giymek için siyah bir elbise.
 11903	Gelinlik	Bayanlarýn düðünde giydiði özel kýyafet.
@@ -669,22 +669,22 @@
 39007	Demircinin El Kitabý	Yaþlý bir demircinin ruhuyla baðlý olan bir kitap. Nesne yükseltme þansýný artýrýr. Bu eþyanýn ticareti var.
 39008	Kötü Ruh Kovma Kaðýdý	Öðrenme baþarýsýz olursa, seni kötü ruhun lanetinden korur. Bu kaðýdýn yardýmýyla ayný gün bir beceri belgesi daha okuyabilirsin. Bu eþyanýn ticareti var.
 39009	Beceri Sýfýrlama Kaðýdý	Herhangi bir yeteneðinin puanlarý bu nesne sayesinde yeniden daðýtýlýr. Bu eþyanýn ticareti var.
-39010	Saldýrý Ýksiri +10	Zwi ?? ksza twoj ??  Szybko ??  Ataku o% 10 na tamamres 30 minut. Przedmiot on jest zdatny do handlu.
+39010	Saldýrý Hýzý Ýksiri +10	Saldýrý hýzýný 30 dakika boyunca %10 artýrýr. Takas edilebilir.
 39011	Yaþam Kutsamasý	HP'ni anýnda tamamen yenileyen bir kutsama. Bu eþyanýn ticareti var.
 39012	Sihir Kutsamasý	SP'ni anýnda tamamen yenileyen bir kutsama. Bu eþyanýn ticareti var.
 39013	Ejderha Kutsamasý	HP ve SP'ni anýnda tamamen yenileyen bir kutsama. Bu eþyanýn ticareti var.
 39014	Savaþ Kaðýdý	Nesne geliþtirmede tamamen baþarý saðlanýr. Sadece +0 ile +3 arasý nesnelerde uygulanabilir. Bu eþyanýn ticareti var.
 39015	Demirci Taþý	Bu taþ ve kutsama kaðýdý ile demircide demircinin el kitabý yaptýrýlabilir. Bu eþyanýn ticareti var.
 39016	Büyülü Demir Maden	Bu demir maden ve kutsama kaðýdý ile demircide ejderha parþömeni yaptýrýlabilir. Bu eþyanýn ticareti var.
-39017	Ejderha Tanrý Yaþamý	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 20 na tamamres 30 minut. Przedmiot on jest zdatny do handlu.
-39018	Ejderha Tanrý Saldýrýsý	Zwi ?? ksza obra ?? enie jakie zadajesz podczas yürüyüþi o 12-15% przez 30 min. Przedmiot on en iyi zdatny do handlu.
-39019	Ejderha Tanrý Zekasý	Zwi ?? ksza ilo ??  Punktów Energii o% 20 przez 30 min. Przedmiot on jest zdatny do handlu.
-39020	Ejderha Tanrý Savunmasý	Zmniejsza obra ?? enia jakie otrzymujesz podczas yürüyüþi o 12-15% przez 30 min. Przedmiot on jest zdatny do handlu.
+39017	Ejderha Tanrýsý Yaþamý	Azami HP'yi 30 dakika boyunca %20 artýrýr. Takas edilebilir.
+39018	Ejderha Tanrýsý Saldýrýsý	Verdiðin hasarý 30 dakika boyunca %12–15 artýrýr. Takas edilebilir.
+39019	Ejderha Tanrýsý Zekâsý	Azami SP'yi 30 dakika boyunca %20 artýrýr. Takas edilebilir.
+39020	Ejderha Tanrýsý Savunmasý	Aldýðýn hasarý 30 dakika boyunca %12–15 azaltýr. Takas edilebilir.
 39021	Ejderha Tanrý Desteði	Karakterinin canlýlýðý, gücü, zekasý ve çevikliði geçici olarak beþ katýna çýkar. Bu eþyanýn ticareti var.
 39022	Ejderha Parþömeni	 10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne, iyileþme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr. Bu nesne ticari olarak uygulanabilir.
 39023	Araþtýrmacýnýn Özütü	Bu elxir, topladýðýnýz araþtýrma nesnelerin kalitesini artýrýr, böylece kabul edilme olasýlýðýný artýrýr. Bu öðe ticarileþtirilebilir.
-39024	Kritik Ýsabet	Podnosi szans ??  na zadanie krytycznego uderzenia podczas yürüyüþe %20 przez 10 minut. Przedmiot on jest zdatny do handlu.
-39025	Delici Ýsabet	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas walki o% 20 przez 10 minut. Przedmiot on jest zdatny do handlu.
+39024	Kritik Ýsabet	Kritik vuruþ þansýný 10 dakika boyunca %20 artýrýr. Takas edilebilir.
+39025	Delici Ýsabet	Delici vuruþ þansýný 10 dakika boyunca %20 artýrýr. Takas edilebilir.
 39026	Hýz Ýksiri	30 dakika boyunca hareket hýzýný 60 artýrýr. Bu eþyanýn ticareti var.
 39027	Taþ Sanatý Kitabý	Bir eþyada bulunan tüm kýrýk taþlarý çýkarýr. Bu sayede bir kere daha silah ve zýrhý yükseltme þansýn olur. Bu eþyanýn ticareti var.
 39028	Efsun Nesnesi	Eþyalarýnýn birindeki bonuslarý siler ve yenilerini ekler. Bu eþyanýn ticareti var.
@@ -1504,16 +1504,16 @@
 50252	Cor Draconis	Kristal ejderha kalbi, içinde ruhu, ejderha taþýný barýndýrýr.
 50253		
 50254	Karanlýðýn Sandýðý	Aðýr sandýkta Karanlýk Millet'in kayýp sanýlan servetleri saklý.
-50255	Cor Draconis, Ýþlenmemiþ	Kristal ejderha kalbi ruh, Dragon Stone'u, içeride tutar.
+50255	Cor Draconis (Ýþlenmemiþ)	Ýçinde bir ejderha taþý bulunan kristal ejderha kalbi.
 50256	Cor Draconis, Yontulmuþ	Kristal ejderha kalbi, içinde ruhu, ejderha taþýný barýndýrýr.
 50257	Cor Draconis, Ender	Kristal ejderha kalbi, içinde ruhu, ejderha taþýný barýndýrýr.
 50258	Cor Draconis, Antika	Kristal ejderha kalbi, içinde ruhu, ejderha taþýný barýndýrýr.
 50259	Cor Draconis, Efsanevi	Kristal ejderha kalbi, içinde ruhu, ejderha taþýný barýndýrýr.
-50260	Cor Draconis, Ýþlenmemiþ	Kristal ejderha kalbi ruh, Dragon Stone'u, içeride tutar.
+50260	Cor Draconis (Ýþlenmemiþ)	Ýçinde bir ejderha taþý bulunan kristal ejderha kalbi.
 50263	Pergamin Ties	Bu anlaþma, karakterinizin ruhuna seçiminizin nesnesini ekler. Bu baðlar satýþ, ticaret, parçalama ve yazýmý önler.
 50264	Pergamin Interruptions	Ruhuna itirazýn baðýný kes.
 50265	Altýn Futbol Topu	Yuvarlak ve altýn renginde top.
-50300	Beceri Kitabý	Master beceri seviyesini arttýrýr.
+50300	Beceri Kitabý	Becerinin Usta seviyesini artýrýr.
 50301	Sun zi Savaþ Sanatý	3 Savaþ stratejisi kitabýndan biri | Liderlik duygusunu arttýrýr | Kitap okundukan sonra yok olur.
 50302	Wu zi Savaþ Sanatý	3 Savaþ stratejisi kitabýndan biri | Liderlik duygusunu arttýrýr | Kitap okunduktan sonra yok olur.
 50303	WeiLiao Zi Savaþ Sanatý	3 Savaþ stratejisi kitabýndan biri | Liderlik duygusunu arttýrýr | Kitap okunduktan sonra yok olur.
@@ -1524,12 +1524,12 @@
 50308	Görev Kitabý(Normal)	Kitabýn içinde normal görevler var.
 50309	Görev Kitabý(Zor)	Kitabýn içinde zor görevler var.
 50310	Görev Kitabý(Uzman)	Kitabýn içinde çok zor görevler var.
-50311	Shinsoo-Lisan Kitabý	Bu ciltli kitap, master seviyesine geldiðinde Shinsoo dilini anlamaný saðlar.
-50312	Chunjo-Lisan Kitabý	Bu ciltli kitap, master seviyesine geldiðinde Chunjo dilini anlamaný saðlar.
-50313	Jinno-Lisan Kitabý	Bu ciltli kitap, master seviyesine geldiðinde Jinno dilini anlamaný saðlar.
+50311	Shinsoo Dil Kitabý	Bu beceride ustalaþarak Shinsoo dilini anlayabilirsin.
+50312	Chunjo Dil Kitabý	Bu beceride ustalaþarak Chunjo dilini anlayabilirsin.
+50313	Jinno Dil Kitabý	Bu beceride ustalaþarak Jinno dilini anlayabilirsin.
 50314	Dönüþüm Kitabý	Kitap baþarýyla okunduðunda dönüþüm becerisini yükselir. Kitap okunduktan sonra yok olur.
 50315	Ýleri Dönüþüm Kitabý	Bu kitabý iyi öðrenenin dönüþüm yeteneði artar. Okunduktan sonra yok olur.
-50316	Master Dönüþüm Kitabý	Bu kitabý yaratýða Dönüþmek için kullan | Liderlik duygusunu arttýrýr | Kitap okunduktan sonra yok olur.
+50316	Usta Dönüþüm Kitabý	Dönüþüm becerini geliþtirir. Kitap okunduðunda tüketilir.
 50401	Üç Yönlü Kesme Klavuzu	Üç yönlü kesme becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50402	Kýlýç Çevirme Klavuzu	Kýlýç çevirme becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50403	Öfke Klavuzu	Öfke becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
@@ -1665,13 +1665,13 @@
 50810	Devedikeni Suyu	Devedikeninden yapýlan su, kemikleri güçlendirir.
 50811	Hurma Özü	Hurmadan yapýlan su, doyurucudur.
 50812	Sam-Zi Bitkisi Suyu	Sam-zi bitkisinden yapýlan su, güçlendirir.
-50813	Sim suyu	Mikstura sporz ?? dzona z Soku Z Kwiatu Brzoskwini i Bzu. Zwi ?? ksza szans ??  na zadanie Przeszywaj ?? cego Ciosu o% 10 na 3 minuty.
-50814	Dok suyu	Mikstura sporz ?? dzona z Soku Z Pokrzywy i Bzu. Zwi ?? ksza szans ??  na zadanie krytycznego ciosu o 10% na 3 minuty.
+50813	Sim Suyu	Delici vuruþ þansýný 3 dakika boyunca %10 artýrýr. Þeftali çiçeði suyu ve leylaktan yapýlýr.
+50814	Dok Suyu	Kritik vuruþ þansýný 3 dakika boyunca %10 artýrýr. Isýrgan otu suyu ve leylaktan yapýlýr.
 50815	Bo Suyu	Bu iksir kaki çiçeði suyundan ve tue-mantarlarýndan yapýlmýþtýr. Beyninizi güçlendirir.
 50816	Yöng Suyu	Bu iksir gango köklerinden ve tue mantarlarýndan yapýlmýþtýr. Fiziksel ve zihinsel performansýnýzý artýrýr.
 50817	Zin Suyu	Bu iksir Sim-suyundan ve alp gülünden yapýlmýþtýr. Saldýrý deðerinizi 3 dakika için 50 puan arttýrýr.
 50818	Sambo Suyu	Bu iksir Dok-suyu ve Alp Gülünden yapýlmýþtýr. Savunmanýzý 3 dakika için 70 puan arttýrýr.
-50819	Mong Suyu	Mikstura sporz ?? dzona z Wody Bo i Morwy. Zwi ?? ksza twoj ??  Obron ??  Magiczn ??  o 10% na 3 minuty.
+50819	Mong Suyu	Büyü savunmasýný 3 dakika boyunca %10 artýrýr. Bo Suyu ve duttan yapýlýr.
 50820	Hwal Suyu	Bu iksir yöng suyu ve dutlardan yapýlmýþtýr. Saldýrý hýzýnýzý 3 dakika için 3 puan arttýrýr.
 50901	Boþ Þiþe	Ýksirleri hazýrlamak için gerekli.
 50902	Acemiler Ýçin Reçete	Kolay edinilebilen, acemilerce yapýlmýþ reçete.
@@ -2096,7 +2096,7 @@
 71011	Duygu Maskesi	Bu maske sayesinde duygularýný ifade edebilirsin.
 71012	Liderin Kitabý	Grup lideri tarafýndan kullanýldýgýnda, grup lideri ve üyelerine %30 EXP yükler.
 71013	Havai Fiþekler	Havai fiþekler kutlamalar sýrasýnda gökyüzünü süsler.
-71014	Saldýrý iksiri +10	Zwi ?? ksza twoj ??  Szybko ??  Ataku o% 10 na tamamres 30 minut.
+71014	Saldýrý Hýzý Ýksiri +10	Saldýrý hýzýný 30 dakika boyunca %10 artýrýr.
 71015	Tecrübe yüzüðü	You collect 50% more experience points while fighting.
 71016	Hýrsýzýn eldivenleri	Eþya elde etme þansýný iki katýna çýkarýr.
 71017	Þans madalyasý	Yang'ý %50'ye kadar yaðma olasýlýðý.
@@ -2109,14 +2109,14 @@
 71024	Güç Unutma Kitabý	Güç Puanýný temel deðere düþürür ve puanlarý yeniden daðýtmaný saðlar.
 71025	Demirci Taþý	Bu taþ ve kutsama kaðýdý ile demircide Demircinin elkitabýný hazýrlayabilirsiniz.
 71026	Büyülü Demir Maden	Ejderha parþömeni yapýmýnda ihtiyaç duyulur - Demirci'de kutsama kaðýdý ile birlikte kullanýlýr.
-71027	Ejderha tanrý hayatý	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 20 na tamamres 30 minut.
-71028	Ejderha tanrý saldýrýsý	Zwi ?? ksza obra ?? enie jakie zadajesz podczas yürüyüþe % 12-15 przez 30 dakika.
-71029	Ejderha tanrý zekasý	Zwi ?? ksza ilo ??  Punktów Energii o% 20 przez 30 dakika.
-71030	Ejderha tanrý savunmasý	Zmniejsza obra ?? enia jakie otrzymujesz podczas yürüyüþe % 12-15 przez 30 dakika.
+71027	Ejderha Tanrýsý Yaþamý	Azami HP'yi 30 dakika boyunca %20 artýrýr.
+71028	Ejderha Tanrýsý Saldýrýsý	Verdiðin hasarý 30 dakika boyunca %12–15 artýrýr.
+71029	Ejderha Tanrýsý Zekâsý	Azami SP'yi 30 dakika boyunca %20 artýrýr.
+71030	Ejderha Tanrýsý Savunmasý	Aldýðýn hasarý 30 dakika boyunca %12–15 azaltýr.
 71031	Ejderha Tanrý Desteði	Canlýlýk, güç, zeka ve çeviklik geçici olarak 5 katýna çýkar.
 71032	Ejderha Parþömeni	 10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne yükseltme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr.
 71033	Duygu Maskesi	Bu maske sayesinde duygularýný ifade edebilirsin.
-71034	Saldýrý iksiri +15	Zwi ?? ksza twoj ??  Szybko ??  Ataku o% 15 na tamamres 30 minut. Atari utrzymuje si ??  po  ?? mierci.
+71034	Saldýrý Hýzý Ýksiri +15	Saldýrý hýzýný 30 dakika boyunca %15 artýrýr. Etki ölümden sonra sürer.
 71035	Araþtýrmacýnýn Özütü	Topladýðýnýz araþtýrma nesnelerinin kalitesini geliþtirir, böylece kabul edilme olasýlýðýný artýrýr.
 71036	Kaðýt-Ork Þefi	Kullanýldýðýnda Ork reisini karakterin yanýna getirir.
 71037	Kaðýt-Karanlýk Lider	Kullanýldýðýnda Karanlýk Lideri karakterin yanýna getirir.
@@ -2126,8 +2126,8 @@
 71041	Kaðýt-Dokuz Kuyruk	Kullanýldýðýnda dokuz kuyruðu karakterin yanýna getirir.
 71042	Kaðýt-Þeytan Kral	Bir kibirli Þeytan Kralý'ný karakterinin yanýna çaðýrýr. Dikkat, bu bir Patron'dur!
 71043	Sarý Kaplan H. Kaðýdý	Kullanýldýðýnda dev kaplaný karakterin yanýna getirir.
-71044	Kritik savaþ	Podnosi szans ??  na zadanie krytycznego uderzenia podczas yürüyüþe %20 przez 10 minut.
-71045	Delici savaþ	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
+71044	Kritik Ýsabet	Kritik vuruþ þansýný 10 dakika boyunca %20 artýrýr.
+71045	Delici Ýsabet	Delici vuruþ þansýný 10 dakika boyunca %20 artýrýr.
 71047	Zihin Taþý Temizleyicisi	Nesnede ekli zihin taþýný siler.
 71048	Deðiþim Týlsýmý	Bu týlsým karakterinizin cinsiyetini deðiþtirebilir.
 71049	Ýpek Bohça	Bu bohça ile 10 gün boyunca ücretsiz özel dükkan açabilirsiniz.
@@ -2149,7 +2149,7 @@
 71066	Kuvars Damarý Taþý	Karakterin yanýna kuvars damarý çaðýrýr.
 71067	Kaðýt-Cennet Gyþ.Damarý	Karakterin yanýna cennetin göz yaþlarý cevheri damarý çaðýrýr.
 71068	Sevgililerin Kuþtüyü	Kullanýldýðýnda, bir çiftin sevgi puaný iki kat daha hýzlý artar.
-71069	Uyum Küpesi	Zwi ?? kszaj ??  szans ??  ma ?? enstwa na zadanie Krytycznego i Przeszywaj ?? cego Uderzenia maxymalnie o% 5 na 3 tanrýziny, gdy s ?? tów. [-]
+71069	Uyum Küpesi	Eþlerden biri taktýðýnda iki eþin kritik ve delici vuruþ þansý 3 saat boyunca en fazla %5 artar. Etki Aþk Puanýna baðlýdýr.
 71070	Sevgi Bileziði	 Bu, evlilik deneyiminin 3 saat boyunca puan sayýsýný, ortaklardan biri tarafýndan giyildiðinde %20'ye yükseltmektedir. Konunun etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Aþk Noktalarý, maksimum etki yarý tarafýndan azaltýlýr.
 71071	Sevgi Küpesi	 Evlilik þansý, ortaklardan biri tarafýndan giyildiðinde en fazla% 8 oranýnda eleþtirel olarak çarpýlmasý için artýrýr. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarý tarafýndan azaltýlýr.
 71072	Uyum Bileziði	 Bu, evlilikte 3 saat boyunca, ortaklardan biri tarafýndan giyildiðinde en fazla% 10 oranýndaki büyü saldýrýsýnýn deðerini artýrýr. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarýya azaldý.
@@ -2267,7 +2267,7 @@
 71177	Leo Seal	Bu mühürler, cesur Aslanlarýnýzý çaðýrýr.
 71178	 Moon Encyclopedia (m)	 Licans için yetenek talimatlarý ile 10 rastgele seçilmiþ kitap içeren paket.
 71179	 Moon Encyclopedia (d)	Licans için yetenek talimatlarý ile 25 rastgele seçilmiþ kitap içeren bir paket.
-72001	Deneyim Ring	Zwi ?? ksza otrzymywane Punkty Do ?? wiadczenia o% 50 przez 1 tanrýzin ?? .
+72001	Tecrübe Yüzüðü	Kazanýlan EXP'yi 1 saat boyunca %50 artýrýr.
 72002	Deneyim Ring	 Deneyim Noktalarý 30 dakika baþýna% 50 oranýnda artýþ gösterir.
 72003	Deneyim Ring	 Deneyim Noktalarý 2 saat baþýna% 50 oranýnda artýþ gösterir.
 72004	Hýrsýzýn eldivenleri	10 saat boyunca yaðmalama eþyalarý þansýnýzý ikiye katlayýn.
@@ -2303,18 +2303,18 @@
 72034	Ejderha Tanrý Savunma	 Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
 72035	Ejderha Tanrý Savunma	 Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
 72036	Ejderha Tanrý Savunma	 Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
-72037	Ejderha Tanrý Yaþam	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 30 minut.
-72038	Ejderha Tanrý Yaþam	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 30 minut.
-72039	Ejderha Tanrý Yaþam	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 30 minut.
+72037	Ejderha Tanrýsý Yaþamý	Azami HP'yi 30 dakika boyunca %20 artýrýr.
+72038	Ejderha Tanrýsý Yaþamý	Azami HP'yi 30 dakika boyunca %20 artýrýr.
+72039	Ejderha Tanrýsý Yaþamý	Azami HP'yi 30 dakika boyunca %20 artýrýr.
 72040	Ejderha Tanrý Zekasý	 Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
 72041	Ejderha Tanrý Zekasý	 Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
 72042	Ejderha Tanrý Zekasý	 Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
 72043	Liderin kitabý	Grup lideri bununla donatýlmýþ olduðunda, grup üyelerinin ve liderin deneyim puanlarýný %30 oranýnda artýrýr.
 72044	Liderin kitabý	Grup lideri bununla donatýlmýþ olduðunda, grup üyelerinin ve liderin deneyim puanlarýný %30 oranýnda artýrýr.
 72045	Liderin kitabý	Parti lideri bununla donatýlmýþ olduðunda, grup üyelerinin ve liderin deneyimini% 30 oranýnda artýrýr.
-72046	Eleþtirel Þans	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
-72047	Criticial Chance	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
-72048	Eleþtirel Þans	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
+72046	Kritik Vuruþ Þansý	Kritik vuruþ þansýný 10 dakika boyunca %20 artýrýr.
+72047	Kritik Vuruþ Þansý	Kritik vuruþ þansýný 10 dakika boyunca %20 artýrýr.
+72048	Kritik Vuruþ Þansý	Kritik vuruþ þansýný 10 dakika boyunca %20 artýrýr.
 72301	Kutsama Kaðýdý	Yükseltme baþarýsýz olursa bir Ödevün yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana indirgenmesidir.
 72302		
 72303		
@@ -2335,16 +2335,16 @@
 72702	Rüzgar Ayakkabýlarý	 Onlarý kullandýðýnýzda, karakterinizin hareketinin hýzý 30. Zaman giriþ yaptýðýnýzda bile geçer.
 72703	Kaplan Kemiði Küpesi	Saldýrý deðerini 2 saatliðine 200 puan artýrýr (süresi ancak eþya kuþanýldýðýnda baþlar). Eþyanýn ticareti yok.
 72704	Ejder Kemiði Küpesi	Savunma deðerini 2 saatliðine 200 puan artýrýr (süresi ancak eþya kuþanýldýðýnda baþlar). Eþyanýn ticareti yok.
-72705	Kaplan Kemiði Bilelik	Obra ?? enia twoich umiej ?? tno ?? ci wzrastaj ??  na 2 tanrýziny o% 15 (czas uplywa, tylko gdy przedmiot jest zalo ?? ony). Przedmiot on en iyi niezdatny
+72705	Kaplan Kemiði Bileziði	Beceri hasarýný 2 saat boyunca %15 artýrýr. Süre yalnýzca eþya takýlýyken iþler. Takas edilemez.
 72706	Ejder Kemiði Bilezik	Becerilere karþý savunmanýz% 2 saat boyunca yükselir (yalnýzca nesne kurulduðunda). Bu nesne ticaret için uygun deðildir.
 72723	Güneþ Özütü (K)	HP'ni otomatik olarak yeniler. 1.000.000 HP içerir.
 72724	Güneþ Özütü (O)	HP'ni otomatik olarak yeniler. 3.000.000 HP içerir.
 72725	Güneþ Özütü (B)	HP'ni otomatik olarak yeniler. 7.000.000 HP içerir.
-72726	Güneþ Özütü (Ö)	Otomatik olarak HP'yi doldurur. 10.000.000 HP. Bu öðe ticarileþtirilebilir.
+72726	Güneþ Özütü (ÇB)	HP'yi otomatik doldurur. 10.000.000 HP içerir. Takas edilebilir.
 72727	Ay Özütü (K)	SP'ni otomatik olarak yeniler. 100.000 SP içerir.
 72728	Ay Özütü (O)	SP'ni otomatik olarak yeniler. 300.000 SP içerir.
 72729	Ay Özütü (B)	SP'ni otomatik olarak yeniler. 700.000 SP içerir.
-72730	Ay Özütü (Ö)	Otomatik olarak SP. Contains 1.000.000 SP. Bu öðe ticarileþtirilebilir.
+72730	Ay Özütü (ÇB)	SP'yi otomatik doldurur. 1.000.000 SP içerir. Takas edilebilir.
 73001	Havalý Kýsa Saç (kýzýl)	Saç stili size çarpýcý bir görüntü kazandýrýr.
 73002	Havalý Kýsa Saç (açýk)	Saç stili size çarpýcý bir görüntü kazandýrýr.
 73003	Havalý Kýsa Saç (mavi)	Saç stili size çarpýcý bir görüntü kazandýrýr.
@@ -2609,8 +2609,8 @@
 76014	Nesneyi efsunla(m)	Bir nesnenin bonuslarýný siler ve yenilerini ekler. Seviye sandýðýndan bir eþyadýr, ticareti yok.
 76015	Kutsama Küresi	Efsanevi, kutsanmýþ bir küredir. Daha önce dört nitelikle donanmýþ olan nesnelere bir nitelik daha eklebilir. Ticareti yok.
 76016	Kutsama Parþömeni	Yükseltme baþarýsýz olursa bir Numarayý yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana göre azaltýldýðýdýr.
-76017	Saldýrýnýn Potion of Attack +10	Zwi ?? ksza Twoj ??  Szybko ??  Ataku o% 10 na tamamres 30 minut. Niezdatna handlu.
-76018	Saldýrýnýn Potion of Attack +15	Zwi ?? ksza Twoj ??  Szybko ??  Ataku o% 15 na tamamres 30 minut. Niezdatna do handlu.
+76017	Saldýrý Hýzý Ýksiri +10	Saldýrý hýzýný 30 dakika boyunca %10 artýrýr. Takas edilemez.
+76018	Saldýrý Hýzý Ýksiri +15	Saldýrý hýzýný 30 dakika boyunca %15 artýrýr. Takas edilemez.
 76019	Geçiþ Bileti	Bu bileti gardiyana verirseniz, Spider Dungeon'un yeni bir katýný da Red Dragon Fortress'ýn ticarete elveriþli olmadýðý için izin verilir.
 76020	Araþtýrmacýnýn Özütü	Topladýðýnýz araþtýrma nesnelerinin kalitesini geliþtirir, böylece kabul edilme olasýlýðýný artýrýr.
 76021	Güneþ Özütü (K)	HP'ni otomatik olarak yeniler. 100.000 HP içerir. Ticareti yok.
@@ -2630,7 +2630,7 @@
 80016	EP kuponu (1000)	1000 Ejderha Parasý deðerinde kupon. Bu eþyanýn ticareti var.
 80017	EP kuponu (50)	50 Ejderha Parasý deðerinde kupon. Bu eþyanýn ticareti var.
 80018	 SM Alýcý (250)	250-Dragon Coin kuponu. Bu öðe ticari olarak uygulanabilir.
-80019	  ??  Delicate elbise  ?? 	Bu malzemeden bir sash yapabilirsiniz.
+80019	Zarif Elbise	Bu malzemeyi kuþak yapýmýnda kullanabilirsin.
 90000	 Deðiþiklikler Sertifikasý	 sash'tan bonuslarý kaldýrmak için deðiþim sertifikasý kullanýn.
 90001	Boþ Su Þiþesi	Su taþýmak icin kullanýlan boþ kap.
 90002	Su Þiþesi	Su taþýmak için kullanýlan kap.
@@ -2643,17 +2643,17 @@
 90011	Gövde	Lonca binalarý için inþaat malzemesi
 90012	Kontrplak	Lonca binalarý için inþaat malzemesi
 90013		
-72101	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.
-72102	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72111	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72112	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72121	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72122	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72131	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72132	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72141	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72142	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72151	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
+72101	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.
+72102	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72111	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72112	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72121	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72122	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72131	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72132	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72141	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72142	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
+72151	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Satýn aldýktan sonra tekrar giriþ yap.	
 72161	Intuition Glass	 Bu, eþyayý sohbet ekipmanýnýzdan göstermenize izin verir.
 51782	 Genius Mix	 Baþarýlý bir öðrenme þansý 1.75'in çok basit bir þekilde artýrýr.
 51783	 Detterm Mix Mix	 Bir sonraki kitabý düþünülemez öðrenme durumunda okumanýza izin verir.
@@ -2707,7 +2707,7 @@
 50933	 Det Lay Mixure	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 50934	The Concept of the Stating Mix	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 50935	 Formula Mix. Quick Analysis	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50936	The Concept of the Power Mix	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50936	Güç Karýþýmý Tarifi	Bu karýþýmý hazýrlama bilginizi geliþtirmek için kullanýn.
 50937	Dragon Scavengers' Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 50938	Red Mixture (S) Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 50939	Blue Mixture (S)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
@@ -2715,8 +2715,8 @@
 50941	Prens'in Elixir'inin tarifi	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 50942	Braz formülü	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 50943	Beige için formül	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50944	 Sóocca (?)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50945	Prens'in Elixir'in tarifi (? )	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50944	Güneþ Özütü Tarifi	Bu tarifteki iksiri hazýrlama bilginizi geliþtirmek için kullanýn.
+50945	Ay Özütü Tarifi	Bu tarifteki iksiri hazýrlama bilginizi geliþtirmek için kullanýn.
 50946	 Recipe Elixir Sólca (D)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 50947	Prens Elixir'in tarifi (D)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 30361	Doðanýn Essence	flora ve orman faunasýný yeniden canlandýrmak için mistik bir madde.
@@ -2740,7 +2740,7 @@
 8104	Steel Grotto	Olaðanüstü olarak dayanýklý çelik maðara mükemmel bir penetrasyon saðlar ve maksimum etkinliði gerektiren savaþlarda güvenilirdir.
 8105	Silver Grotto	Saf gümüþ maðarasý, sihirli varlýklara karþý etkinliðini biliyordu. Archers onu en güçlü rakiplerle yüzleþmek için kullanýyor.
 71282	Bilinçli Türlü	 Tam olarak kýrýk taþtan çýkar, geri kalanýný saðlam býrakýr.
-72199	Triumfu Pass	ihtiþam ve güce kapýyý açýn. 30 gün boyunca tüm Premium Hesap faydalarýný verir?
+72199	Zafer Bileti	Premium Hesap avantajlarýnýn tümünü 30 gün boyunca saðlar. Takas edilebilir.
 35003	 Tiger Stone	Kaplan gücü ile bir taþ, ritüeller ve koruma anahtarý.
 35004	BOLO	Bir öldürme emri ile eski bir parchment, kullanýmdan sonra görevleri etkinleþtirir.
 30373	Erudite Kitabý	Eski bir kitap, okuma önemli ölçüde bilgi ve becerileri artýrýr.

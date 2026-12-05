@@ -11,8 +11,8 @@ CHARACTER_EMOTICON	Emotion
 CHARACTER_MAIN	Character
 CHARACTER_MUTUAL_ACTION	Mutual Emotion
 CHARACTER_NORMAL_ACTION	Normal Emotion
-CHARACTER_QUEST	Missions
-CHARACTER_SKILL	Skill
+CHARACTER_QUEST	Quests
+CHARACTER_SKILL	Skills
 CLOSE	Close
 COMB_APPEARANCE	 Costume 1
 COMB_ATTRIBUTE	 Costume 2
@@ -115,7 +115,7 @@ GUILD_INFO_MEMBER_NUM	No. of members
 GUILD_INFO_NAME	Guild name
 GUILD_INFO_NAME_VALUE	This is a Guild Name
 GUILD_INFO_OFFER_EXP	Invest
-GUILD_INFO_WITHDRAW_GOLD	 Pay
+GUILD_INFO_WITHDRAW_GOLD	Withdraw
 GUILD_INFO_REST_EXP	Needed Exp.
 GUILD_INFO_UPLOAD_MARK	Upload Sign
 GUILD_INFO_UPLOAD_SYMBOL	Upload Flag
@@ -355,16 +355,16 @@ OPTION_SALESTEXT_RANGE	Shop sign range
 OPTION_SHADOW	Shadow quality
 SHOP_NAME	Store name
 SHOP_TIMEOUT	Store duration
-SHOP_CREATE	 Create
+SHOP_CREATE	Create shop
 SHOP_CREATE_PRICE	 Cost: 
 SHOP_CREATE_DAY	 day
 SHOP_CREATE_DAYS	 days
 SHOP_CREATE_HOUR	 hour
 SHOP_CREATE_HOURS	 hour
 SHOP_CREATE_NORMAL	Just a store.
-SHOP_CREATE_SELECT_OFFLINE	%d  ??  %s
-SHOP_CREATE_SELECT_OFFLINE_DAYS	%d  days of  ??  %s
-SHOP_CREATE_SELECT_NORMAL	A simple shop of  ??  %s
+SHOP_CREATE_SELECT_OFFLINE	Offline shop: %d %s
+SHOP_CREATE_SELECT_OFFLINE_DAYS	%d days (%s)
+SHOP_CREATE_SELECT_NORMAL	Standard shop (%s)
 SHOP_CREATE_SELECT_DEFAULT	 Choose Time
 SHOP_NAME_EMPTY	 Please enter the name of the store
 SHOP_TIMEOUT_EMPTY	 Please select the duration of the store
@@ -375,19 +375,19 @@ SHOP_CHANGE_NAME	Rename
 SHOP_ENTER_NEW_NAME	 Enter a new name
 SHOP_CLOSE	 Close the shop
 SHOP_CLOSE_QUEST	 Are you sure you want to close the store?"%s"?
-SHOP_OPEN	Open Store
-SHOP_MANAGE	Shop
+SHOP_OPEN	Open shop
+SHOP_MANAGE	Manage shop
 SHOP_MANAGE_TITLE	 Manage Store
 SHOP_EDIT	 Edit
 SHOP_REMOVE_ITEM	 Delete
 SHOP_CHANGE_PRICE	Change Price
-SHOP_EDIT_SHOP_WINDOW	 Editing Store
+SHOP_EDIT_SHOP_WINDOW	Edit shop
 SHOP_EDIT_SHOP_CANCEL	 Cancel edits
 SHOP_SELECT	 Select
 SHOP_REMOVE_ITEM_QUEST	 Are you sure you want to remove this item?
 SHOP_NOT_EARNED_YANG	The store hasn't earned any Yangs so far!
 SHOP_YANG_QUEST	 Are you sure you want to download %s from the store."%s" ?
-SHOP_INFORMATION	Shop Information 
+SHOP_INFORMATION	Shop information
 SHOP_EARNED_YANG	 Earned yang: 
 SHOP_SOLD_ITEMS	 Sold items: 
 SHOP_REST_ITEMS	 Other items: 
@@ -402,10 +402,10 @@ GIFT_GET_QUEST	 Are you sure you want to pick up the item "%s"?
 GIFT_GET_QUEST_ALL	 Are you sure you want to pick up all the items?
 GIFT_MONEY_DESC	Your earned Yangi from the store.
 SYSTEM_MOVE_CHANNEL	Change channel
-POCKET_DEPOSIT	 Deposit ItemShop
+POCKET_DEPOSIT	Item Shop Storage
 SHOP_MANAGE_TOOLTIP_REOPEN	Reopen
 SHOP_MANAGE_TOOLTIP_LOGS	History of the store
-SHOP_MANAGE_TOOLTIP_EDIT_SHOP	 Edit Store
+SHOP_MANAGE_TOOLTIP_EDIT_SHOP	Edit shop
 SHOP_MANAGE_TOOLTIP_FIND_SHOP	 Find a Shop
 SHOP_MANAGE_TOOLTIP_EDIT_SIGN	 Edit Name
 SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	 Close the shop
@@ -423,7 +423,7 @@ REFRESH	 Refresh
 SEARCH_ITEM	Search Object
 CRAFT_QUANTITY	 Quantity
 CRAFTING_WINDOW	 Manufacture of objects
-CRAFT	 Create
+CRAFT	Craft
 RULES_TITLE	 Terms of Use
 ACCEPT_RULES	I read the rules and accepted them.
 CONFIG_TITLE	Settings
@@ -472,9 +472,9 @@ CONFIG_TEXTURE_3	Classic textures and effects
 CONFIG_LANGUAGE	Language
 LANGUAGE_OPTION_DEFAULT	Türkçe
 LANGUAGE_OPTION_ENGLISH	English
-CREDENTIALS_SAVE	 Save
-CREDENTIALS_LOAD	 Connect
-CREDENTIALS_DELETE	 Delete
+CREDENTIALS_SAVE	Save
+CREDENTIALS_LOAD	Log in
+CREDENTIALS_DELETE	Delete
 BUTTON_HOMEPAGE	Website
 CLASS_INFO_TITLE	Available professions
 CLASS_INFO_TOOLTIP	(Invade the icon with your mouse)
@@ -501,7 +501,7 @@ SHOP_HISTORY_TITLE	History of the Store
 SHOP_HISTORY_CLEAR	 Clear the story.
 SHOP_COLUMN_FIRST	 Action
 SHOP_COLUMN_SECOND	 Date
-GAMEMASTER_WHIPSER_TITLE	You're talking to |cffffb514Master of the Game|r.
+GAMEMASTER_WHIPSER_TITLE	You are speaking with a |cffffb514Game Master|r.
 GAMEMASTER_WHIPSER_TIP1	- Ask questions right away, no introductions.
 GAMEMASTER_WHIPSER_TIP2	- Write briefly and in detail.
 GAMEMASTER_WHIPSER_TIP3	- Wait patiently for your answer.
@@ -514,7 +514,7 @@ MAINTENANCE_DIALOG_INFO1	A interruption in access to services has been planned.
 MAINTENANCE_DIALOG_INFO2	We apologize for any inconvenience.
 CAPTCHA_REQUEST_NEW_IMAGE	 Request new code (max 2 times)
 CAPTCHA_TIP1	|cfff58742 Attention!|r Security check!
-CAPTCHA_TIP2	Game Master requires verification by typing
+CAPTCHA_TIP2	A Game Master has requested a verification code.
 CAPTCHA_TIP3	Captch code. Please correct it
 CAPTCHA_TIP4	 introduction to continue the game.
 CAPTCHA_TIP5	 Invalid code entry may result in
@@ -525,10 +525,10 @@ SHOP_SEARCH_ATTR	 With bonus
 SHOP_SEARCH	Search
 SHOP_SEARCH_TITLE	Search for items
 SHOP_SEARCH_TOOLTIP	Search for items [F5]
-SHOP_SEARCH_CLEAR	 Clear
-HORSE_INVENTORY	 Horse Juki
+SHOP_SEARCH_CLEAR	Clear
+HORSE_INVENTORY	Horse Inventory
 INVENTORY_AUTOSTACK	 Connect all items
-REPORT_PLAYER_TITLE	Report Player
+REPORT_PLAYER_TITLE	Report player
 REPORT_PLAYER_REASON	 Reason for the application:
 REPORT_PLAYER_SUBMIT	Report
 SOCKET_EXTRACT_TITLE	 Take out the Stone of Souls
@@ -550,3 +550,25 @@ AERVYRON_HELP_ONE	- Guide 01
 AERVYRON_HELP_TWO	- Guide 02
 AERVYRON_SKILL_RESET	Reset skill points
 AERVYRON_SYSTEM_VERSION	Version: 1.0.0
+AERVYRON_LOGIN_ACCOUNT	Account
+AERVYRON_LOGIN_PASSWORD	Password
+AERVYRON_SUPPORT	Support
+AERVYRON_CHARACTER_ATTRIBUTES	Attributes
+AERVYRON_ACTIVE_SKILLS	Active
+AERVYRON_SKILL_GROUP_1	Group 1
+AERVYRON_SKILL_GROUP_2	Group 2
+AERVYRON_MALL_BALANCE	Account Balance
+AERVYRON_MALL_CATEGORIES	Categories
+AERVYRON_MALL_CONFIRM_PURCHASE	Confirm Purchase
+AERVYRON_MALL_COINS	DC
+AERVYRON_MALL_MARKS	DM
+AERVYRON_MALL_BUY_ONE	Buy 1
+AERVYRON_MALL_BUY_FIVE	Buy 5
+AERVYRON_MALL_BUY_TEN	Buy 10
+AERVYRON_MALL_SOLD_OUT	Sold out
+AERVYRON_MALL_QUANTITY	Quantity: %d
+AERVYRON_MALL_LIST_QUANTITY	Quantity: %d | 
+AERVYRON_MALL_PRICE	Price: 
+AERVYRON_MALL_STARTS	Starts in %s
+AERVYRON_MALL_ENDS	Ends in %s
+AERVYRON_MALL_PROMO_ENDS	Promotion ends in %s | 

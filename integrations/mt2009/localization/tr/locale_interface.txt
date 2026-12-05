@@ -12,7 +12,7 @@ CHARACTER_MAIN	Karakter
 CHARACTER_MUTUAL_ACTION	Ortak Hareket
 CHARACTER_NORMAL_ACTION	Normal Hareket
 CHARACTER_QUEST	Görevler
-CHARACTER_SKILL	Beceri
+CHARACTER_SKILL	Beceriler
 CLOSE	Kapat
 COMB_APPEARANCE	Alýcý
 COMB_ATTRIBUTE	Orijinal
@@ -115,7 +115,7 @@ GUILD_INFO_MEMBER_NUM	Üye Sayýsý
 GUILD_INFO_NAME	Lonca Ýsmi
 GUILD_INFO_NAME_VALUE	Bu bir Lonca ismi
 GUILD_INFO_OFFER_EXP	Yatýrým
-GUILD_INFO_WITHDRAW_GOLD	 Pay
+GUILD_INFO_WITHDRAW_GOLD	Para çek
 GUILD_INFO_REST_EXP	Gereken Tecrübe
 GUILD_INFO_UPLOAD_MARK	Ýmza Yükle
 GUILD_INFO_UPLOAD_SYMBOL	Bayrak Yükle
@@ -127,7 +127,7 @@ GUILD_MEMBER_NAME	Isim
 GUILD_MEMBER_RANK	Sýra
 GUILD_MEMBER_SPECIFIC_GRAVITY	Yatýrým
 GUILD_METIN_STONE	Zihin Taþý
-GUILD_MINENAL	Mineral
+GUILD_MINENAL	Maden
 GUILD_MONEY	Yang
 GUILD_NAME	Lonca
 GUILD_RESOURCE_INFO	Kaynak Bilgisi
@@ -190,7 +190,7 @@ LOGIN_EXIT	Çýkýþ
 LOGIN_REGION_TITLE	Fatura gönderilecek yer seç.
 LOGIN_SELECT_BUTTON	Seç
 LOGIN_SELECT_EXIT	Çýkýþ
-LOGIN_SELECT_OK	OK
+LOGIN_SELECT_OK	Tamam
 LOGIN_SELECT_TITLE	Sunucu seç
 MALL_PASSWORD_TITLE	þifre
 MALL_TITLE	Nesne Marketi Deposu
@@ -340,7 +340,7 @@ TASKBAR_CHAT	Sohbet Penceresi [Enter]
 TASKBAR_DISABLE	Devre dýþý
 TASKBAR_DRAGON_SOUL	Ejderha Taþý Simyasý
 TASKBAR_EXPAND	Paneli geniþlet
-TASKBAR_INVENTORY	Inventory [I]
+TASKBAR_INVENTORY	Envanter [I]
 TASKBAR_MESSENGER	Arkadaþlar [Alt+M]
 TASKBAR_NEXT_QUICKSLOT	Sonraki Hýzlý Giriþ Alaný [Shift+Number, Alt]
 TASKBAR_PREV_QUICKSLOT	Önceki Quickslot
@@ -355,39 +355,39 @@ OPTION_SALESTEXT_RANGE	Tabela mesafesi
 OPTION_SHADOW	Gölge kalitesi
 SHOP_NAME	Store name name
 SHOP_TIMEOUT	Maðaza süresi
-SHOP_CREATE	 Create
+SHOP_CREATE	Pazar kur
 SHOP_CREATE_PRICE	 Maliyet: 
 SHOP_CREATE_DAY	 gün
 SHOP_CREATE_DAYS	 günler
 SHOP_CREATE_HOUR	 Saat
 SHOP_CREATE_HOURS	 Saat
 SHOP_CREATE_NORMAL	Sadece bir maðaza.
-SHOP_CREATE_SELECT_OFFLINE	%d  ??  %s
-SHOP_CREATE_SELECT_OFFLINE_DAYS	%d  Günler?  %s
-SHOP_CREATE_SELECT_NORMAL	Basit bir dükkan mý?  %s
+SHOP_CREATE_SELECT_OFFLINE	Çevrimdýþý pazar: %d %s
+SHOP_CREATE_SELECT_OFFLINE_DAYS	%d gün (%s)
+SHOP_CREATE_SELECT_NORMAL	Normal pazar (%s)
 SHOP_CREATE_SELECT_DEFAULT	 Zaman Seçin
 SHOP_NAME_EMPTY	 Lütfen maðazanýn adýný girin
 SHOP_TIMEOUT_EMPTY	 Lütfen maðazanýn süresini seçin
 SHOP_WINDOW_NAME	Maðazalarýnýz
 SHOP_WINDOW_CREATE	Maðaza oluþturma
 SHOP_GET_YANG	Yang Download Yang Download
-SHOP_CHANGE_NAME	Rename
+SHOP_CHANGE_NAME	Adýný deðiþtir
 SHOP_ENTER_NEW_NAME	 Yeni bir isim girin
 SHOP_CLOSE	 Dükkaný kapat
 SHOP_CLOSE_QUEST	 Maðazayý kapatmak istediðinizden emin misiniz?”%s"?
-SHOP_OPEN	Open Store
-SHOP_MANAGE	Shop
+SHOP_OPEN	Pazarý aç
+SHOP_MANAGE	Pazarý yönet
 SHOP_MANAGE_TITLE	 Planlama Maðaza
 SHOP_EDIT	 Edit Edit
 SHOP_REMOVE_ITEM	Sil
 SHOP_CHANGE_PRICE	Deðiþtir Fiyat Deðiþimi
-SHOP_EDIT_SHOP_WINDOW	 Editing Store
+SHOP_EDIT_SHOP_WINDOW	Pazarý düzenle
 SHOP_EDIT_SHOP_CANCEL	 Ýptal düzenlemeleri
 SHOP_SELECT	Seç
 SHOP_REMOVE_ITEM_QUEST	 Bu öðeyi kaldýrmak istediðinizden emin misiniz?
 SHOP_NOT_EARNED_YANG	Maðaza þimdiye kadar herhangi bir Yang kazanamadý!
 SHOP_YANG_QUEST	 Ýndirmek istediðinizden emin misiniz %s Maðazadan.”%s" ?
-SHOP_INFORMATION	Shop Information 
+SHOP_INFORMATION	Pazar bilgileri
 SHOP_EARNED_YANG	 yang: 
 SHOP_SOLD_ITEMS	 Pikya ürünleri: 
 SHOP_REST_ITEMS	 Diðer öðeler: 
@@ -402,10 +402,10 @@ GIFT_GET_QUEST	 “Kitapý almak istediðinizden emin misiniz”%s"?
 GIFT_GET_QUEST_ALL	 Tüm eþyalarý almak istediðinizden emin misiniz?
 GIFT_MONEY_DESC	kazandýnýz Yangi maðazadan.
 SYSTEM_MOVE_CHANNEL	Kanal deðiþtir
-POCKET_DEPOSIT	 Geri bildirim
+POCKET_DEPOSIT	Nesne Market Deposu
 SHOP_MANAGE_TOOLTIP_REOPEN	Yeniden
 SHOP_MANAGE_TOOLTIP_LOGS	Maðazanýn tarihi
-SHOP_MANAGE_TOOLTIP_EDIT_SHOP	 Edit Store
+SHOP_MANAGE_TOOLTIP_EDIT_SHOP	Pazarý düzenle
 SHOP_MANAGE_TOOLTIP_FIND_SHOP	 Bir Dükkan Bul
 SHOP_MANAGE_TOOLTIP_EDIT_SIGN	 Ad
 SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	 Dükkaný kapat
@@ -423,7 +423,7 @@ REFRESH	 Yeni
 SEARCH_ITEM	Arama Object
 CRAFT_QUANTITY	 Sayý Sayý
 CRAFTING_WINDOW	 Nesnelerin Üretilmesi
-CRAFT	 Create
+CRAFT	Üret
 RULES_TITLE	 Kullaným Þartlarý
 ACCEPT_RULES	Kurallarý okudum ve onlarý kabul ettim.
 CONFIG_TITLE	Ayarlar
@@ -473,7 +473,7 @@ CONFIG_LANGUAGE	Dil
 LANGUAGE_OPTION_DEFAULT	Türkçe
 LANGUAGE_OPTION_ENGLISH	English
 CREDENTIALS_SAVE	Kaydet
-CREDENTIALS_LOAD	Baðlan
+CREDENTIALS_LOAD	Giriþ yap
 CREDENTIALS_DELETE	Sil
 BUTTON_HOMEPAGE	Web sitesi
 CLASS_INFO_TITLE	Mevcut meslekler
@@ -501,7 +501,7 @@ SHOP_HISTORY_TITLE	Maðazanýn Tarihi
 SHOP_HISTORY_CLEAR	 Hikayeyi açýklayýn.
 SHOP_COLUMN_FIRST	 Eylem Eylem
 SHOP_COLUMN_SECOND	 Tarih Tarihi
-GAMEMASTER_WHIPSER_TITLE	Sen konuþuyorsun |cffffb514Oyun Master of the Game|r.
+GAMEMASTER_WHIPSER_TITLE	Bir |cffffb514Oyun Yöneticisi|r ile konuþuyorsun.
 GAMEMASTER_WHIPSER_TIP1	- Hemen sorular sorun, giriþ yok.
 GAMEMASTER_WHIPSER_TIP2	- kýsaca ve ayrýntýlý yazýn.
 GAMEMASTER_WHIPSER_TIP3	- Sabýrlý olarak cevabýnýz için bekleyin.
@@ -514,7 +514,7 @@ MAINTENANCE_DIALOG_INFO1	Servislere eriþimde kesinti planlandý.
 MAINTENANCE_DIALOG_INFO2	Herhangi bir rahatsýzlýktan özür dileriz.
 CAPTCHA_REQUEST_NEW_IMAGE	 Yeni kod (max 2 kez)
 CAPTCHA_TIP1	|cfff58742 Dikkat!|r Güvenlik kontrolü!
-CAPTCHA_TIP2	Oyun Master, tipleme ile doðrulama gerektirir
+CAPTCHA_TIP2	Oyun yöneticisi doðrulama kodunu girmeni istiyor.
 CAPTCHA_TIP3	Captch kodu. Lütfen doðrulayýn
 CAPTCHA_TIP4	 Oyuna devam etmek için giriþ.
 CAPTCHA_TIP5	 Invalid kodu giriþi sonuçlanabilir
@@ -525,10 +525,10 @@ SHOP_SEARCH_ATTR	 bonus ile
 SHOP_SEARCH	Ara
 SHOP_SEARCH_TITLE	Eþyalar için Arama
 SHOP_SEARCH_TOOLTIP	Maddeler için Arama [F5]
-SHOP_SEARCH_CLEAR	 Clear
-HORSE_INVENTORY	 At Juki
+SHOP_SEARCH_CLEAR	Temizle
+HORSE_INVENTORY	At Envanteri
 INVENTORY_AUTOSTACK	 Tüm öðeleri birbirine baðlayýn
-REPORT_PLAYER_TITLE	Report Player
+REPORT_PLAYER_TITLE	Oyuncuyu bildir
 REPORT_PLAYER_REASON	 Uygulama için neden:
 REPORT_PLAYER_SUBMIT	Rapor
 SOCKET_EXTRACT_TITLE	 Ruhlarýn Taþýný Çýkarýn
@@ -550,3 +550,25 @@ AERVYRON_HELP_ONE	- Rehber 01
 AERVYRON_HELP_TWO	- Rehber 02
 AERVYRON_SKILL_RESET	Beceri puanlarýný sýfýrla
 AERVYRON_SYSTEM_VERSION	Sürüm: 1.0.0
+AERVYRON_LOGIN_ACCOUNT	Hesap adý
+AERVYRON_LOGIN_PASSWORD	Þifre
+AERVYRON_SUPPORT	Destek
+AERVYRON_CHARACTER_ATTRIBUTES	Özellikler
+AERVYRON_ACTIVE_SKILLS	Aktif
+AERVYRON_SKILL_GROUP_1	Grup 1
+AERVYRON_SKILL_GROUP_2	Grup 2
+AERVYRON_MALL_BALANCE	Hesap Bakiyesi
+AERVYRON_MALL_CATEGORIES	Kategoriler
+AERVYRON_MALL_CONFIRM_PURCHASE	Satýn Alma Onayý
+AERVYRON_MALL_COINS	EP
+AERVYRON_MALL_MARKS	EM
+AERVYRON_MALL_BUY_ONE	1 Adet Al
+AERVYRON_MALL_BUY_FIVE	5 Adet Al
+AERVYRON_MALL_BUY_TEN	10 Adet Al
+AERVYRON_MALL_SOLD_OUT	Tükendi
+AERVYRON_MALL_QUANTITY	Adet: %d
+AERVYRON_MALL_LIST_QUANTITY	Adet: %d | 
+AERVYRON_MALL_PRICE	Fiyat: 
+AERVYRON_MALL_STARTS	Baþlangýca kalan: %s
+AERVYRON_MALL_ENDS	Bitiþe kalan: %s
+AERVYRON_MALL_PROMO_ENDS	Kampanyanýn bitiþine kalan: %s | 

@@ -3854,7 +3854,7 @@
 39007	Blacksmith Handbook
 39008	Exorcism Scroll
 39009	Skill Reset Document
-39010	Potion of Attack+10
+39010	Potion of Attack +10
 39011	Blessing of Life
 39012	Blessing of Magic
 39013	Blessing of the Dragon
@@ -4197,7 +4197,7 @@
 41316	Azrael's Armour (f)
 41317	Azrael's Armour+ (m)
 41318	Azrael's Armour+ (f)
-41319	  
+41319	Black Serpent Armor
 41320	Pumpkin Jack Suit (m)
 41321	Pumpkin Jack Dress (f)
 41322	Pumpkin Jack Suit+ (m)
@@ -4336,7 +4336,7 @@
 45152	Azrael's Helmet (f)
 45153	Azrael's Helmet+ (m)
 45154	Azrael's Helmet+ (f)
-45155	       
+45155	
 45156	Pumpkin Jack Head (m)
 45157	Pumpkin Jack Head (f)
 45158	Pumpkin Jack Head+ (m)
@@ -4975,15 +4975,15 @@
 53504	NoNAme
 53505	NoNAme
 53506	NoNAme
-53507	        
-53508	        
-53509	        
-53510	        
-53511	        
-53512	        
-53513	        
-53514	        
-53515	        
+53507	Bambi Chest
+53508	Knuud Chest
+53509	Bao Bao Chest
+53510	Leonidas Chest
+53511	Khan Chest
+53512	Piglet Chest
+53513	Rufus Chest
+53514	Executioner Chest
+53515	Golden Executioner Chest
 53516	Bone Chest
 53517	Jade Cage
 60001	Gall
@@ -5096,7 +5096,7 @@
 71011	Emotion Mask
 71012	Book of the Leader
 71013	Firework
-71014	Potion of Attack+10
+71014	Potion of Attack +10
 71015	Experience Ring
 71016	Thief's Gloves
 71017	Lucky Medal
@@ -5320,11 +5320,11 @@
 72723	Sun Elixir (S)
 72724	Sun Elixir (M)
 72725	Sun Elixir (L)
-72726	Sun Elixir (E)
+72726	Sun Elixir (XL)
 72727	Moon Elixir (S)
 72728	Moon Elixir (M)
 72729	Moon Elixir (L)
-72730	Moon Elixir (E)
+72730	Moon Elixir (XL)
 73001	Trendy Hairstyle (Red)
 73002	Trendy Hairstyle (Light)
 73003	Trendy Hairstyle (Blue)

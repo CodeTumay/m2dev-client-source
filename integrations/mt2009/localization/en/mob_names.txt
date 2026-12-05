@@ -596,21 +596,21 @@
 7048	Ice Giant
 7049	Ice Golem
 7050	Deserts Flying Eye
-7051	King Scorpion
+7051	Scorpion King
 7052	Young Scorpion Man
 7053	Scorpion Archer
 7054	Snake Swordsman
 7055	Snake Archer
 7056	Desert Outlaw
 7057	Deserts Flying Eye
-7058	King Scorpion
+7058	Scorpion King
 7059	Young Scorpion Man
 7060	Scorpion Archer
 7061	Snake Swordsman
 7062	NoNAme
 7063	Desert Outlaw
 7064	Deserts Flying Eye
-7065	King Scorpion
+7065	Scorpion King
 7066	Young Scorpion Man
 7067	Scorpion Archer
 7068	Snake Swordsman
@@ -845,8 +845,8 @@
 10094	Dragon_Gate 1733 13743
 10095	Dragon_Gate 1728 15277
 10096	Dragon_Gate 1724 16824
-10097	 Z   2   7040 5235 
-10098	 Z   3   984 5711
+10097	Spider Dungeon Floor 2 Portal
+10098	Spider Dungeon Floor 3 Portal
 10099	Cape 11043 17885
 10100	Cape 10963 16744
 10101	Nephrite 10869 16558
@@ -1143,7 +1143,7 @@
 20093	Koe-Pung
 20094	Hong-Hae
 20095	Seon-Hae
-20096	NPC (20096)
+20096	Unnamed NPC
 20097	Castle Gate
 20098	Castle Gate
 20099	Castle Gate
@@ -1192,14 +1192,14 @@
 20217	Mount (20217)
 20218	Mount (20218)
 20219	blackpony
-20220	u             
-20221	NPC (20221)
-20222	      
-20223	NPC (20223)
-20224	NPC (20224)
-20225	NPC (20225)
-20226	NPC (20226)
-20227	NPC (20227)
+20220	Christmas Reindeer
+20221	Armored Polar Bear
+20222	Armored Panda
+20223	Armored Skink
+20224	Savage Armored Skink
+20225	Valiant Armored Skink
+20226	Black Unicorn
+20227	White Unicorn
 20300	Body-Force Teacher
 20301	Mental-Fight Teacher
 20302	Blade-Fight Teacher
@@ -1272,8 +1272,8 @@
 20393	Wounded Soldier
 20394	Fireland Guard
 20395	Ice Land Guardian
-30000	NPC (30000)
-30001	NPC (30001)
+30000	Offline Shop
+30001	Offline Shop
 30101	Kud Statue
 30102	Basalt Obelisk
 30103	Tortoise Rock
@@ -1303,7 +1303,7 @@
 30303	Vein of Garnet Ore
 30304	Vein of Emerald Ore
 30305	Vein of Sapphire Ore
-33001	NPC (33001)
+33001	Tower Skeleton
 33002	Historian
 33003	NoNAme
 33004	NoNAme
@@ -1314,19 +1314,19 @@
 34001	phoenix1
 34002	Young Reindeer
 34003	Phoenix
-34004	  Y
+34004	Pahwang
 34005	Porky
 34006	Rufus
 34007	Khan
 34008	Leonidas
-34009	  Y
+34009	Pahwang
 34010	Bambi
-34011	      
-34012	     
-34013	             
-34014	          Y     
-34015	            
-34016	     
+34011	Polar Bear Cub
+34012	Baby Panda
+34013	
+34014	Golden Red Bandit Commander Cub
+34015	Halloween Skeleton Puppy
+34016	Green Flame Phoenix
 33009	Soul Crystal Alchemist
 33010	Rubin Alchemist
 33011	Garnet Alchemist
