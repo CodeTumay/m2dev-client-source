@@ -373,7 +373,7 @@
 30146	Chunk of Ice	An irregularly formed cold block of ice.
 30147	Temple Doctrine	A book containing detailed information about the Temple of Darkness.
 30148	Temple Scarf	A Scarf, that is used for praying.
-30149	Ice Cream with Syrup	A dish containing a portion of ice cream and syrup. Wonderful in summer.	Wydarzenie Wakacyjne
+30149	Ice Cream with Syrup	Ice cream topped with syrup.	Summer Event
 30120	 Ice cream with Syrup	A drink containing a piece of ice and syrup.
 30150	Diary Page	A page from a diary written by the old dynasty.
 30151	Wolf Pelt	Is often used as a duster.
@@ -1373,8 +1373,8 @@
 50021	Sugar Cake	A traditional cake that restores full SP.
 50022	Fruit Cake	A traditional cake that restores full stamina.
 50023	Money Pouch	Money Pouch
-50024	Rose	A romantic flower used to show affection. Only female characters can use it.	Wydarzenie Walentynkowe
-50025	Chocolate	Made of cacao, milk, butter, and sugar. Chocolate is given to show affection. Only male characters can use it.	Wydarzenie Walentynkowe
+50024	Rose	A romantic flower used to show affection. Only female characters can use it.	Valentine's Day Event
+50025	Chocolate	Made of cacao, milk, butter, and sugar. Chocolate is given to show affection. Only male characters can use it.	Valentine's Day Event
 50027	Lottery Ticket	Unfortunately this lottery ticket is a useless item. It is not lucky.
 50031	Rose	A flower used to show affection for somebody. Only male characters can use it.
 50032	Candy	A popular sweet; candy is given to show affection. Only female characters can use it.
@@ -1394,7 +1394,7 @@
 50058	Herb of Normal Monkeys	A legendary herb which intermediate riders can use to revive their battle horses. To get to the plant, you have to get past the monkeys in the normal dungeon.
 50059	Herb of Hard Monkeys	A legendary herb which advanced riders can use to revive their military horses. To get to the plant, you have to get past the monkeys in the expert dungeon.
 50060	Horse Riding Manual	Successfully reading this book allows you an increase of your riding skills. It disappears after you have read it.
-50062	Instr. Konno Fights	You will receive 1st Horsesmanship skill point when you read it. It disappears after reading it.	100% szans na przeczytanie
+50062	Instr. Konno Fights	You will receive 1st Horsesmanship skill point when you read it. It disappears after reading it.	100% reading success
 50067	Scroll of Evolution	Powerful, ancient scroll made of parchment. Allows the improvement of a young mount into a wild mount.
 50068	Scroll of Mutation	Powerful, ancient scroll made of parchment. Allows the improvement of a wild mount into a valiant mount.
 50070	Chief Orc's Box	The chest of the Orc Lord. Apparently something valuable is in the box.
@@ -1433,7 +1433,7 @@
 50120	Iron Casket	The stable container is from the Grotto of Exile.
 50121	Iron Box	The stable container is from the Grotto of Exile.
 50122	Iron Chest	The stable container is from the Grotto of Exile.
-50123	 Ice cream	This ice cream cone has a unique effect, and most of all gives an energy boost! Wonderful summer.	Wydarzenie Wakacyjne
+50123	Ice Cream	A refreshing cone that gives you an energy boost.	Summer Event
 50124	Rotten Wooden Box	Soft animal sounds seem to be coming out from within.
 50125	Mysterious Chest	This chest is incredibly light - it almost feels empty...
 50126	Mysterious Chest	This chest is incredibly light - it almost feels empty...
@@ -1625,34 +1625,34 @@
 50637	Emerald	Green gemstone with a unique finish. Can be processed into a valuable piece of jewellery.
 50638	Sapphire	Blue gemstone with a unique finish. Can be processed into a valuable piece of jewellery.
 50639	Turmalin	This beautiful gemstone shines all the colors of the rainbow. It can be used to make ornaments.
-50701	Peach Blossom	In the past peach flowers were used to make special skin creams.	Badania
-50702	Bellflower	This flower is widespread and really helps against a cold and cough.	Badania
-50703	Kaki Blossom	Legend has that a woman who wears this blossom around her neck will bear a son.	Badania
+50701	Peach Blossom	In the past peach flowers were used to make special skin creams.	Research
+50702	Bellflower	This flower is widespread and really helps against a cold and cough.	Research
+50703	Kaki Blossom	Legend has that a woman who wears this blossom around her neck will bear a son.	Research
 50704	Gango Root	The Gango Root strengthens the immune system and the stamina of the body.	Research
-50705	Lilac	This plant raises memory skills and the ability to concentrate better.	Badania
-50706	Tue Fungus	This mushroom is seldom used as curative medicine and helps against sleeplessness.	Badania
-50707	Alpine Rose	This plant strengthens the immune system.	Badania
-50708	Mulberry	Mulberries give strength and perk you up.	Badania
-50709	Dandelion	The Dandelion used to be used to cure eye maladies. Now it is used to help  sore throats.	Badania
-50710	Thistle	A plant that strengthens bones.	Badania
-50711	Date	The aromatic fruits of the date tree are one of the main sources of food in a lot of areas.	Badania
-50712	Sam-Zi Plant	This very rare plant works as a strengthening potion if it is prepared correctly.	Badania
-50721	Peach Blossom	In the past peach flowers were used to make special skin creams.	Potion production
-50722	Bellflower	This flower is widespread and really helps against a cold and cough.	Potion production
-50723	Kaki Blossom	Legend has it that a woman who wears this blossom around her neck is going to bear a son.	Potion production
-50724	Gango Root	The Gango Root strengthens the immune system and the stamina of the body.	Potion production
-50725	Lilac	This plant raises memory skills and concentration levels.	Potion production
-50726	Tue Fungus	This mushroom is rarely used as curative medicine but helps against insomnia.	Potion production
-50727	Alpine Rose	This plant strengthens the immune system.	Potion production
-50728	Mulberry	The mulberry gives you strength and perks you up.	Potion production
-50729	Dandelion	The Dandelion used to be used to cure eye maladies but is now used help sore throats.	Potion production
-50730	Thistle	A plant that strengthens bones.	Potion production
-50731	Date	The aromatic fruits of the date tree are one of the main sources of food in a lot of areas.	Potion production
-50732	Sam-Zi Plant	This very rare plant works as a restorer if it is prepared correctly.	Potion production
-50733	Amber Pavvy	The plant helps digestion, and it also helps relieve stomach pain.	Wytwarzanie mikstur
-50734	Pearl Wire	 They soothe the skin. Used to treat burns and irritations	Wytwarzanie mikstur
-50735	The bark?	 It increases endurance. It is known for its muscle strengthening properties.	Wytwarzanie mikstur
-50736	 Cave Fungus	The effect is not entirely known, it can cause hallucinations.	Wytwarzanie mikstur
+50705	Lilac	This plant raises memory skills and the ability to concentrate better.	Research
+50706	Tue Fungus	This mushroom is seldom used as curative medicine and helps against sleeplessness.	Research
+50707	Alpine Rose	This plant strengthens the immune system.	Research
+50708	Mulberry	Mulberries give strength and perk you up.	Research
+50709	Dandelion	The Dandelion used to be used to cure eye maladies. Now it is used to help  sore throats.	Research
+50710	Thistle	A plant that strengthens bones.	Research
+50711	Date	The aromatic fruits of the date tree are one of the main sources of food in a lot of areas.	Research
+50712	Sam-Zi Plant	This very rare plant works as a strengthening potion if it is prepared correctly.	Research
+50721	Peach Blossom	In the past peach flowers were used to make special skin creams.	Potion Crafting
+50722	Bellflower	This flower is widespread and really helps against a cold and cough.	Potion Crafting
+50723	Kaki Blossom	Legend has it that a woman who wears this blossom around her neck is going to bear a son.	Potion Crafting
+50724	Gango Root	The Gango Root strengthens the immune system and the stamina of the body.	Potion Crafting
+50725	Lilac	This plant raises memory skills and concentration levels.	Potion Crafting
+50726	Tue Fungus	This mushroom is rarely used as curative medicine but helps against insomnia.	Potion Crafting
+50727	Alpine Rose	This plant strengthens the immune system.	Potion Crafting
+50728	Mulberry	The mulberry gives you strength and perks you up.	Potion Crafting
+50729	Dandelion	The Dandelion used to be used to cure eye maladies but is now used help sore throats.	Potion Crafting
+50730	Thistle	A plant that strengthens bones.	Potion Crafting
+50731	Date	The aromatic fruits of the date tree are one of the main sources of food in a lot of areas.	Potion Crafting
+50732	Sam-Zi Plant	This very rare plant works as a restorer if it is prepared correctly.	Potion Crafting
+50733	Amber Pavvy	The plant helps digestion, and it also helps relieve stomach pain.	Potion Crafting
+50734	Pearl Wire	 They soothe the skin. Used to treat burns and irritations	Potion Crafting
+50735	The bark?	 It increases endurance. It is known for its muscle strengthening properties.	Potion Crafting
+50736	 Cave Fungus	The effect is not entirely known, it can cause hallucinations.	Potion Crafting
 50801	Peach Blossom Juice	This is a juice made out of Peach blossoms. It improves your physical strength.
 50802	Bellflower Juice	This potion made from Bellflowers increases your strength by 5 points for 3 minutes.
 50803	Kaki Blossom Juice	This is a juice made from the Kaki blossom. Strengthens your concentration level.
@@ -2244,14 +2244,14 @@
 71147	Cupid's Chest (blue)	Heart-shaped chest with 10 surprises inside. Can be opened every 30 mins.
 71148	Ring of Will Power	You get +30% PD, +20% s defenses in the fight against warriors, +20% s Defence assessments in the fight against ninjas, +20% s defenses in the fight against the Lycans, +30% sThe maximum number of animals is:
 71149	Ring of Deadly Power	You get +30% PD, +20% s Defence assessments in the fight against surami, +20% s Defense assessments in the fight against shamans, +20% s defenses in the fight against the Lycans, +30% sThe maximum number of animals is:
-71150	Magic Egg	The artfully decorated oval chest contains more than just an Easter surprise, it reveals its treasures little by little.	Wydarzenie Wielkanocne.
+71150	Magic Egg	The artfully decorated oval chest contains more than just an Easter surprise, it reveals its treasures little by little.	Easter Event
 71151	Green Magic	Removes the bonuses from one of your items and adds new ones. Can only be used on weapons and armour up to level 40. Item from the level chest, not tradeable.
 71152	Green Strength	With a little luck, this will add a new bonus to one of your items (max. 4 bonuses). Can only be used on weapons and armour up to level 40. Item from the level chest, not tradeable.
 71153	Potion of Wisdom	This potion allows you to gather 100% more experience in one hour of game time. Not tradeable.
 71154	The Mexture of the Dawn (3h)	 With this mixer, you will have 80% more experience in 3 hours.
 71155	The Mystery of Wisdom (3h)	 With this mixer within 3 hours of the game you will gain 100% more experience. Not commercially viable.
 71156	 Spirit potion (3h)	 With this mixer, within 3 hours of the game, you will gain 150% more experience. Not commercially viable.
-71157	Crystal Cup	The crystal cup will allow you to present ice cream in a creative way. It allows you to extend the Holiday Ring for an additional 1 day.	Wydarzenie Wakacyjne
+71157	Crystal Cup	The crystal cup will allow you to present ice cream in a creative way. It allows you to extend the Holiday Ring for an additional 1 day.	Summer Event
 71158	Hero's Medal	 Gives +50% PD, +30 % o Compare, +20 % s attack speed, +20 % s spells speed, +10 % PE and +10 % PE.
 71159	Milon's Chest	A chest for true heroes. Contains a random item as pay for your triumph.
 71160	Athena's Chest	A chest for true heroines. Contains a random item as pay for your triumph.
@@ -2727,7 +2727,7 @@
 30365	 Emerald Marble	A stone from the heart of the earth.
 30366	Pergamine	The parchment, full of forgotten knowledge, was exceptionally durable.
 30367	Dragon scales	The untraceable armor of the fire guard.
-30368	 Permission to the Powers. Subject	 Official document authorising the creation of the Reinforcement of the Subject.
+30368	Item Reinforcement Permit	An official permit to reinforce an item.
 30369	 Permission to the Powers. Subject	The official document entitling to produce the Reinforcement of the Subject. The subject is trade-worthy.
 30370	 Permission to the Zachard.	 Official document entitling to create the Enchantment of Subject.
 72731	Sabah's mask	The mask of Esoteric is a mystical artifact that has been worn by the adepts for centuries by the mysterious arts associated with the worship of the God of the Tiger Sabah. Hand-painted patterns inspired by the spiritual visions of the esoterics symbolize the connection with the world of spirits and the understanding of mystical forces.
@@ -2748,9 +2748,9 @@
 30375	Magic Red	A rare mineral of immense power, essential for the creation of powerful alchemic objects.
 30376	 Wooden Key	 Use it to discover 5 locked places in your personal store.
 30377	Demon Key	The key with the demon runs allows you to enter the Demon Tower after reaching the daily limit of entry. It disappears 48 hours after purchase.
-90991	BETA: Buff M1	 It broadcasts buffs on M1 level Shaman Dragon with 90 intelligences for 10 minutes.	Tylko BETA
-90992	Buff G1	 It broadcasts buffs on G1 level Shaman Dragon with 90 intelligences for 10 minutes.	Tylko BETA
-90993	Buff P	 It broadcasts buffs on P Shaman Dragon level with 90 intelligences for 10 minutes.	Tylko BETA
+90991	BETA: Buff M1	 It broadcasts buffs on M1 level Shaman Dragon with 90 intelligences for 10 minutes.	Beta only
+90992	Buff G1	 It broadcasts buffs on G1 level Shaman Dragon with 90 intelligences for 10 minutes.	Beta only
+90993	Buff P	 It broadcasts buffs on P Shaman Dragon level with 90 intelligences for 10 minutes.	Beta only
 72732	 Horsetail	 Prevents loss of horse strength, ideal for long journeys without interruptions.
 30162	Spider's Eye	 Subject required for mission.
 35005	The Chronicle of Crafters	A mysterious book from Platnerz from the 6th floor of the Demon Tower, full of forgotten secrets of craftsmanship.
@@ -2763,26 +2763,26 @@
 30378	 Crafts materials	 Raw materials needed to create and improve exceptional objects.
 30379	Magic Melted Shard	Melted mineral power, covering the mysterious alchemic energy.
 30380	The device shall be capable of being used for the purpose of the application of this Regulation.	 It even opens the most difficult locks with lightness.
-71180	 Easter Ring	 It penetrates the body with the magic of Easter, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Duration 7 days.	Wydarzenie Wielkanocne.
-71181	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71182	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71183	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71184	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71185	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71186	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71187	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71188	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71189	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
-71190	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in the loss of the object. Duration 7 days (max 60 days).	Wydarzenie Wakacyjne
-71191	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71192	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71193	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71194	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71195	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71196	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71197	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71198	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
-71199	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71180	 Easter Ring	 It penetrates the body with the magic of Easter, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Duration 7 days.	Easter Event
+71181	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71182	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71183	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71184	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71185	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71186	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71187	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71188	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71189	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Easter Event
+71190	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in the loss of the object. Duration 7 days (max 60 days).	Summer Event
+71191	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71192	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71193	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71194	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71195	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71196	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71197	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71198	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
+71199	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Summer Event
 30381	x	Condensed form of pure magic - pulsates energy that cannot be contained.
 30382	x	 Proof of the subduing of the power of three souls – necessary to awaken the power of the Elite Stones of the Soul.
 30383	x	The ancient scroll that allows the flow of Woel's power - allows you to draw new blessings.

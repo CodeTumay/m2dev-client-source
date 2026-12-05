@@ -1023,7 +1023,7 @@ TOOLTIP_POTION_SEC	Sec.
 TOOLTIP_POTION_TIME	Duration:	
 TOOLTIP_POTION_GROUP	Group: %s
 TOOLTIP_POTION_GROUP_GENERAL_USE	General
-TOOLTIP_POTION_GROUP_BOOST	 Reinforcement (max. 5)
+TOOLTIP_POTION_GROUP_BOOST	Enhancement (max. 5)
 TOOLTIP_POTION_GROUP_OFFENSIVE	Offensive (max. 3)
 TOOLTIP_POTION_GROUP_DEFENSIVE	Defensive (max. 2)
 TOOLTIP_POTION_GROUP_FOOD	Food (max. 2)
@@ -1245,7 +1245,7 @@ TOOLTIP_POTION_HT	The Vityals Mix
 TOOLTIP_POTION_DX	Dexterity Mixture
 TOOLTIP_POTION_IQ	 Intelligence Mix
 TOOLTIP_POTION_CRIT	A Critical Blow Mix
-TOOLTIP_POTION_PENET	The Scissor Scissor Mix
+TOOLTIP_POTION_PENET	Piercing Hit Mixture
 TOOLTIP_POTION_RESIST_MAGIC	Magic Defense Mixture
 TOOLTIP_POTION_MAX_HP	Vitality Mixture
 TOOLTIP_POTION_MAGIC_ATT_MOB	The Magic Force Mix
@@ -1269,7 +1269,7 @@ TOOLTIP_POTION_COLLECT_NO_FAIL_TIME	A biologist doesn't need time to analyze a s
 TOOLTIP_POINT_LEARN_CHANCE	Learning Chance ×%.2f	SA
 MINING_SKILL_BONUS	 Chance of extracting ore +%d%%
 GATHER_SKILL_BONUS	 Chance of picking a flower +%d%%
-TOOLTIP_AFFECT_HERBALIST_BONUS	A chance to pick up some extra flowers.
+TOOLTIP_AFFECT_HERBALIST_BONUS	Chance to gather extra herbs.
 ITEM_EXCHANGE_WRONG_ITEM_SOULSTONE	You cannot name this object (only Soulstones).
 ITEM_EXCHANGE_WRONG_ITEM_SKILLBOOK	You cannot mention this subject (only the Book of Skills).
 ITEM_EXCHANGE_WRONG_ITEM_BOOK	You cannot list this subject (only the Book of Skills/Forgottenness or Recipe).
@@ -1313,7 +1313,7 @@ PLAYER_STATS_DUEL	 Matches Wins
 PLAYER_STATS_STONE	The Destroyed Gems of Metin
 PLAYER_STATS_MINING	Ores and their roots
 PLAYER_STATS_FISHING	 Fish caught
-PLAYER_STATS_HERBALISM	 Collected flowers
+PLAYER_STATS_HERBALISM	Plants gathered
 PLAYER_STATS_CHEST	Open Boxes
 PLAYER_STATS_DEATH	 Death
 PLAYER_STATS_DEATH_PLAYER	 Number of players dying
@@ -1390,8 +1390,8 @@ FISHING_CHANCE_BONUS	 Chance of successful fishing +%d%%
 MAINTENANCE_DIALOG_START_TIME	Time of commencement: |cffffaa21%s|r
 MAINTENANCE_DIALOG_DURATION	 Duration envisaged: |cffffaa21%s|r
 MAINTENANCE_WHISPER	The provision of a service interruption from one hour %s Duration %s.
-CAPTCHA_LEFT_LABEL	The remaining trials were: %d
-CAPTCHA_TIME_LABEL	The remaining: %s  seconds
+CAPTCHA_LEFT_LABEL	Attempts remaining: %d
+CAPTCHA_TIME_LABEL	Time remaining: %s s
 WHISPER_BAN	Block
 WHISPER_UNBAN	Unblock
 TOOLTIP_OPEN_SHOP_REQ_LEVEL	15th level required.
@@ -1505,9 +1505,9 @@ SHOP_EDIT_MODE_OFF	Store editing mode has been disabled.
 REPORT_PLAYER_REASON_HACK	 Other hacks/cheats
 REPORT_PLAYER_REASON_BOT	Bot
 REPORT_PLAYER_REASON_FISHBOT	Fishing bot
-REPORT_PLAYER_REASON_INSULT	Challenges
-REPORT_PLAYER_SELECT_REASON	 Select the reason for the application.
-REPORT_DONE	 Thank you for your call!
+REPORT_PLAYER_REASON_INSULT	Insults
+REPORT_PLAYER_SELECT_REASON	Select a reason for the report.
+REPORT_DONE	Thank you for your report.
 AFFECT_DEATH_PENALTY	In case of death at a negative rank; you do not risk losing the object.;The effect disappears in case of protection;potential loss of the object.
 TOOLTIP_POINT_ATT_SPECIAL	Damage against Bosses, Minibosses and Metin Stones +%d%%
 TOOLTIP_POINT_DEATH_PENALTY	Charges: %d
@@ -1549,3 +1549,11 @@ AERVYRON_CREDENTIALS_INVALID	This saved account could not be read. Delete the en
 TOOLTIP_APPLY_ATTBONUS_ICE	Strong against Ice Monsters +%d%%	SA
 TOOLTIP_RAMADAN_CANDY_BONUS_EXP	Ramadan Candy EXP Bonus +%d%%	SA
 TOOLTIP_UNKNOWN_EFFECT	Effect %d: %+d	
+BUSY_ACTION_GATHER	Gathering
+BUSY_ACTION_PROGRESS	In progress
+BUSY_ACTION_INTERRUPTED	Interrupted
+BUSY_ACTION_FAILED	Failed
+BUSY_ACTION_SUCCESS	Success
+REPORT_PLAYER_PICK_REASON	Select a reason
+MYSHOP_WHISPER_NAME	[Shop]
+AFFECT_INACTIVE	Inactive

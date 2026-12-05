@@ -1,0 +1,35 @@
+game	BUSY_ACTION_GATHER	Gathering	Toplanıyor
+game	BUSY_ACTION_PROGRESS	In progress	İşlem sürüyor
+game	BUSY_ACTION_INTERRUPTED	Interrupted	Yarıda kesildi
+game	BUSY_ACTION_FAILED	Failed	Başarısız
+game	BUSY_ACTION_SUCCESS	Success	Başarılı
+game	REPORT_PLAYER_PICK_REASON	Select a reason	Neden seç
+game	REPORT_PLAYER_SELECT_REASON	Select a reason for the report.	Bildirim nedenini seç.
+game	REPORT_PLAYER_REASON_INSULT	Insults	Hakaret
+game	REPORT_DONE	Thank you for your report.	Bildirimin için teşekkürler.
+game	MYSHOP_WHISPER_NAME	[Shop]	[Pazar]
+game	AFFECT_INACTIVE	Inactive	Etkin değil
+game	TOOLTIP_POTION_PENET	Piercing Hit Mixture	Delici Vuruş Karışımı
+game	TOOLTIP_POTION_GROUP_BOOST	Enhancement (max. 5)	Güçlendirme (en fazla 5)
+game	TOOLTIP_AFFECT_HERBALIST_BONUS	Chance to gather extra herbs.	Ek bitki toplama şansı.
+game	PLAYER_STATS_HERBALISM	Plants gathered	Toplanan bitkiler
+game	SHOP_SEARCH_CATEGORY_HERBALISM	Herbalism	Bitki Toplama
+game	CAPTCHA_LEFT_LABEL	Attempts remaining: %d	Kalan deneme: %d
+game	CAPTCHA_TIME_LABEL	Time remaining: %s s	Kalan süre: %s sn
+interface	CAPTCHA_TITLE	Enter the CAPTCHA code	CAPTCHA kodunu gir
+interface	CAPTCHA_CODE_INPUT	Code:	Kod:
+interface	CAPTCHA_TIP3	Enter the code shown in the image.	Görseldeki kodu gir.
+interface	CAPTCHA_TIP4	The game resumes after verification.	Doğrulamadan sonra oyuna devam edebilirsin.
+interface	PRIVATE_SHOP_NAME_PROMPT	Enter a shop name...	Pazar adını gir...
+itemdesc	30149	Ice Cream with Syrup|Ice cream topped with syrup.	Şuruplu Dondurma|Üzerine şurup dökülmüş dondurma.
+itemdesc	50123	Ice Cream|A refreshing cone that gives you an energy boost.	Dondurma|Enerjini artıran serinletici bir külah dondurma.
+itemdesc	30368	Item Reinforcement Permit|An official permit to reinforce an item.	Eşya Güçlendirme İzni|Bir eşyayı güçlendirmek için gereken resmî izin.
+itemdesc-tag	Wydarzenie Wakacyjne	Summer Event	Yaz Etkinliği
+itemdesc-tag	Wydarzenie Wielkanocne.	Easter Event	Paskalya Etkinliği
+itemdesc-tag	Wydarzenie Walentynkowe	Valentine's Day Event	Sevgililer Günü Etkinliği
+itemdesc-tag	Badania	Research	Araştırma
+itemdesc-tag	Research	Research	Araştırma
+itemdesc-tag	Wytwarzanie mikstur	Potion Crafting	İksir Yapımı
+itemdesc-tag	Potion production	Potion Crafting	İksir Yapımı
+itemdesc-tag	Tylko BETA	Beta only	Yalnızca beta
+itemdesc-tag	100% szans na przeczytanie	100% reading success	%100 okuma başarısı

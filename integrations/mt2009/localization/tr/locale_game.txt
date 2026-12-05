@@ -1023,7 +1023,7 @@ TOOLTIP_POTION_SEC	Sn.
 TOOLTIP_POTION_TIME	Süre:	
 TOOLTIP_POTION_GROUP	Grup: %s
 TOOLTIP_POTION_GROUP_GENERAL_USE	Genel
-TOOLTIP_POTION_GROUP_BOOST	 Dondurma (max. 5)
+TOOLTIP_POTION_GROUP_BOOST	Güçlendirme (en fazla 5)
 TOOLTIP_POTION_GROUP_OFFENSIVE	Saldýrý (en çok 3)
 TOOLTIP_POTION_GROUP_DEFENSIVE	Savunma (en çok 2)
 TOOLTIP_POTION_GROUP_FOOD	Gýda (max. 2)
@@ -1245,7 +1245,7 @@ TOOLTIP_POTION_HT	Vityals Mix
 TOOLTIP_POTION_DX	Çeviklik Karýþýmý
 TOOLTIP_POTION_IQ	 Zeka Mix
 TOOLTIP_POTION_CRIT	Eleþtirel bir Blow Mix
-TOOLTIP_POTION_PENET	Scissor Scisor Mix
+TOOLTIP_POTION_PENET	Delici Vuruþ Karýþýmý
 TOOLTIP_POTION_RESIST_MAGIC	Büyü Savunmasý Karýþýmý
 TOOLTIP_POTION_MAX_HP	Can Karýþýmý
 TOOLTIP_POTION_MAGIC_ATT_MOB	Büyülü Güç Mix
@@ -1269,7 +1269,7 @@ TOOLTIP_POTION_COLLECT_NO_FAIL_TIME	Bir biyolog, fakir kalitede örneklerini anal
 TOOLTIP_POINT_LEARN_CHANCE	Öðrenme Þansý ×%.2f	SA
 MINING_SKILL_BONUS	 Ekstraklama veya +%d%%
 GATHER_SKILL_BONUS	 Bir çiçek +%d%%
-TOOLTIP_AFFECT_HERBALIST_BONUS	Bazý ekstra çiçekler almak için bir þans.
+TOOLTIP_AFFECT_HERBALIST_BONUS	Ek bitki toplama þansý.
 ITEM_EXCHANGE_WRONG_ITEM_SOULSTONE	Bu nesneyi adlandýramazsýnýz (yalnýzca Soulstones).
 ITEM_EXCHANGE_WRONG_ITEM_SKILLBOOK	Bu konuyu (yalnýzca Beceri Kitabý) söyleyemezsiniz.
 ITEM_EXCHANGE_WRONG_ITEM_BOOK	Bu konuyu listeleyemiyorsunuz (yalnýzca Beceri Kitabý / Forgottenness veya Recipe).
@@ -1313,7 +1313,7 @@ PLAYER_STATS_DUEL	 Eþler Wins
 PLAYER_STATS_STONE	Metinlerin Yok Edilmesi
 PLAYER_STATS_MINING	Ya da ve onlarýn kökleri
 PLAYER_STATS_FISHING	 Balýk yakaladý
-PLAYER_STATS_HERBALISM	 Toplanan çiçekleri toplamak
+PLAYER_STATS_HERBALISM	Toplanan bitkiler
 PLAYER_STATS_CHEST	Open Box
 PLAYER_STATS_DEATH	 Ölüm
 PLAYER_STATS_DEATH_PLAYER	 Oyuncularýn sayýsý ölüyor
@@ -1390,8 +1390,8 @@ FISHING_CHANCE_BONUS	 Baþarýlý balýkçý +%d%%
 MAINTENANCE_DIALOG_START_TIME	Baþlangýç Zamaný: |cffffaa21%s|r
 MAINTENANCE_DIALOG_DURATION	 Süre öngörülebilir: |cffffaa21%s|r
 MAINTENANCE_WHISPER	Bir saat içinde bir servis kesintisinin saðlanmasý %s Süre %s.
-CAPTCHA_LEFT_LABEL	Kalan denemeler þunlardý: %d
-CAPTCHA_TIME_LABEL	Kalanlar: %s  saniye
+CAPTCHA_LEFT_LABEL	Kalan deneme: %d
+CAPTCHA_TIME_LABEL	Kalan süre: %s sn
 WHISPER_BAN	Engelle
 WHISPER_UNBAN	Engeli kaldýr
 TOOLTIP_OPEN_SHOP_REQ_LEVEL	15. seviye gerekli.
@@ -1424,7 +1424,7 @@ SHOP_SEARCH_CATEGORY_REFINE_HWANG	Hwang
 SHOP_SEARCH_CATEGORY_REFINE_END	Yüksek Seviye
 SHOP_SEARCH_CATEGORY_REFINE_SPECIAL	Özel
 SHOP_SEARCH_CATEGORY_REFINE_PEARL	Ýnciler
-SHOP_SEARCH_CATEGORY_HERBALISM	Bitki Bilimi
+SHOP_SEARCH_CATEGORY_HERBALISM	Bitki Toplama
 SHOP_SEARCH_SUB_CATEGORY_HERBS_PRIMARY	 Temel Herbs
 SHOP_SEARCH_SUB_CATEGORY_HERBS_SPECIAL	Özel Herbs
 SHOP_SEARCH_SUB_CATEGORY_POTION_NORMAL	 Basit Mix
@@ -1505,9 +1505,9 @@ SHOP_EDIT_MODE_OFF	Maðaza düzenleme modu devreleri devre dýþý býrakýldý.
 REPORT_PLAYER_REASON_HACK	 Diðer hackler /
 REPORT_PLAYER_REASON_BOT	Bot
 REPORT_PLAYER_REASON_FISHBOT	Balýk botu
-REPORT_PLAYER_REASON_INSULT	Meydanlar
-REPORT_PLAYER_SELECT_REASON	 Uygulamanýn nedeni seçin.
-REPORT_DONE	 Çaðrýnýz için teþekkür ederiz!
+REPORT_PLAYER_REASON_INSULT	Hakaret
+REPORT_PLAYER_SELECT_REASON	Bildirim nedenini seç.
+REPORT_DONE	Bildirimin için teþekkürler.
 AFFECT_DEATH_PENALTY	Olumsuz bir rütbede ölüm durumunda; nesneyi kaybetme riskinizsiniz.; Etkisi koruma durumunda kaybolur; nesnenin potansiyel kaybý.
 TOOLTIP_POINT_ATT_SPECIAL	Patron, Mini Patron ve Metin Taþý Hasarý +%d%%
 TOOLTIP_POINT_DEATH_PENALTY	Kalan Hak: %d
@@ -1549,3 +1549,11 @@ AERVYRON_CREDENTIALS_INVALID	Kayýtlý hesap okunamadý. Kaydý silip hesabý yeniden
 TOOLTIP_APPLY_ATTBONUS_ICE	Buz Canavarlarýna Karþý Güçlü +%d%%	SA
 TOOLTIP_RAMADAN_CANDY_BONUS_EXP	Ramazan Þekeri EXP Bonusu +%d%%	SA
 TOOLTIP_UNKNOWN_EFFECT	Özellik %d: %+d	
+BUSY_ACTION_GATHER	Toplanýyor
+BUSY_ACTION_PROGRESS	Ýþlem sürüyor
+BUSY_ACTION_INTERRUPTED	Yarýda kesildi
+BUSY_ACTION_FAILED	Baþarýsýz
+BUSY_ACTION_SUCCESS	Baþarýlý
+REPORT_PLAYER_PICK_REASON	Neden seç
+MYSHOP_WHISPER_NAME	[Pazar]
+AFFECT_INACTIVE	Etkin deðil

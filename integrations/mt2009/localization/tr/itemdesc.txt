@@ -373,7 +373,7 @@
 30146	Buz Parçasý	Çok soðuk.
 30147	Tapýnak Tarihçesi	Bu kitap karanlýk tapýnak hakkýnda detaylý bilgi içermektedir.
 30148	Tapýnak Atkýsý	Dua etmek için kullanýlan atký.
-30149	Þuruplu Dondurma	Dondurma ve þuruptan hazýrlanan bir yiyecek. Yaz için ideal.	Wydarzenie Wakacyjne
+30149	Þuruplu Dondurma	Üzerine þurup dökülmüþ dondurma.	Yaz Etkinliði
 30120	 Syrup ile dondurma	Bir parça buz ve sirup içeren bir içecek.
 30150	Günlük Sayfasý	Eski hanedan tarafýndan yazýlan günlüðün bir sayfasý.
 30151	Kurt Postu	Sýklýkla toz fýrçasý yapýmýnda kullanýlýr.
@@ -1373,8 +1373,8 @@
 50021	Þekerli Pasta	Maksimum SP saðlayan pasta.
 50022	Meyveli Pasta	Maksimum dayanýklýlýk saðlayan pasta.
 50023	Para Zarfý	Yeni yýl ikramiyesi içinde olur.
-50024	Gül	Sevgiyi göstermeyi saðlayan romantik çiçek. Sadece bayan karakterler kullanabilir.	Wydarzenie Walentynkowe
-50025	Çikolata	Kakao, süt, yað ve þekerden yapýlýr. Sevgi gösterir. Sadece erkek karakterler kullanabilir.	Wydarzenie Walentynkowe
+50024	Gül	Sevgiyi göstermeyi saðlayan romantik çiçek. Sadece bayan karakterler kullanabilir.	Sevgililer Günü Etkinliði
+50025	Çikolata	Kakao, süt, yað ve þekerden yapýlýr. Sevgi gösterir. Sadece erkek karakterler kullanabilir.	Sevgililer Günü Etkinliði
 50027	Lottery Lot	Oyun içinde piyango bileti deðiþtirilmez. | Faydasýz nesne.
 50031	Gül	Sevgi ifade eden romantik çiçek. Sadece erkek karakterler kullanabilir.
 50032	Lolipop	Kakao,süt,yað ve þekerden yapýlýr. Çikolata sevgi ifade eder. Sadece bayan karakterler kullanabilir.
@@ -1394,7 +1394,7 @@
 50058	N.Maymun Zindaný Bitkisi	Ýleri seviye binicilerin atlarý canlandýrmakta kullandýklarý efsanevi bitki. Elde etmek için normal maymun zindanýndaki maymunlarý geçmelisin.
 50059	Z.Maymun Zindaný Bitkisi	Uzman binicilerin atlarý canlandýrmakta kullandýklarý efsanevi bitki. Elde etmek için zor maymun zindanýndaki maymunlarý geçmelisin.
 50060	Binicilik Klavuzu	Okudugunuz zaman 1 seviye binicilik becerisi kazanýrsýnýz. | Bu kitap okunduktan sonra kaybolur.
-50062	Instr. Konno Fights	Okurken 1. Atsmanlýk yeteneði puan alacaksýnýz. Okudýktan sonra kaybolur.	100% szans na przeczytanie
+50062	Instr. Konno Fights	Okurken 1. Atsmanlýk yeteneði puan alacaksýnýz. Okudýktan sonra kaybolur.	%100 okuma baþarýsý
 50067	Evrim Parþömeni	Güçlü ve çok eski bir el yazma parþömen. Bir yavruyu geliþtirip yabani binek hayvaný olmasýný saðlar.
 50068	Mutasyon Parþömeni	Güçlü ve çok eski bir el yazma parþömen. Bir yabani bineði geliþtirip cesur binek hayvaný olmasýný saðlar.
 50070	Ork Baþkanýnýn Sandýðý	Kutuda deðerli birþey olabilir.
@@ -1433,7 +1433,7 @@
 50120	Demir Hazne	Sürgün Maðarasýndan gelen dayanýklý sandýk.
 50121	Demir Kutu	Sürgün Maðarasýndan gelen dayanýklý sandýk.
 50122	Demir Sandýk	Sürgün Maðarasýndan gelen dayanýklý sandýk.
-50123	Dondurma	Bu dondurma kone eþsiz bir etkiye sahiptir ve çoðu enerji artýþý saðlar! Wonderful yaz.	Wydarzenie Wakacyjne
+50123	Dondurma	Enerjini artýran serinletici bir külah dondurma.	Yaz Etkinliði
 50124	Eski Tahta Kutu	Sanki derinlerden hayvan sesleri geliyor.
 50125	Esrarengiz Sandýk	Hayret, sandýk çok hafif, içi boþmuþ gibi...
 50126	Esrarengiz Sandýk	Hayret, sandýk çok hafif, içi boþmuþ gibi...
@@ -1625,34 +1625,34 @@
 50637	Zümrüt	Özenle yontulmuþ bir yeþil cevher. Deðerli bir taký haline getirilebilir.
 50638	Safir	Özenle yontulmuþ bir mavi cevher. Deðerli bir taký haline getirilebilir.
 50639	Turmalin	Bu güzel taþlar gökkuþaðýnýn tüm renkleri parlar. süs yapmak için kullanýlabilir.
-50701	Þeftali Çiçeði	Geçmiþte þeftali çiçeklerinden cilt kremi yapýlýrdý.	Badania
-50702	Çançiçeði	Bu çiçek çok yaygýndýr ve soðuk algýnlýðý ile öksürüðe iyi gelir.	Badania
-50703	Kaki Çiçeði	Bir efsane derki eðer bir kadýn bu çiçeði boynuna takarsa bir erkek çocuk sahibi olur.	Badania
-50704	Gango Kökü	Gango-kökü baðýþýklýk sistemini ve vücudun kendini yenileme sistemini güçlendirir.	Research
-50705	Leylak	Bu bitki konsantrasyonu ve hafýzayý güçlendirir.	Badania
-50706	Tue Mantarý	Bu mantar tedavi edici olarak kullanýlýr ve uykusuzluða iyi gelir.	Badania
-50707	Alp Gülü	Bu bitki sinir sistemini güçlendirir.	Badania
-50708	Dut	Dutlar güç verir ve canlandýrýr.	Badania
-50709	Hindiba	Hindiba boðaz aðrýsýna iyi gelir ve tatlýdýr.	Badania
-50710	Devedikeni	Bu bitki kemikleri güçlendirir.	Badania
-50711	Hurma	Bu meyve lezzetlidir ve bir çok bölgede ana besin kaynaðýdýr.	Badania
-50712	Sam-Zi Bitkisi	Bu nadir bitki doðru kullanýlýrsa güçlendirir.	Badania
-50721	Þeftali Çiçeði	Geçmiþte þeftali çiçeklerinden cilt kremi yapýlýrdý.	Potion production
-50722	Çançiçeði	Bu çiçek çok yaygýndýr ve soðuk algýnlýðý ile öksürüðe iyi gelir.	Potion production
-50723	Kaki Çiçeði	Bir efsane der ki eðer bir kadýn bu çiçeði boynuna takarsa bir erkek çocuk sahibi olur.	Potion production
-50724	Gango Kökü	Gango-kökü baðýþýklýk sistemini ve vücudun kendini yenileme sistemini güçlendirir.	Potion production
-50725	Leylak	Bu bitki konsantrasyonu ve hafýzayý güçlendirir.	Potion production
-50726	Tue Mantarý	Bu mantar tedavi edici olarak kullanýlýr ve uykusuzluða iyi gelir.	Potion production
-50727	Alp Gülü	Bu bitki sinir sistemini güçlendirir.	Potion production
-50728	Dut	Dutlar güç verir ve canlandýrýr.	Potion production
-50729	Hindiba	Hindiba boðaz aðrýsýna iyi gelir ve tatlýdýr.	Potion production
-50730	Devedikeni	Bu bitki kemikleri güçlendirir.	Potion production
-50731	Hurma	Bu meyve lezzetlidir ve bir çok bölgede ana besin kaynaðýdýr.	Potion production
-50732	Sam-Zi Bitkisi	Bu nadir bitki doðru kullanýlýrsa güçlendirir.	Potion production
-50733	Amber Pavvy	Bitki sindirime yardýmcý olur ve ayný zamanda mide aðrýsýný rahatlatýr.	Wytwarzanie mikstur
-50734	Pearl Wire	 Onlar cildi soothe the Skin. yanýklarý ve tahriþleri tedavi etmek için kullanýlýr	Wytwarzanie mikstur
-50735	Bark?	 Bu dayanýklýlýk artýrýr. Kas güçlendirme özellikleri için bilinir.	Wytwarzanie mikstur
-50736	 Cave Fungus	Etkisi tamamen bilinmemektedir, halüsinasyonlara neden olabilir.	Wytwarzanie mikstur
+50701	Þeftali Çiçeði	Geçmiþte þeftali çiçeklerinden cilt kremi yapýlýrdý.	Araþtýrma
+50702	Çançiçeði	Bu çiçek çok yaygýndýr ve soðuk algýnlýðý ile öksürüðe iyi gelir.	Araþtýrma
+50703	Kaki Çiçeði	Bir efsane derki eðer bir kadýn bu çiçeði boynuna takarsa bir erkek çocuk sahibi olur.	Araþtýrma
+50704	Gango Kökü	Gango-kökü baðýþýklýk sistemini ve vücudun kendini yenileme sistemini güçlendirir.	Araþtýrma
+50705	Leylak	Bu bitki konsantrasyonu ve hafýzayý güçlendirir.	Araþtýrma
+50706	Tue Mantarý	Bu mantar tedavi edici olarak kullanýlýr ve uykusuzluða iyi gelir.	Araþtýrma
+50707	Alp Gülü	Bu bitki sinir sistemini güçlendirir.	Araþtýrma
+50708	Dut	Dutlar güç verir ve canlandýrýr.	Araþtýrma
+50709	Hindiba	Hindiba boðaz aðrýsýna iyi gelir ve tatlýdýr.	Araþtýrma
+50710	Devedikeni	Bu bitki kemikleri güçlendirir.	Araþtýrma
+50711	Hurma	Bu meyve lezzetlidir ve bir çok bölgede ana besin kaynaðýdýr.	Araþtýrma
+50712	Sam-Zi Bitkisi	Bu nadir bitki doðru kullanýlýrsa güçlendirir.	Araþtýrma
+50721	Þeftali Çiçeði	Geçmiþte þeftali çiçeklerinden cilt kremi yapýlýrdý.	Ýksir Yapýmý
+50722	Çançiçeði	Bu çiçek çok yaygýndýr ve soðuk algýnlýðý ile öksürüðe iyi gelir.	Ýksir Yapýmý
+50723	Kaki Çiçeði	Bir efsane der ki eðer bir kadýn bu çiçeði boynuna takarsa bir erkek çocuk sahibi olur.	Ýksir Yapýmý
+50724	Gango Kökü	Gango-kökü baðýþýklýk sistemini ve vücudun kendini yenileme sistemini güçlendirir.	Ýksir Yapýmý
+50725	Leylak	Bu bitki konsantrasyonu ve hafýzayý güçlendirir.	Ýksir Yapýmý
+50726	Tue Mantarý	Bu mantar tedavi edici olarak kullanýlýr ve uykusuzluða iyi gelir.	Ýksir Yapýmý
+50727	Alp Gülü	Bu bitki sinir sistemini güçlendirir.	Ýksir Yapýmý
+50728	Dut	Dutlar güç verir ve canlandýrýr.	Ýksir Yapýmý
+50729	Hindiba	Hindiba boðaz aðrýsýna iyi gelir ve tatlýdýr.	Ýksir Yapýmý
+50730	Devedikeni	Bu bitki kemikleri güçlendirir.	Ýksir Yapýmý
+50731	Hurma	Bu meyve lezzetlidir ve bir çok bölgede ana besin kaynaðýdýr.	Ýksir Yapýmý
+50732	Sam-Zi Bitkisi	Bu nadir bitki doðru kullanýlýrsa güçlendirir.	Ýksir Yapýmý
+50733	Amber Pavvy	Bitki sindirime yardýmcý olur ve ayný zamanda mide aðrýsýný rahatlatýr.	Ýksir Yapýmý
+50734	Pearl Wire	 Onlar cildi soothe the Skin. yanýklarý ve tahriþleri tedavi etmek için kullanýlýr	Ýksir Yapýmý
+50735	Bark?	 Bu dayanýklýlýk artýrýr. Kas güçlendirme özellikleri için bilinir.	Ýksir Yapýmý
+50736	 Cave Fungus	Etkisi tamamen bilinmemektedir, halüsinasyonlara neden olabilir.	Ýksir Yapýmý
 50801	Þeftali Çiçeði Suyu	Bu þeftali çiçeklerinden yapýlan bir sudur. Fiziksel gücünü geliþtirir.
 50802	Çançiçeði Suyu	Çançiçeðinden yapýlan su gücünüzü 3 dakika için 5 puan arttýrýr.
 50803	Kaki Çiçeði Suyu	Kaki çiçeklerinden yapýlan bir sudur. Konsantrasyon seviyeni artýrýr.
@@ -2244,14 +2244,14 @@
 71147	Amorun Sandýðý (mavi)	Kalp þeklinde göðsün içinde 10 sürprizle þekillendirilebilir. Her 30 dakika açýlabilir.
 71148	Ýrade Gücü Yüzüðü	+30% PD, +20% s Savaþçýlara karþý mücadelede savunmalar, +20% s Ninjalara karþý mücadelede savunma deðerlendirmeleri, +20% s Lycans'a karþý mücadelede savunmalar, +30% sHayvanlarýn maksimum sayýsý:
 71149	Ölümcül Gücün Yüzüðü	+30% PD, +20% s Subami'ye karþý mücadelede savunma deðerlendirmeleri, +20% s Þamanlara karþý mücadelede savunma deðerlendirmeleri, +20% s Lycans'a karþý mücadelede savunmalar, +30% sHayvanlarýn maksimum sayýsý:
-71150	Büyülü Yumurta	Birden fazla paskalya sürprizi içeren ve onlarý teker teker açýða çýkaran ustaca iþlenmiþ oval bir sandýk.	Wydarzenie Wielkanocne.
+71150	Büyülü Yumurta	Birden fazla paskalya sürprizi içeren ve onlarý teker teker açýða çýkaran ustaca iþlenmiþ oval bir sandýk.	Paskalya Etkinliði
 71151	Yeþil Efsun	Nesnelerinden birinin bonuslarýný siler ve yenilerini ekler. Yalnýzca 40. seviye ve altýndaki silahlara ve zýrhlara uygulanabilir. Ticareti yok.
 71152	Yeþil Güç	Biraz þansýn yardýmýyla nesnelerinden birine yeni bir bonus ekler (maks. 4 bonus). Yalnýzca 40. seviye ve altýndaki silahlara ve zýrhlara uygulanabilir. Ticareti yok.
 71153	Bilgelik Ýksiri	Bu iksirle bir saatlik oyun süresinde %100 daha fazla deneyim toplarsýn. Ticareti yok.
 71154	Sabahýn Mexture (h)	 Bu mixer ile, 3 saat içinde% 80 daha fazla deneyime sahip olacaksýnýz.
 71155	Bilgeliðin Gizemi (3h)	 Oyunun 3 saati içinde bu mixer ile% 100 daha fazla deneyim kazanacaksýnýz. Ticari olarak uygun deðil.
 71156	 Ruh uzlaþtýrma (3h)	 Bu mixer ile oyunun 3 saati içinde, ticari olarak uygulanabilir deðil% 150 daha fazla deneyim kazanacaksýnýz.
-71157	Kristal Kupasý	Kristal kupa, bir yaratýcý þekilde dondurma sunmanýza izin verecektir. Tatil Ring'i 1 gün daha uzatmanýza izin verir.	Wydarzenie Wakacyjne
+71157	Kristal Kupasý	Kristal kupa, bir yaratýcý þekilde dondurma sunmanýza izin verecektir. Tatil Ring'i 1 gün daha uzatmanýza izin verir.	Yaz Etkinliði
 71158	Kahramanlýk Madalyasý	 Vers +50% PD, +30 % o Karþýlaþtýrma, +20 % s Saldýrý hýzý, +20 % s Büyü hýzý, +10% PE ve +10% PE.
 71159	Milonun Sandýðý	Hakiki kahramanlara özel sandýk. Baþarýnýn karþýlýðýnda bir rastgele eþya içerir.
 71160	Athenanýn Sandýðý	Hakiki bayan kahramanlara özel sandýk. Baþarýnýn karþýlýðýnda bir rastgele eþya içerir.
@@ -2727,7 +2727,7 @@
 30365	 Emerald Mermer	Yeryüzünün kalbinden bir taþ.
 30366	Pergamine	Unutulmuþ bilgi dolu parchment, olaðanüstü kalýcý bir þekilde dayanýklýydý.
 30367	Dragon ölçekleri	Ateþ muhafýzýnýn vazgeçilmez zýrhý.
-30368	 Güçlere izin verin. Konu	 Resmi belge, konunun donduruþunun yaratýlmasýný yazar.
+30368	Eþya Güçlendirme Ýzni	Bir eþyayý güçlendirmek için gereken resmî izin.
 30369	 Güçlere izin verin. Konu	Konunun donatmasýný üretmek için resmi belge. Konu ticari deðer.
 30370	 Zachard'a izin verin.	 Resmi belge, konu hakkýnda enchantment oluþturmak için ilgilidir.
 72731	Sabahýn Maskesi	Esoteric'in maskesi, ruhlarýn dünyasý ile olan baðý ve mistik güçlerin anlayýþýyla ortaya çýkan mistik bir sanattýr.
@@ -2748,9 +2748,9 @@
 30375	Büyülü	Güçlü alchemic nesnelerin yaratýlmasý için nadir bir enerji minerali.
 30376	 Anahtar Anahtarlý Ahþap	 Kiþisel maðazanýzda 5 kilit yer keþfetmek için kullanýn.
 30377	Þeytan Keyif	Þeytanýn çalýþmasý ile anahtar, günlük giriþ limitine ulaþtýktan sonra Þeytan Kulesi'ne girmenize izin verir. Satýn aldýktan sonra 48 saat kaybolur.
-90991	BETA: Buff M1	 M1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Tylko BETA
-90992	Buff G1	 G1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Tylko BETA
-90993	Buff P	 P Shaman Dragon seviyesi üzerinde 10 dakika boyunca 90 istihbarat ile yayýnlar.	Tylko BETA
+90991	BETA: Buff M1	 M1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Yalnýzca beta
+90992	Buff G1	 G1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Yalnýzca beta
+90993	Buff P	 P Shaman Dragon seviyesi üzerinde 10 dakika boyunca 90 istihbarat ile yayýnlar.	Yalnýzca beta
 72732	 Attail	 At gücünün kaybý, kesintiler olmadan uzun yolculuklar için ideal.
 30162	Örümcek'in Gözleri	 Görev için gerekli olan konu.
 35005	Sanatçýlarýn Þarkýlarý	Þeytan Kulesi 6. katýndan Platnerz'tan gizemli bir kitap, zanaatkarlýklarýn unutulmuþ sýrlarýyla dolu.
@@ -2763,26 +2763,26 @@
 30378	 Malzemeler Malzemeler	 Raw malzemeleri olaðanüstü nesneleri oluþturmak ve geliþtirmek için gerekliydi.
 30379	Büyülü büyü	Melted mineral gücü, gizemli alchemik enerjiyi kapadý.
 30380	Cihaz bu Yönetmeliðin uygulanmasý için kullanýlabilir.	 Hatta en zor kilitleri ýþýkla açar.
-71180	 Paskalya Ring	 Vücudunu Paskalya’nýn büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybýyla sonuçlanmaz.	Wydarzenie Wielkanocne.
-71181	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71182	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71183	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71184	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71185	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71186	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71187	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71188	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71189	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71190	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, nesnenin kaybýyla sonuçlanmaz.	Wydarzenie Wakacyjne
-71191	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71192	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71193	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71194	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71195	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71196	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71197	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71198	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71199	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71180	 Paskalya Ring	 Vücudunu Paskalya’nýn büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybýyla sonuçlanmaz.	Paskalya Etkinliði
+71181	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71182	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71183	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71184	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71185	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71186	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71187	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71188	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71189	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Paskalya Etkinliði
+71190	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, nesnenin kaybýyla sonuçlanmaz.	Yaz Etkinliði
+71191	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71192	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71193	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71194	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71195	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71196	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71197	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71198	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
+71199	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Yaz Etkinliði
 30381	x	Saf büyü þekli - yer edilemeyen enerjiyi azaltýr.
 30382	x	 Üç ruhun gücünün alt kýsmýný kanýtlayýn – Ruh'un Elite Stones'un gücünü uyandýrmak için gerekli.
 30383	x	Woel'in gücünün akýþýný saðlayan eski kaydýrma - yeni kutsamalarýnýzý çekmenize izin verir.

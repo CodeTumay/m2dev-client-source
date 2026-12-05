@@ -515,8 +515,8 @@ MAINTENANCE_DIALOG_INFO2	Herhangi bir rahatsýzlýktan özür dileriz.
 CAPTCHA_REQUEST_NEW_IMAGE	 Yeni kod (max 2 kez)
 CAPTCHA_TIP1	|cfff58742 Dikkat!|r Güvenlik kontrolü!
 CAPTCHA_TIP2	Oyun yöneticisi doðrulama kodunu girmeni istiyor.
-CAPTCHA_TIP3	Captch kodu. Lütfen doðrulayýn
-CAPTCHA_TIP4	 Oyuna devam etmek için giriþ.
+CAPTCHA_TIP3	Görseldeki kodu gir.
+CAPTCHA_TIP4	Doðrulamadan sonra oyuna devam edebilirsin.
 CAPTCHA_TIP5	 Invalid kodu giriþi sonuçlanabilir
 CAPTCHA_TIP6	Kalýcý bir hesap bloðu.
 SYSTEM_ESCAPE	Sýkýþtýðýn yerden çýk
@@ -604,3 +604,6 @@ GM_CAPTCHA_EXPIRED	Süre doldu.
 GM_CAPTCHA_CHANGED	Kod deðiþti: |cffffa826%s|r
 GM_CAPTCHA_DISCONNECTED	Oyuncunun baðlantýsý kesildi.
 GM_CAPTCHA_CHECK	%s doðrulanýyor (No: %d), kod: %s
+CAPTCHA_TITLE	CAPTCHA kodunu gir
+CAPTCHA_CODE_INPUT	Kod:
+PRIVATE_SHOP_NAME_PROMPT	Pazar adýný gir...

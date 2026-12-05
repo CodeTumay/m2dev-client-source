@@ -515,8 +515,8 @@ MAINTENANCE_DIALOG_INFO2	We apologize for any inconvenience.
 CAPTCHA_REQUEST_NEW_IMAGE	 Request new code (max 2 times)
 CAPTCHA_TIP1	|cfff58742 Attention!|r Security check!
 CAPTCHA_TIP2	A Game Master has requested a verification code.
-CAPTCHA_TIP3	Captch code. Please correct it
-CAPTCHA_TIP4	 introduction to continue the game.
+CAPTCHA_TIP3	Enter the code shown in the image.
+CAPTCHA_TIP4	The game resumes after verification.
 CAPTCHA_TIP5	 Invalid code entry may result in
 CAPTCHA_TIP6	a permanent account block.
 SYSTEM_ESCAPE	Unstuck
@@ -604,3 +604,6 @@ GM_CAPTCHA_EXPIRED	Time expired.
 GM_CAPTCHA_CHANGED	Code changed: |cffffa826%s|r
 GM_CAPTCHA_DISCONNECTED	The player disconnected.
 GM_CAPTCHA_CHECK	Checking %s (ID: %d), code: %s
+CAPTCHA_TITLE	Enter the CAPTCHA code
+CAPTCHA_CODE_INPUT	Code:
+PRIVATE_SHOP_NAME_PROMPT	Enter a shop name...
