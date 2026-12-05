@@ -1,4 +1,4 @@
-# Aervyron Windows istemcisini derle ve oyuna gir
+# Metin2 Origins · Golden Age Windows istemcisini derle ve oyuna gir
 
 Gerekenler Windows x64, Git, CMake ve Visual Studio 2022 veya Build Tools 2022. Visual Studio Installer'dan **Desktop development with C++**, MSVC v143 x64/x86 ve Windows 10 veya 11 SDK bileşenlerini kur. Launcher Windows'un .NET Framework 4.x C# derleyicisini kullanır.
 
@@ -11,13 +11,13 @@ Start-Process .\.build\game\Launcher.exe
 
 İlk derleme temel M2Dev varlıklarını ve Microsoft DirectX paketini indirir. Oyun motorunu, PackMaker'ı, launcher'ı ve oyun paketlerini üretir. Kaynak ve derleme klasörleri için en az 10 GB boş alan ayır. Uzun dosya yolları sorun çıkarırsa depoyu `C:\src` gibi kısa bir dizine klonla ve `-BuildDirectory C:\m2dev-build` kullan.
 
-Gerekirse launcher'da **Ayarlar** düğmesinden dil ve görüntü tercihlerini seç. **Oyunu başlat** düğmesine basıp Aervyron hesabınla giriş yap. Bağlantı otomatik olarak `oyun.droopshipping.com.tr` üzerinden kurulur. Launcher oyun boyunca açık kalır.
+Gerekirse launcher'da **Ayarlar** düğmesinden dil ve görüntü tercihlerini seç. **Oyunu başlat** düğmesine basıp Metin2 Origins hesabınla giriş yap. Bağlantı otomatik olarak `oyun.droopshipping.com.tr` üzerinden kurulur. Launcher oyun boyunca açık kalır.
 
 Yeniden derlemeden önce oyunu kapat. Sonraki derlemeler `.build/game` içerisindeki `metin2.cfg` ve `locale.cfg` tercihlerini korur.
 
 ## Otomatik güncelleme
 
-İstemcin kuruluysa [son GitHub sürümünün Launcher.exe dosyasını](https://github.com/CodeTumay/m2dev-client-source/releases/latest/download/Launcher.exe) bir kez mevcut oyun klasöründeki dosyanın yerine kopyala. Sonraki açılışlarda launcher eksik veya değişmiş oyun dosyalarını kendi indirir. Dil, çözünürlük ve yerel oyun ayarları korunur.
+İstemcin kuruluysa [Metin2 Origins launcher dosyasını](https://github.com/CodeTumay/m2dev-client-source/releases/download/client-mt2009-stable/Metin2-Origins-Golden-Age-Launcher.exe) bir kez mevcut oyun klasöründeki dosyanın yerine kopyala. Sonraki açılışlarda launcher eksik veya değişmiş oyun dosyalarını kendi indirir. Dil, çözünürlük ve yerel oyun ayarları korunur.
 
 `main` dalına gönderilen değişiklikler GitHub Actions tarafından derlenir. Derleme ve dosya yükleme tamamlandığında yeni sürüm yayımlanır. Güncellemeleri oyuncuya ulaştırmak için kaynak koddan yeniden derleme gerekmez. Yayın, başlatıcıyı, oyun yürütülebilir dosyasını, DirectX DLL'lerini ve `client-overlay/assets` altındaki güncellenen paketleri yönetir. İlk tam kurulum için temel M2Dev oyun dosyaları gereklidir.
 
