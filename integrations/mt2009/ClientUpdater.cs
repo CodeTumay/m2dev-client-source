@@ -59,9 +59,9 @@ static class ClientUpdater
     }
 
     public static readonly ReleaseNote[] DefaultNotes = {
+        new ReleaseNote {version="Sürüm 20",title="Bağlantı açılışı düzeltildi",description="Başlatıcı Windows’un ayırdığı portlar yerine boş yerel portları kullanıyor."},
         new ReleaseNote {version="Sürüm 19",title="Metin2 Origins · Golden Age",description="Yeni oyun ve sunucu adları istemciye ve portala yansıtıldı."},
-        new ReleaseNote {version="Sürüm 18",title="Yenilenen patcher",description="Yeni görünüm, sürüm notları ve iki dilde oyun ayarları."},
-        new ReleaseNote {version="Sürüm 17",title="Ayarlar açılış düzeltmesi",description="Eski ses düzeyleri otomatik onarılıyor."}
+        new ReleaseNote {version="Sürüm 18",title="Yenilenen patcher",description="Yeni görünüm, sürüm notları ve iki dilde oyun ayarları."}
     };
 
     public static async Task<ReleaseNote[]> LatestNotes()

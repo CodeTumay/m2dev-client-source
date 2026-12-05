@@ -26,3 +26,6 @@ if marker not in data:
         b'\t\tm_addr.Set("127.0.0.1", gamePort);',
     ])
     file.write_bytes(data[:match.end()]+newline+snippet+data[match.end():])
+
+from runpy import run_path
+run_path(str(Path(__file__).with_name("port-routing.py")))["apply"](root)

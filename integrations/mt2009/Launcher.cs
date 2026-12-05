@@ -35,10 +35,38 @@ sealed class GameBridge : IDisposable
     readonly int[] ports = {17105,13088,13098,13099,28000,28001,28002,28100,28101,28102,28200,28201,28202,28300,28301,28302};
     readonly string[] paths = {"/v1/mt2009/17105","/v1/mt2009/13088","/v1/mt2009/13098","/v1/mt2009/13099","/v1/mt2009/28000","/v1/mt2009/28001","/v1/mt2009/28002","/v1/mt2009/28100","/v1/mt2009/28101","/v1/mt2009/28102","/v1/mt2009/28200","/v1/mt2009/28201","/v1/mt2009/28202","/v1/mt2009/28300","/v1/mt2009/28301","/v1/mt2009/28302"};
     readonly List<TcpListener> listeners = new List<TcpListener>();
+    readonly Dictionary<int,int> localPorts = new Dictionary<int,int>();
     readonly ConcurrentDictionary<TcpClient,byte> clients = new ConcurrentDictionary<TcpClient,byte>();
     readonly CancellationTokenSource lifetime = new CancellationTokenSource();
     readonly Action<string> status;
-    public GameBridge(Action<string> status) { this.status=status; }
+    readonly bool dynamicPorts;
+    public GameBridge(Action<string> status,bool dynamicPorts) { this.status=status;this.dynamicPorts=dynamicPorts; }
+
+    public static bool ClientSupportsDynamicPorts(string path)
+    {
+        var bytes=File.ReadAllBytes(path);
+        var marker=Encoding.ASCII.GetBytes("M2O_LOOPBACK_%u\0");
+        int offset=0;
+        while((offset=Array.IndexOf(bytes,marker[0],offset))>=0)
+        {
+            if(offset+marker.Length>bytes.Length)return false;
+            int i=1;
+            while(i<marker.Length && bytes[offset+i]==marker[i])i++;
+            if(i==marker.Length)return true;
+            offset++;
+        }
+        return false;
+    }
+
+    public void ConfigureClient(ProcessStartInfo start)
+    {
+        foreach(var port in localPorts)
+        {
+            string key="M2O_LOOPBACK_"+port.Key.ToString(CultureInfo.InvariantCulture);
+            if(dynamicPorts)start.EnvironmentVariables[key]=port.Value.ToString(CultureInfo.InvariantCulture);
+            else start.EnvironmentVariables.Remove(key);
+        }
+    }
     public async Task Start()
     {
         ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
@@ -55,10 +83,21 @@ sealed class GameBridge : IDisposable
         {
             for(int i=0;i<ports.Length;i++)
             {
-                var listener=new TcpListener(IPAddress.Loopback,ports[i]);listener.ExclusiveAddressUse=true;
-                try { listener.Start(32); } catch(SocketException) { throw new InvalidOperationException("Yerel " + ports[i] + " portu kullanılıyor. Açık olan diğer başlatıcıyı kapatın."); }
-                listeners.Add(listener);Accept(listener,paths[i]);
+                var listener=new TcpListener(IPAddress.Loopback,dynamicPorts?0:ports[i]);
+                listener.ExclusiveAddressUse=true;
+                listeners.Add(listener);
+                try { listener.Start(32); }
+                catch(SocketException ex)
+                {
+                    if(!dynamicPorts && ex.SocketErrorCode==SocketError.AccessDenied)
+                        throw new IOException("Bu eski istemcinin yerel bağlantı portunu Windows ayırmış. Patcher’dan güncellemeyi tamamla.",ex);
+                    if(!dynamicPorts && ex.SocketErrorCode==SocketError.AddressAlreadyInUse)
+                        throw new IOException("Eski istemcinin yerel "+ports[i]+" portu kullanımda. Patcher’dan güncellemeyi tamamla.",ex);
+                    throw new IOException("Windows güvenli yerel oyun bağlantısını açamadı. Hata kodu: "+ex.NativeErrorCode+".",ex);
+                }
+                localPorts.Add(ports[i],((IPEndPoint)listener.LocalEndpoint).Port);
             }
+            for(int i=0;i<listeners.Count;i++)Accept(listeners[i],paths[i]);
         }
         catch { Dispose();throw; }
     }
@@ -70,7 +109,11 @@ sealed class GameBridge : IDisposable
             try { tcp=await listener.AcceptTcpClientAsync(); }
             catch(ObjectDisposedException) { break; }
             catch(SocketException) { if(lifetime.IsCancellationRequested)break;status("Yerel bağlantı açılamadı.");break; }
-            tcp.NoDelay=true;clients.TryAdd(tcp,0);Relay(tcp,path);
+            tcp.NoDelay=true;clients.TryAdd(tcp,0);
+            if(lifetime.IsCancellationRequested) {
+                byte ignored;clients.TryRemove(tcp,out ignored);tcp.Close();break;
+            }
+            Relay(tcp,path);
         }
     }
     async void Relay(TcpClient tcp,string path)
@@ -589,11 +632,16 @@ sealed class LauncherForm : Form
             bool transportOnly=Array.IndexOf(args,"--transport-only")>=0;
             string root=AppDomain.CurrentDomain.BaseDirectory;string exe=Path.Combine(root,"Metin2_Release.exe");
             if(!transportOnly && !File.Exists(exe))throw new FileNotFoundException("Oyun dosyası bulunamadı.");
-            if(bridge!=null)bridge.Dispose();bridge=new GameBridge(SetStatus);await bridge.Start();
-            if(readyFile!=null)File.WriteAllText(readyFile,"{\"ready\":true,\"protocol\":\"m2dev-tcp-v1\"}");
+            bool dynamicPorts=transportOnly || await Task.Run(() => GameBridge.ClientSupportsDynamicPorts(exe));
+            if(bridge!=null)bridge.Dispose();
+            bridge=new GameBridge(SetStatus,dynamicPorts);
+            await bridge.Start();
+            if(readyFile!=null)File.WriteAllText(readyFile,"{\"ready\":true,\"protocol\":\"m2dev-tcp-v1\",\"dynamicPorts\":"+(dynamicPorts?"true":"false")+"}");
             if(transportOnly){SetStatus("Bağlantı hazır. Tanılama modu çalışıyor.");return;}
             WriteGameLanguage(root,SelectedGameLanguage());
-            game=new Process {StartInfo=new ProcessStartInfo(exe){WorkingDirectory=root,UseShellExecute=false},EnableRaisingEvents=true};
+            var start=new ProcessStartInfo(exe){WorkingDirectory=root,UseShellExecute=false};
+            bridge.ConfigureClient(start);
+            game=new Process {StartInfo=start,EnableRaisingEvents=true};
             var launched=game;
             launched.Exited+=delegate { if(!IsDisposed)BeginInvoke(new Action(() => GameExited(launched))); };
             game.Start();SetStatus("Oyun açıldı.");SendToTray();
