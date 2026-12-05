@@ -572,3 +572,35 @@ AERVYRON_MALL_PRICE	Price:
 AERVYRON_MALL_STARTS	Starts in %s
 AERVYRON_MALL_ENDS	Ends in %s
 AERVYRON_MALL_PROMO_ENDS	Promotion ends in %s | 
+GM_PLAYER_PANEL	GM: Player panel
+GM_PLAYER_NAME	Character: %s (ID: %d)
+GM_ACCOUNT_NAME	Account: %s (ID: %d)
+GM_VIEW_PLAYER	Equipment
+GM_CAPTCHA	CAPTCHA
+GM_BAN	Ban
+GM_KICK	Kick
+GM_BAN_TITLE	Ban %s (ID: %d)
+GM_BAN_WINDOW	Account ban
+GM_BAN_PERMANENT	Permanent
+GM_BAN_INSTANT	Apply now
+GM_BAN_DAYS	Days
+GM_BAN_REASON	Reason
+GM_BAN_REASON_HINT	Enter a reason
+GM_BAN_BAD_REASON	Enter a reason with at least 3 characters.
+GM_BAN_BAD_DAYS	Enter a duration between 1 and 364 days.
+GM_BAN_CONFIRM_NOW	Apply the ban to %s now?
+GM_BAN_CONFIRM_QUEUE	Queue the ban for %s?
+GM_BAN_INSTANT_HINT	When off, the ban is queued.
+GM_KICK_CONFIRM	Disconnect %s from the game?
+GM_TARGET_CHANGED	Select the same character again to view equipment.
+GM_CAPTCHA_UNAVAILABLE	CAPTCHA is disabled on this server.
+GM_CAPTCHA_TITLE	GM: CAPTCHA check
+GM_CAPTCHA_TIME	Time left: %d s
+GM_CAPTCHA_CODE	Code: |cffffa826%s|r
+GM_CAPTCHA_COMPLETE	Code correct. Time elapsed: %d s.
+GM_CAPTCHA_NO_ATTEMPTS	No attempts left. (|cffffa826%s|r)
+GM_CAPTCHA_WRONG_CODE	Incorrect code: |cffffa826%s|r
+GM_CAPTCHA_EXPIRED	Time expired.
+GM_CAPTCHA_CHANGED	Code changed: |cffffa826%s|r
+GM_CAPTCHA_DISCONNECTED	The player disconnected.
+GM_CAPTCHA_CHECK	Checking %s (ID: %d), code: %s

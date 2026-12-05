@@ -2,6 +2,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import re
+import sys
 import struct
 
 base = Path(r"D:\CodexBuild\mt2009-aervyron")
@@ -43,6 +44,8 @@ for language in ("en", "tr"):
 shutil.copytree(source / "common", destination / "common", dirs_exist_ok=True,
                 ignore=shutil.ignore_patterns("locale_game_*.txt", "locale_interface_*.txt"))
 shutil.copytree(stage / "root", out / "root", dirs_exist_ok=True)
+subprocess.run([sys.executable, str(Path(__file__).with_name("mt2009-localize-gm-panel.py")),
+                str(out / "root")], check=True)
 
 target_window = out / "root/uitarget.py"
 target_source = target_window.read_bytes()

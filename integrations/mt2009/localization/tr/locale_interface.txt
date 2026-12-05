@@ -572,3 +572,35 @@ AERVYRON_MALL_PRICE	Fiyat:
 AERVYRON_MALL_STARTS	Baþlangýca kalan: %s
 AERVYRON_MALL_ENDS	Bitiþe kalan: %s
 AERVYRON_MALL_PROMO_ENDS	Kampanyanýn bitiþine kalan: %s | 
+GM_PLAYER_PANEL	GM: Oyuncu paneli
+GM_PLAYER_NAME	Karakter: %s (No: %d)
+GM_ACCOUNT_NAME	Hesap: %s (No: %d)
+GM_VIEW_PLAYER	Ekipman
+GM_CAPTCHA	CAPTCHA
+GM_BAN	Yasakla
+GM_KICK	Çýkar
+GM_BAN_TITLE	%s yasaklama (No: %d)
+GM_BAN_WINDOW	Hesap yasaðý
+GM_BAN_PERMANENT	Kalýcý
+GM_BAN_INSTANT	Hemen uygula
+GM_BAN_DAYS	Gün
+GM_BAN_REASON	Neden
+GM_BAN_REASON_HINT	Açýklama gir
+GM_BAN_BAD_REASON	En az 3 karakterlik bir neden gir.
+GM_BAN_BAD_DAYS	1 ile 364 gün arasýnda bir süre gir.
+GM_BAN_CONFIRM_NOW	%s için yasaðý þimdi uygulamak istiyor musun?
+GM_BAN_CONFIRM_QUEUE	%s için yasaðý sýraya eklemek istiyor musun?
+GM_BAN_INSTANT_HINT	Kapalýysa yasak sýraya eklenir.
+GM_KICK_CONFIRM	%s adlý oyuncuyu oyundan çýkarmak istiyor musun?
+GM_TARGET_CHANGED	Ekipmaný görmek için ayný karakteri yeniden seç.
+GM_CAPTCHA_UNAVAILABLE	Bu sunucuda CAPTCHA devre dýþý.
+GM_CAPTCHA_TITLE	GM: CAPTCHA doðrulamasý
+GM_CAPTCHA_TIME	Kalan süre: %d sn
+GM_CAPTCHA_CODE	Kod: |cffffa826%s|r
+GM_CAPTCHA_COMPLETE	Kod doðru. Geçen süre: %d sn.
+GM_CAPTCHA_NO_ATTEMPTS	Deneme hakký kalmadý. (|cffffa826%s|r)
+GM_CAPTCHA_WRONG_CODE	Yanlýþ kod: |cffffa826%s|r
+GM_CAPTCHA_EXPIRED	Süre doldu.
+GM_CAPTCHA_CHANGED	Kod deðiþti: |cffffa826%s|r
+GM_CAPTCHA_DISCONNECTED	Oyuncunun baðlantýsý kesildi.
+GM_CAPTCHA_CHECK	%s doðrulanýyor (No: %d), kod: %s
