@@ -1,0 +1,134 @@
+TOOLTIP_MAX_HP	Max. HP +%d	Azami HP +%d
+TOOLTIP_MAX_SP	Max. SP +%d	Azami SP +%d
+TOOLTIP_CON	Vitality +%d	Canlılık +%d
+TOOLTIP_INT	Intelligence +%d	Zekâ +%d
+TOOLTIP_STR	Strength +%d	Güç +%d
+TOOLTIP_DEX	Dexterity +%d	Çeviklik +%d
+TOOLTIP_ATT_SPEED	Attack Speed +%d%%	Saldırı Hızı +%d%%
+TOOLTIP_MOV_SPEED	Movement Speed +%d%%	Hareket Hızı +%d%%
+TOOLTIP_CAST_SPEED	Casting Speed +%d%%	Büyü Hızı +%d%%
+TOOLTIP_HP_REGEN	HP Regeneration +%d%%	HP Yenileme +%d%%
+TOOLTIP_SP_REGEN	SP Regeneration +%d%%	SP Yenileme +%d%%
+TOOLTIP_APPLY_POISON_PCT	Poison Chance +%d%%	Zehirleme Şansı +%d%%
+TOOLTIP_APPLY_STUN_PCT	Stun Chance +%d%%	Sersemletme Şansı +%d%%
+TOOLTIP_APPLY_SLOW_PCT	Slow Chance +%d%%	Yavaşlatma Şansı +%d%%
+TOOLTIP_APPLY_CRITICAL_PCT	Critical Hit Chance +%d%%	Kritik Vuruş Şansı +%d%%
+TOOLTIP_APPLY_PENETRATE_PCT	Piercing Hit Chance +%d%%	Delici Vuruş Şansı +%d%%
+TOOLTIP_APPLY_ATTBONUS_WARRIOR	Strong against Warriors +%d%%	Savaşçılara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_ASSASSIN	Strong against Ninjas +%d%%	Ninjalara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_SURA	Strong against Suras +%d%%	Suralara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_SHAMAN	Strong against Shamans +%d%%	Şamanlara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_MONSTER	Strong against Monsters +%d%%	Canavarlara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_HUMAN	Strong against Half-Humans +%d%%	Yarı İnsanlara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_ANIMAL	Strong against Animals +%d%%	Hayvanlara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_ORC	Strong against Orcs +%d%%	Orklara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_MILGYO	Strong against Mystics +%d%%	Mistiklere Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_UNDEAD	Strong against Undead +%d%%	Ölümsüzlere Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_DEVIL	Strong against Devils +%d%%	Şeytanlara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_STEAL_HP	HP Absorption +%d%%	HP Emme +%d%%
+TOOLTIP_APPLY_STEAL_SP	SP Absorption +%d%%	SP Emme +%d%%
+TOOLTIP_APPLY_MANA_BURN_PCT	Chance to Burn Enemy SP +%d%%	Rakibin SP'sini Yakma Şansı +%d%%
+TOOLTIP_APPLY_DAMAGE_SP_RECOVER	SP Recovery on Taking Damage +%d%%	Hasar Alınca SP Yenileme +%d%%
+TOOLTIP_APPLY_BLOCK	Melee Block Chance +%d%%	Yakın Dövüşü Bloklama Şansı +%d%%
+TOOLTIP_APPLY_DODGE	Arrow Dodge Chance +%d%%	Oklardan Kaçınma Şansı +%d%%
+TOOLTIP_APPLY_RESIST_SWORD	Sword Defense +%d%%	Kılıç Savunması +%d%%
+TOOLTIP_APPLY_RESIST_TWOHAND	Two-Handed Weapon Defense +%d%%	Çift El Savunması +%d%%
+TOOLTIP_APPLY_RESIST_DAGGER	Dagger Defense +%d%%	Bıçak Savunması +%d%%
+TOOLTIP_APPLY_RESIST_BELL	Bell Defense +%d%%	Çan Savunması +%d%%
+TOOLTIP_APPLY_RESIST_FAN	Fan Defense +%d%%	Yelpaze Savunması +%d%%
+TOOLTIP_RESIST_BOW	Arrow Defense +%d%%	Ok Savunması +%d%%
+TOOLTIP_RESIST_FIRE	Fire Resistance +%d%%	Ateşe Karşı Dayanıklılık +%d%%
+TOOLTIP_RESIST_ELEC	Lightning Resistance +%d%%	Şimşeğe Karşı Dayanıklılık +%d%%
+TOOLTIP_RESIST_MAGIC	Magic Resistance +%d%%	Büyüye Karşı Dayanıklılık +%d%%
+TOOLTIP_APPLY_RESIST_WIND	Wind Resistance +%d%%	Rüzgâra Karşı Dayanıklılık +%d%%
+TOOLTIP_APPLY_REFLECT_MELEE	Melee Damage Reflection +%d%%	Yakın Dövüş Hasarını Yansıtma +%d%%
+TOOLTIP_APPLY_REFLECT_ARROW	Arrow Reflection +%d%%	Ok Yansıtma +%d%%
+TOOLTIP_APPLY_POISON_REDUCE	Poison Damage Reduction +%d%%	Zehir Hasarını Azaltma +%d%%
+TOOLTIP_APPLY_KILL_SP_RECOVER	SP Recovery Chance on Kill +%d%%	Öldürünce SP Yenileme Şansı +%d%%
+TOOLTIP_APPLY_KILL_HP_RECOVER	HP Recovery Chance on Kill +%d%%	Öldürünce HP Yenileme Şansı +%d%%
+TOOLTIP_APPLY_EXP_DOUBLE_BONUS	Bonus EXP Chance +%d%%	Ek EXP Kazanma Şansı +%d%%
+TOOLTIP_APPLY_GOLD_DOUBLE_BONUS	Double Yang Drop Chance +%d%%	Çift Yang Düşürme Şansı +%d%%
+TOOLTIP_APPLY_ITEM_DROP_BONUS	Double Item Drop Chance +%d%%	Çift Eşya Düşürme Şansı +%d%%
+TOOLTIP_APPLY_POTION_BONUS	Potion Effect +%d%%	İksir Etkisi +%d%%
+TOOLTIP_APPLY_IMMUNE_STUN	Immune to Stun	Sersemlemeye Karşı Bağışıklık
+TOOLTIP_APPLY_IMMUNE_SLOW	Immune to Slow	Yavaşlamaya Karşı Bağışıklık
+TOOLTIP_APPLY_IMMUNE_FALL	Immune to Knockdown	Yere Düşürülmeye Karşı Bağışıklık
+TOOLTIP_BOW_DISTANCE	Bow Range +%d m	Yay Menzili +%d m
+TOOLTIP_DEF_GRADE	Defense +%d	Savunma +%d
+TOOLTIP_ATT_GRADE	Attack Value +%d	Saldırı Değeri +%d
+TOOLTIP_MAGIC_ATT_GRADE	Magic Attack Value +%d	Büyü Saldırı Değeri +%d
+TOOLTIP_MAGIC_DEF_GRADE	Magic Defense +%d	Büyü Savunması +%d
+TOOLTIP_MAX_STAMINA	Max. Stamina +%d	Azami Dayanıklılık +%d
+TOOLTIP_MALL_ATTBONUS	Attack +%d%%	Saldırı +%d%%
+TOOLTIP_MALL_DEFBONUS	Defense +%d%%	Savunma +%d%%
+TOOLTIP_MALL_EXPBONUS	EXP Gain +%d%%	Kazanılan EXP +%d%%
+TOOLTIP_MALL_ITEMBONUS	Item Drop Chance ×%.1f	Eşya Düşürme Şansı ×%.1f
+TOOLTIP_MALL_GOLDBONUS	Yang Drop Chance ×%.1f	Yang Düşürme Şansı ×%.1f
+TOOLTIP_SKILL_DAMAGE_BONUS	Skill Damage %+d%%	Beceri Hasarı %+d%%
+TOOLTIP_NORMAL_HIT_DAMAGE_BONUS	Average Damage %+d%%	Ortalama Zarar %+d%%
+TOOLTIP_SKILL_DEFEND_BONUS	Skill Damage Resistance %+d%%	Beceri Hasarına Karşı Dayanıklılık %+d%%
+TOOLTIP_NORMAL_HIT_DEFEND_BONUS	Normal Hit Resistance %+d%%	Normal Vuruşa Karşı Dayanıklılık %+d%%
+TOOLTIP_APPLY_RESIST_WARRIOR	Warrior Resistance +%d%%	Savaşçılara Karşı Dayanıklılık +%d%%
+TOOLTIP_APPLY_RESIST_ASSASSIN	Ninja Resistance +%d%%	Ninjalara Karşı Dayanıklılık +%d%%
+TOOLTIP_APPLY_RESIST_SURA	Sura Resistance +%d%%	Suralara Karşı Dayanıklılık +%d%%
+TOOLTIP_APPLY_RESIST_SHAMAN	Shaman Resistance +%d%%	Şamanlara Karşı Dayanıklılık +%d%%
+TOOLTIP_APPLY_MAX_HP_PCT	Max. HP +%d%%	Azami HP +%d%%
+TOOLTIP_APPLY_MAX_SP_PCT	Max. SP +%d%%	Azami SP +%d%%
+TOOLTIP_ENERGY	Energy %+d	Enerji %+d
+TOOLTIP_COSTUME_ATTR_BONUS	Costume Bonus Effect +%d%%	Kostüm Efsunu Etkisi +%d%%
+TOOLTIP_RESIST_ICE	Ice Resistance +%d%%	Buza Karşı Dayanıklılık +%d%%
+TOOLTIP_RESIST_EARTH	Earth Resistance +%d%%	Toprağa Karşı Dayanıklılık +%d%%
+TOOLTIP_RESIST_DARK	Darkness Resistance +%d%%	Karanlığa Karşı Dayanıklılık +%d%%
+TOOLTIP_ANTI_CRITICAL_PCT	Critical Hit Resistance +%d%%	Kritik Vuruşa Karşı Dayanıklılık +%d%%
+TOOLTIP_ANTI_PENETRATE_PCT	Piercing Hit Resistance +%d%%	Delici Vuruşa Karşı Dayanıklılık +%d%%
+TOOLTIP_MAGIC_ATTBONUS_PER	Magic Attack +%d%%	Büyü Saldırısı +%d%%
+TOOLTIP_MELEE_MAGIC_ATTBONUS_PER	Melee and Magic Attack +%d%%	Yakın Dövüş ve Büyü Saldırısı +%d%%
+TOOLTIP_MALL_EXPBONUS_P_STATIC	PC Bang EXP Bonus +%d%%	İnternet Kafe EXP Bonusu +%d%%
+TOOLTIP_MALL_ITEMBONUS_P_STATIC	PC Bang Item Drop Bonus +%.1f%%	İnternet Kafe Eşya Düşürme Bonusu +%.1f%%
+TOOLTIP_APPLY_HIT_HP_RECOVERY	HP Recovery on Hit +%d%%	Vuruşta HP Yenileme +%d%%
+TOOLTIP_APPLY_TERROR	Enemy Attack -%d%%	Düşmanın Saldırısı -%d%%
+TOOLTIP_APPLY_RESIST_NORMAL_DAMAGE	Normal Attack Damage Reduction +%d%%	Normal Saldırı Hasarını Azaltma +%d%%
+TOOLTIP_POINT_POLYMORPH	Transform into %s	%s biçimine dönüş
+TOOLTIP_POINT_ATT_BONUS	Attack Bonus +%d%%	Saldırı Bonusu +%d%%
+TOOLTIP_ST_REGEN	Stamina Regeneration +%d%%	Dayanıklılık Yenileme +%d%%
+TOOLTIP_DAGGER_ATT_GRADE_MONSTER	Dagger Damage against Monsters +%d	Canavarlara Karşı Bıçak Hasarı +%d
+TOOLTIP_ATT_GRADE_MONSTER	Attack Value against Monsters +%d	Canavarlara Karşı Saldırı Değeri +%d
+TOOLTIP_RESIST_MONSTER_1000PCT	Monster Resistance +%.1f%%	Canavarlara Karşı Dayanıklılık +%.1f%%
+TOOLTIP_APPLY_ABSORB_DAMAGE	Absorbs %d Damage	%d Hasar Emer
+TOOLTIP_APPLY_ABSORB_DAMAGE_MONSTER	Absorbs %d Monster Damage	Canavarlardan Gelen %d Hasarı Emer
+TOOLTIP_APPLY_IMMUNE_STUN_BREAK_PCT	Chance to Bypass Stun Immunity +%d%%	Sersemleme Bağışıklığını Aşma Şansı +%d%%
+TOOLTIP_APPLY_SKILL_DURATION	Skill Duration +%d%%	Beceri Süresi +%d%%
+TOOLTIP_BREAK_TEMPLE_CURSE	Chance to Break the Temple Curse +%d%%	Tapınak Lanetini Kırma Şansı +%d%%
+TOOLTIP_APPLY_ATTBONUS_ORC_VALLEY	Damage in Orc Valley +%d%%	Ork Vadisi'nde Hasar +%d%%
+TOOLTIP_APPLY_ATTBONUS_STONE	Strong against Metin Stones +%d%%	Metin Taşlarına Karşı Güçlü +%d%%
+TOOLTIP_APPLY_ATTBONUS_BOSS	Strong against Bosses +%d%%	Patronlara Karşı Güçlü +%d%%
+TOOLTIP_APPLY_MAGIC_ATT_MONSTER	Magic Damage against Monsters +%d%%	Canavarlara Karşı Büyü Hasarı +%d%%
+TOOLTIP_APPLY_BREAK_RESIST_SWORD	Ignore Sword Defense +%d%%	Kılıç Savunmasını Kırma +%d%%
+TOOLTIP_APPLY_POINT_BREAK_RESIST_TWOHAND	Ignore Two-Handed Weapon Defense +%d%%	Çift El Savunmasını Kırma +%d%%
+TOOLTIP_APPLY_BREAK_RESIST_DAGGER	Ignore Dagger Defense +%d%%	Bıçak Savunmasını Kırma +%d%%
+TOOLTIP_APPLY_BREAK_RESIST_BELL	Ignore Bell Defense +%d%%	Çan Savunmasını Kırma +%d%%
+TOOLTIP_APPLY_BREAK_RESIST_FAN	Ignore Fan Defense +%d%%	Yelpaze Savunmasını Kırma +%d%%
+TOOLTIP_APPLY_BREAK_RESIST_BOW	Ignore Arrow Defense +%d%%	Ok Savunmasını Kırma +%d%%
+TOOLTIP_APPLY_RESIST_HUMAN	Human Resistance +%d%%	İnsanlara Karşı Dayanıklılık +%d%%
+TOOLTIP_POINT_LEARN_CHANCE	Learning Chance ×%.2f	Öğrenme Şansı ×%.2f
+TOOLTIP_APPLY_MAGIC_ATT	Magic Damage +%d%%	Büyü Hasarı +%d%%
+TOOLTIP_APPLY_FIRE_PCT	Burn Chance +%d%%	Yakma Şansı +%d%%
+TOOLTIP_APPLY_CONVERT_DAMAGE_TO_SP	Converts %d%% of Incoming Damage into SP Loss	Alınan Hasarın %%%d Kadarı SP'den Düşer
+TOOLTIP_DEF_BONUS	Defense Bonus +%d%%	Savunma Bonusu +%d%%
+TOOLTIP_APPLY_DROP_RARE	Rare Item Drop Chance +%d%%	Nadir Eşya Düşürme Şansı +%d%%
+TOOLTIP_POINT_CURSE_PCT	Curse: Damage Taken +%d%%	Lanet: Alınan Hasar +%d%%
+TOOLTIP_APPLY_MAGIC_ATT_GRADE_MONSTER	Magic Attack Value against Monsters +%d	Canavarlara Karşı Büyü Saldırı Değeri +%d
+TOOLTIP_POINT_ATT_SPECIAL	Damage against Bosses, Minibosses and Metin Stones +%d%%	Patron, Mini Patron ve Metin Taşı Hasarı +%d%%
+TOOLTIP_POINT_DEATH_PENALTY	Charges: %d	Kalan Hak: %d
+TOOLTIP_RARE_PCT	Random Bonus Chance %d%%	Rastgele Efsun Şansı %d%%
+TOOLTIP_APPLY_NOAFFECT	No bonus	Efsun yok
+TOOLTIP_APPLY_ACCEDRAIN_RATE	Absorption Rate: %d%%	Emiş Oranı: %d%%
+TOOLTIP_APPLY_BLEEDING_PCT	Bleed Chance +%d%%	Kanatma Şansı +%d%%
+TOOLTIP_APPLY_BLEEDING_REDUCE	Bleeding Resistance +%d%%	Kanamaya Karşı Dayanıklılık +%d%%
+TOOLTIP_APPLY_COMBAT_SP_RECOVER	SP Restored Every 5 Seconds in Combat: %d	Savaşta Her 5 Saniyede Yenilenen SP: %d
+TOOLTIP_APPLY_NO_DEATH_PENALTY	Reviving on the spot does not consume EXP.	Bulunduğun yerde dirildiğinde EXP kaybetmezsin.
+TOOLTIP_APPLY_SKILL_BOOK_BONUS	Skill Book Learning Chance ×2.5	Beceri Kitabı Öğrenme Şansı ×2,5
+TOOLTIP_APPLY_SKILL_BOOK_NO_DELAY	If reading fails, you can immediately try one more time.	Kitap okuma başarısız olursa hemen bir kez daha deneyebilirsin.
+TOOLTIP_APPLY_ATTBONUS_ICE	Strong against Ice Monsters +%d%%	Buz Canavarlarına Karşı Güçlü +%d%%
+TOOLTIP_RAMADAN_CANDY_BONUS_EXP	Ramadan Candy EXP Bonus +%d%%	Ramazan Şekeri EXP Bonusu +%d%%
+TOOLTIP_UNKNOWN_EFFECT	Effect %d: %+d	Özellik %d: %+d

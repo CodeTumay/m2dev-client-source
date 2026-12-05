@@ -250,7 +250,7 @@
 1307	Elite Yellow Tiger Ghost
 1308	Elite Yellow Tiger Ghost
 1309	Elite Yellow Tiger Ghost
-1310	NoNAme
+1310	Yellow Tiger Man
 1331	Big Tree Frog Soldier
 1332	Big Tree Frog Leader
 1333	Big Bogeyman
@@ -582,15 +582,15 @@
 7034	Ice Giant
 7035	Ice Golem
 7036	Ice Devil
-7037	NoNAme
+7037	Ice Whale
 7038	Ice Bug
 7039	Seol-Gu
 7040	Ice Man
 7041	Ice Giant
 7042	Ice Golem
 7043	Ice Devil
-7044	NoNAme
-7045	NoNAme
+7044	Ice Whale
+7045	Snow Insect
 7046	Seol-Gu
 7047	Ice Man
 7048	Ice Giant
@@ -607,7 +607,7 @@
 7059	Young Scorpion Man
 7060	Scorpion Archer
 7061	Snake Swordsman
-7062	NoNAme
+7062	Snake Archer
 7063	Desert Outlaw
 7064	Deserts Flying Eye
 7065	Scorpion King
@@ -737,16 +737,16 @@
 8613	Elite Spider Queen
 8614	Giant Desert Turtle
 8615	Elite Giant Desert Turtle
-9001	Weapon Shop Dealer
-9002	Armour Shop Dealer
-9003	General Store Saleswoman
+9001	Weapon Dealer
+9002	Armour Dealer
+9003	General Store Merchant
 9004	Event Helper
 9005	Storekeeper
 9006	Old Lady
-9007	Weapon Shop Dealer
-9008	Armour Shop Dealer
+9007	Weapon Dealer
+9008	Armour Dealer
 9009	Fisherman
-9010	General Store
+9010	Merchant Helen
 9011	Wedding Planner
 9012	Teleporter
 10001	Yayang_Area 4002 8995
@@ -965,18 +965,18 @@
 10833	. 406 880
 10834	. 422 935
 10835	. 500 807
-11000	Guardian
-11001	Battle Bailiff
-11002	Guardian
-11003	Battle Bailiff
-11004	Guardian
-11005	Battle Bailiff
-11100	Guardian
-11101	Battle Bailiff
-11102	Guardian
-11103	Battle Bailiff
-11104	Guardian
-11105	Battle Bailiff
+11000	Village Guard
+11001	Battle Officer
+11002	Village Guard
+11003	Battle Officer
+11004	Village Guard
+11005	Battle Officer
+11100	Village Guard
+11101	Battle Officer
+11102	Village Guard
+11103	Battle Officer
+11104	Village Guard
+11105	Battle Officer
 11106	Monster (11106)
 11107	Monster (11107)
 11108	Monster (11108)
@@ -1143,7 +1143,7 @@
 20093	Koe-Pung
 20094	Hong-Hae
 20095	Seon-Hae
-20096	Unnamed NPC
+20096	Seal Stone
 20097	Castle Gate
 20098	Castle Gate
 20099	Castle Gate
@@ -1165,7 +1165,7 @@
 20116	Fight Wolf
 20117	Storm Tiger
 20118	Battle Lion
-20119	NoNAme
+20119	Noble Black Pony
 20120	Pony
 20121	Pony
 20122	Pony
@@ -1175,22 +1175,22 @@
 20126	Santa Claus
 20201	Boar Mount
 20202	Canine Mount
-20203	Mount (20203)
+20203	Fire Tiger
 20204	Lion Mount
 20205	Boar Mount
 20206	Canine Mount
-20207	Mount (20207)
+20207	Fire Tiger
 20208	Lion Mount
 20209	Boar Mount
 20210	Canine Mount
-20211	Mount (20211)
+20211	Fire Tiger
 20212	Lion Mount
-20213	Mount (20213)
-20214	Mount (20214)
-20215	Mount (20215)
-20216	Mount (20216)
-20217	Mount (20217)
-20218	Mount (20218)
+20213	Male Reindeer
+20214	Male Reindeer
+20215	Male Reindeer
+20216	Female Reindeer
+20217	Female Reindeer
+20218	Female Reindeer
 20219	blackpony
 20220	Christmas Reindeer
 20221	Armored Polar Bear
@@ -1265,7 +1265,7 @@
 20386	Isfet Stele
 20387	Destiny Lock
 20388	Dragon Gate
-20389	NoNAme
+20389	Keyhole Stone
 20390	Taramor Gravestone
 20391	Sun Herb
 20392	Dead Soldier
@@ -1305,11 +1305,11 @@
 30305	Vein of Sapphire Ore
 33001	Tower Skeleton
 33002	Historian
-33003	NoNAme
-33004	NoNAme
-33005	NoNAme
-33006	NoNAme
-33007	NoNAme
+33003	Starving Prisoner
+33004	Starving Prisoner
+33005	Starving Prisoner
+33006	Starving Prisoner
+33007	Starving Prisoner
 33008	Jack Pumpkin
 34001	phoenix1
 34002	Young Reindeer
@@ -1323,7 +1323,7 @@
 34010	Bambi
 34011	Polar Bear Cub
 34012	Baby Panda
-34013	
+34013	Red Bandit Commander Cub
 34014	Golden Red Bandit Commander Cub
 34015	Halloween Skeleton Puppy
 34016	Green Flame Phoenix
@@ -1332,3 +1332,93 @@
 33011	Garnet Alchemist
 33012	Smaragd Alchemist
 33013	Sapphire Alchemist
+505	Lost Savage
+681	Thunderclap
+781	Esoteric Swordsman
+782	Chung-Hee, Hwang Guardian
+1181	Mountain Behemoth
+1182	Songmin, Arctic Yeti
+1491	Chegal, Shadow Goliath
+2181	Sand Tarantula
+2182	Desert Emir
+2281	Infernal Soul Devourer
+2282	Flaming Executioner
+2316	Strong Red Tree Spirit
+2317	Strong Red Willow Spirit
+2381	Naara, Forest Guardian
+2382	Dae-Ho, Forest Spirit
+7501	Large Tree Effect
+7502	Small Tree Effect
+7503	Giant Effect
+8028	Metin of Whispers
+9013	Event Helper
+10106	Mount Sohan Portal
+10107	Ice Grotto Portal
+10108	Mountain Pass Portal
+10109	Mountain Pass Portal
+20401	Lost Savage
+20402	Min-Sun
+20403	Nabira
+20404	Min-Sun
+20405	Red Forest Root
+20406	Samumu
+20407	Amal
+20408	Friendly Monkey
+20409	Royal Archer
+20410	Royal Archer
+20411	Royal Archer
+20601	Ancient Lichen
+20602	Alpine Rose
+20603	Black Lotus
+20604	Blindweed
+20605	Bloodthistle
+20606	Thistle
+20607	Royal Crown Herb
+20608	Dreamfoil
+20609	Amber Petal
+20610	Nettle
+20611	Felweed
+20612	Firebloom
+20613	Flamecap
+20614	Gango Root
+20615	Gravemoss
+20616	Gromsblood
+20617	Elderberry
+20618	Khadgar's Whisker
+20619	Mulberry
+20620	Peach Blossom
+20621	Manathistle
+20622	Mountain Silversage
+20623	Cave Mushroom
+20624	Tue Mushroom
+20625	Wild Mushroom
+20626	Netherbloom
+20627	Nightmare Vine
+20628	Snow Flower
+20629	Night Star
+20630	Purple Lotus
+20631	Pearl Panicles
+20632	Snake Root
+20633	Silverleaf
+20634	Snakebloom
+20635	Snakeroot
+20636	Spineleaf
+20637	Stardust
+20638	Steelbloom
+20639	Stranglekelp
+20640	Sungrass
+20641	Persimmon Blossom
+20642	Terocone
+20643	Thornroot
+20644	Dandelion
+20701	Loot Chest
+20702	Loot Chest
+20703	Loot Chest
+20704	Loot Chest
+20705	Loot Chest
+20706	Loot Chest
+20707	Loot Chest
+20708	Loot Chest
+20709	Loot Chest
+20710	Loot Chest
+20999	Test Supervisor

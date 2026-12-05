@@ -800,98 +800,98 @@ TASKBAR_SKILL	Skill
 TASKBAR_SP	SP	
 TASKBAR_ST	ST	
 THING_COUNT	all	
-TOOLTIP_ANTI_CRITICAL_PCT	Resistance against critical hits +%d%%	SA
-TOOLTIP_ANTI_PENETRATE_PCT	Resistance against piercing hits +%d%%	SA
+TOOLTIP_ANTI_CRITICAL_PCT	Critical Hit Resistance +%d%%	SA
+TOOLTIP_ANTI_PENETRATE_PCT	Piercing Hit Resistance +%d%%	SA
 TOOLTIP_ANTI_SELL	Cannot be sold in the shop.
-TOOLTIP_APPLY_ACCEDRAIN_RATE	 Absorption rate: %d%%	SA
+TOOLTIP_APPLY_ACCEDRAIN_RATE	Absorption Rate: %d%%	SA
 TOOLTIP_APPLY_ATTBONUS_ANIMAL	Strong against Animals +%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_ASSASSIN	Strong against Ninjas +%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_DEVIL	Strong against Devils +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_HUMAN	Strong against Half Humans +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_HUMAN	Strong against Half-Humans +%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_MILGYO	Strong against Mystics +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_MONSTER	Strength against monsters +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_MONSTER	Strong against Monsters +%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_ORC	Strong against Orcs +%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_SHAMAN	Strong against Shamans +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_SURA	Strong against Sura +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_SURA	Strong against Suras +%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_UNDEAD	Strong against Undead +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_WARRIOR	Strong against Warriorr +%d%%	SA
-TOOLTIP_APPLY_BLEEDING_PCT	Haemorrhagic attack + %d%%	SA
-TOOLTIP_APPLY_BLEEDING_REDUCE	 Resistance to Bleeding Attack + %d%%	SA
-TOOLTIP_APPLY_BLOCK	Chance to block a close-combat attack %d%% 	SA
-TOOLTIP_APPLY_COMBAT_SP_RECOVER	Recover SP all 5 seconds in a Battle %d	SA
-TOOLTIP_APPLY_CRITICAL_PCT	Chance of critical hit +%d%% 	SA
-TOOLTIP_APPLY_DAMAGE_SP_RECOVER	%d%% Chance to get back SP when hit	SA
-TOOLTIP_APPLY_SKILL_DURATION	 Duration of skills +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_ORC_VALLEY	 Damage in Seungryong Valley +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_STONE	 Injury against Metinos +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_BOSS	 Injury against Bossom +%d%%	SA
-TOOLTIP_APPLY_MAGIC_ATT	Magical injury +%d%%	SA
-TOOLTIP_APPLY_MAGIC_ATT_MONSTER	Magical injuries against monsters +%d%%	SA
-TOOLTIP_APPLY_MAGIC_ATT_GRADE_MONSTER	+%d Magical injuries against monsters	SA
-TOOLTIP_APPLY_BREAK_RESIST_SWORD	 Breaking Resistance to Swords +%d%%	SA
-TOOLTIP_APPLY_POINT_BREAK_RESIST_TWOHAND	Defective Resistance to Two-handed Weapons +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_DAGGER	 Breaking of Resistance to the Stylette +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_BELL	 Breaking of the Resistance to Bells +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_FAN	Fragrance of immunity on the fan +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_BOW	 Breaking of the Arrow Resistance +%d%%	SA
-TOOLTIP_APPLY_DODGE	Chance to avoid Arrows %d%%	SA
-TOOLTIP_APPLY_EXP_DOUBLE_BONUS	%d%% Chance for EXP Bonus	SA
-TOOLTIP_APPLY_GOLD_DOUBLE_BONUS	%d%% Chance to drop double Yang	SA
-TOOLTIP_APPLY_IMMUNE_FALL	Immune against falling down	SNA
-TOOLTIP_APPLY_IMMUNE_SLOW	Defence against slowing	SNA
-TOOLTIP_APPLY_IMMUNE_STUN	Defence against blackouts	SNA
-TOOLTIP_APPLY_ITEM_DROP_BONUS	%d%% Chance to drop double the Items	SA
-TOOLTIP_APPLY_KILL_HP_RECOVER	%d%% Chance, to restore HP	SA
-TOOLTIP_APPLY_KILL_SP_RECOVER	%d%% Chance to restore SP	SA
-TOOLTIP_APPLY_MANA_BURN_PCT	%d%% chance to rob SP	SA
-TOOLTIP_APPLY_HIT_HP_RECOVERY	HP recovery on hit +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_WARRIOR	Strong against Warriors +%d%%	SA
+TOOLTIP_APPLY_BLEEDING_PCT	Bleed Chance +%d%%	SA
+TOOLTIP_APPLY_BLEEDING_REDUCE	Bleeding Resistance +%d%%	SA
+TOOLTIP_APPLY_BLOCK	Melee Block Chance +%d%%	SA
+TOOLTIP_APPLY_COMBAT_SP_RECOVER	SP Restored Every 5 Seconds in Combat: %d	SA
+TOOLTIP_APPLY_CRITICAL_PCT	Critical Hit Chance +%d%%	SA
+TOOLTIP_APPLY_DAMAGE_SP_RECOVER	SP Recovery on Taking Damage +%d%%	SA
+TOOLTIP_APPLY_SKILL_DURATION	Skill Duration +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_ORC_VALLEY	Damage in Orc Valley +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_STONE	Strong against Metin Stones +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_BOSS	Strong against Bosses +%d%%	SA
+TOOLTIP_APPLY_MAGIC_ATT	Magic Damage +%d%%	SA
+TOOLTIP_APPLY_MAGIC_ATT_MONSTER	Magic Damage against Monsters +%d%%	SA
+TOOLTIP_APPLY_MAGIC_ATT_GRADE_MONSTER	Magic Attack Value against Monsters +%d	SA
+TOOLTIP_APPLY_BREAK_RESIST_SWORD	Ignore Sword Defense +%d%%	SA
+TOOLTIP_APPLY_POINT_BREAK_RESIST_TWOHAND	Ignore Two-Handed Weapon Defense +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_DAGGER	Ignore Dagger Defense +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_BELL	Ignore Bell Defense +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_FAN	Ignore Fan Defense +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_BOW	Ignore Arrow Defense +%d%%	SA
+TOOLTIP_APPLY_DODGE	Arrow Dodge Chance +%d%%	SA
+TOOLTIP_APPLY_EXP_DOUBLE_BONUS	Bonus EXP Chance +%d%%	SA
+TOOLTIP_APPLY_GOLD_DOUBLE_BONUS	Double Yang Drop Chance +%d%%	SA
+TOOLTIP_APPLY_IMMUNE_FALL	Immune to Knockdown	SNA
+TOOLTIP_APPLY_IMMUNE_SLOW	Immune to Slow	SNA
+TOOLTIP_APPLY_IMMUNE_STUN	Immune to Stun	SNA
+TOOLTIP_APPLY_ITEM_DROP_BONUS	Double Item Drop Chance +%d%%	SA
+TOOLTIP_APPLY_KILL_HP_RECOVER	HP Recovery Chance on Kill +%d%%	SA
+TOOLTIP_APPLY_KILL_SP_RECOVER	SP Recovery Chance on Kill +%d%%	SA
+TOOLTIP_APPLY_MANA_BURN_PCT	Chance to Burn Enemy SP +%d%%	SA
+TOOLTIP_APPLY_HIT_HP_RECOVERY	HP Recovery on Hit +%d%%	SA
 TOOLTIP_APPLY_MAX_HP_PCT	Max. HP +%d%%	SA
-TOOLTIP_APPLY_MAX_SP_PCT	Max. SP +%d%% 	SA
-TOOLTIP_APPLY_TERROR	The force of the enemy's attack -%d%% 	SA
-TOOLTIP_APPLY_RESIST_NORMAL_DAMAGE	 Resistance to physical attacks %d%% 	SA
-TOOLTIP_APPLY_NOAFFECT	No effect	
-TOOLTIP_APPLY_NO_DEATH_PENALTY	No experience points will be lost if your character is revived at the place of his death. 	SNA
-TOOLTIP_APPLY_PENETRATE_PCT	%d%% Chance for piercing Hits	SA
-TOOLTIP_APPLY_POISON_PCT	Poisoning chance %d%%	SA
-TOOLTIP_APPLY_POISON_REDUCE	Poison Resistance %d%%	SA
-TOOLTIP_APPLY_POTION_BONUS	Potion %d%% effect raise	SA
-TOOLTIP_APPLY_REFLECT_ARROW	The chance to reflect the Bullet: %d%%	SA
-TOOLTIP_APPLY_REFLECT_MELEE	%d%% Chance to reflect close combat hits  	SA
-TOOLTIP_APPLY_RESIST_ASSASSIN	Defence chance against ninja attacks: %d%%	SA
-TOOLTIP_APPLY_RESIST_BELL	Bell Defence %d%%	SA
-TOOLTIP_APPLY_RESIST_DAGGER	Dagger Defence %d%%	SA
-TOOLTIP_APPLY_RESIST_FAN	Fan Defence %d%%	SA
-TOOLTIP_APPLY_RESIST_SHAMAN	Defence chance against shaman attacks: %d%%	SA
-TOOLTIP_APPLY_RESIST_SURA	Defence chance against sura attacks: %d%%	SA
-TOOLTIP_APPLY_RESIST_SWORD	Sword Defence %d%%	SA
-TOOLTIP_APPLY_RESIST_TWOHAND	Two-Handed Defence %d%%	SA
-TOOLTIP_APPLY_RESIST_WARRIOR	Defence chance against warrior attacks: %d%%	SA
-TOOLTIP_APPLY_RESIST_WIND	Wind Resistance %d%%	SA
-TOOLTIP_APPLY_SKILL_BOOK_BONUS	Chance to learn from books upgraded by factor 2.5 .	SNA
-TOOLTIP_APPLY_SKILL_BOOK_NO_DELAY	If learning fails you immediately have another try for free	SNA
-TOOLTIP_APPLY_SLOW_PCT	Slowing chance %d%%	SA
-TOOLTIP_APPLY_STEAL_HP	%d%% damage  will be absorbed by HP	SA
-TOOLTIP_APPLY_STEAL_SP	%d%% damage will be absorbed by SP	SA
-TOOLTIP_APPLY_STUN_PCT	Blackout chance %d%%	SA
-TOOLTIP_APPLY_IMMUNE_STUN_BREAK_PCT	 Chance to overcome the Insensitivity of fainting +%d%%	SA
-TOOLTIP_APPLY_ABSORB_DAMAGE	 Absorption %d  injury	SA
-TOOLTIP_APPLY_ABSORB_DAMAGE_MONSTER	 Absorption %d  Monster injuries	SA
-TOOLTIP_APPLY_RESIST_HUMAN	 Resistance to humans +%d%%	SA
-TOOLTIP_APPLY_FIRE_PCT	 Chance of arson +%d%%	SA
-TOOLTIP_APPLY_CONVERT_DAMAGE_TO_SP	+%d%% the injuries will be received from the EP	SA
-TOOLTIP_APPLY_DROP_RARE	 Chance to get a bonus item +%d%%	SA
+TOOLTIP_APPLY_MAX_SP_PCT	Max. SP +%d%%	SA
+TOOLTIP_APPLY_TERROR	Enemy Attack -%d%%	SA
+TOOLTIP_APPLY_RESIST_NORMAL_DAMAGE	Normal Attack Damage Reduction +%d%%	SA
+TOOLTIP_APPLY_NOAFFECT	No bonus	
+TOOLTIP_APPLY_NO_DEATH_PENALTY	Reviving on the spot does not consume EXP.	SNA
+TOOLTIP_APPLY_PENETRATE_PCT	Piercing Hit Chance +%d%%	SA
+TOOLTIP_APPLY_POISON_PCT	Poison Chance +%d%%	SA
+TOOLTIP_APPLY_POISON_REDUCE	Poison Damage Reduction +%d%%	SA
+TOOLTIP_APPLY_POTION_BONUS	Potion Effect +%d%%	SA
+TOOLTIP_APPLY_REFLECT_ARROW	Arrow Reflection +%d%%	SA
+TOOLTIP_APPLY_REFLECT_MELEE	Melee Damage Reflection +%d%%	SA
+TOOLTIP_APPLY_RESIST_ASSASSIN	Ninja Resistance +%d%%	SA
+TOOLTIP_APPLY_RESIST_BELL	Bell Defense +%d%%	SA
+TOOLTIP_APPLY_RESIST_DAGGER	Dagger Defense +%d%%	SA
+TOOLTIP_APPLY_RESIST_FAN	Fan Defense +%d%%	SA
+TOOLTIP_APPLY_RESIST_SHAMAN	Shaman Resistance +%d%%	SA
+TOOLTIP_APPLY_RESIST_SURA	Sura Resistance +%d%%	SA
+TOOLTIP_APPLY_RESIST_SWORD	Sword Defense +%d%%	SA
+TOOLTIP_APPLY_RESIST_TWOHAND	Two-Handed Weapon Defense +%d%%	SA
+TOOLTIP_APPLY_RESIST_WARRIOR	Warrior Resistance +%d%%	SA
+TOOLTIP_APPLY_RESIST_WIND	Wind Resistance +%d%%	SA
+TOOLTIP_APPLY_SKILL_BOOK_BONUS	Skill Book Learning Chance ×2.5	SNA
+TOOLTIP_APPLY_SKILL_BOOK_NO_DELAY	If reading fails, you can immediately try one more time.	SNA
+TOOLTIP_APPLY_SLOW_PCT	Slow Chance +%d%%	SA
+TOOLTIP_APPLY_STEAL_HP	HP Absorption +%d%%	SA
+TOOLTIP_APPLY_STEAL_SP	SP Absorption +%d%%	SA
+TOOLTIP_APPLY_STUN_PCT	Stun Chance +%d%%	SA
+TOOLTIP_APPLY_IMMUNE_STUN_BREAK_PCT	Chance to Bypass Stun Immunity +%d%%	SA
+TOOLTIP_APPLY_ABSORB_DAMAGE	Absorbs %d Damage	SA
+TOOLTIP_APPLY_ABSORB_DAMAGE_MONSTER	Absorbs %d Monster Damage	SA
+TOOLTIP_APPLY_RESIST_HUMAN	Human Resistance +%d%%	SA
+TOOLTIP_APPLY_FIRE_PCT	Burn Chance +%d%%	SA
+TOOLTIP_APPLY_CONVERT_DAMAGE_TO_SP	Converts %d%% of Incoming Damage into SP Loss	SA
+TOOLTIP_APPLY_DROP_RARE	Rare Item Drop Chance +%d%%	SA
 TOOLTIP_ARMOR	Armor	
 TOOLTIP_ARROW	Arrow	
 TOOLTIP_ASSASSIN	Ninja	
 TOOLTIP_ATT_GRADE	Attack Value +%d	SA
-TOOLTIP_ATT_GRADE_MONSTER	 Attack Value in Monsters +%d	SA
-TOOLTIP_RESIST_MONSTER_1000PCT	 Monster resistance +%.1f%%
+TOOLTIP_ATT_GRADE_MONSTER	Attack Value against Monsters +%d	SA
+TOOLTIP_RESIST_MONSTER_1000PCT	Monster Resistance +%.1f%%
 TOOLTIP_ATT_SPEED	Attack Speed +%d%%	SA
 TOOLTIP_AUTO_POTION_HP	Sun Elixir
 TOOLTIP_AUTO_POTION_REST	Remainder: %.2f%%
 TOOLTIP_AUTO_POTION_SP	Moon Elixir
 TOOLTIP_AUTO_POTION_USING	Active
-TOOLTIP_BOW_DISTANCE	Arc Range +%dm	SA
+TOOLTIP_BOW_DISTANCE	Bow Range +%d m	SA
 TOOLTIP_BUYPRICE	Price: %s	
 TOOLTIP_BUYPRICE_REPUTATION	 Price: %s  reputation
 TOOLTIP_BUYPRICE_CURRENCY	 Price: %s %s
@@ -902,13 +902,13 @@ TOOLTIP_MAGIC_DAMAGE_BONUS	Magical Damage to Monsters +%d%%
 TOOLTIP_MAGIC_DAMAGE_BONUS_PC	 Bonus Magical Damage +%d%% 
 TOOLTIP_MAGIC_BONUS_SP	Bonus EP: %d
 TOOLTIP_CON	Vitality +%d	SA
-TOOLTIP_COSTUME_ATTR_BONUS	Costume bonus %d%% 	SA
-TOOLTIP_DEF_GRADE	Defence +%d	SA
+TOOLTIP_COSTUME_ATTR_BONUS	Costume Bonus Effect +%d%%	SA
+TOOLTIP_DEF_GRADE	Defense +%d	SA
 TOOLTIP_DEX	Dexterity +%d	SA
 TOOLTIP_DRAGON_SOUL_DECK1	Earth	SNA
 TOOLTIP_DRAGON_SOUL_DECK2	Sky	SNA
 TOOLTIP_EAR	Earring	
-TOOLTIP_ENERGY	Energy %d 	SA
+TOOLTIP_ENERGY	Energy %+d	SA
 TOOLTIP_ETC	And so on	
 TOOLTIP_FISHINGROD_EXP	Points %d / %d	
 TOOLTIP_FISHINGROD_LEVEL	Level: %d	
@@ -918,7 +918,7 @@ TOOLTIP_FISHINGROD_UPGRADE3	Fishing Pole.
 TOOLTIP_FISH_LEN	Lenght: %.2fcm	
 TOOLTIP_HELMET	Helmet	
 TOOLTIP_HP_REGEN	HP Regeneration +%d%%	SA
-TOOLTIP_ST_REGEN	ST regeneration: +%d%%	SA
+TOOLTIP_ST_REGEN	Stamina Regeneration +%d%%	SA
 TOOLTIP_INT	Intelligence +%d	SA
 TOOLTIP_ITEM_ATT_GRADE	Attack Value %d	
 TOOLTIP_ITEM_ATT_POWER	Attack Value %d - %d	
@@ -943,21 +943,21 @@ TOOLTIP_ITEM_WEARABLE_JOB	[ Wearable ]
 TOOLTIP_LOTTERY_STEP_NUMBER	%d	
 TOOLTIP_LOTTO_NUMBER	Lucky Number: %d	
 TOOLTIP_MAGIC_ATTBONUS_PER	Magic Attack +%d%%	SA
-TOOLTIP_MAGIC_ATT_GRADE	Magical Attack Value +%d	SA
-TOOLTIP_MAGIC_DEF_GRADE	Magical Defence +%d	SA
-TOOLTIP_MALL_ATTBONUS	Attack Value +%d%%	SA
+TOOLTIP_MAGIC_ATT_GRADE	Magic Attack Value +%d	SA
+TOOLTIP_MAGIC_DEF_GRADE	Magic Defense +%d	SA
+TOOLTIP_MALL_ATTBONUS	Attack +%d%%	SA
 TOOLTIP_MALL_ATTBONUS_STATIC	Attack Value +12~15%	SNA
 TOOLTIP_MALL_AUTOLOOT	A hand that picks up dropped Yang automatically	SNA
-TOOLTIP_MALL_DEFBONUS	Defence +%d%%	SA
+TOOLTIP_MALL_DEFBONUS	Defense +%d%%	SA
 TOOLTIP_MALL_DEFBONUS_STATIC	Defence +12~15%	SNA
-TOOLTIP_MALL_EXPBONUS	EXP +%d%%	SA
-TOOLTIP_MALL_EXPBONUS_P_STATIC	iCafe EXP Bonus +%d%%	SA
+TOOLTIP_MALL_EXPBONUS	EXP Gain +%d%%	SA
+TOOLTIP_MALL_EXPBONUS_P_STATIC	PC Bang EXP Bonus +%d%%	SA
 TOOLTIP_MALL_EXPBONUS_STATIC	Increases gaining EXP by 50%	SNA
 TOOLTIP_MALL_FISH_MIND	Your chance of catching a rare fish is doubled.	SNA
-TOOLTIP_MALL_GOLDBONUS	Chance of capturing Yang multiplied with %.1f	SA
+TOOLTIP_MALL_GOLDBONUS	Yang Drop Chance ×%.1f	SA
 TOOLTIP_MALL_GOLDBONUS_STATIC	Doubles your chance to capture Yang	SNA
-TOOLTIP_MALL_ITEMBONUS	Chance of capturing Items multiplied with %.1f	SA
-TOOLTIP_MALL_ITEMBONUS_P_STATIC	iCafe Chance of capturing Items plus %.1f%%	SA
+TOOLTIP_MALL_ITEMBONUS	Item Drop Chance ×%.1f	SA
+TOOLTIP_MALL_ITEMBONUS_P_STATIC	PC Bang Item Drop Bonus +%.1f%%	SA
 TOOLTIP_MALL_ITEMBONUS_STATIC	Doubles your chances of capturing items	SNA
 TOOLTIP_MALL_MARRIAGE_FAST	Lovepoints raise faster.	SNA
 TOOLTIP_MALL_SAFEBOX	Your Storeroom gets 2 storage rooms	SNA
@@ -966,11 +966,11 @@ TOOLTIP_MAX_HP	Max. HP +%d	SA
 TOOLTIP_MAX_HP_PCT	Max. HP +%d%%	SA
 TOOLTIP_MAX_SP	Max. SP +%d	SA
 TOOLTIP_MAX_SP_PCT	Max. SP +%d%%	SA
-TOOLTIP_MAX_STAMINA	Max. Endurance +%d	SA
-TOOLTIP_MELEE_MAGIC_ATTBONUS_PER	Magic/melee attack +%d%%	SA
+TOOLTIP_MAX_STAMINA	Max. Stamina +%d	SA
+TOOLTIP_MELEE_MAGIC_ATTBONUS_PER	Melee and Magic Attack +%d%%	SA
 TOOLTIP_MEMORIZED_POSITION	%s(%d, %d)	
 TOOLTIP_MEMORIZED_POSITION_ERROR	Invalid saved location (%d, %d)	
-TOOLTIP_MOV_SPEED	Moving Speed %d%%	SA
+TOOLTIP_MOV_SPEED	Movement Speed +%d%%	SA
 TOOLTIP_NECK	Necklace	
 TOOLTIP_NEED_ALL_SP	Needed SP: Max.	
 TOOLTIP_NEED_GSP	Needed Dragon ghost: %d
@@ -983,8 +983,8 @@ TOOLTIP_NEED_SP	Needed SP: %d
 TOOLTIP_NEED_SP_PER_SEC	SP / Sec.: %d
 TOOLTIP_NEXT_SKILL_LEVEL_1	Next Level: %d (Max. %d)	
 TOOLTIP_NEXT_SKILL_LEVEL_2	Next Level: %d (Max. %d-%d)	
-TOOLTIP_NORMAL_HIT_DAMAGE_BONUS	Average Damage %d%%	SA
-TOOLTIP_NORMAL_HIT_DEFEND_BONUS	Average Damage Resistance %d%%	SA
+TOOLTIP_NORMAL_HIT_DAMAGE_BONUS	Average Damage %+d%%	SA
+TOOLTIP_NORMAL_HIT_DEFEND_BONUS	Normal Hit Resistance %+d%%	SA
 TOOLTIP_PARTY_INFO_GRADE_UP1	More than %d Group members	
 TOOLTIP_PARTY_INFO_GRADE_UP2	Attack Level +%d	
 TOOLTIP_PARTY_INFO_GRADE_UP3	Defence Level +%d	
@@ -1033,14 +1033,14 @@ TOOLTIP_REQUIREMENT_41_LEVEL	You must have reached Level 41.
 TOOLTIP_REQUIREMENT_LEVEL	You must have reached Level %d.	
 TOOLTIP_REQUIREMENT_SKILL_LEVEL	%s Level %d needed.	
 TOOLTIP_REQUIREMENT_STAT_LEVEL	%s %d needed	
-TOOLTIP_RESIST_BOW	Arrow Resistance %d%%	SA
-TOOLTIP_RESIST_DARK	Resistance against darkness +%d%%	SA
-TOOLTIP_RESIST_EARTH	Earth resistance +%d%%	SA
-TOOLTIP_RESIST_ELEC	Lightning Resistance %d%%	SA
-TOOLTIP_RESIST_FIRE	Fire Resistance %d%%	SA
-TOOLTIP_RESIST_ICE	Ice resistance +%d%%	SA
-TOOLTIP_RESIST_MAGIC	Magic Resistance %d%%	SA
-TOOLTIP_DAGGER_ATT_GRADE_MONSTER	Injuries. daggers in monsters +%d	SA
+TOOLTIP_RESIST_BOW	Arrow Defense +%d%%	SA
+TOOLTIP_RESIST_DARK	Darkness Resistance +%d%%	SA
+TOOLTIP_RESIST_EARTH	Earth Resistance +%d%%	SA
+TOOLTIP_RESIST_ELEC	Lightning Resistance +%d%%	SA
+TOOLTIP_RESIST_FIRE	Fire Resistance +%d%%	SA
+TOOLTIP_RESIST_ICE	Ice Resistance +%d%%	SA
+TOOLTIP_RESIST_MAGIC	Magic Resistance +%d%%	SA
+TOOLTIP_DAGGER_ATT_GRADE_MONSTER	Dagger Damage against Monsters +%d	SA
 TOOLTIP_REST_USABLE_COUNT	Left: %d	
 TOOLTIP_SEALED	The attachment to the soul
 TOOLTIP_SELLPRICE	Price: %s	
@@ -1059,8 +1059,8 @@ TOOLTIP_SKILL_AFFECT_MOV_SPEED	Moving Speed: +
 TOOLTIP_SKILL_AFFECT_REFLECT_MELEE	Chance to reflect close combat attack:
 TOOLTIP_SKILL_AFFECT_RESIST_NORMAL	Resistance against Body Damage:	
 TOOLTIP_SKILL_COOL_TIME	Recharge: 
-TOOLTIP_SKILL_DAMAGE_BONUS	Skill Damage %d%%	SA
-TOOLTIP_SKILL_DEFEND_BONUS	Resistance against Skill Damage %d%%	SA
+TOOLTIP_SKILL_DAMAGE_BONUS	Skill Damage %+d%%	SA
+TOOLTIP_SKILL_DEFEND_BONUS	Skill Damage Resistance %+d%%	SA
 TOOLTIP_SKILL_DURATION	Duration: %d Sek.	
 TOOLTIP_SKILL_FORGET_BOOK_NAME	Band of Oblivion	
 TOOLTIP_SKILL_LEVEL	Current Level: %d	
@@ -1069,9 +1069,9 @@ TOOLTIP_SKILL_LEVEL_WITH_MAX	Current Level: %d (Max. %d)
 TOOLTIP_SOCKET_EMPTY	Empty	
 TOOLTIP_SOCKET_REFINABLE_ITEM	[Item with Socket]	
 TOOLTIP_SP_REGEN	SP Regeneration +%d%%	SA
-TOOLTIP_BREAK_TEMPLE_CURSE	 Chance of breaking the Temple Curse +%d%%	SA
-TOOLTIP_POINT_CURSE_PCT	Injuries received +%d%%	SA
-TOOLTIP_DEF_BONUS	 Strengthening Defence +%d%%	SA
+TOOLTIP_BREAK_TEMPLE_CURSE	Chance to Break the Temple Curse +%d%%	SA
+TOOLTIP_POINT_CURSE_PCT	Curse: Damage Taken +%d%%	SA
+TOOLTIP_DEF_BONUS	Defense Bonus +%d%%	SA
 TOOLTIP_STR	Strength +%d	SA
 TOOLTIP_SURA	Sura	
 TOOLTIP_TIME_CHARGER_FIX	Time charging %d sec.	SA
@@ -1141,8 +1141,8 @@ MALL_PENET_BONUS_NAME	The Heart Hand
 MALL_EXP_BONUS_NAME	The Mystery of Wisdom
 TOOLTIP_POLYMORPH	Polymorph
 TOOLTIP_DELETE_AFFECT	|Eshortcut/mright|e Remove effect
-TOOLTIP_POINT_POLYMORPH	 Transformation into %s
-TOOLTIP_POINT_ATT_BONUS	 Attack +%d%%
+TOOLTIP_POINT_POLYMORPH	Transform into %s
+TOOLTIP_POINT_ATT_BONUS	Attack Bonus +%d%%
 AFFECT_INFINITE	The effect never ends.
 AFFECT_NEAR_END	< 10 sec
 MASS_SELL_QUESTION	Do you want to make a mass sale?
@@ -1266,7 +1266,7 @@ TOOLTIP_POTION_LEARN	Learning Mixture
 TOOLTIP_POTION_NO_FAIL_TIME	You don't need rest in case of a failed science.
 TOOLTIP_POTION_NO_EXP	You're not getting experience.
 TOOLTIP_POTION_COLLECT_NO_FAIL_TIME	A biologist doesn't need time to analyze a sample of poor quality.
-TOOLTIP_POINT_LEARN_CHANCE	A chance for successful learning with a factor %.2f.	SA
+TOOLTIP_POINT_LEARN_CHANCE	Learning Chance ×%.2f	SA
 MINING_SKILL_BONUS	 Chance of extracting ore +%d%%
 GATHER_SKILL_BONUS	 Chance of picking a flower +%d%%
 TOOLTIP_AFFECT_HERBALIST_BONUS	A chance to pick up some extra flowers.
@@ -1376,7 +1376,7 @@ REPUTATION_RANK2	 Respected
 REPUTATION_RANK3	Allied
 SPECIAL_SHOP_ACCOUNT_LIMIT	The purchase limit to the account: %d
 SPECIAL_SHOP_LIMIT_TIME	 Buy once per %s
-TOOLTIP_RARE_PCT	%d%% For a random bonus.	SA
+TOOLTIP_RARE_PCT	Random Bonus Chance %d%%	SA
 AFFECT_REMOVE_ALL_RESIST	 Immune fracture
 POTION_RECHARGE_WRONG_ITEM	You can't add this item.
 POTION_RECHARGE_FIRST_AUTOPOTION	First add the potion.
@@ -1509,8 +1509,8 @@ REPORT_PLAYER_REASON_INSULT	Challenges
 REPORT_PLAYER_SELECT_REASON	 Select the reason for the application.
 REPORT_DONE	 Thank you for your call!
 AFFECT_DEATH_PENALTY	In case of death at a negative rank; you do not risk losing the object.;The effect disappears in case of protection;potential loss of the object.
-TOOLTIP_POINT_ATT_SPECIAL	 Injury to Boss/MiniBossom/Metinom +%d%%
-TOOLTIP_POINT_DEATH_PENALTY	 Loads: %d
+TOOLTIP_POINT_ATT_SPECIAL	Damage against Bosses, Minibosses and Metin Stones +%d%%
+TOOLTIP_POINT_DEATH_PENALTY	Charges: %d
 CHANGE_PLAYER_NAME	Rename the character
 CHANGE_PLAYER_NAME_ERROR	The name Character is invalid.
 TOOLTIP_AFFECT_NO_FRIENDLY_KILL_PENALTY	You won't lose rank if you kill a friendly player.
@@ -1546,3 +1546,6 @@ AERVYRON_TOOLTIP_VNUM	Item ID: %d
 AERVYRON_TOOLTIP_TYPE	Type: %d / %d
 AERVYRON_TOOLTIP_SOCKET	Sockets: %s
 AERVYRON_CREDENTIALS_INVALID	This saved account could not be read. Delete the entry and save the account again.
+TOOLTIP_APPLY_ATTBONUS_ICE	Strong against Ice Monsters +%d%%	SA
+TOOLTIP_RAMADAN_CANDY_BONUS_EXP	Ramadan Candy EXP Bonus +%d%%	SA
+TOOLTIP_UNKNOWN_EFFECT	Effect %d: %+d	

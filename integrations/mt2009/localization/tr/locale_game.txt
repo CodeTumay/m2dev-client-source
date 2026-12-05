@@ -800,115 +800,115 @@ TASKBAR_SKILL	Beceri
 TASKBAR_SP	SP	
 TASKBAR_ST	ST	
 THING_COUNT	hepsi	
-TOOLTIP_ANTI_CRITICAL_PCT	Kritik vuruþlara karþý Direniþ +%d%%	SA
-TOOLTIP_ANTI_PENETRATE_PCT	Piercing'e karþý Direniþ +%d%%	SA
+TOOLTIP_ANTI_CRITICAL_PCT	Kritik Vuruþa Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_ANTI_PENETRATE_PCT	Delici Vuruþa Karþý Dayanýklýlýk +%d%%	SA
 TOOLTIP_ANTI_SELL	Depoda satýlamaz
-TOOLTIP_APPLY_ACCEDRAIN_RATE	 Aborpsiyon oraný: %d%%	SA
-TOOLTIP_APPLY_ATTBONUS_ANIMAL	Hayvanlara karþý Güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_ASSASSIN	Ninjas +'a karþý güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_DEVIL	Þeytanlara karþý Güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_HUMAN	Half Humans +'a karþý güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_MILGYO	Mystics +'a karþý güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_MONSTER	Canavarlara karþý Güçlük +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_ORC	Orcs + karþý güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_SHAMAN	Shamans'a karþý güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_SURA	Sura +'a karþý güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_UNDEAD	Undead +'a karþý güçlü%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_WARRIOR	Savaþçýya karþý Güçlü%d%%	SA
-TOOLTIP_APPLY_BLEEDING_PCT	Haemorrhagic saldýrý + %d%%	SA
-TOOLTIP_APPLY_BLEEDING_REDUCE	 Saldýrýya Karþý Direniþ + %d%%	SA
-TOOLTIP_APPLY_BLOCK	Yakýn bir çatýþma saldýrýsýný engellemek için þans %d%% 	SA
-TOOLTIP_APPLY_COMBAT_SP_RECOVER	Savaþta her 5 saniyede SP yenile %d	SA
-TOOLTIP_APPLY_CRITICAL_PCT	kritik hit +%d%% 	SA
-TOOLTIP_APPLY_DAMAGE_SP_RECOVER	%d%% Ne zaman vurulduðunda SP'yi geri almak için þans	SA
-TOOLTIP_APPLY_SKILL_DURATION	 Becerilerin Süresi +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_ORC_VALLEY	 Seungryong Valley + Hasar%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_STONE	 Metinos +'a karþý yaralanan%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_BOSS	 Bossom +'a karþý yaralanan%d%%	SA
-TOOLTIP_APPLY_MAGIC_ATT	Büyülü yaralanma +%d%%	SA
-TOOLTIP_APPLY_MAGIC_ATT_MONSTER	canavarlara karþý sihirli yaralanmalar +%d%%	SA
-TOOLTIP_APPLY_MAGIC_ATT_GRADE_MONSTER	+%d Canavara karþý sihirli yaralanmalar	SA
-TOOLTIP_APPLY_BREAK_RESIST_SWORD	 Kýlýçlara Karþý Direniþi%d%%	SA
-TOOLTIP_APPLY_POINT_BREAK_RESIST_TWOHAND	Ýki el silahlarýný iki elinize karþý koruyucu Direniþ +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_DAGGER	 Stiltte'ye Direniþin Yoku +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_BELL	 Bells'e Direniþin Yoku +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_FAN	Fan +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_BOW	 Ok Direniþi'nin Yoku +%d%%	SA
-TOOLTIP_APPLY_DODGE	Oklardan kaçýnmak için þans %d%%	SA
-TOOLTIP_APPLY_EXP_DOUBLE_BONUS	%d%% GENÇ ÝÇÝN Þans	SA
-TOOLTIP_APPLY_GOLD_DOUBLE_BONUS	%d%% Çift Yang'ý býrakma þansý	SA
-TOOLTIP_APPLY_IMMUNE_FALL	Yere düþme karþýsýnda baðýþýklýk	SNA
-TOOLTIP_APPLY_IMMUNE_SLOW	Yavaþlama karþýsýnda baðýþýklýk	SNA
-TOOLTIP_APPLY_IMMUNE_STUN	Sersemlik karþýsýnda baðýþýklýk	SNA
-TOOLTIP_APPLY_ITEM_DROP_BONUS	%d%% Maddeleri ikiye katlamak için þans	SA
-TOOLTIP_APPLY_KILL_HP_RECOVER	%d%% Þans, HP'yi geri yüklemek	SA
-TOOLTIP_APPLY_KILL_SP_RECOVER	%d%% SPK'yi geri yükleme þansý	SA
-TOOLTIP_APPLY_MANA_BURN_PCT	%d%% SP SP'yi soymak için þans	SA
-TOOLTIP_APPLY_HIT_HP_RECOVERY	Vuruþta HP yenileme +%d%%	SA
-TOOLTIP_APPLY_MAX_HP_PCT	Max. HP +%d%%	SA
-TOOLTIP_APPLY_MAX_SP_PCT	Max. SP +%d%% 	SA
-TOOLTIP_APPLY_TERROR	Düþmanýn saldýrýsýnýn gücü -%d%% 	SA
-TOOLTIP_APPLY_RESIST_NORMAL_DAMAGE	 Fiziksel saldýrýlara karþý Direniþ %d%% 	SA
-TOOLTIP_APPLY_NOAFFECT	Efekt yok.	
-TOOLTIP_APPLY_NO_DEATH_PENALTY	Karakter ölüp burada baþla dediðinde deneyim kaybetmeyecek.	SNA
-TOOLTIP_APPLY_PENETRATE_PCT	%d%% Piercing Hits için þans	SA
-TOOLTIP_APPLY_POISON_PCT	Zehirlenme þansý %d%%	SA
-TOOLTIP_APPLY_POISON_REDUCE	Zehir Direniþi %d%%	SA
-TOOLTIP_APPLY_POTION_BONUS	Potion %d%% Etkisi yükselti	SA
-TOOLTIP_APPLY_REFLECT_ARROW	Bülteni yansýtacak þans: %d%%	SA
-TOOLTIP_APPLY_REFLECT_MELEE	%d%% Yakýn savaþ hitlerini yansýtacak þans  	SA
-TOOLTIP_APPLY_RESIST_ASSASSIN	Ninja saldýrýlarýna karþý savunma þansý: %d%%	SA
-TOOLTIP_APPLY_RESIST_BELL	Bell Savunma %d%%	SA
-TOOLTIP_APPLY_RESIST_DAGGER	Dagger Savunma Savunma %d%%	SA
-TOOLTIP_APPLY_RESIST_FAN	Fan Savunmasý %d%%	SA
-TOOLTIP_APPLY_RESIST_SHAMAN	Þaman saldýrýlarýna karþý savunma þansý: %d%%	SA
-TOOLTIP_APPLY_RESIST_SURA	Sura saldýrýlarýna karþý savunma þansý: %d%%	SA
-TOOLTIP_APPLY_RESIST_SWORD	Kýlýç Savunmasý %d%%	SA
-TOOLTIP_APPLY_RESIST_TWOHAND	Ýki-Handed Savunma %d%%	SA
-TOOLTIP_APPLY_RESIST_WARRIOR	Savaþçý saldýrýlarýna karþý savunma þansý: %d%%	SA
-TOOLTIP_APPLY_RESIST_WIND	Rüzgar Direniþi %d%%	SA
-TOOLTIP_APPLY_SKILL_BOOK_BONUS	Kitaptan öðrenme þansý 2,5 arttý	SNA
-TOOLTIP_APPLY_SKILL_BOOK_NO_DELAY	Öðrenme baþarýsýz olursa, anýnda bir kere daha deneme þansýna sahipsin.	SNA
-TOOLTIP_APPLY_SLOW_PCT	Yavaþlama þansý %d%%	SA
-TOOLTIP_APPLY_STEAL_HP	%d%% Hasar HP tarafýndan absorbe edilecek	SA
-TOOLTIP_APPLY_STEAL_SP	%d%% Hasar SP tarafýndan absorbe edilecek	SA
-TOOLTIP_APPLY_STUN_PCT	Blackout þansý %d%%	SA
-TOOLTIP_APPLY_IMMUNE_STUN_BREAK_PCT	 Zayýflamanýn Insensitivitesini yenme þansý +%d%%	SA
-TOOLTIP_APPLY_ABSORB_DAMAGE	 Absiyon %d  yaralanma	SA
-TOOLTIP_APPLY_ABSORB_DAMAGE_MONSTER	 Absiyon %d  Canavar Yaralanmalarý	SA
-TOOLTIP_APPLY_RESIST_HUMAN	 Ýnsanlara Direniþ +%d%%	SA
-TOOLTIP_APPLY_FIRE_PCT	 arson +%d%%	SA
-TOOLTIP_APPLY_CONVERT_DAMAGE_TO_SP	+%d%% Yaralanmalar EP'den alýnacaktýr	SA
-TOOLTIP_APPLY_DROP_RARE	 Bir bonus eþyasý +%d%%	SA
+TOOLTIP_APPLY_ACCEDRAIN_RATE	Emiþ Oraný: %d%%	SA
+TOOLTIP_APPLY_ATTBONUS_ANIMAL	Hayvanlara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_ASSASSIN	Ninjalara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_DEVIL	Þeytanlara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_HUMAN	Yarý Ýnsanlara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_MILGYO	Mistiklere Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_MONSTER	Canavarlara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_ORC	Orklara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_SHAMAN	Þamanlara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_SURA	Suralara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_UNDEAD	Ölümsüzlere Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_WARRIOR	Savaþçýlara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_BLEEDING_PCT	Kanatma Þansý +%d%%	SA
+TOOLTIP_APPLY_BLEEDING_REDUCE	Kanamaya Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_APPLY_BLOCK	Yakýn Dövüþü Bloklama Þansý +%d%%	SA
+TOOLTIP_APPLY_COMBAT_SP_RECOVER	Savaþta Her 5 Saniyede Yenilenen SP: %d	SA
+TOOLTIP_APPLY_CRITICAL_PCT	Kritik Vuruþ Þansý +%d%%	SA
+TOOLTIP_APPLY_DAMAGE_SP_RECOVER	Hasar Alýnca SP Yenileme +%d%%	SA
+TOOLTIP_APPLY_SKILL_DURATION	Beceri Süresi +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_ORC_VALLEY	Ork Vadisi'nde Hasar +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_STONE	Metin Taþlarýna Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_BOSS	Patronlara Karþý Güçlü +%d%%	SA
+TOOLTIP_APPLY_MAGIC_ATT	Büyü Hasarý +%d%%	SA
+TOOLTIP_APPLY_MAGIC_ATT_MONSTER	Canavarlara Karþý Büyü Hasarý +%d%%	SA
+TOOLTIP_APPLY_MAGIC_ATT_GRADE_MONSTER	Canavarlara Karþý Büyü Saldýrý Deðeri +%d	SA
+TOOLTIP_APPLY_BREAK_RESIST_SWORD	Kýlýç Savunmasýný Kýrma +%d%%	SA
+TOOLTIP_APPLY_POINT_BREAK_RESIST_TWOHAND	Çift El Savunmasýný Kýrma +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_DAGGER	Býçak Savunmasýný Kýrma +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_BELL	Çan Savunmasýný Kýrma +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_FAN	Yelpaze Savunmasýný Kýrma +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_BOW	Ok Savunmasýný Kýrma +%d%%	SA
+TOOLTIP_APPLY_DODGE	Oklardan Kaçýnma Þansý +%d%%	SA
+TOOLTIP_APPLY_EXP_DOUBLE_BONUS	Ek EXP Kazanma Þansý +%d%%	SA
+TOOLTIP_APPLY_GOLD_DOUBLE_BONUS	Çift Yang Düþürme Þansý +%d%%	SA
+TOOLTIP_APPLY_IMMUNE_FALL	Yere Düþürülmeye Karþý Baðýþýklýk	SNA
+TOOLTIP_APPLY_IMMUNE_SLOW	Yavaþlamaya Karþý Baðýþýklýk	SNA
+TOOLTIP_APPLY_IMMUNE_STUN	Sersemlemeye Karþý Baðýþýklýk	SNA
+TOOLTIP_APPLY_ITEM_DROP_BONUS	Çift Eþya Düþürme Þansý +%d%%	SA
+TOOLTIP_APPLY_KILL_HP_RECOVER	Öldürünce HP Yenileme Þansý +%d%%	SA
+TOOLTIP_APPLY_KILL_SP_RECOVER	Öldürünce SP Yenileme Þansý +%d%%	SA
+TOOLTIP_APPLY_MANA_BURN_PCT	Rakibin SP'sini Yakma Þansý +%d%%	SA
+TOOLTIP_APPLY_HIT_HP_RECOVERY	Vuruþta HP Yenileme +%d%%	SA
+TOOLTIP_APPLY_MAX_HP_PCT	Azami HP +%d%%	SA
+TOOLTIP_APPLY_MAX_SP_PCT	Azami SP +%d%%	SA
+TOOLTIP_APPLY_TERROR	Düþmanýn Saldýrýsý -%d%%	SA
+TOOLTIP_APPLY_RESIST_NORMAL_DAMAGE	Normal Saldýrý Hasarýný Azaltma +%d%%	SA
+TOOLTIP_APPLY_NOAFFECT	Efsun yok	
+TOOLTIP_APPLY_NO_DEATH_PENALTY	Bulunduðun yerde dirildiðinde EXP kaybetmezsin.	SNA
+TOOLTIP_APPLY_PENETRATE_PCT	Delici Vuruþ Þansý +%d%%	SA
+TOOLTIP_APPLY_POISON_PCT	Zehirleme Þansý +%d%%	SA
+TOOLTIP_APPLY_POISON_REDUCE	Zehir Hasarýný Azaltma +%d%%	SA
+TOOLTIP_APPLY_POTION_BONUS	Ýksir Etkisi +%d%%	SA
+TOOLTIP_APPLY_REFLECT_ARROW	Ok Yansýtma +%d%%	SA
+TOOLTIP_APPLY_REFLECT_MELEE	Yakýn Dövüþ Hasarýný Yansýtma +%d%%	SA
+TOOLTIP_APPLY_RESIST_ASSASSIN	Ninjalara Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_APPLY_RESIST_BELL	Çan Savunmasý +%d%%	SA
+TOOLTIP_APPLY_RESIST_DAGGER	Býçak Savunmasý +%d%%	SA
+TOOLTIP_APPLY_RESIST_FAN	Yelpaze Savunmasý +%d%%	SA
+TOOLTIP_APPLY_RESIST_SHAMAN	Þamanlara Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_APPLY_RESIST_SURA	Suralara Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_APPLY_RESIST_SWORD	Kýlýç Savunmasý +%d%%	SA
+TOOLTIP_APPLY_RESIST_TWOHAND	Çift El Savunmasý +%d%%	SA
+TOOLTIP_APPLY_RESIST_WARRIOR	Savaþçýlara Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_APPLY_RESIST_WIND	Rüzgâra Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_APPLY_SKILL_BOOK_BONUS	Beceri Kitabý Öðrenme Þansý ×2,5	SNA
+TOOLTIP_APPLY_SKILL_BOOK_NO_DELAY	Kitap okuma baþarýsýz olursa hemen bir kez daha deneyebilirsin.	SNA
+TOOLTIP_APPLY_SLOW_PCT	Yavaþlatma Þansý +%d%%	SA
+TOOLTIP_APPLY_STEAL_HP	HP Emme +%d%%	SA
+TOOLTIP_APPLY_STEAL_SP	SP Emme +%d%%	SA
+TOOLTIP_APPLY_STUN_PCT	Sersemletme Þansý +%d%%	SA
+TOOLTIP_APPLY_IMMUNE_STUN_BREAK_PCT	Sersemleme Baðýþýklýðýný Aþma Þansý +%d%%	SA
+TOOLTIP_APPLY_ABSORB_DAMAGE	%d Hasar Emer	SA
+TOOLTIP_APPLY_ABSORB_DAMAGE_MONSTER	Canavarlardan Gelen %d Hasarý Emer	SA
+TOOLTIP_APPLY_RESIST_HUMAN	Ýnsanlara Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_APPLY_FIRE_PCT	Yakma Þansý +%d%%	SA
+TOOLTIP_APPLY_CONVERT_DAMAGE_TO_SP	Alýnan Hasarýn %%%d Kadarý SP'den Düþer	SA
+TOOLTIP_APPLY_DROP_RARE	Nadir Eþya Düþürme Þansý +%d%%	SA
 TOOLTIP_ARMOR	Zýrh	
 TOOLTIP_ARROW	Ok	
 TOOLTIP_ASSASSIN	Ninja	
 TOOLTIP_ATT_GRADE	Saldýrý Deðeri +%d	SA
-TOOLTIP_ATT_GRADE_MONSTER	 Canavarlarda Saldýrý Deðeri +%d	SA
-TOOLTIP_RESIST_MONSTER_1000PCT	 Canavar direniþ +%.1f%%
-TOOLTIP_ATT_SPEED	Saldýrý Hýz +%d%%	SA
+TOOLTIP_ATT_GRADE_MONSTER	Canavarlara Karþý Saldýrý Deðeri +%d	SA
+TOOLTIP_RESIST_MONSTER_1000PCT	Canavarlara Karþý Dayanýklýlýk +%.1f%%
+TOOLTIP_ATT_SPEED	Saldýrý Hýzý +%d%%	SA
 TOOLTIP_AUTO_POTION_HP	Güneþ Özütü
 TOOLTIP_AUTO_POTION_REST	Kalan miktar: %.2f%%
 TOOLTIP_AUTO_POTION_SP	Ay Özütü
 TOOLTIP_AUTO_POTION_USING	Etkin
-TOOLTIP_BOW_DISTANCE	Menzil +%dm	SA
+TOOLTIP_BOW_DISTANCE	Yay Menzili +%d m	SA
 TOOLTIP_BUYPRICE	Fiyatý: %s	
 TOOLTIP_BUYPRICE_REPUTATION	 Fiyat: %s  Karþýlaþtýr
 TOOLTIP_BUYPRICE_CURRENCY	 Fiyat: %s %s
 TOOLTIP_BUYPRICE_STACK	 1 ad için fiyat: %s
-TOOLTIP_CAST_SPEED	Döküm Hýz +%d%%	SA
+TOOLTIP_CAST_SPEED	Büyü Hýzý +%d%%	SA
 TOOLTIP_REAL_CAST_SPEED	(Bu, umursundan) sorumlu olanýn azaltýlmasý. %d%% 
 TOOLTIP_MAGIC_DAMAGE_BONUS	Canavarlara Sihirli Hasar +%d%% 
 TOOLTIP_MAGIC_DAMAGE_BONUS_PC	 Bonus Magical Hasar +%d%% 
 TOOLTIP_MAGIC_BONUS_SP	Ek EP: %d
 TOOLTIP_CON	Canlýlýk +%d	SA
-TOOLTIP_COSTUME_ATTR_BONUS	Kostüm bonus %d%% 	SA
+TOOLTIP_COSTUME_ATTR_BONUS	Kostüm Efsunu Etkisi +%d%%	SA
 TOOLTIP_DEF_GRADE	Savunma +%d	SA
 TOOLTIP_DEX	Çeviklik +%d	SA
 TOOLTIP_DRAGON_SOUL_DECK1	Gökyüzü	SNA
 TOOLTIP_DRAGON_SOUL_DECK2	Dünya	SNA
 TOOLTIP_EAR	Küpe	
-TOOLTIP_ENERGY	Enerji %d	SA
+TOOLTIP_ENERGY	Enerji %+d	SA
 TOOLTIP_ETC	v.b.	
 TOOLTIP_FISHINGROD_EXP	Puanlar %d / %d	
 TOOLTIP_FISHINGROD_LEVEL	Seviye: %d	
@@ -917,9 +917,9 @@ TOOLTIP_FISHINGROD_UPGRADE2	daha iyi
 TOOLTIP_FISHINGROD_UPGRADE3	bir olta almak için.
 TOOLTIP_FISH_LEN	Uzunluk: %.2fcm	
 TOOLTIP_HELMET	Kask	
-TOOLTIP_HP_REGEN	HP Rejenerasyon +%d%%	SA
-TOOLTIP_ST_REGEN	ST yenilenme: +%d%%	SA
-TOOLTIP_INT	Zeka +%d	SA
+TOOLTIP_HP_REGEN	HP Yenileme +%d%%	SA
+TOOLTIP_ST_REGEN	Dayanýklýlýk Yenileme +%d%%	SA
+TOOLTIP_INT	Zekâ +%d	SA
 TOOLTIP_ITEM_ATT_GRADE	Saldýrý deðeri %d	
 TOOLTIP_ITEM_ATT_POWER	Saldýrý deðeri %d - %d	
 TOOLTIP_ITEM_ATT_POWER_ONE_ARG	Saldýrý deðeri %d	
@@ -943,34 +943,34 @@ TOOLTIP_ITEM_WEARABLE_JOB	[ Giyilebilir ]
 TOOLTIP_LOTTERY_STEP_NUMBER	%d	
 TOOLTIP_LOTTO_NUMBER	Þans Numarasý: %d	
 TOOLTIP_MAGIC_ATTBONUS_PER	Büyü Saldýrýsý +%d%%	SA
-TOOLTIP_MAGIC_ATT_GRADE	Büyülü Saldýrý Deðeri +%d	SA
+TOOLTIP_MAGIC_ATT_GRADE	Büyü Saldýrý Deðeri +%d	SA
 TOOLTIP_MAGIC_DEF_GRADE	Büyü Savunmasý +%d	SA
-TOOLTIP_MALL_ATTBONUS	Saldýrý Deðeri +%d%%	SA
+TOOLTIP_MALL_ATTBONUS	Saldýrý +%d%%	SA
 TOOLTIP_MALL_ATTBONUS_STATIC	Saldýrý deðeri	SNA
 TOOLTIP_MALL_AUTOLOOT	Yerdeki mevcut Yang`ýn otomatik olarak toplanmasýný saðlayan el.	SNA
 TOOLTIP_MALL_DEFBONUS	Savunma +%d%%	SA
 TOOLTIP_MALL_DEFBONUS_STATIC	Savunma	SNA
-TOOLTIP_MALL_EXPBONUS	GENÇLER +%d%%	SA
-TOOLTIP_MALL_EXPBONUS_P_STATIC	ICafe EXP Bonus +%d%%	SA
+TOOLTIP_MALL_EXPBONUS	Kazanýlan EXP +%d%%	SA
+TOOLTIP_MALL_EXPBONUS_P_STATIC	Ýnternet Kafe EXP Bonusu +%d%%	SA
 TOOLTIP_MALL_EXPBONUS_STATIC	%50 daha fazla EXP	SNA
 TOOLTIP_MALL_FISH_MIND	Balýk yakalama þansýný ikiye katlar.	SNA
-TOOLTIP_MALL_GOLDBONUS	Yang'ý yakalama þansý ile çoðaldý %.1f	SA
+TOOLTIP_MALL_GOLDBONUS	Yang Düþürme Þansý ×%.1f	SA
 TOOLTIP_MALL_GOLDBONUS_STATIC	Ýki katý Yang düþürme þansý	SNA
-TOOLTIP_MALL_ITEMBONUS	Eþyalarý yakalamak, %.1f	SA
-TOOLTIP_MALL_ITEMBONUS_P_STATIC	ICafe Chance of catch Materials artý %.1f%%	SA
+TOOLTIP_MALL_ITEMBONUS	Eþya Düþürme Þansý ×%.1f	SA
+TOOLTIP_MALL_ITEMBONUS_P_STATIC	Ýnternet Kafe Eþya Düþürme Bonusu +%.1f%%	SA
 TOOLTIP_MALL_ITEMBONUS_STATIC	Nesne düþürme þansý %200 arttý.	SNA
 TOOLTIP_MALL_MARRIAGE_FAST	Sevgi Puaný daha hýzlý artar.	SNA
 TOOLTIP_MALL_SAFEBOX	Depoya fazladan 2 oda daha eklenir	SNA
 TOOLTIP_MALL_SHOP_PREMIUM	Premium Market	SNA
-TOOLTIP_MAX_HP	Max. HP +%d	SA
+TOOLTIP_MAX_HP	Azami HP +%d	SA
 TOOLTIP_MAX_HP_PCT	Max. HP +%d%%	SA
-TOOLTIP_MAX_SP	Max. SP +%d	SA
+TOOLTIP_MAX_SP	Azami SP +%d	SA
 TOOLTIP_MAX_SP_PCT	Max. SP +%d%%	SA
-TOOLTIP_MAX_STAMINA	Max. Dayanýklýlýk +%d	SA
-TOOLTIP_MELEE_MAGIC_ATTBONUS_PER	Magic/melee saldýrýsý +%d%%	SA
+TOOLTIP_MAX_STAMINA	Azami Dayanýklýlýk +%d	SA
+TOOLTIP_MELEE_MAGIC_ATTBONUS_PER	Yakýn Dövüþ ve Büyü Saldýrýsý +%d%%	SA
 TOOLTIP_MEMORIZED_POSITION	%s(%d, %d)	
 TOOLTIP_MEMORIZED_POSITION_ERROR	Kayýtlý konum geçersiz (%d, %d)	
-TOOLTIP_MOV_SPEED	Hýz Hýz Hýzý %d%%	SA
+TOOLTIP_MOV_SPEED	Hareket Hýzý +%d%%	SA
 TOOLTIP_NECK	Kolye	
 TOOLTIP_NEED_ALL_SP	Gereken SP: Max.	
 TOOLTIP_NEED_GSP	Gereken Ejderha Hayaleti: %d
@@ -983,8 +983,8 @@ TOOLTIP_NEED_SP	Gereken SP: %d
 TOOLTIP_NEED_SP_PER_SEC	SP: %d / Sn.
 TOOLTIP_NEXT_SKILL_LEVEL_1	Sonraki Seviye: %d (Max. %d)	
 TOOLTIP_NEXT_SKILL_LEVEL_2	Sonraki Seviye: %d (Max. %d-%d)	
-TOOLTIP_NORMAL_HIT_DAMAGE_BONUS	Ortalama Hasar %d%%	SA
-TOOLTIP_NORMAL_HIT_DEFEND_BONUS	Ortalama Hasar Direniþi %d%%	SA
+TOOLTIP_NORMAL_HIT_DAMAGE_BONUS	Ortalama Zarar %+d%%	SA
+TOOLTIP_NORMAL_HIT_DEFEND_BONUS	Normal Vuruþa Karþý Dayanýklýlýk %+d%%	SA
 TOOLTIP_PARTY_INFO_GRADE_UP1	Grup üyesi %d den fazla.	
 TOOLTIP_PARTY_INFO_GRADE_UP2	Saldýrý Seviyesi +%d	
 TOOLTIP_PARTY_INFO_GRADE_UP3	Savunma Seviyesi +%d	
@@ -1033,14 +1033,14 @@ TOOLTIP_REQUIREMENT_41_LEVEL	41.Seviyeye ulaþmýþ olmalýsýn.
 TOOLTIP_REQUIREMENT_LEVEL	%d.Seviyeye ulaþmýþ olmalýsýn.	
 TOOLTIP_REQUIREMENT_SKILL_LEVEL	%s Seviye %d gerekli.	
 TOOLTIP_REQUIREMENT_STAT_LEVEL	%s %d gerekli	
-TOOLTIP_RESIST_BOW	Ok savunmasý %d%%	SA
-TOOLTIP_RESIST_DARK	Karanlýklara karþý Direniþ%d%%	SA
-TOOLTIP_RESIST_EARTH	Dünya direniþi +%d%%	SA
-TOOLTIP_RESIST_ELEC	Lightning Direniþ %d%%	SA
-TOOLTIP_RESIST_FIRE	Yangýn Direniþi %d%%	SA
-TOOLTIP_RESIST_ICE	Buz direnci +%d%%	SA
-TOOLTIP_RESIST_MAGIC	Büyüyen %d%%	SA
-TOOLTIP_DAGGER_ATT_GRADE_MONSTER	Injuries. daggers in Monster +%d	SA
+TOOLTIP_RESIST_BOW	Ok Savunmasý +%d%%	SA
+TOOLTIP_RESIST_DARK	Karanlýða Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_RESIST_EARTH	Topraða Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_RESIST_ELEC	Þimþeðe Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_RESIST_FIRE	Ateþe Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_RESIST_ICE	Buza Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_RESIST_MAGIC	Büyüye Karþý Dayanýklýlýk +%d%%	SA
+TOOLTIP_DAGGER_ATT_GRADE_MONSTER	Canavarlara Karþý Býçak Hasarý +%d	SA
 TOOLTIP_REST_USABLE_COUNT	Kalan: %d	
 TOOLTIP_SEALED	Ruha baðlý
 TOOLTIP_SELLPRICE	Fiyat: %s	
@@ -1059,8 +1059,8 @@ TOOLTIP_SKILL_AFFECT_MOV_SPEED	Hareket Hýzý: +
 TOOLTIP_SKILL_AFFECT_REFLECT_MELEE	Yakýn dövüþ saldýrýlarýný yansýtma þansý:
 TOOLTIP_SKILL_AFFECT_RESIST_NORMAL	Beden hasarýna karþý koyma:	
 TOOLTIP_SKILL_COOL_TIME	Yükleme Süresi: 
-TOOLTIP_SKILL_DAMAGE_BONUS	Zor Hasar %d%%	SA
-TOOLTIP_SKILL_DEFEND_BONUS	Zor Hasara Karþý Direniþ %d%%	SA
+TOOLTIP_SKILL_DAMAGE_BONUS	Beceri Hasarý %+d%%	SA
+TOOLTIP_SKILL_DEFEND_BONUS	Beceri Hasarýna Karþý Dayanýklýlýk %+d%%	SA
 TOOLTIP_SKILL_DURATION	Süre: %d sn.	
 TOOLTIP_SKILL_FORGET_BOOK_NAME	Unutkanlýðýn Kitabý	
 TOOLTIP_SKILL_LEVEL	Güncel Seviye: %d	
@@ -1068,10 +1068,10 @@ TOOLTIP_SKILL_LEVEL_MASTER	Mevcut seviye: %d (Usta)
 TOOLTIP_SKILL_LEVEL_WITH_MAX	Güncel Seviye: %d (Max. %d)	
 TOOLTIP_SOCKET_EMPTY	Boþ	
 TOOLTIP_SOCKET_REFINABLE_ITEM	[Slotlu Nesne]	
-TOOLTIP_SP_REGEN	SP Rejenerasyon +%d%%	SA
-TOOLTIP_BREAK_TEMPLE_CURSE	 Tapýnaðýn Curse +%d%%	SA
-TOOLTIP_POINT_CURSE_PCT	Injuries + aldý%d%%	SA
-TOOLTIP_DEF_BONUS	 Savunma Güçlendirmesi +%d%%	SA
+TOOLTIP_SP_REGEN	SP Yenileme +%d%%	SA
+TOOLTIP_BREAK_TEMPLE_CURSE	Tapýnak Lanetini Kýrma Þansý +%d%%	SA
+TOOLTIP_POINT_CURSE_PCT	Lanet: Alýnan Hasar +%d%%	SA
+TOOLTIP_DEF_BONUS	Savunma Bonusu +%d%%	SA
 TOOLTIP_STR	Güç +%d	SA
 TOOLTIP_SURA	Sura	
 TOOLTIP_TIME_CHARGER_FIX	Süre Yükleme %d sn.	SA
@@ -1141,8 +1141,8 @@ MALL_PENET_BONUS_NAME	Kalp Elleri
 MALL_EXP_BONUS_NAME	Bilgeliðin Gizemi
 TOOLTIP_POLYMORPH	Dönüþüm
 TOOLTIP_DELETE_AFFECT	|Eshortcut/mright|e Etkiyi kaldýr
-TOOLTIP_POINT_POLYMORPH	 Dönüþüme Dönüþüm %s
-TOOLTIP_POINT_ATT_BONUS	 Saldýrý +%d%%
+TOOLTIP_POINT_POLYMORPH	%s biçimine dönüþ
+TOOLTIP_POINT_ATT_BONUS	Saldýrý Bonusu +%d%%
 AFFECT_INFINITE	Etkisi asla bitmiyor.
 AFFECT_NEAR_END	< 10 gizliliði
 MASS_SELL_QUESTION	Bir kitle satýþý yapmak ister misiniz?
@@ -1266,7 +1266,7 @@ TOOLTIP_POTION_LEARN	Öðrenme Karýþýmý
 TOOLTIP_POTION_NO_FAIL_TIME	Baþarýsýz bir bilim durumunda dinlenmeye gerek yok.
 TOOLTIP_POTION_NO_EXP	Deneyim almayamazsýn.
 TOOLTIP_POTION_COLLECT_NO_FAIL_TIME	Bir biyolog, fakir kalitede örneklerini analiz etmek için zamana ihtiyaç duymaz.
-TOOLTIP_POINT_LEARN_CHANCE	Bir faktörle baþarýlý bir öðrenme þansý %.2f.	SA
+TOOLTIP_POINT_LEARN_CHANCE	Öðrenme Þansý ×%.2f	SA
 MINING_SKILL_BONUS	 Ekstraklama veya +%d%%
 GATHER_SKILL_BONUS	 Bir çiçek +%d%%
 TOOLTIP_AFFECT_HERBALIST_BONUS	Bazý ekstra çiçekler almak için bir þans.
@@ -1376,7 +1376,7 @@ REPUTATION_RANK2	 Saygýdeðer saygýdeðer
 REPUTATION_RANK3	Müttefik
 SPECIAL_SHOP_ACCOUNT_LIMIT	Hesap için satýn alma sýnýrý: %d
 SPECIAL_SHOP_LIMIT_TIME	 Bir kez satýn alýn %s
-TOOLTIP_RARE_PCT	%d%% rastgele bir bonus için.	SA
+TOOLTIP_RARE_PCT	Rastgele Efsun Þansý %d%%	SA
 AFFECT_REMOVE_ALL_RESIST	 Immune kýrýk
 POTION_RECHARGE_WRONG_ITEM	Bu öðeyi ekleyemiyorsunuz.
 POTION_RECHARGE_FIRST_AUTOPOTION	Ýlk önce potion ekleyin.
@@ -1509,8 +1509,8 @@ REPORT_PLAYER_REASON_INSULT	Meydanlar
 REPORT_PLAYER_SELECT_REASON	 Uygulamanýn nedeni seçin.
 REPORT_DONE	 Çaðrýnýz için teþekkür ederiz!
 AFFECT_DEATH_PENALTY	Olumsuz bir rütbede ölüm durumunda; nesneyi kaybetme riskinizsiniz.; Etkisi koruma durumunda kaybolur; nesnenin potansiyel kaybý.
-TOOLTIP_POINT_ATT_SPECIAL	 Patron /MiniBossom /Metinom +%d%%
-TOOLTIP_POINT_DEATH_PENALTY	 Yükler: %d
+TOOLTIP_POINT_ATT_SPECIAL	Patron, Mini Patron ve Metin Taþý Hasarý +%d%%
+TOOLTIP_POINT_DEATH_PENALTY	Kalan Hak: %d
 CHANGE_PLAYER_NAME	Karakteri yeniden adlandýrmak
 CHANGE_PLAYER_NAME_ERROR	Adý Karakter geçersizdir.
 TOOLTIP_AFFECT_NO_FRIENDLY_KILL_PENALTY	Arkadaþ bir oyuncuyu öldürürseniz rütbeyi kaybetmeyeceksiniz.
@@ -1546,3 +1546,6 @@ AERVYRON_TOOLTIP_VNUM	Eþya kodu: %d
 AERVYRON_TOOLTIP_TYPE	Tür: %d / %d
 AERVYRON_TOOLTIP_SOCKET	Yuvalar: %s
 AERVYRON_CREDENTIALS_INVALID	Kayýtlý hesap okunamadý. Kaydý silip hesabý yeniden kaydet.
+TOOLTIP_APPLY_ATTBONUS_ICE	Buz Canavarlarýna Karþý Güçlü +%d%%	SA
+TOOLTIP_RAMADAN_CANDY_BONUS_EXP	Ramazan Þekeri EXP Bonusu +%d%%	SA
+TOOLTIP_UNKNOWN_EFFECT	Özellik %d: %+d	

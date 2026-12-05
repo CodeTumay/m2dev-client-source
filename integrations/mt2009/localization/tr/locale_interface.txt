@@ -322,7 +322,7 @@ SELECT_SP	INT
 SELECT_TITLE	Baþlýk Seç
 SHOP_BUY	Satýn Al
 SHOP_SELL	Sat
-SHOP_TITLE	Dükkan
+SHOP_TITLE	Maðaza
 SKILL_SUPPORT_TITLE	Standart Beceriler
 STEP	Saflýk Derecesi
 STEP_SELECT	Saflýk Derecesi
@@ -353,45 +353,45 @@ YES	Evet
 ZONE_MAP	Genel Görünüm Haritasý
 OPTION_SALESTEXT_RANGE	Tabela mesafesi
 OPTION_SHADOW	Gölge kalitesi
-SHOP_NAME	Store name name
+SHOP_NAME	Maðaza adý
 SHOP_TIMEOUT	Maðaza süresi
 SHOP_CREATE	Pazar kur
-SHOP_CREATE_PRICE	 Maliyet: 
+SHOP_CREATE_PRICE	 Ücret: 
 SHOP_CREATE_DAY	 gün
-SHOP_CREATE_DAYS	 günler
+SHOP_CREATE_DAYS	 gün
 SHOP_CREATE_HOUR	 Saat
-SHOP_CREATE_HOURS	 Saat
-SHOP_CREATE_NORMAL	Sadece bir maðaza.
+SHOP_CREATE_HOURS	 saat
+SHOP_CREATE_NORMAL	Normal pazar
 SHOP_CREATE_SELECT_OFFLINE	Çevrimdýþý pazar: %d %s
 SHOP_CREATE_SELECT_OFFLINE_DAYS	%d gün (%s)
 SHOP_CREATE_SELECT_NORMAL	Normal pazar (%s)
-SHOP_CREATE_SELECT_DEFAULT	 Zaman Seçin
-SHOP_NAME_EMPTY	 Lütfen maðazanýn adýný girin
-SHOP_TIMEOUT_EMPTY	 Lütfen maðazanýn süresini seçin
-SHOP_WINDOW_NAME	Maðazalarýnýz
-SHOP_WINDOW_CREATE	Maðaza oluþturma
-SHOP_GET_YANG	Yang Download Yang Download
+SHOP_CREATE_SELECT_DEFAULT	Süre seç
+SHOP_NAME_EMPTY	Maðaza adýný gir.
+SHOP_TIMEOUT_EMPTY	Maðaza süresini seç.
+SHOP_WINDOW_NAME	Pazarlarýn
+SHOP_WINDOW_CREATE	Pazar kur
+SHOP_GET_YANG	Yang çek
 SHOP_CHANGE_NAME	Adýný deðiþtir
 SHOP_ENTER_NEW_NAME	 Yeni bir isim girin
-SHOP_CLOSE	 Dükkaný kapat
-SHOP_CLOSE_QUEST	 Maðazayý kapatmak istediðinizden emin misiniz?”%s"?
+SHOP_CLOSE	Pazarý kapat
+SHOP_CLOSE_QUEST	"%s" adlý pazarý kapatmak istiyor musun?
 SHOP_OPEN	Pazarý aç
 SHOP_MANAGE	Pazarý yönet
-SHOP_MANAGE_TITLE	 Planlama Maðaza
-SHOP_EDIT	 Edit Edit
-SHOP_REMOVE_ITEM	Sil
-SHOP_CHANGE_PRICE	Deðiþtir Fiyat Deðiþimi
+SHOP_MANAGE_TITLE	Pazarý yönet
+SHOP_EDIT	Düzenle
+SHOP_REMOVE_ITEM	Eþyayý kaldýr
+SHOP_CHANGE_PRICE	Fiyatý deðiþtir
 SHOP_EDIT_SHOP_WINDOW	Pazarý düzenle
-SHOP_EDIT_SHOP_CANCEL	 Ýptal düzenlemeleri
+SHOP_EDIT_SHOP_CANCEL	Deðiþiklikleri iptal et
 SHOP_SELECT	Seç
-SHOP_REMOVE_ITEM_QUEST	 Bu öðeyi kaldýrmak istediðinizden emin misiniz?
-SHOP_NOT_EARNED_YANG	Maðaza þimdiye kadar herhangi bir Yang kazanamadý!
-SHOP_YANG_QUEST	 Ýndirmek istediðinizden emin misiniz %s Maðazadan.”%s" ?
+SHOP_REMOVE_ITEM_QUEST	Bu eþyayý pazardan kaldýrmak istiyor musun?
+SHOP_NOT_EARNED_YANG	Pazar henüz Yang kazanmadý.
+SHOP_YANG_QUEST	%s Yang, "%s" adlý pazardan çekilsin mi?
 SHOP_INFORMATION	Pazar bilgileri
-SHOP_EARNED_YANG	 yang: 
-SHOP_SOLD_ITEMS	 Pikya ürünleri: 
-SHOP_REST_ITEMS	 Diðer öðeler: 
-SHOP_TIME_TO_CLOSE	 Kapanýþa kadar kalanlar: 
+SHOP_EARNED_YANG	 Kazanýlan Yang: 
+SHOP_SOLD_ITEMS	 Satýlan eþyalar: 
+SHOP_REST_ITEMS	 Kalan eþyalar: 
+SHOP_TIME_TO_CLOSE	 Kalan süre: 
 GIFT_WINDOW_NAME	Hediyeleriniz
 GIFT_PREV_PAGE	 Önceki Sayfa
 GIFT_NEXT_PAGE	 Sonraki Sayfa
@@ -403,20 +403,20 @@ GIFT_GET_QUEST_ALL	 Tüm eþyalarý almak istediðinizden emin misiniz?
 GIFT_MONEY_DESC	kazandýnýz Yangi maðazadan.
 SYSTEM_MOVE_CHANNEL	Kanal deðiþtir
 POCKET_DEPOSIT	Nesne Market Deposu
-SHOP_MANAGE_TOOLTIP_REOPEN	Yeniden
-SHOP_MANAGE_TOOLTIP_LOGS	Maðazanýn tarihi
+SHOP_MANAGE_TOOLTIP_REOPEN	Pazarý yeniden aç
+SHOP_MANAGE_TOOLTIP_LOGS	Pazar geçmiþi
 SHOP_MANAGE_TOOLTIP_EDIT_SHOP	Pazarý düzenle
 SHOP_MANAGE_TOOLTIP_FIND_SHOP	 Bir Dükkan Bul
-SHOP_MANAGE_TOOLTIP_EDIT_SIGN	 Ad
+SHOP_MANAGE_TOOLTIP_EDIT_SIGN	Pazar adýný deðiþtir
 SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	 Dükkaný kapat
-SHOP_MANAGE_TOOLTIP_WITHDRAW	 Öpün Yang.
-SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	 Tüm öðeleri alýn
+SHOP_MANAGE_TOOLTIP_WITHDRAW	Yang çek
+SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	Tüm eþyalarý al
 SHOP_CLOSED	 Kapalý
-SHOP_NEAR_CLOSED	Aþaðýda %d  dakika
-SHOP_PREMIUM_SLOT	Bu yerleri Premium Store ile açabilirsiniz.
+SHOP_NEAR_CLOSED	%d dakikadan az kaldý
+SHOP_PREMIUM_SLOT	Bu yuvalarý Nesne Market üzerinden açabilirsin.
 SHOP_LOCKED_SLOT	 Bu yerler oyunda aktiviteyi açacak.
-SHOP_OWNER_ONLINE	Dükkanýn sahibi online. Gönder PW.
-SHOP_OWNER_OFFLINE	Maðaza sahibi çevrimdýþý.
+SHOP_OWNER_ONLINE	Pazar sahibi çevrimiçi. Özel mesaj gönder.
+SHOP_OWNER_OFFLINE	Pazar sahibi çevrimdýþý.
 HELP_FISHING_GAME1	Balýklarý uzay kullanarak kontrol edersiniz
 HELP_FISHING_GAME2	 Balýk alanýn ötesine geçemez
 REFRESH	 Yeni
@@ -476,8 +476,8 @@ CREDENTIALS_SAVE	Kaydet
 CREDENTIALS_LOAD	Giriþ yap
 CREDENTIALS_DELETE	Sil
 BUTTON_HOMEPAGE	Web sitesi
-CLASS_INFO_TITLE	Mevcut meslekler
-CLASS_INFO_TOOLTIP	(Invade the icon with your fare)
+CLASS_INFO_TITLE	Beceri Uzmanlýklarý
+CLASS_INFO_TOOLTIP	(Simgenin üzerine gel)
 GAME_OPTIONS_NIGHT_TITLE	Gece modu
 GAME_OPTIONS_NIGHT_0	Kapalý
 GAME_OPTIONS_NIGHT_1	Açýk
@@ -497,10 +497,10 @@ GAME_OPTIONS_FLOATING_TEXT	Hasar sayýlarý
 GAME_OPTIONS_FLOATING_TEXT_0	Sol
 GAME_OPTIONS_FLOATING_TEXT_1	Sað
 GAME_OPTIONS_FLOATING_TEXT_2	Gizle
-SHOP_HISTORY_TITLE	Maðazanýn Tarihi
-SHOP_HISTORY_CLEAR	 Hikayeyi açýklayýn.
-SHOP_COLUMN_FIRST	 Eylem Eylem
-SHOP_COLUMN_SECOND	 Tarih Tarihi
+SHOP_HISTORY_TITLE	Pazar geçmiþi
+SHOP_HISTORY_CLEAR	Geçmiþi temizle
+SHOP_COLUMN_FIRST	Ýþlem
+SHOP_COLUMN_SECOND	Tarih
 GAMEMASTER_WHIPSER_TITLE	Bir |cffffb514Oyun Yöneticisi|r ile konuþuyorsun.
 GAMEMASTER_WHIPSER_TIP1	- Hemen sorular sorun, giriþ yok.
 GAMEMASTER_WHIPSER_TIP2	- kýsaca ve ayrýntýlý yazýn.
@@ -521,7 +521,7 @@ CAPTCHA_TIP5	 Invalid kodu giriþi sonuçlanabilir
 CAPTCHA_TIP6	Kalýcý bir hesap bloðu.
 SYSTEM_ESCAPE	Sýkýþtýðýn yerden çýk
 SPRINT_ONBOARDING	 Sprint yeteneðinizi kontrol edin!
-SHOP_SEARCH_ATTR	 bonus ile
+SHOP_SEARCH_ATTR	Efsunlu
 SHOP_SEARCH	Ara
 SHOP_SEARCH_TITLE	Eþyalar için Arama
 SHOP_SEARCH_TOOLTIP	Maddeler için Arama [F5]

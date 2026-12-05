@@ -3615,7 +3615,7 @@
 30251	Kem Göz Mücevheri
 30252	Bilgelik Mücevheri
 30253	Sadakat Mücevheri
-30254	NoNAme
+30254	Göksel Yeþim
 30265	Madalya Parçasý (1)
 30266	Madalya Parçasý (2)
 30267	Madalya Parçasý (3)
@@ -3629,10 +3629,10 @@
 30304	Zin-Bong-In Anahtar
 30311	Ruh Kristali Anahtarý
 30312	Surat Totemi
-30315	NoNAme
-30316	NoNAme
-30317	NoNAme
-30318	NoNAme
+30315	Ekmek
+30316	Baðýþ Tabaðý
+30317	Ekmek Baðýþý
+30318	Bereket Meyvesi
 30319	Küçülen Kafa
 30320	Küçülen Kafa
 30321	Cadýlar Bayramý Kabaðý
@@ -3670,67 +3670,67 @@
 30523	Mücevher Öðesi
 30524	Alev Taþý
 30525	Buz Alevi Taþý
-30526	NoNAme
-30527	NoNAme
-30528	NoNAme
-30529	NoNAme
-30530	NoNAme
-30531	NoNAme
-30532	NoNAme
-30533	NoNAme
-30534	NoNAme
-30535	NoNAme
-30536	NoNAme
-30537	NoNAme
-30538	NoNAme
-30539	NoNAme
-30540	NoNAme
-30541	NoNAme
-30542	NoNAme
-30543	NoNAme
-30544	NoNAme
-30545	NoNAme
-30546	NoNAme
-30547	NoNAme
-30548	NoNAme
-30549	NoNAme
+30526	Kardeþ Hatýrasý
+30527	Mirine'nin Süs Kýlýcý
+30528	Bakýr Yüzük
+30529	Ahþap Yüzük
+30530	Mavi Yüzük
+30531	Yeþil Yüzük
+30532	Kýrmýzý Yüzük
+30533	Mor Yüzük
+30534	Ýþlemeli Altýn Yüzük
+30535	Ýþlemeli Gümüþ Yüzük
+30536	Ýþlemeli Bakýr Yüzük
+30537	Ýþlemeli Ahþap Yüzük
+30538	Ýþlemeli Mavi Yüzük
+30539	Ýþlemeli Yeþil Yüzük
+30540	Ýþlemeli Kýrmýzý Yüzük
+30541	Ýþlemeli Mor Yüzük
+30542	Sade Gümüþ Yüzük
+30543	Sade Bakýr Yüzük
+30544	Sade Ahþap Yüzük
+30545	Sade Mavi Yüzük
+30546	Sade Yeþil Yüzük
+30547	Sade Kýrmýzý Yüzük
+30548	Sade Sarý Deri Kemer
+30549	Sade Koyu Kahverengi Deri Kemer
 30550	Mavi Kemer
-30551	NoNAme
-30552	NoNAme
-30553	NoNAme
-30554	NoNAme
-30555	NoNAme
-30556	NoNAme
-30557	NoNAme
-30558	NoNAme
-30559	NoNAme
-30560	NoNAme
-30561	NoNAme
-30562	NoNAme
-30563	NoNAme
-30564	NoNAme
-30565	NoNAme
-30566	NoNAme
-30567	NoNAme
-30568	NoNAme
-30569	NoNAme
-30570	NoNAme
-30571	NoNAme
-30572	NoNAme
-30573	NoNAme
-30574	NoNAme
-30575	NoNAme
-30576	NoNAme
-30577	NoNAme
-30578	NoNAme
-30579	NoNAme
-30580	NoNAme
-30581	NoNAme
-30582	NoNAme
-30583	NoNAme
-30584	NoNAme
-30585	NoNAme
-30586	NoNAme
+30551	Sade Siyah Deri Kemer
+30552	Sade Mor Deri Kemer
+30553	Sade Yeþil Deri Kemer
+30554	Parlak Turuncu Ýplik
+30555	Parlak Siyah Ýplik
+30556	Parlak Mavi Ýplik
+30557	Parlak Yeþil Ýplik
+30558	Parlak Kýrmýzý Ýplik
+30559	Parlak Mor Ýplik
+30560	Ýnce Ýþçilikli Gümüþ Halka
+30561	Ýnce Ýþçilikli Bakýr Halka
+30562	Ýnce Ýþçilikli Ahþap Halka
+30563	Ýnce Ýþçilikli Mavi Halka
+30564	Ýnce Ýþçilikli Yeþil Halka
+30565	Ýnce Ýþçilikli Kýrmýzý Halka
+30566	Ýnce Ýþçilikli Mor Halka
+30567	Ayrýntýlý Gümüþ Zincir
+30568	Ayrýntýlý Bakýr Zincir
+30569	Ayrýntýlý Mavi Zincir
+30570	Ayrýntýlý Yeþil Zincir
+30571	Ayrýntýlý Kýrmýzý Zincir
+30572	Ayrýntýlý Mor Zincir
+30573	Süslü Gümüþ Süs
+30574	Süslü Bakýr Süs
+30575	Süslü Ahþap Süs
+30576	Süslü Mavi Süs
+30577	Süslü Yeþil Süs
+30578	Süslü Kýrmýzý Süs
+30579	Süslü Mor Süs
+30580	Cilalý Gümüþ Süs
+30581	Cilalý Bakýr Süs
+30582	Cilalý Ahþap Süs
+30583	Cilalý Mavi Süs
+30584	Cilalý Yeþil Süs
+30585	Cilalý Kýrmýzý Süs
+30586	Cilalý Mor Süs
 31001	Yazýt Kopyasý
 31002	Eski Belge
 31003	Panzehir
@@ -3741,21 +3741,21 @@
 31008	Gökyüzü'nün Gözyaþlarý
 31009	Gnoll Mektubu
 31010	Kýzýlhýrsýz Mektubu
-31011	NoNAme
-31012	NoNAme
+31011	Son Mektubun Kýrmýzý Parçasý
+31012	Kaplan Kanadý Kabilesinin Mektubu
 31013	Kaðýt
-31014	NoNAme
+31014	Yak-Hwan'ýn Mektubu
 31015	Kaptan Kanca'nýn Mektubu
 31016	Lee Chung'un Mektubu
 31017	Mühürlü Mektup
 31018	Kabuk Yazý
 31019	Kabuk Tozu
 31020	Kaya Çiçeði Kökü
-31021	NoNAme
+31021	Balýk Adamlarýn Kil Tableti
 31022	Oin Pulu
-31023	NoNAme
+31023	Keskin Ok
 31024	Mantikor Derisi
-31025	NoNAme
+31025	Balýk Adam Yüzgeci
 31026	Kabuk Zýrhý
 31027	Ýnce Kum
 31028	Kiremit
@@ -3774,35 +3774,35 @@
 31041	Fosil Toprak
 31042	Triton Mýzraðý
 31043	Lemur Levha
-31044	NoNAme
-31045	NoNAme
-31046	NoNAme
-31047	NoNAme
-31048	NoNAme
-31049	NoNAme
-31050	NoNAme
-31051	NoNAme
-31052	NoNAme
-31053	NoNAme
-31054	NoNAme
-31055	NoNAme
-31056	NoNAme
-31057	NoNAme
-31058	NoNAme
-31059	NoNAme
-31060	NoNAme
-31061	NoNAme
-31062	NoNAme
-31063	NoNAme
-31064	NoNAme
-31065	NoNAme
-31066	NoNAme
-31067	NoNAme
-31068	NoNAme
-31069	NoNAme
-31070	NoNAme
-31071	NoNAme
-31072	NoNAme
+31044	Göçebelerin Öðütülmüþ Karabiberi
+31045	Göçebelerin Toz Biberi
+31046	Kabuklunun Kýskacý
+31047	Köy Reisinin Sevdiði Yemek
+31048	Dilencinin Altýn Kesesi
+31049	Et Paketi
+31050	Ýlaç Paketi
+31051	Demir
+31052	Ruh Otu
+31053	Göçebenin Kürk Tutamý
+31054	Kaplan Kanadý Kabilesinin Postu
+31055	Bilinmeyen Ot
+31056	Tek Gözlü Ýblisin Pençesi
+31057	Devin Boynuzu
+31058	Domuz Adam Toynaðý
+31059	Hayalet Kabilesinin Ruh Taþý
+31060	Balýk Adam Tütsüsü
+31061	Lanetli Aðacýn Dalý
+31062	Kaliteli Soðuk Demir
+31063	Pirinç Topu
+31064	Bulseong Otu
+31065	Kaplan Kanadý Kabilesinin Deri Yaðý
+31066	Ölümsüzlük Otu
+31067	Kilitli Mücevher Sandýðý
+31068	Ejderha Kemiði
+31069	Lanetli Aðacýn Özü
+31070	Ýblis Köpeðinin Kolyesi
+31071	Bilinmeyen Ýsim Levhasý
+31072	Ýblis Aynasý
 31073	Altýn Avcý Tasmasý
 31074	Zýmbalý Tasma
 31075	Dikenli Tasma
@@ -3815,14 +3815,14 @@
 31082	Magma Çemberi
 31083	Samael'in Yüzüðü
 31084	Ayla Tentürü
-31085	NoNAme
-31086	NoNAme
-31087	NoNAme
-31088	NoNAme
-31089	NoNAme
-31090	NoNAme
+31085	Aðýr Su
+31086	Kemik Tozu
+31087	Ateþ Ruhu Alevi
+31088	Alev Küresi
+31089	Büyülü Buz Parçasý
+31090	Buz Ýmparatoru Hanma'nýn Kalbi
 31091	Alev Kralý'nýn Kaný
-31092	NoNAme
+31092	Buz Ýblisinin Deri Parçasý
 35000	Þifalý Bitkiler+
 35001	Kaplan Karaciðeri+
 38001	VIP-Feature
@@ -4336,7 +4336,7 @@
 45152	Azrail'in Miðferi (k)
 45153	Azrail'in Miðferi+ (e)
 45154	Azrail'in Miðferi+ (k)
-45155	
+45155	Kara Yýlan Kaský
 45156	Jack Pumpkin kafasý (e)
 45157	Jack Pumpkin kafasý (k)
 45158	Jack Pumpkin kafasý+ (e)
@@ -4443,12 +4443,12 @@
 50115	Koyu Kýr. Abanoz Sandýk
 50116	Silah Deðiþtirme Bonu
 50117	Mücevher Kutusu
-50118	NoNAme
-50119	NoNAme
+50118	Ejderha Boynuzu Hazine Sandýðý
+50119	Ruh Taþý Bohçasý
 50120	Demir Hazne
 50121	Demir Kutu
 50122	Demir Sandýk
-50123	NoNAme
+50123	Dondurma
 50124	Eski Tahta Kutu
 50125	Esrarengiz Sandýk
 50126	Esrarengiz Sandýk
@@ -4494,8 +4494,8 @@
 50181	Paskalya Yumurtalý Sepet
 50182	Bereket Sandýðý
 50183	Tatlýlar
-50184	NoNAme
-50185	NoNAme
+50184	Çaðýrma Mührü Kuponu (7 Gün)
+50185	Çaðýrma Mührü Kuponu (30 Gün)
 50186	Azrail'in Sandýðý
 50187	Çýrak Sandýðý I
 50188	Çýrak Sandýðý I I
@@ -4507,9 +4507,9 @@
 50194	Usta Sandýðý II
 50195	Usta Sandýðý III
 50196	Büyük Üstat Sandýðý
-50197	NoNAme
-50198	NoNAme
-50199	NoNAme
+50197	Bilinmeyen Bohça
+50198	Bilinmeyen Bohça
+50199	Bilinmeyen Bohça
 50200	Paket
 50201	Buket
 50202	Buket
@@ -4519,7 +4519,7 @@
 50216	Punç
 50249	Zafer Sandýðý
 50252	Cor Draconis
-50253	NoNAme
+50253	Altýn Kaplamalý Mor Sandýk
 50254	Karanlýðýn Sandýðý
 50255	Cor Draconis; Ýþlenmemiþ
 50256	Cor Draconis; Yontulmuþ
@@ -4969,12 +4969,12 @@
 53015	Cellatcýk Mührü (altýn)
 53016	Boney Mührü
 53017	Yeþim Ankasý Mührü
-53501	NoNAme
+53501	Geyik Boynuzu Sandýðý
 53502	Ren Geyiði Yavrusu Sand.
 53503	Buz Ankasý Kafesi
-53504	NoNAme
-53505	NoNAme
-53506	NoNAme
+53504	Geyik Boynuzu Sandýðý
+53505	Mini Azrail Sandýðý
+53506	Altýn Mini Azrail Sandýðý
 53507	Bambi Sandýðý
 53508	Knuud Sandýðý
 53509	Bao Bao Sandýðý
@@ -5178,7 +5178,7 @@
 71099	Yer Deðiþtirme Yüzüðü
 71100	Bilgi Deðiþim Kaðýdý
 71101	Soðutma Ýksiri
-71102	NoNAme
+71102	Hýz Küresi+
 71103	Tekrar Daðýtma (VIT)
 71104	Tekrar dðtma kaðýdý(INT)
 71105	Tekrar Daðýtma (STR)
@@ -5196,7 +5196,7 @@
 71119	Kaplan Mührü (mavi)
 71120	Aslan Mührü (sarý)
 71121	Aslan Mührü (mavi)
-71122	NoNAme
+71122	Su Ejderhasý Odasý Bileti
 71123	Ejderha Pulu
 71124	Beyaz Aslan
 71125	Savaþ Yaban Domuzu Mührü
@@ -5205,10 +5205,10 @@
 71128	Yýrtýcý Aslan Mührü
 71129	Ejderha Pençesi
 71130	Geçit Bileti
-71131	NoNAme
-71132	NoNAme
-71133	NoNAme
-71134	NoNAme
+71131	Siyah At Mührü
+71132	Siyah At Mührü
+71133	Siyah At Mührü
+71134	Siyah At Mührü
 71135	Hilal Yüzüðü
 71136	Güçlü Lolipop
 71137	Kral Kaplaný Mührü(mavi)
@@ -5228,10 +5228,10 @@
 71151	Yeþil Efsun
 71152	Yeþil Güç
 71153	Bilgelik Ýksiri
-71154	NoNAme
-71155	NoNAme
-71156	NoNAme
-71157	NoNAme
+71154	Þafak Ýksiri (3 Sa.)
+71155	Bilgelik Ýksiri (3 Sa.)
+71156	Ruh Ýksiri (3 Sa.)
+71157	Tecrübe Ýksiri
 71158	Kahramanlýk Madalyasý
 71159	Milonun Sandýðý
 71160	Athenanýn Sandýðý
@@ -5292,18 +5292,18 @@
 72049	Tecrübe Yüzüðü
 72050	Tecrübe Yüzüðü
 72301	Kutsama Kaðýdý
-72302	NoNAme
-72303	NoNAme
-72304	NoNAme
-72305	NoNAme
+72302	Altý Yol
+72303	Tecrübe Yüzüðü
+72304	Kutsama Küresi
+72305	Kayboluþ El Aynasý
 72306	NoNAme
 72307	NoNAme
 72308	Büyülü Bakýr
 72309	NoNAme
-72310	NoNAme
-72311	NoNAme
-72312	NoNAme
-72313	NoNAme
+72310	Gençlik Kitabý
+72311	Ejderha Tanrýsý Hapý
+72312	Ejderha Tanrýsý Saldýrýsý
+72313	Ejderha Tanrýsý Savunmasý
 72314	NoNAme
 72501	Tecrübe Yüzüðü(iCafe)
 72502	Hýrsýz Eldiveni(iCafe)
@@ -5580,7 +5580,7 @@
 90010	Temel Taþý
 90011	Gövde
 90012	Kontrplak
-90013	NoNAme
+90013	Düðme Görseli
 100000	Süre Özütü (K)
 100001	Süre Özütü (O)
 100002	Süre Özütü (B)
@@ -5589,155 +5589,580 @@
 100300	Yeþil Ejderha Fasulyesi
 100400	Mavi Ejderha Fasulyesi
 100500	Pembe Ejderha Fasulyesi
-110000~110099	kaba Dragon Diamond Diamond
-110100~110199	kaba Dragon Diamond Diamond
-110200~110299	kaba Dragon Diamond Diamond
-110300~110399	kaba Dragon Diamond Diamond
-110400~110499	kaba Dragon Diamond Diamond
-111000~111099	Cut Dragon Diamond
-111100~111199	Cut Dragon Diamond
-111200~111299	Cut Dragon Diamond
-111300~111399	Cut Dragon Diamond
-111400~111499	Cut Dragon Diamond
-112000~112099	Nadir Ejderha Elmas Elmas
-112100~112199	Nadir Ejderha Elmas Elmas
-112200~112299	Nadir Ejderha Elmas Elmas
-112300~112399	Nadir Ejderha Elmas Elmas
-112400~112499	Nadir Ejderha Elmas Elmas
-113000~113099	Antik Ejderha Elmas Elmas
-113100~113199	Antik Ejderha Elmas Elmas
-113200~113299	Antik Ejderha Elmas Elmas
-113300~113399	Antik Ejderha Elmas Elmas
-113400~113499	Antik Ejderha Elmas Elmas
+110000~110099	Ham Ejderha Elmas
+110100~110199	Ham Ejderha Elmas
+110200~110299	Ham Ejderha Elmas
+110300~110399	Ham Ejderha Elmas
+110400~110499	Ham Ejderha Elmas
+111000~111099	Yontulmuþ Ejderha Elmas
+111100~111199	Yontulmuþ Ejderha Elmas
+111200~111299	Yontulmuþ Ejderha Elmas
+111300~111399	Yontulmuþ Ejderha Elmas
+111400~111499	Yontulmuþ Ejderha Elmas
+112000~112099	Nadir Ejderha Elmas
+112100~112199	Nadir Ejderha Elmas
+112200~112299	Nadir Ejderha Elmas
+112300~112399	Nadir Ejderha Elmas
+112400~112499	Nadir Ejderha Elmas
+113000~113099	Antika Ejderha Elmas
+113100~113199	Antika Ejderha Elmas
+113200~113299	Antika Ejderha Elmas
+113300~113399	Antika Ejderha Elmas
+113400~113499	Antika Ejderha Elmas
 114000~114099	Efsanevi Ejderha Elmas
 114100~114199	Efsanevi Ejderha Elmas
 114200~114299	Efsanevi Ejderha Elmas
 114300~114399	Efsanevi Ejderha Elmas
 114400~114499	Efsanevi Ejderha Elmas
-120000~120099	kaba Dragon Ruby
-120100~120199	kaba Dragon Ruby
-120200~120299	kaba Dragon Ruby
-120300~120399	kaba Dragon Ruby
-120400~120499	kaba Dragon Ruby
-121000~121099	Cut Dragon Ruby Ruby
-121100~121199	Cut Dragon Ruby Ruby
-121200~121299	Cut Dragon Ruby Ruby
-121300~121399	Cut Dragon Ruby Ruby
-121400~121499	Cut Dragon Ruby Ruby
-122000~122099	Nadir Ejderha Ruby
-122100~122199	Nadir Ejderha Ruby
-122200~122299	Nadir Ejderha Ruby
-122300~122399	Nadir Ejderha Ruby
-122400~122499	Nadir Ejderha Ruby
-123000~123099	Antik Ejderha Ruby
-123100~123199	Antik Ejderha Ruby
-123200~123299	Antik Ejderha Ruby
-123300~123399	Antik Ejderha Ruby
-123400~123499	Antik Ejderha Ruby
-124000~124099	Efsanevi Ejderha Ruby
-124100~124199	Efsanevi Ejderha Ruby
-124200~124299	Efsanevi Ejderha Ruby
-124300~124399	Efsanevi Ejderha Ruby
-124400~124499	Efsanevi Ejderha Ruby
-130000~130099	kaba Dragon Jade
-130100~130199	kaba Dragon Jade
-130200~130299	kaba Dragon Jade
-130300~130399	kaba Dragon Jade
-130400~130499	kaba Dragon Jade
-131000~131099	Cut Dragon Jade
-131100~131199	Cut Dragon Jade
-131200~131299	Cut Dragon Jade
-131300~131399	Cut Dragon Jade
-131400~131499	Cut Dragon Jade
-132000~132099	Nadir Dragon Jade
-132100~132199	Nadir Dragon Jade
-132200~132299	Nadir Dragon Jade
-132300~132399	Nadir Dragon Jade
-132400~132499	Nadir Dragon Jade
-133000~133099	Antik Ejderha Jade
-133100~133199	Antik Ejderha Jade
-133200~133299	Antik Ejderha Jade
-133300~133399	Antik Ejderha Jade
-133400~133499	Antik Ejderha Jade
-134000~134099	Efsanevi Ejderha Jade
-134100~134199	Efsanevi Ejderha Jade
-134200~134299	Efsanevi Ejderha Jade
-134300~134399	Efsanevi Ejderha Jade
-134400~134499	Efsanevi Ejderha Jade
-140000~140099	kaba Dragon Sapphire
-140100~140199	kaba Dragon Sapphire
-140200~140299	kaba Dragon Sapphire
-140300~140399	kaba Dragon Sapphire
-140400~140499	kaba Dragon Sapphire
-141000~141099	Cut Dragon
-141100~141199	Cut Dragon
-141200~141299	Cut Dragon
-141300~141399	Cut Dragon
-141400~141499	Cut Dragon
-142000~142099	Nadir Ejderha
-142100~142199	Nadir Ejderha
-142200~142299	Nadir Ejderha
-142300~142399	Nadir Ejderha
-142400~142499	Nadir Ejderha
-143000~143099	Antik Ejderha
-143100~143199	Antik Ejderha
-143200~143299	Antik Ejderha
-143300~143399	Antik Ejderha
-143400~143499	Antik Ejderha
-144000~144099	Efsanevi EjderhaSapphire
-144100~144199	Efsanevi EjderhaSapphire
-144200~144299	Efsanevi EjderhaSapphire
-144300~144399	Efsanevi EjderhaSapphire
-144400~144499	Efsanevi EjderhaSapphire
-150000~150099	Kaba Ejder Garnet
-150100~150199	Kaba Ejder Garnet
-150200~150299	Kaba Ejder Garnet
-150300~150399	Kaba Ejder Garnet
-150400~150499	Kaba Ejder Garnet
-151000~151099	Cut Dragon Garnet
-151100~151199	Cut Dragon Garnet
-151200~151299	Cut Dragon Garnet
-151300~151399	Cut Dragon Garnet
-151400~151499	Cut Dragon Garnet
-152000~152099	Nadir Dragon Garnet
-152100~152199	Nadir Dragon Garnet
-152200~152299	Nadir Dragon Garnet
-152300~152399	Nadir Dragon Garnet
-152400~152499	Nadir Dragon Garnet
-153000~153099	Antik Ejder Garnet
-153100~153199	Antik Ejder Garnet
-153200~153299	Antik Ejder Garnet
-153300~153399	Antik Ejder Garnet
-153400~153499	Antik Ejder Garnet
-154000~154099	Efsanevi Ejderha Garnet
-154100~154199	Efsanevi Ejderha Garnet
-154200~154299	Efsanevi Ejderha Garnet
-154300~154399	Efsanevi Ejderha Garnet
-154400~154499	Efsanevi Ejderha Garnet
-160000~160099	Kaba Ejder Onyx
-160100~160199	Kaba Ejder Onyx
-160200~160299	Kaba Ejder Onyx
-160300~160399	Kaba Ejder Onyx
-160400~160499	Kaba Ejder Onyx
-161000~161099	Cut Dragon Onyx
-161100~161199	Cut Dragon Onyx
-161200~161299	Cut Dragon Onyx
-161300~161399	Cut Dragon Onyx
-161400~161499	Cut Dragon Onyx
-162000~162099	Nadir Dragon Onyx
-162100~162199	Nadir Dragon Onyx
-162200~162299	Nadir Dragon Onyx
-162300~162399	Nadir Dragon Onyx
-162400~162499	Nadir Dragon Onyx
-163000~163099	Antik Ejderha Onyx
-163100~163199	Antik Ejderha Onyx
-163200~163299	Antik Ejderha Onyx
-163300~163399	Antik Ejderha Onyx
-163400~163499	Antik Ejderha Onyx
-164000~164099	Efsanevi Ejderha Onyx
-164100~164199	Efsanevi Ejderha Onyx
-164200~164299	Efsanevi Ejderha Onyx
-164300~164399	Efsanevi Ejderha Onyx
-164400~164499	Efsanevi Ejderha Onyx
+120000~120099	Ham Ejderha Yakut
+120100~120199	Ham Ejderha Yakut
+120200~120299	Ham Ejderha Yakut
+120300~120399	Ham Ejderha Yakut
+120400~120499	Ham Ejderha Yakut
+121000~121099	Yontulmuþ Ejderha Yakut
+121100~121199	Yontulmuþ Ejderha Yakut
+121200~121299	Yontulmuþ Ejderha Yakut
+121300~121399	Yontulmuþ Ejderha Yakut
+121400~121499	Yontulmuþ Ejderha Yakut
+122000~122099	Nadir Ejderha Yakut
+122100~122199	Nadir Ejderha Yakut
+122200~122299	Nadir Ejderha Yakut
+122300~122399	Nadir Ejderha Yakut
+122400~122499	Nadir Ejderha Yakut
+123000~123099	Antika Ejderha Yakut
+123100~123199	Antika Ejderha Yakut
+123200~123299	Antika Ejderha Yakut
+123300~123399	Antika Ejderha Yakut
+123400~123499	Antika Ejderha Yakut
+124000~124099	Efsanevi Ejderha Yakut
+124100~124199	Efsanevi Ejderha Yakut
+124200~124299	Efsanevi Ejderha Yakut
+124300~124399	Efsanevi Ejderha Yakut
+124400~124499	Efsanevi Ejderha Yakut
+130000~130099	Ham Ejderha Yeþim
+130100~130199	Ham Ejderha Yeþim
+130200~130299	Ham Ejderha Yeþim
+130300~130399	Ham Ejderha Yeþim
+130400~130499	Ham Ejderha Yeþim
+131000~131099	Yontulmuþ Ejderha Yeþim
+131100~131199	Yontulmuþ Ejderha Yeþim
+131200~131299	Yontulmuþ Ejderha Yeþim
+131300~131399	Yontulmuþ Ejderha Yeþim
+131400~131499	Yontulmuþ Ejderha Yeþim
+132000~132099	Nadir Ejderha Yeþim
+132100~132199	Nadir Ejderha Yeþim
+132200~132299	Nadir Ejderha Yeþim
+132300~132399	Nadir Ejderha Yeþim
+132400~132499	Nadir Ejderha Yeþim
+133000~133099	Antika Ejderha Yeþim
+133100~133199	Antika Ejderha Yeþim
+133200~133299	Antika Ejderha Yeþim
+133300~133399	Antika Ejderha Yeþim
+133400~133499	Antika Ejderha Yeþim
+134000~134099	Efsanevi Ejderha Yeþim
+134100~134199	Efsanevi Ejderha Yeþim
+134200~134299	Efsanevi Ejderha Yeþim
+134300~134399	Efsanevi Ejderha Yeþim
+134400~134499	Efsanevi Ejderha Yeþim
+140000~140099	Ham Ejderha Safir
+140100~140199	Ham Ejderha Safir
+140200~140299	Ham Ejderha Safir
+140300~140399	Ham Ejderha Safir
+140400~140499	Ham Ejderha Safir
+141000~141099	Yontulmuþ Ejderha Safir
+141100~141199	Yontulmuþ Ejderha Safir
+141200~141299	Yontulmuþ Ejderha Safir
+141300~141399	Yontulmuþ Ejderha Safir
+141400~141499	Yontulmuþ Ejderha Safir
+142000~142099	Nadir Ejderha Safir
+142100~142199	Nadir Ejderha Safir
+142200~142299	Nadir Ejderha Safir
+142300~142399	Nadir Ejderha Safir
+142400~142499	Nadir Ejderha Safir
+143000~143099	Antika Ejderha Safir
+143100~143199	Antika Ejderha Safir
+143200~143299	Antika Ejderha Safir
+143300~143399	Antika Ejderha Safir
+143400~143499	Antika Ejderha Safir
+144000~144099	Efsanevi Ejderha Safir
+144100~144199	Efsanevi Ejderha Safir
+144200~144299	Efsanevi Ejderha Safir
+144300~144399	Efsanevi Ejderha Safir
+144400~144499	Efsanevi Ejderha Safir
+150000~150099	Ham Ejderha Grenat
+150100~150199	Ham Ejderha Grenat
+150200~150299	Ham Ejderha Grenat
+150300~150399	Ham Ejderha Grenat
+150400~150499	Ham Ejderha Grenat
+151000~151099	Yontulmuþ Ejderha Grenat
+151100~151199	Yontulmuþ Ejderha Grenat
+151200~151299	Yontulmuþ Ejderha Grenat
+151300~151399	Yontulmuþ Ejderha Grenat
+151400~151499	Yontulmuþ Ejderha Grenat
+152000~152099	Nadir Ejderha Grenat
+152100~152199	Nadir Ejderha Grenat
+152200~152299	Nadir Ejderha Grenat
+152300~152399	Nadir Ejderha Grenat
+152400~152499	Nadir Ejderha Grenat
+153000~153099	Antika Ejderha Grenat
+153100~153199	Antika Ejderha Grenat
+153200~153299	Antika Ejderha Grenat
+153300~153399	Antika Ejderha Grenat
+153400~153499	Antika Ejderha Grenat
+154000~154099	Efsanevi Ejderha Grenat
+154100~154199	Efsanevi Ejderha Grenat
+154200~154299	Efsanevi Ejderha Grenat
+154300~154399	Efsanevi Ejderha Grenat
+154400~154499	Efsanevi Ejderha Grenat
+160000~160099	Ham Ejderha Oniks
+160100~160199	Ham Ejderha Oniks
+160200~160299	Ham Ejderha Oniks
+160300~160399	Ham Ejderha Oniks
+160400~160499	Ham Ejderha Oniks
+161000~161099	Yontulmuþ Ejderha Oniks
+161100~161199	Yontulmuþ Ejderha Oniks
+161200~161299	Yontulmuþ Ejderha Oniks
+161300~161399	Yontulmuþ Ejderha Oniks
+161400~161499	Yontulmuþ Ejderha Oniks
+162000~162099	Nadir Ejderha Oniks
+162100~162199	Nadir Ejderha Oniks
+162200~162299	Nadir Ejderha Oniks
+162300~162399	Nadir Ejderha Oniks
+162400~162499	Nadir Ejderha Oniks
+163000~163099	Antika Ejderha Oniks
+163100~163199	Antika Ejderha Oniks
+163200~163299	Antika Ejderha Oniks
+163300~163399	Antika Ejderha Oniks
+163400~163499	Antika Ejderha Oniks
+164000~164099	Efsanevi Ejderha Oniks
+164100~164199	Efsanevi Ejderha Oniks
+164200~164299	Efsanevi Ejderha Oniks
+164300~164399	Efsanevi Ejderha Oniks
+164400~164499	Efsanevi Ejderha Oniks
 71051	Büyü nesnesi
 71052	Kutsal Nesne
+8101	Bambu Ok Ucu
+8102	Taþ Ok Ucu
+8103	Demir Ok Ucu
+8104	Çelik Ok Ucu
+8105	Gümüþ Ok Ucu
+25042	Büyülü Taþ
+25043	Demircinin El Kitabý
+25044	Savaþ Parþömeni
+25045	Ejderha Tanrýsý Parþömeni
+25051	Zanaat Güvencesi (Zýrh)
+25052	Zanaat Güvencesi (Silah)
+25053	Zanaat Güvencesi (Taký)
+25054	Zanaat Güvencesi (Silah)
+27007	Kýrmýzý Ýksir (ÇB)
+27008	Mavi Ýksir (ÇB)
+27798	Taþlaþmýþ Karides
+29201	Bitki Uzmanýnýn Býçaðý+0
+29202	Bitki Uzmanýnýn Býçaðý+1
+29203	Bitki Uzmanýnýn Býçaðý+2
+29204	Bitki Uzmanýnýn Býçaðý+3
+29205	Bitki Uzmanýnýn Býçaðý+4
+29206	Bitki Uzmanýnýn Býçaðý+5
+29207	Bitki Uzmanýnýn Býçaðý+6
+29208	Bitki Uzmanýnýn Býçaðý+7
+29209	Bitki Uzmanýnýn Býçaðý+8
+29210	Bitki Uzmanýnýn Býçaðý+9
+30271	Süslü Saç Tokasý
+30331	Lanetli Kurt Kürkü
+30332	Lanetli Ayý Postu
+30333	Lanetli Kaplan Postu
+30341	Mantar Çorbasý
+30342	Güçlü Bitki Kaynatmasý
+30343	Þeytan Eti
+30344	Kurutulmuþ Gözler
+30345	Mistik Odun
+30346	Ayý Eti
+30347	Gourou
+30348	Buzlu Balçýk
+30349	Yaþayan Aðaç
+30350	Maymun Pençeleri
+30351	Maymun Kuyruðu
+30352	Ork Testisleri
+30353	Domuz Eti
+30354	Kýrmýzý Tohum
+30355	Çürümüþ Et
+30356	Yiðit Ruh
+30357	Savaþçýnýn Muskasý
+30358	Savaþçýnýn Kalbi
+30359	Çöl Kumu
+30360	Sihirli Toz
+30361	Doða Özü
+30362	Su Özü
+30363	Su Arýndýrma Muskasý
+30364	Büyülü Mücevher
+30365	Zümrüt Küre
+30366	Parþömen
+30367	Ejderha Pullarý
+30368	Eþya Güçlendirme Ýzni
+30369	Eþya Güçlendirme Ýzni
+30370	Eþya Efsunlama Ýzni
+30371	Þeytan Boynuzlarý
+30372	Siyah Çelik
+30373	Bilginin Kitabý
+30374	Bilgenin Tüyü
+30375	Büyülü Cevher
+30376	Tahta Anahtar
+30377	Þeytani Anahtar
+30378	Üretim Malzemeleri
+30379	Eritilmiþ Cevher
+30380	Maymuncuk
+35002	Bilinmeyen Ýlaç
+35003	Kaplan Taþý
+35004	Aranýyor Ýlaný
+35005	Zanaatkârlar Kroniði
+35006	Kýzýl Orman Kökü
+35007	Lanetlilerin Alevi
+50097	Dev Aðaç Sandýðý
+50098	Chegal'ýn Sandýðý
+50217	Kum Sandýðý
+50218	Asker Sandýðý
+50290	Beceri Kitabý
+50291	Beceri Kitabý
+50292	Beceri Kitabý
+50293	Beceri Kitabý
+50294	Beceri Kitabý
+50295	Beceri Kitabý
+50296	Beceri Kitabý
+50297	Beceri Kitabý
+50451	Ok Yaðmuru Kýlavuzu
+50733	Kehribar Yapraðý
+50734	Ýnci Baþaklarý
+50735	Yýlan Kökü
+50736	Maðara Mantarý
+50911	Mor Ýksir Tarifi
+50912	Yeþil Ýksir Tarifi
+50913	Turuncu Özüt Tarifi
+50914	Sarý Özüt Tarifi
+50915	Camgöbeði Özüt Tarifi
+50916	Mavi Özüt Tarifi
+50917	Yeþil Özüt Tarifi
+50918	Platin Özüt Tarifi
+50919	Pembe Özüt Tarifi
+50920	Kýrmýzý Özüt Tarifi
+50921	Mor Özüt Tarifi
+50922	Koyu Kýrmýzý Özüt Tarifi
+50923	Gri Özüt Tarifi
+50924	Büyü Ýksiri Tarifi
+50925	Dayanýklýlýk Ýksiri Tarifi
+50926	HP Yenileme Ýksiri Tarifi
+50927	SP Yenileme Ýksiri Tarifi
+50928	Avcý Ýksiri Tarifi
+50929	Koþucu Ýksiri Tarifi
+50930	Bilgelik Ýksiri Tarifi
+50931	Baðýþýklýk Ýksiri Tarifi
+50932	Deha Ýksiri Tarifi
+50933	Kararlýlýk Ýksiri Tarifi
+50934	Durgunluk Ýksiri Tarifi
+50935	Hýzlý Analiz Ýksiri Tarifi
+50936	Güç Ýksiri Tarifi
+50937	Ejderha Pulu Ýksiri Tarifi
+50938	Kýrmýzý Ýksir (ÇB) Tarifi
+50939	Mavi Ýksir (ÇB) Tarifi
+50940	Güneþ Özütü (K) Tarifi
+50941	Ay Özütü (K) Tarifi
+50942	Kahverengi Özüt Tarifi
+50943	Bej Özüt Tarifi
+50944	Güneþ Özütü (O) Tarifi
+50945	Ay Özütü (O) Tarifi
+50946	Güneþ Özütü (B) Tarifi
+50947	Ay Özütü (B) Tarifi
+51700	Turuncu Meyve Suyu
+51701	Turuncu Su
+51702	Turuncu Çiy
+51705	Sarý Meyve Suyu
+51706	Sarý Su
+51707	Sarý Çiy
+51710	Camgöbeði Meyve Suyu
+51711	Camgöbeði Su
+51712	Camgöbeði Çiy
+51715	Mavi Meyve Suyu
+51716	Mavi Su
+51717	Mavi Çiy
+51720	Yeþil Meyve Suyu
+51721	Yeþil Su
+51722	Yeþil Çiy
+51725	Platin Meyve Suyu
+51726	Platin Su
+51727	Platin Çiy
+51730	Pembe Meyve Suyu
+51731	Pembe Su
+51732	Pembe Çiy
+51735	Kýrmýzý Meyve Suyu
+51736	Kýrmýzý Su
+51737	Kýrmýzý Çiy
+51740	Mor Meyve Suyu
+51741	Mor Su
+51742	Mor Çiy
+51745	Koyu Kýrmýzý Meyve Suyu
+51746	Koyu Kýrmýzý Su
+51747	Koyu Kýrmýzý Çiy
+51748	Koyu Kýrmýzý Ýksir
+51750	Gri Meyve Suyu
+51751	Gri Su
+51752	Beyaz Çiy
+51753	Gri Ýksir
+51755	Büyü Ýksiri (O)
+51756	Büyü Ýksiri (B)
+51760	Dayanýklýlýk Ýksiri (O)
+51761	Dayanýklýlýk Ýksiri (B)
+51765	HP Yenileme Ýksiri
+51766	SP Yenileme Ýksiri
+51770	Avcý Ýksiri (K)
+51771	Avcý Ýksiri (O)
+51772	Avcý Ýksiri (B)
+51775	Koþucu Ýksiri (O)
+51776	Koþucu Ýksiri (B)
+51780	Hasar Baðýþýklýðý Ýksiri
+51781	Baðýþýklýk Ýksiri
+51782	Deha Ýksiri
+51783	Kararlýlýk Ýksiri
+51784	Durgunluk Ýksiri
+51785	Hýzlý Analiz Ýksiri
+51790	Güç Ýksiri (K)
+51791	Güç Ýksiri (O)
+51792	Güç Ýksiri (B)
+51795	Ejderha Pulu Ýksiri (K)
+51796	Ejderha Pulu Ýksiri (O)
+51797	Ejderha Pulu Ýksiri (B)
+51798	Seungryong Özütü
+51800	Kahverengi Meyve Suyu
+51801	Kahverengi Su
+51802	Kahverengi Çiy
+51805	Bej Meyve Suyu
+51806	Bej Su
+51807	Bej Çiy
+51998	Özel Pazar Anahtarý
+51999	Premium Ticaret Camý
+52000	Pazar Süsü
+70124	Kutsama Küresi
+70138	Cesaret Pelerini
+71201	Kötü Ruh Kovma Kâðýdý
+71282	Kýrýk Taþ Çýkarýcý
+71284	Efsun Nesnesi
+71285	Arttýrma Kâðýdý
+71294	Münzevi Tavsiyesi
+72101	Tecrübe Yüzüðü
+72102	Tecrübe Yüzüðü
+72111	Hýrsýzýn Eldivenleri
+72112	Hýrsýzýn Eldivenleri
+72121	Þans Parasý
+72122	Þans Parasý
+72131	Üçüncü El
+72132	Üçüncü El
+72141	Balýk Baðýrsaðý
+72142	Balýk Baðýrsaðý
+72151	Premium Pazar
+72161	Sezgi Camý
+72199	Zafer Bileti
+72731	Sabah'ýn Maskesi
+72732	At Kuyruðu
+72733	Rüzgâr Eldiveni
+72734	Kaplumbaða Zehri
+72735	Sabah'ýn Maskesi
+73051	Moda Saç (Kýrmýzý)
+73052	Moda Saç (Açýk Renk)
+73053	Moda Saç (Mavi)
+73054	Moda Saç (Kahverengi)
+73055	Saç Bandý (Kahverengi)
+73056	Saç Bandý (Sarý)
+73057	Saç Bandý (Mavi)
+73058	Saç Bandý (Yeþil)
+73059	Saç (Siyah)
+73060	Saç (Kýrmýzý)
+73061	Saç (Kahverengi)
+73062	Saç (Yeþil)
+73301	At Kuyruðu Saç (Kahverengi)
+73302	At Kuyruðu Saç (Yeþil)
+73303	At Kuyruðu Saç (Mavi)
+73304	At Kuyruðu Saç (Açýk Renk)
+73305	Baþörtüsü (Kýrmýzý)
+73306	Baþörtüsü (Kahverengi)
+73307	Baþörtüsü (Açýk Renk)
+73308	Baþörtüsü (Mor)
+73309	Daðýnýk Saç (Kýrmýzý)
+73310	Daðýnýk Saç (Mavi)
+73311	Daðýnýk Saç (Siyah)
+73312	Daðýnýk Saç (Sarý)
+73601	Toplu Saç (Açýk Renk)
+73602	Toplu Saç (Kahverengi)
+73603	Toplu Saç (Sarý)
+73604	Toplu Saç (Yeþil)
+73605	Uzun Saç (Beyaz)
+73606	Uzun Saç (Kýrmýzý)
+73607	Uzun Saç (Siyah)
+73608	Uzun Saç (Mor)
+73609	Uzun At Kuyruðu Saç (Beyaz)
+73610	Uzun At Kuyruðu Saç (Mavi)
+73611	Uzun At Kuyruðu Saç (Siyah)
+73612	Uzun At Kuyruðu Saç (Kahverengi)
+73801	Þýk Saç Kesimi (Kahverengi)
+73802	Þýk Saç Kesimi (Siyah)
+73803	Þýk Saç Kesimi (Mavi)
+73804	Þýk Saç Kesimi (Açýk Renk)
+73805	Uzun Saç (Kahverengi)
+73806	Uzun Saç (Siyah)
+73807	Uzun Saç (Sarý)
+73808	Uzun Saç (Mor)
+73809	Klasik Saç Modeli (Kahverengi)
+73810	Klasik Saç Modeli (Açýk Renk)
+73811	Klasik Saç Modeli (Mor)
+73812	Klasik Saç Modeli (Kýrmýzý)
+80018	Ejderha Parasý Kuponu (250 EP)
+90991	Beta: M1 Destek Büyüsü
+90992	Beta: G1 Destek Büyüsü
+90993	Beta: P Destek Büyüsü
+110000	Ham Ejderha Elmas
+110100	Ham Ejderha Elmas
+110200	Ham Ejderha Elmas
+110300	Ham Ejderha Elmas
+110400	Ham Ejderha Elmas
+111000	Yontulmuþ Ejderha Elmas
+111100	Yontulmuþ Ejderha Elmas
+111200	Yontulmuþ Ejderha Elmas
+111300	Yontulmuþ Ejderha Elmas
+111400	Yontulmuþ Ejderha Elmas
+112000	Nadir Ejderha Elmas
+112100	Nadir Ejderha Elmas
+112200	Nadir Ejderha Elmas
+112300	Nadir Ejderha Elmas
+112400	Nadir Ejderha Elmas
+113000	Antika Ejderha Elmas
+113100	Antika Ejderha Elmas
+113200	Antika Ejderha Elmas
+113300	Antika Ejderha Elmas
+113400	Antika Ejderha Elmas
+114000	Efsanevi Ejderha Elmas
+114100	Efsanevi Ejderha Elmas
+114200	Efsanevi Ejderha Elmas
+114300	Efsanevi Ejderha Elmas
+114400	Efsanevi Ejderha Elmas
+120000	Ham Ejderha Yakut
+120100	Ham Ejderha Yakut
+120200	Ham Ejderha Yakut
+120300	Ham Ejderha Yakut
+120400	Ham Ejderha Yakut
+121000	Yontulmuþ Ejderha Yakut
+121100	Yontulmuþ Ejderha Yakut
+121200	Yontulmuþ Ejderha Yakut
+121300	Yontulmuþ Ejderha Yakut
+121400	Yontulmuþ Ejderha Yakut
+122000	Nadir Ejderha Yakut
+122100	Nadir Ejderha Yakut
+122200	Nadir Ejderha Yakut
+122300	Nadir Ejderha Yakut
+122400	Nadir Ejderha Yakut
+123000	Antika Ejderha Yakut
+123100	Antika Ejderha Yakut
+123200	Antika Ejderha Yakut
+123300	Antika Ejderha Yakut
+123400	Antika Ejderha Yakut
+124000	Efsanevi Ejderha Yakut
+124100	Efsanevi Ejderha Yakut
+124200	Efsanevi Ejderha Yakut
+124300	Efsanevi Ejderha Yakut
+124400	Efsanevi Ejderha Yakut
+130000	Ham Ejderha Yeþim
+130100	Ham Ejderha Yeþim
+130200	Ham Ejderha Yeþim
+130300	Ham Ejderha Yeþim
+130400	Ham Ejderha Yeþim
+131000	Yontulmuþ Ejderha Yeþim
+131100	Yontulmuþ Ejderha Yeþim
+131200	Yontulmuþ Ejderha Yeþim
+131300	Yontulmuþ Ejderha Yeþim
+131400	Yontulmuþ Ejderha Yeþim
+132000	Nadir Ejderha Yeþim
+132100	Nadir Ejderha Yeþim
+132200	Nadir Ejderha Yeþim
+132300	Nadir Ejderha Yeþim
+132400	Nadir Ejderha Yeþim
+133000	Antika Ejderha Yeþim
+133100	Antika Ejderha Yeþim
+133200	Antika Ejderha Yeþim
+133300	Antika Ejderha Yeþim
+133400	Antika Ejderha Yeþim
+134000	Efsanevi Ejderha Yeþim
+134100	Efsanevi Ejderha Yeþim
+134200	Efsanevi Ejderha Yeþim
+134300	Efsanevi Ejderha Yeþim
+134400	Efsanevi Ejderha Yeþim
+140000	Ham Ejderha Safir
+140100	Ham Ejderha Safir
+140200	Ham Ejderha Safir
+140300	Ham Ejderha Safir
+140400	Ham Ejderha Safir
+141000	Yontulmuþ Ejderha Safir
+141100	Yontulmuþ Ejderha Safir
+141200	Yontulmuþ Ejderha Safir
+141300	Yontulmuþ Ejderha Safir
+141400	Yontulmuþ Ejderha Safir
+142000	Nadir Ejderha Safir
+142100	Nadir Ejderha Safir
+142200	Nadir Ejderha Safir
+142300	Nadir Ejderha Safir
+142400	Nadir Ejderha Safir
+143000	Antika Ejderha Safir
+143100	Antika Ejderha Safir
+143200	Antika Ejderha Safir
+143300	Antika Ejderha Safir
+143400	Antika Ejderha Safir
+144000	Efsanevi Ejderha Safir
+144100	Efsanevi Ejderha Safir
+144200	Efsanevi Ejderha Safir
+144300	Efsanevi Ejderha Safir
+144400	Efsanevi Ejderha Safir
+150000	Ham Ejderha Grenat
+150100	Ham Ejderha Grenat
+150200	Ham Ejderha Grenat
+150300	Ham Ejderha Grenat
+150400	Ham Ejderha Grenat
+151000	Yontulmuþ Ejderha Grenat
+151100	Yontulmuþ Ejderha Grenat
+151200	Yontulmuþ Ejderha Grenat
+151300	Yontulmuþ Ejderha Grenat
+151400	Yontulmuþ Ejderha Grenat
+152000	Nadir Ejderha Grenat
+152100	Nadir Ejderha Grenat
+152200	Nadir Ejderha Grenat
+152300	Nadir Ejderha Grenat
+152400	Nadir Ejderha Grenat
+153000	Antika Ejderha Grenat
+153100	Antika Ejderha Grenat
+153200	Antika Ejderha Grenat
+153300	Antika Ejderha Grenat
+153400	Antika Ejderha Grenat
+154000	Efsanevi Ejderha Grenat
+154100	Efsanevi Ejderha Grenat
+154200	Efsanevi Ejderha Grenat
+154300	Efsanevi Ejderha Grenat
+154400	Efsanevi Ejderha Grenat
+160000	Ham Ejderha Oniks
+160100	Ham Ejderha Oniks
+160200	Ham Ejderha Oniks
+160300	Ham Ejderha Oniks
+160400	Ham Ejderha Oniks
+161000	Yontulmuþ Ejderha Oniks
+161100	Yontulmuþ Ejderha Oniks
+161200	Yontulmuþ Ejderha Oniks
+161300	Yontulmuþ Ejderha Oniks
+161400	Yontulmuþ Ejderha Oniks
+162000	Nadir Ejderha Oniks
+162100	Nadir Ejderha Oniks
+162200	Nadir Ejderha Oniks
+162300	Nadir Ejderha Oniks
+162400	Nadir Ejderha Oniks
+163000	Antika Ejderha Oniks
+163100	Antika Ejderha Oniks
+163200	Antika Ejderha Oniks
+163300	Antika Ejderha Oniks
+163400	Antika Ejderha Oniks
+164000	Efsanevi Ejderha Oniks
+164100	Efsanevi Ejderha Oniks
+164200	Efsanevi Ejderha Oniks
+164300	Efsanevi Ejderha Oniks
+164400	Efsanevi Ejderha Oniks

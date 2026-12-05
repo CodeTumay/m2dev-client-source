@@ -44,6 +44,30 @@ shutil.copytree(source / "common", destination / "common", dirs_exist_ok=True,
                 ignore=shutil.ignore_patterns("locale_game_*.txt", "locale_interface_*.txt"))
 shutil.copytree(stage / "root", out / "root", dirs_exist_ok=True)
 
+target_window = out / "root/uitarget.py"
+target_source = target_window.read_bytes()
+target_lines = target_source.splitlines(keepends=True)
+target_debug = next(index for index, line in enumerate(target_lines) if b'if constInfo.IS_GAMEMASTER and vnum > 10:' in line)
+assert b'(vnum: %d)' in target_lines[target_debug + 1]
+assert target_lines[target_debug - 1].strip() == b'text = ""'
+del target_lines[target_debug - 1:target_debug + 4]
+target_window.write_bytes(b"".join(target_lines))
+
+effect_script = out / "root/localeinfo_point.py"
+effects = effect_script.read_bytes()
+newline = b"\r\n" if b"\r\n" in effects else b"\n"
+effect_anchor = b"AFFECT_DICT = {" + newline
+assert effects.count(effect_anchor) == 1
+effect_codes = (
+    b"\t# EPointTypes codes used by item_proto and not exported by the native player module.\n"
+    b"\t51: localeInfo.TOOLTIP_APPLY_ATTBONUS_ICE,  # POINT_ATTBONUS_ICE\n"
+    b"\t127: localeInfo.TOOLTIP_RAMADAN_CANDY_BONUS_EXP,  # POINT_RAMADAN_CANDY_BONUS_EXP\n"
+).replace(b"\n", newline)
+effect_script.write_bytes(effects.replace(effect_anchor, effect_anchor + effect_codes).replace(
+    b'"UNKNOWN_TYPE[%s] %s" % (affectType, affectValue)',
+    b'localeInfo.TOOLTIP_UNKNOWN_EFFECT % (affectType, affectValue)'
+))
+
 # The base login texture contains two Polish labels. Keep its frame and input fields.
 for language in ("en", "tr"):
     login_texture = destination / language / "ui/login/login.dds"

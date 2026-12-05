@@ -353,45 +353,45 @@ YES	Yes
 ZONE_MAP	Large Map
 OPTION_SALESTEXT_RANGE	Shop sign range
 OPTION_SHADOW	Shadow quality
-SHOP_NAME	Store name
-SHOP_TIMEOUT	Store duration
+SHOP_NAME	Shop name
+SHOP_TIMEOUT	Shop duration
 SHOP_CREATE	Create shop
 SHOP_CREATE_PRICE	 Cost: 
 SHOP_CREATE_DAY	 day
 SHOP_CREATE_DAYS	 days
 SHOP_CREATE_HOUR	 hour
-SHOP_CREATE_HOURS	 hour
-SHOP_CREATE_NORMAL	Just a store.
+SHOP_CREATE_HOURS	 hours
+SHOP_CREATE_NORMAL	Standard shop
 SHOP_CREATE_SELECT_OFFLINE	Offline shop: %d %s
 SHOP_CREATE_SELECT_OFFLINE_DAYS	%d days (%s)
 SHOP_CREATE_SELECT_NORMAL	Standard shop (%s)
-SHOP_CREATE_SELECT_DEFAULT	 Choose Time
-SHOP_NAME_EMPTY	 Please enter the name of the store
-SHOP_TIMEOUT_EMPTY	 Please select the duration of the store
-SHOP_WINDOW_NAME	Your stores
-SHOP_WINDOW_CREATE	Store creation
-SHOP_GET_YANG	Download Yang
+SHOP_CREATE_SELECT_DEFAULT	Select duration
+SHOP_NAME_EMPTY	Enter a shop name.
+SHOP_TIMEOUT_EMPTY	Select a shop duration.
+SHOP_WINDOW_NAME	Your shops
+SHOP_WINDOW_CREATE	Create a shop
+SHOP_GET_YANG	Withdraw Yang
 SHOP_CHANGE_NAME	Rename
 SHOP_ENTER_NEW_NAME	 Enter a new name
-SHOP_CLOSE	 Close the shop
-SHOP_CLOSE_QUEST	 Are you sure you want to close the store?"%s"?
+SHOP_CLOSE	Close shop
+SHOP_CLOSE_QUEST	Close the shop "%s"?
 SHOP_OPEN	Open shop
 SHOP_MANAGE	Manage shop
-SHOP_MANAGE_TITLE	 Manage Store
-SHOP_EDIT	 Edit
-SHOP_REMOVE_ITEM	 Delete
-SHOP_CHANGE_PRICE	Change Price
+SHOP_MANAGE_TITLE	Manage shop
+SHOP_EDIT	Edit
+SHOP_REMOVE_ITEM	Remove item
+SHOP_CHANGE_PRICE	Change price
 SHOP_EDIT_SHOP_WINDOW	Edit shop
-SHOP_EDIT_SHOP_CANCEL	 Cancel edits
+SHOP_EDIT_SHOP_CANCEL	Cancel changes
 SHOP_SELECT	 Select
-SHOP_REMOVE_ITEM_QUEST	 Are you sure you want to remove this item?
-SHOP_NOT_EARNED_YANG	The store hasn't earned any Yangs so far!
-SHOP_YANG_QUEST	 Are you sure you want to download %s from the store."%s" ?
+SHOP_REMOVE_ITEM_QUEST	Remove this item from the shop?
+SHOP_NOT_EARNED_YANG	The shop has not earned any Yang yet.
+SHOP_YANG_QUEST	Withdraw %s from the shop "%s"?
 SHOP_INFORMATION	Shop information
-SHOP_EARNED_YANG	 Earned yang: 
-SHOP_SOLD_ITEMS	 Sold items: 
-SHOP_REST_ITEMS	 Other items: 
-SHOP_TIME_TO_CLOSE	 Remains until closing: 
+SHOP_EARNED_YANG	 Yang earned: 
+SHOP_SOLD_ITEMS	 Items sold: 
+SHOP_REST_ITEMS	 Remaining items: 
+SHOP_TIME_TO_CLOSE	 Time remaining: 
 GIFT_WINDOW_NAME	Your gifts
 GIFT_PREV_PAGE	 Previous Page
 GIFT_NEXT_PAGE	 Next Page
@@ -403,20 +403,20 @@ GIFT_GET_QUEST_ALL	 Are you sure you want to pick up all the items?
 GIFT_MONEY_DESC	Your earned Yangi from the store.
 SYSTEM_MOVE_CHANNEL	Change channel
 POCKET_DEPOSIT	Item Shop Storage
-SHOP_MANAGE_TOOLTIP_REOPEN	Reopen
-SHOP_MANAGE_TOOLTIP_LOGS	History of the store
+SHOP_MANAGE_TOOLTIP_REOPEN	Reopen shop
+SHOP_MANAGE_TOOLTIP_LOGS	Shop history
 SHOP_MANAGE_TOOLTIP_EDIT_SHOP	Edit shop
 SHOP_MANAGE_TOOLTIP_FIND_SHOP	 Find a Shop
-SHOP_MANAGE_TOOLTIP_EDIT_SIGN	 Edit Name
+SHOP_MANAGE_TOOLTIP_EDIT_SIGN	Rename shop
 SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	 Close the shop
-SHOP_MANAGE_TOOLTIP_WITHDRAW	 Pay up, Yang.
-SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	 Pick up all items
+SHOP_MANAGE_TOOLTIP_WITHDRAW	Withdraw Yang
+SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	Collect all items
 SHOP_CLOSED	 Closed
-SHOP_NEAR_CLOSED	below %d  minutes
-SHOP_PREMIUM_SLOT	You can unlock these places with the Premium Store.
+SHOP_NEAR_CLOSED	Less than %d minutes left
+SHOP_PREMIUM_SLOT	Unlock these slots through the Item Shop.
 SHOP_LOCKED_SLOT	 These places will unlock the activity in the game.
-SHOP_OWNER_ONLINE	The owner of the store is online. Send PW.
-SHOP_OWNER_OFFLINE	The store owner is offline.
+SHOP_OWNER_ONLINE	The shop owner is online. Send a whisper.
+SHOP_OWNER_OFFLINE	The shop owner is offline.
 HELP_FISHING_GAME1	You control the fish using space
 HELP_FISHING_GAME2	 Fish cannot go beyond the field
 REFRESH	 Refresh
@@ -476,8 +476,8 @@ CREDENTIALS_SAVE	Save
 CREDENTIALS_LOAD	Log in
 CREDENTIALS_DELETE	Delete
 BUTTON_HOMEPAGE	Website
-CLASS_INFO_TITLE	Available professions
-CLASS_INFO_TOOLTIP	(Invade the icon with your mouse)
+CLASS_INFO_TITLE	Skill Specializations
+CLASS_INFO_TOOLTIP	(Hover over an icon)
 GAME_OPTIONS_NIGHT_TITLE	Night mode
 GAME_OPTIONS_NIGHT_0	Off
 GAME_OPTIONS_NIGHT_1	On
@@ -497,10 +497,10 @@ GAME_OPTIONS_FLOATING_TEXT	Damage numbers
 GAME_OPTIONS_FLOATING_TEXT_0	Left
 GAME_OPTIONS_FLOATING_TEXT_1	Right
 GAME_OPTIONS_FLOATING_TEXT_2	Hidden
-SHOP_HISTORY_TITLE	History of the Store
-SHOP_HISTORY_CLEAR	 Clear the story.
-SHOP_COLUMN_FIRST	 Action
-SHOP_COLUMN_SECOND	 Date
+SHOP_HISTORY_TITLE	Shop history
+SHOP_HISTORY_CLEAR	Clear history
+SHOP_COLUMN_FIRST	Action
+SHOP_COLUMN_SECOND	Date
 GAMEMASTER_WHIPSER_TITLE	You are speaking with a |cffffb514Game Master|r.
 GAMEMASTER_WHIPSER_TIP1	- Ask questions right away, no introductions.
 GAMEMASTER_WHIPSER_TIP2	- Write briefly and in detail.
@@ -521,7 +521,7 @@ CAPTCHA_TIP5	 Invalid code entry may result in
 CAPTCHA_TIP6	a permanent account block.
 SYSTEM_ESCAPE	Unstuck
 SPRINT_ONBOARDING	 Check your Sprint skill!
-SHOP_SEARCH_ATTR	 With bonus
+SHOP_SEARCH_ATTR	With bonuses
 SHOP_SEARCH	Search
 SHOP_SEARCH_TITLE	Search for items
 SHOP_SEARCH_TOOLTIP	Search for items [F5]

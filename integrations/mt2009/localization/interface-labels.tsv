@@ -156,7 +156,7 @@ SYSTEM_OPTION_GPU_TILING_3	Select CPU rendering to try the other mode.	Diğer mo
 SYSTEM_OPTION_TILING_EXIT	Restart the game to change the terrain rendering mode.	Arazi işleme modunu değiştirmek için oyunu yeniden başlat.
 GAME_PICK_MONEY	You received %s.	%s kazandın.
 PICK_MONEY_TITLE	Amount	Miktar
-SUBSCRIPTION_BENEFIT_PICKUP	Automatically collects Yang.	Yang otomatik toplanır.
+SUBSCRIPTION_BENEFIT_PICKUP	Automatically collects Yang.	Yangı otomatik toplar.
 TOOLTIP_FAST_PICKUP	Collect items from the ground 500% faster.	Yerdeki eşyaları %500 daha hızlı topla.
 PLAYER_STATS_DUNGEON	Dungeons completed	Tamamlanan zindanlar
 PLAYER_STATS_QUESTBOOK	Quest books completed	Tamamlanan görev kitapları
@@ -377,7 +377,6 @@ SUBSCRIPTION_BENEFIT_GOLD	Double the chance of Yang drops.	Yang düşme şansı 
 SUBSCRIPTION_BENEFIT_CHANNEL	Access the Premium channel.[ENTER]You can teleport your spouse to this channel.	Premium kanala erişim sağlar.[ENTER]Eşini de bu kanala ışınlayabilirsin.
 SUBSCRIPTION_BENEFIT_PASSAGE	Free access to Spider Dungeon Floor 2.	Örümcek Zindanı 2. kata ücretsiz giriş.
 SUBSCRIPTION_BENEFIT_DEPOSIT	45 extra storage slots.	Depoda 45 ek yuva.
-SUBSCRIPTION_BENEFIT_PICKUP	Automatically collects Yang.	Yangı otomatik toplar.
 SUBSCRIPTION_BENEFIT_FISH	Improves your chance of catching fish.	Balık yakalama şansını artırır.
 SUBSCRIPTION_BENEFIT_LOVE	Love Points regenerate twice as fast.	Aşk Puanı iki kat hızlı yenilenir.
 SUBSCRIPTION_BENEFIT_EMOTION	Unlocks additional emotes.	Ek ifadeleri kullanmanı sağlar.
@@ -385,3 +384,46 @@ SUBSCRIPTION_BENEFIT_SHOP	20 extra shop slots.[ENTER]List items for up to 48 hou
 SUBSCRIPTION_BENEFIT_ITEM_VIEW	Share item previews in chat.	Eşya önizlemelerini sohbette paylaşabilirsin.
 SUBSCRIPTION_BENEFIT_ONLY_SUB	Available with Premium only.	Yalnızca Premium Hesapta kullanılabilir.
 SUBSCRIPTION_BUTTON	Buy Premium	Premium Satın Al
+CLASS_INFO_TITLE	Skill Specializations	Beceri Uzmanlıkları
+CLASS_INFO_TOOLTIP	(Hover over an icon)	(Simgenin üzerine gel)
+SHOP_TITLE	Shop	Mağaza
+SHOP_NAME	Shop name	Mağaza adı
+SHOP_TIMEOUT	Shop duration	Mağaza süresi
+SHOP_CREATE_PRICE	 Cost: 	 Ücret: 
+SHOP_CREATE_DAYS	 days	 gün
+SHOP_CREATE_HOURS	 hours	 saat
+SHOP_CREATE_NORMAL	Standard shop	Normal pazar
+SHOP_CREATE_SELECT_DEFAULT	Select duration	Süre seç
+SHOP_NAME_EMPTY	Enter a shop name.	Mağaza adını gir.
+SHOP_TIMEOUT_EMPTY	Select a shop duration.	Mağaza süresini seç.
+SHOP_WINDOW_NAME	Your shops	Pazarların
+SHOP_WINDOW_CREATE	Create a shop	Pazar kur
+SHOP_GET_YANG	Withdraw Yang	Yang çek
+SHOP_CLOSE	Close shop	Pazarı kapat
+SHOP_CLOSE_QUEST	Close the shop "%s"?	"%s" adlı pazarı kapatmak istiyor musun?
+SHOP_MANAGE_TITLE	Manage shop	Pazarı yönet
+SHOP_EDIT	Edit	Düzenle
+SHOP_REMOVE_ITEM	Remove item	Eşyayı kaldır
+SHOP_CHANGE_PRICE	Change price	Fiyatı değiştir
+SHOP_EDIT_SHOP_CANCEL	Cancel changes	Değişiklikleri iptal et
+SHOP_REMOVE_ITEM_QUEST	Remove this item from the shop?	Bu eşyayı pazardan kaldırmak istiyor musun?
+SHOP_NOT_EARNED_YANG	The shop has not earned any Yang yet.	Pazar henüz Yang kazanmadı.
+SHOP_YANG_QUEST	Withdraw %s from the shop "%s"?	%s Yang, "%s" adlı pazardan çekilsin mi?
+SHOP_EARNED_YANG	 Yang earned: 	 Kazanılan Yang: 
+SHOP_SOLD_ITEMS	 Items sold: 	 Satılan eşyalar: 
+SHOP_REST_ITEMS	 Remaining items: 	 Kalan eşyalar: 
+SHOP_TIME_TO_CLOSE	 Time remaining: 	 Kalan süre: 
+SHOP_MANAGE_TOOLTIP_REOPEN	Reopen shop	Pazarı yeniden aç
+SHOP_MANAGE_TOOLTIP_LOGS	Shop history	Pazar geçmişi
+SHOP_MANAGE_TOOLTIP_EDIT_SIGN	Rename shop	Pazar adını değiştir
+SHOP_MANAGE_TOOLTIP_WITHDRAW	Withdraw Yang	Yang çek
+SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	Collect all items	Tüm eşyaları al
+SHOP_NEAR_CLOSED	Less than %d minutes left	%d dakikadan az kaldı
+SHOP_PREMIUM_SLOT	Unlock these slots through the Item Shop.	Bu yuvaları Nesne Market üzerinden açabilirsin.
+SHOP_OWNER_ONLINE	The shop owner is online. Send a whisper.	Pazar sahibi çevrimiçi. Özel mesaj gönder.
+SHOP_OWNER_OFFLINE	The shop owner is offline.	Pazar sahibi çevrimdışı.
+SHOP_HISTORY_TITLE	Shop history	Pazar geçmişi
+SHOP_HISTORY_CLEAR	Clear history	Geçmişi temizle
+SHOP_COLUMN_FIRST	Action	İşlem
+SHOP_COLUMN_SECOND	Date	Tarih
+SHOP_SEARCH_ATTR	With bonuses	Efsunlu

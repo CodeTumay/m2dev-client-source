@@ -250,7 +250,7 @@
 1307	Elit SarýKaplan Hayaleti
 1308	Elite Sarý Tiger Hayalet
 1309	Elite Sarý Tiger Hayalet
-1310	NoNAme
+1310	Sarý Kaplan Adam
 1331	Büy.AðaçKurbaðasý Askeri
 1332	Büy.AðaçKurbaðasý Lideri
 1333	Büyük Gulyabani
@@ -582,15 +582,15 @@
 7034	Buz Devi
 7035	Buz Golem
 7036	Buz Þeytaný
-7037	NoNAme
+7037	Buz Balinasý
 7038	Buz Bug
 7039	Seol-Gu
 7040	Buz Adam
 7041	Buz Devi
 7042	Buz Golem
 7043	Buz Þeytaný
-7044	NoNAme
-7045	NoNAme
+7044	Buz Balinasý
+7045	Kar Böceði
 7046	Seol-Gu
 7047	Buz Adam
 7048	Buz Devi
@@ -607,7 +607,7 @@
 7059	Genç Akrep Adam
 7060	Akrep Archer
 7061	Yýlan Kýlýçsman
-7062	NoNAme
+7062	Yýlan Okçu
 7063	Çölü
 7064	Çöller Uçan Göz
 7065	Akrep Kral
@@ -737,17 +737,17 @@
 8613	Seçkin Örümcek Kraliçe
 8614	Dev Çöl Kaplumbaðasý
 8615	Seçkin Dev Çöl Kaplumbaðasý
-9001	Silah Satýcýsý
-9002	Zýrh Satýcýsý
+9001	Silahçý
+9002	Zýrhçý
 9003	Satýcý
-9004	Olay Yardýmcýsý
+9004	Etkinlik Yardýmcýsý
 9005	Depocu
 9006	Yaþlý Kadýn
-9007	Silah Satýcýsý
-9008	Zýrh Satýcýsý
+9007	Silahçý
+9008	Zýrhçý
 9009	Balýkçý
-9010	Genel Depocu Helen
-9011	Evlenme Tasarýmcýsý
+9010	Satýcý Helen
+9011	Düðün Organizatörü
 9012	Iþýnlayýcý
 10001	Jayang_Bölgesi 4002 8995
 10002	YounganBölgesi 4503 9050
@@ -1143,7 +1143,7 @@
 20093	Koe-Pung
 20094	Hong-Hae
 20095	Seon-Hae
-20096	Ýsimsiz NPC
+20096	Mühür Taþý
 20097	Kale Giriþi
 20098	Kale Giriþi
 20099	Kale Giriþi
@@ -1165,7 +1165,7 @@
 20116	Kýzgýn Kurt
 20117	Vahþi Kaplan
 20118	Yýrtýcý Aslan
-20119	NoNAme
+20119	Asil Kara Yaðýz Atý
 20120	Midilli
 20121	Midilli
 20122	Midilli
@@ -1175,22 +1175,22 @@
 20126	Noel Baba
 20201	Yaban Domuzu Bineði
 20202	Köpek Bineði
-20203	Binek (20203)
+20203	Ateþ Kaplaný
 20204	Aslan Bineði
 20205	Yaban Domuzu Bineði
 20206	Köpek Bineði
-20207	Binek (20207)
+20207	Ateþ Kaplaný
 20208	Aslan Bineði
 20209	Yaban Domuzu Bineði
 20210	Köpek Bineði
-20211	Binek (20211)
+20211	Ateþ Kaplaný
 20212	Aslan Bineði
-20213	Binek (20213)
-20214	Binek (20214)
-20215	Binek (20215)
-20216	Binek (20216)
-20217	Binek (20217)
-20218	Binek (20218)
+20213	Erkek Ren Geyiði
+20214	Erkek Ren Geyiði
+20215	Erkek Ren Geyiði
+20216	Diþi Ren Geyiði
+20217	Diþi Ren Geyiði
+20218	Diþi Ren Geyiði
 20219	blackpony
 20220	Noel Ren Geyiði
 20221	Zýrhlý Kutup Ayýsý
@@ -1265,7 +1265,7 @@
 20386	Isfet Stele
 20387	Destiny Lock
 20388	Dragon Gate
-20389	NoNAme
+20389	Anahtar Deliði Taþý
 20390	Taramor Gravestone
 20391	Güneþ Bitkisi
 20392	Ölü Asker
@@ -1305,11 +1305,11 @@
 30305	Safir Damarý
 33001	Kule Ýskeleti
 33002	Tarihçi
-33003	NoNAme
-33004	NoNAme
-33005	NoNAme
-33006	NoNAme
-33007	NoNAme
+33003	Aç Mahkûm
+33004	Aç Mahkûm
+33005	Aç Mahkûm
+33006	Aç Mahkûm
+33007	Aç Mahkûm
 33008	Jack Pumpkin
 34001	phoenix1
 34002	Yavru Ren Geyiði
@@ -1323,7 +1323,7 @@
 34010	Bambi
 34011	Yavru Kutup Ayýsý
 34012	Yavru Panda
-34013	
+34013	Kýzýl Haydut Komutaný Yavrusu
 34014	Altýn Kýzýl Haydut Komutaný Yavrusu
 34015	Cadýlar Bayramý Ýskelet Yavrusu
 34016	Yeþil Alevli Anka Kuþu
@@ -1332,3 +1332,93 @@
 33011	Garnet Alchemist
 33012	Smaragd Alchemist
 33013	Sapphire Alchemist
+505	Yolunu Kaybetmiþ Yabani
+681	Gök Gürültüsü
+781	Mistik Kýlýç Ustasý
+782	Chung-Hee, Hwang Muhafýzý
+1181	Dað Behemotu
+1182	Songmin, Kutup Yetisi
+1491	Chegal, Gölge Devi
+2181	Kum Tarantulasý
+2182	Çöl Emiri
+2281	Cehennem Ruh Yiyicisi
+2282	Alevli Cellat
+2316	Güçlü Kýrmýzý Aðaç Ruhu
+2317	Güçlü Kýrmýzý Söðüt Ruhu
+2381	Naara, Orman Muhafýzý
+2382	Dae-Ho, Orman Ruhu
+7501	Büyük Aðaç Etkisi
+7502	Küçük Aðaç Etkisi
+7503	Dev Etkisi
+8028	Fýsýltý Metini
+9013	Etkinlik Yardýmcýsý
+10106	Sohan Daðý Geçidi
+10107	Buz Maðarasý Geçidi
+10108	Dað Geçidi
+10109	Dað Geçidi
+20401	Yolunu Kaybetmiþ Yabani
+20402	Min-Sun
+20403	Nabira
+20404	Min-Sun
+20405	Kýzýl Orman Kökü
+20406	Samumu
+20407	Amal
+20408	Dost Maymun
+20409	Kraliyet Okçusu
+20410	Kraliyet Okçusu
+20411	Kraliyet Okçusu
+20601	Kadim Liken
+20602	Alp Gülü
+20603	Kara Nilüfer
+20604	Kör Ot
+20605	Kan Dikeni
+20606	Devedikeni
+20607	Kraliyet Tacý Otu
+20608	Rüya Yapraðý
+20609	Kehribar Yapraðý
+20610	Isýrgan Otu
+20611	Lanet Otu
+20612	Ateþ Çiçeði
+20613	Alev Mantarý
+20614	Gango Kökü
+20615	Mezar Yosunu
+20616	Grom Kaný
+20617	Mürver
+20618	Khadgar'ýn Býyýðý
+20619	Dut
+20620	Þeftali Çiçeði
+20621	Mana Dikeni
+20622	Gümüþ Dað Adaçayý
+20623	Maðara Mantarý
+20624	Tue Mantarý
+20625	Yabani Mantar
+20626	Boþluk Çiçeði
+20627	Kâbus Sarmaþýðý
+20628	Kar Çiçeði
+20629	Gece Yýldýzý
+20630	Mor Nilüfer
+20631	Ýnci Baþaklarý
+20632	Yýlan Kökü
+20633	Gümüþ Yaprak
+20634	Yýlan Çiçeði
+20635	Yýlanotu Kökü
+20636	Dikenli Yaprak
+20637	Yýldýz Tozu
+20638	Çelik Çiçeði
+20639	Boðucu Deniz Yosunu
+20640	Güneþ Otu
+20641	Trabzon Hurmasý Çiçeði
+20642	Tero Kozalaðý
+20643	Diken Kökü
+20644	Karahindiba
+20701	Ganimet Sandýðý
+20702	Ganimet Sandýðý
+20703	Ganimet Sandýðý
+20704	Ganimet Sandýðý
+20705	Ganimet Sandýðý
+20706	Ganimet Sandýðý
+20707	Ganimet Sandýðý
+20708	Ganimet Sandýðý
+20709	Ganimet Sandýðý
+20710	Ganimet Sandýðý
+20999	Test Görevlisi

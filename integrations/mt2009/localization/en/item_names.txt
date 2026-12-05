@@ -3615,7 +3615,7 @@
 30251	Malevolence Jewel
 30252	Wisdom Jewel
 30253	Loyalty Jewel
-30254	NoNAme
+30254	Heavenly Jade
 30265	Medal Piece (1)
 30266	Medal Piece (2)
 30267	Medal Piece (3)
@@ -3629,10 +3629,10 @@
 30304	Zin-Bong-In Key
 30311	Soul Crystal Key
 30312	Grimace Totem
-30315	NoNAme
-30316	NoNAme
-30317	NoNAme
-30318	NoNAme
+30315	Bread
+30316	Charity Plate
+30317	Bread Donation
+30318	Fruit of Blessing
 30319	Shrunken Head
 30320	Shrunken Head
 30321	Halloween Pumpkin
@@ -3670,67 +3670,67 @@
 30523	Jewellery Element
 30524	Flame Stone
 30525	Ice Flame Stone
-30526	NoNAme
-30527	NoNAme
-30528	NoNAme
-30529	NoNAme
-30530	NoNAme
-30531	NoNAme
-30532	NoNAme
-30533	NoNAme
-30534	NoNAme
-30535	NoNAme
-30536	NoNAme
-30537	NoNAme
-30538	NoNAme
-30539	NoNAme
-30540	NoNAme
-30541	NoNAme
-30542	NoNAme
-30543	NoNAme
-30544	NoNAme
-30545	NoNAme
-30546	NoNAme
-30547	NoNAme
-30548	NoNAme
-30549	NoNAme
+30526	Brother's Keepsake
+30527	Mirine's Ornamental Sword
+30528	Copper Ring
+30529	Wooden Ring
+30530	Blue Ring
+30531	Green Ring
+30532	Red Ring
+30533	Purple Ring
+30534	Crafted Gold Ring
+30535	Crafted Silver Ring
+30536	Crafted Copper Ring
+30537	Crafted Wooden Ring
+30538	Crafted Blue Ring
+30539	Crafted Green Ring
+30540	Crafted Red Ring
+30541	Crafted Purple Ring
+30542	Plain Silver Ring
+30543	Plain Copper Ring
+30544	Plain Wooden Ring
+30545	Plain Blue Ring
+30546	Plain Green Ring
+30547	Plain Red Ring
+30548	Plain Yellow Leather Belt
+30549	Plain Dark Brown Leather Belt
 30550	Blue Belt
-30551	NoNAme
-30552	NoNAme
-30553	NoNAme
-30554	NoNAme
-30555	NoNAme
-30556	NoNAme
-30557	NoNAme
-30558	NoNAme
-30559	NoNAme
-30560	NoNAme
-30561	NoNAme
-30562	NoNAme
-30563	NoNAme
-30564	NoNAme
-30565	NoNAme
-30566	NoNAme
-30567	NoNAme
-30568	NoNAme
-30569	NoNAme
-30570	NoNAme
-30571	NoNAme
-30572	NoNAme
-30573	NoNAme
-30574	NoNAme
-30575	NoNAme
-30576	NoNAme
-30577	NoNAme
-30578	NoNAme
-30579	NoNAme
-30580	NoNAme
-30581	NoNAme
-30582	NoNAme
-30583	NoNAme
-30584	NoNAme
-30585	NoNAme
-30586	NoNAme
+30551	Plain Black Leather Belt
+30552	Plain Purple Leather Belt
+30553	Plain Green Leather Belt
+30554	Shining Orange Thread
+30555	Shining Black Thread
+30556	Shining Blue Thread
+30557	Shining Green Thread
+30558	Shining Red Thread
+30559	Shining Purple Thread
+30560	Fine Silver Loop
+30561	Fine Copper Loop
+30562	Fine Wooden Loop
+30563	Fine Blue Loop
+30564	Fine Green Loop
+30565	Fine Red Loop
+30566	Fine Purple Loop
+30567	Detailed Silver Chain
+30568	Detailed Copper Chain
+30569	Detailed Blue Chain
+30570	Detailed Green Chain
+30571	Detailed Red Chain
+30572	Detailed Purple Chain
+30573	Ornate Silver Ornament
+30574	Ornate Copper Ornament
+30575	Ornate Wooden Ornament
+30576	Ornate Blue Ornament
+30577	Ornate Green Ornament
+30578	Ornate Red Ornament
+30579	Ornate Purple Ornament
+30580	Polished Silver Ornament
+30581	Polished Copper Ornament
+30582	Polished Wooden Ornament
+30583	Polished Blue Ornament
+30584	Polished Green Ornament
+30585	Polished Red Ornament
+30586	Polished Purple Ornament
 31001	Copy of the Inscription
 31002	Old Document
 31003	Antidote
@@ -3741,21 +3741,21 @@
 31008	Heaven's Teardrop
 31009	Gnoll Letter
 31010	Red Thief Letter
-31011	NoNAme
-31012	NoNAme
+31011	Red Fragment of the Last Letter
+31012	Tigerwing Letter
 31013	Slip of Paper
-31014	NoNAme
+31014	Yak-Hwan's Letter
 31015	Captain Hooks' Letter
 31016	Lee Chung's Letter
 31017	Sealed Letter
 31018	Carapax Script
 31019	Carapax Powder
 31020	Rock Flower Root
-31021	NoNAme
+31021	Fishmen's Clay Tablet
 31022	Oin Scale
-31023	NoNAme
+31023	Sharp Arrow
 31024	Manticore Leather
-31025	NoNAme
+31025	Fishman Fin
 31026	Crustacean Armour
 31027	Fine Sand
 31028	Clay Brick
@@ -3774,35 +3774,35 @@
 31041	Fossil Earth
 31042	Triton Spear
 31043	Lemures Tablet
-31044	NoNAme
-31045	NoNAme
-31046	NoNAme
-31047	NoNAme
-31048	NoNAme
-31049	NoNAme
-31050	NoNAme
-31051	NoNAme
-31052	NoNAme
-31053	NoNAme
-31054	NoNAme
-31055	NoNAme
-31056	NoNAme
-31057	NoNAme
-31058	NoNAme
-31059	NoNAme
-31060	NoNAme
-31061	NoNAme
-31062	NoNAme
-31063	NoNAme
-31064	NoNAme
-31065	NoNAme
-31066	NoNAme
-31067	NoNAme
-31068	NoNAme
-31069	NoNAme
-31070	NoNAme
-31071	NoNAme
-31072	NoNAme
+31044	Nomads' Ground Pepper
+31045	Nomads' Chili Powder
+31046	Crustacean Claw
+31047	Village Chief's Favorite Dish
+31048	Beggar's Coin Purse
+31049	Meat Parcel
+31050	Medicine Parcel
+31051	Iron
+31052	Spirit Herb
+31053	Nomad Fur Tuft
+31054	Tigerwing Hide
+31055	Unidentified Herb
+31056	One-Eyed Demon's Claw
+31057	Giant's Horn
+31058	Boarfolk Hoof
+31059	Wraith Tribe Spirit Stone
+31060	Fishman Incense
+31061	Haunted Tree Branch
+31062	Fine Cold Iron
+31063	Rice Ball
+31064	Bulseong Herb
+31065	Tigerwing Sebum
+31066	Immortal Herb
+31067	Locked Gemstone Chest
+31068	Dragon Bone
+31069	Haunted Tree Sap
+31070	Demon Hound's Necklace
+31071	Unidentified Nameplate
+31072	Demonic Mirror
 31073	Gold Hunter's Band
 31074	Riveted Necklace
 31075	Barb Necklace
@@ -3815,14 +3815,14 @@
 31082	Magma Ring
 31083	Ring of Samael
 31084	Nimbus Tincture
-31085	NoNAme
-31086	NoNAme
-31087	NoNAme
-31088	NoNAme
-31089	NoNAme
-31090	NoNAme
+31085	Heavy Water
+31086	Powdered Bone
+31087	Fire Spirit Flame
+31088	Flame Orb
+31089	Enchanted Ice Shard
+31090	Heart of Ice Emperor Hanma
 31091	Flame King Blood
-31092	NoNAme
+31092	Ice Fiend Skin Fragment
 35000	Medicinal Herbs+
 35001	Tiger Liver+
 38001	VIP-Feature
@@ -4336,7 +4336,7 @@
 45152	Azrael's Helmet (f)
 45153	Azrael's Helmet+ (m)
 45154	Azrael's Helmet+ (f)
-45155	
+45155	Black Serpent Helmet
 45156	Pumpkin Jack Head (m)
 45157	Pumpkin Jack Head (f)
 45158	Pumpkin Jack Head+ (m)
@@ -4443,12 +4443,12 @@
 50115	Crimson Ebony Box
 50116	Weapon Exchange Token
 50117	Jewellery Box
-50118	NoNAme
-50119	NoNAme
+50118	Dragon Horn Treasure Chest
+50119	Spirit Stone Bundle
 50120	Iron Casket
 50121	Iron Box
 50122	Iron Chest
-50123	NoNAme
+50123	Ice Cream
 50124	Rotten Wooden Box
 50125	Mysterious Chest
 50126	Mysterious Chest
@@ -4494,8 +4494,8 @@
 50181	Basket with Easter Eggs
 50182	Blessing Chest
 50183	Sweets
-50184	NoNAme
-50185	NoNAme
+50184	Summoning Token Voucher (7 Days)
+50185	Summoning Token Voucher (30 Days)
 50186	Azrael's Chest
 50187	Apprentice Chest I
 50188	Apprentice Chest II
@@ -4507,9 +4507,9 @@
 50194	Master Chest II
 50195	Master Chest III
 50196	Grand Master Chest
-50197	NoNAme
-50198	NoNAme
-50199	NoNAme
+50197	Unknown Bundle
+50198	Unknown Bundle
+50199	Unknown Bundle
 50200	Bundle
 50201	Bouquet
 50202	Bouquet
@@ -4519,7 +4519,7 @@
 50216	Mulled Wine
 50249	Chest of Triumph
 50252	Cor Draconis
-50253	NoNAme
+50253	Gilded Purple Chest
 50254	Chest of Darkness
 50255	Cor Draconis (Rough)
 50256	Cor Draconis (Cut)
@@ -4969,12 +4969,12 @@
 53015	Mini-Executor Seal(gold)
 53016	Boney Seal
 53017	Jade Phoenix Seal
-53501	NoNAme
+53501	Antler Chest
 53502	Young Reindeer Chest
 53503	Ice Phoenix Cage
-53504	NoNAme
-53505	NoNAme
-53506	NoNAme
+53504	Antler Chest
+53505	Mini Azrael Chest
+53506	Golden Mini Azrael Chest
 53507	Bambi Chest
 53508	Knuud Chest
 53509	Bao Bao Chest
@@ -5178,7 +5178,7 @@
 71099	Ring of Successor
 71100	Scroll of Lore Change
 71101	Potion of Haste
-71102	NoNAme
+71102	Haste Orb+
 71103	Redistribution (VIT)
 71104	Redistribution (INT)
 71105	Redistribution (STR)
@@ -5196,7 +5196,7 @@
 71119	Tiger Seal (blue)
 71120	Lion Seal (yellow)
 71121	Lion Seal (blue)
-71122	NoNAme
+71122	Water Dragon Chamber Pass
 71123	Dragon Scales
 71124	White Lion
 71125	Wild Battle Boar Seal
@@ -5205,10 +5205,10 @@
 71128	Battle Lion Seal
 71129	Dragon Claw
 71130	Passage Ticket
-71131	NoNAme
-71132	NoNAme
-71133	NoNAme
-71134	NoNAme
+71131	Black Horse Seal
+71132	Black Horse Seal
+71133	Black Horse Seal
+71134	Black Horse Seal
 71135	Crescent Moon Ring
 71136	Lolly
 71137	Royal Tiger Seal (blue)
@@ -5228,10 +5228,10 @@
 71151	Green Magic
 71152	Green Strength
 71153	Potion of Wisdom
-71154	NoNAme
-71155	NoNAme
-71156	NoNAme
-71157	NoNAme
+71154	Dawn Potion (3h)
+71155	Wisdom Potion (3h)
+71156	Spirit Potion (3h)
+71157	Experience Potion
 71158	Hero's Medal
 71159	Milon's Chest
 71160	Athena's Chest
@@ -5292,18 +5292,18 @@
 72049	Ring of Experience
 72050	Ring of Experience
 72301	Blessing Scroll
-72302	NoNAme
-72303	NoNAme
-72304	NoNAme
-72305	NoNAme
+72302	Six Paths
+72303	Experience Ring
+72304	Blessing Orb
+72305	Hand Mirror of Vanishing
 72306	NoNAme
 72307	NoNAme
 72308	Magic Copper Ore
 72309	NoNAme
-72310	NoNAme
-72311	NoNAme
-72312	NoNAme
-72313	NoNAme
+72310	Book of Youth
+72311	Dragon God's Pill
+72312	Dragon God's Attack
+72313	Dragon God's Defense
 72314	NoNAme
 72501	Experience Ring (iCafe)
 72502	Thief's Glove (iCafe)
@@ -5580,7 +5580,7 @@
 90010	Foundation Stone
 90011	Trunk
 90012	Plywood
-90013	NoNAme
+90013	Button Image
 100000	Time Elixir (S)
 100001	Time Elixir (M)
 100002	Time Elixir (L)
@@ -5684,11 +5684,11 @@
 143200~143299	Antique Dragon Sapphire
 143300~143399	Antique Dragon Sapphire
 143400~143499	Antique Dragon Sapphire
-144000~144099	Legendary DragonSapphire
-144100~144199	Legendary DragonSapphire
-144200~144299	Legendary DragonSapphire
-144300~144399	Legendary DragonSapphire
-144400~144499	Legendary DragonSapphire
+144000~144099	Legendary Dragon Sapphire
+144100~144199	Legendary Dragon Sapphire
+144200~144299	Legendary Dragon Sapphire
+144300~144399	Legendary Dragon Sapphire
+144400~144499	Legendary Dragon Sapphire
 150000~150099	Rough Dragon Garnet
 150100~150199	Rough Dragon Garnet
 150200~150299	Rough Dragon Garnet
@@ -5741,3 +5741,428 @@
 164400~164499	Legendary Dragon Onyx
 71051	Bewitch Item
 71052	Bless Item
+8101	Bamboo Arrowhead
+8102	Stone Arrowhead
+8103	Iron Arrowhead
+8104	Steel Arrowhead
+8105	Silver Arrowhead
+25042	Magic Stone
+25043	Blacksmith's Handbook
+25044	War Scroll
+25045	Dragon God's Scroll
+25051	Craftsman's Guarantee (Armor)
+25052	Craftsman's Guarantee (Weapon)
+25053	Craftsman's Guarantee (Jewelry)
+25054	Craftsman's Guarantee (Weapon)
+27007	Red Potion (XL)
+27008	Blue Potion (XL)
+27798	Petrified Shrimp
+29201	Herbalist's Knife+0
+29202	Herbalist's Knife+1
+29203	Herbalist's Knife+2
+29204	Herbalist's Knife+3
+29205	Herbalist's Knife+4
+29206	Herbalist's Knife+5
+29207	Herbalist's Knife+6
+29208	Herbalist's Knife+7
+29209	Herbalist's Knife+8
+29210	Herbalist's Knife+9
+30271	Ornamental Hairpin
+30331	Cursed Wolf Fur
+30332	Cursed Bear Skin
+30333	Cursed Tiger Skin
+30341	Mushroom Soup
+30342	Strong Herbal Brew
+30343	Demon Meat
+30344	Dried Eyes
+30345	Esoteric Wood
+30346	Bear Meat
+30347	Gourou
+30348	Icy Slime
+30349	Living Tree
+30350	Monkey Claws
+30351	Monkey Tail
+30352	Orc Testicles
+30353	Pork
+30354	Red Seed
+30355	Rotten Meat
+30356	Valiant Soul
+30357	Warrior's Amulet
+30358	Warrior's Heart
+30359	Desert Sand
+30360	Magic Dust
+30361	Essence of Nature
+30362	Essence of Water
+30363	Water-Purifying Amulet
+30364	Enchanted Jewel
+30365	Emerald Marble
+30366	Parchment
+30367	Dragon Scales
+30368	Item Reinforcement Permit
+30369	Item Reinforcement Permit
+30370	Item Enchantment Permit
+30371	Devil Horns
+30372	Black Steel
+30373	Scholar's Book
+30374	Sage's Quill
+30375	Magic Ore
+30376	Wooden Key
+30377	Demonic Key
+30378	Crafting Materials
+30379	Smelted Ore
+30380	Lockpick
+35002	Unknown Medicine
+35003	Tiger Stone
+35004	Wanted Notice
+35005	Craftsmen's Chronicle
+35006	Red Forest Root
+35007	Flame of the Damned
+50097	Giant Tree Chest
+50098	Chegal's Chest
+50217	Chest of Sands
+50218	Soldier's Chest
+50290	Skill Book
+50291	Skill Book
+50292	Skill Book
+50293	Skill Book
+50294	Skill Book
+50295	Skill Book
+50296	Skill Book
+50297	Skill Book
+50451	Arrow Shower Manual
+50733	Amber Petal
+50734	Pearl Panicles
+50735	Snake Root
+50736	Cave Mushroom
+50911	Purple Potion Recipe
+50912	Green Potion Recipe
+50913	Orange Brew Recipe
+50914	Yellow Brew Recipe
+50915	Cyan Brew Recipe
+50916	Blue Brew Recipe
+50917	Green Brew Recipe
+50918	Platinum Brew Recipe
+50919	Pink Brew Recipe
+50920	Red Brew Recipe
+50921	Purple Brew Recipe
+50922	Crimson Brew Recipe
+50923	Gray Brew Recipe
+50924	Spell Potion Recipe
+50925	Durability Potion Recipe
+50926	HP Regeneration Potion Recipe
+50927	SP Regeneration Potion Recipe
+50928	Slayer's Potion Recipe
+50929	Runner's Potion Recipe
+50930	Wisdom Potion Recipe
+50931	Immunity Potion Recipe
+50932	Genius Potion Recipe
+50933	Determination Potion Recipe
+50934	Stagnation Potion Recipe
+50935	Quick Analysis Potion Recipe
+50936	Power Potion Recipe
+50937	Dragon Scale Potion Recipe
+50938	Red Potion (XL) Recipe
+50939	Blue Potion (XL) Recipe
+50940	Sun Elixir (S) Recipe
+50941	Moon Elixir (S) Recipe
+50942	Brown Brew Recipe
+50943	Beige Brew Recipe
+50944	Sun Elixir (M) Recipe
+50945	Moon Elixir (M) Recipe
+50946	Sun Elixir (L) Recipe
+50947	Moon Elixir (L) Recipe
+51700	Orange Juice
+51701	Orange Water
+51702	Orange Dew
+51705	Yellow Juice
+51706	Yellow Water
+51707	Yellow Dew
+51710	Cyan Juice
+51711	Cyan Water
+51712	Cyan Dew
+51715	Blue Juice
+51716	Blue Water
+51717	Blue Dew
+51720	Green Juice
+51721	Green Water
+51722	Green Dew
+51725	Platinum Juice
+51726	Platinum Water
+51727	Platinum Dew
+51730	Pink Juice
+51731	Pink Water
+51732	Pink Dew
+51735	Red Juice
+51736	Red Water
+51737	Red Dew
+51740	Purple Juice
+51741	Purple Water
+51742	Purple Dew
+51745	Crimson Juice
+51746	Crimson Water
+51747	Crimson Dew
+51748	Crimson Potion
+51750	Gray Juice
+51751	Gray Water
+51752	White Dew
+51753	Gray Potion
+51755	Spell Potion (M)
+51756	Spell Potion (L)
+51760	Durability Potion (M)
+51761	Durability Potion (L)
+51765	HP Regeneration Potion
+51766	SP Regeneration Potion
+51770	Slayer's Potion (S)
+51771	Slayer's Potion (M)
+51772	Slayer's Potion (L)
+51775	Runner's Potion (M)
+51776	Runner's Potion (L)
+51780	Invulnerability Potion
+51781	Immunity Potion
+51782	Genius Potion
+51783	Determination Potion
+51784	Stagnation Potion
+51785	Quick Analysis Potion
+51790	Power Potion (S)
+51791	Power Potion (M)
+51792	Power Potion (L)
+51795	Dragon Scale Potion (S)
+51796	Dragon Scale Potion (M)
+51797	Dragon Scale Potion (L)
+51798	Seungryong Brew
+51800	Brown Juice
+51801	Brown Water
+51802	Brown Dew
+51805	Beige Juice
+51806	Beige Water
+51807	Beige Dew
+51998	Private Shop Key
+51999	Premium Market Search
+52000	Shop Decoration
+70124	Blessing Marble
+70138	Bravery Cape
+71201	Exorcism Scroll
+71282	Stone Fragment Extractor
+71284	Enchant Item
+71285	Reinforce Item
+71294	Hermit's Advice
+72101	Experience Ring
+72102	Experience Ring
+72111	Thief's Gloves
+72112	Thief's Gloves
+72121	Lucky Coin
+72122	Lucky Coin
+72131	Third Hand
+72132	Third Hand
+72141	Fish Guts
+72142	Fish Guts
+72151	Premium Shop
+72161	Glass of Insight
+72199	Triumph Pass
+72731	Sabah's Mask
+72732	Horse Tail
+72733	Wind Glove
+72734	Turtle Poison
+72735	Sabah's Mask
+73051	Stylish Hair (Red)
+73052	Stylish Hair (Light)
+73053	Stylish Hair (Blue)
+73054	Stylish Hair (Brown)
+73055	Headband (Brown)
+73056	Headband (Blond)
+73057	Headband (Blue)
+73058	Headband (Green)
+73059	Hair (Black)
+73060	Hair (Red)
+73061	Hair (Brown)
+73062	Hair (Green)
+73301	Ponytail (Brown)
+73302	Ponytail (Green)
+73303	Ponytail (Blue)
+73304	Ponytail (Light)
+73305	Headscarf (Red)
+73306	Headscarf (Brown)
+73307	Headscarf (Light)
+73308	Headscarf (Purple)
+73309	Shaggy Hair (Red)
+73310	Shaggy Hair (Blue)
+73311	Shaggy Hair (Black)
+73312	Shaggy Hair (Blond)
+73601	Tied Hair (Light)
+73602	Tied Hair (Brown)
+73603	Tied Hair (Blond)
+73604	Tied Hair (Green)
+73605	Long Hair (White)
+73606	Long Hair (Red)
+73607	Long Hair (Black)
+73608	Long Hair (Purple)
+73609	Long Ponytail (White)
+73610	Long Ponytail (Blue)
+73611	Long Ponytail (Black)
+73612	Long Ponytail (Brown)
+73801	Stylish Cut (Brown)
+73802	Stylish Cut (Black)
+73803	Stylish Cut (Blue)
+73804	Stylish Cut (Light)
+73805	Long Hair (Brown)
+73806	Long Hair (Black)
+73807	Long Hair (Blond)
+73808	Long Hair (Purple)
+73809	Classic Hairstyle (Brown)
+73810	Classic Hairstyle (Light)
+73811	Classic Hairstyle (Purple)
+73812	Classic Hairstyle (Red)
+80018	Dragon Coin Voucher (250 DC)
+90991	Beta: M1 Buff
+90992	Beta: G1 Buff
+90993	Beta: Perfect Buff
+110000	Rough Dragon Diamond
+110100	Rough Dragon Diamond
+110200	Rough Dragon Diamond
+110300	Rough Dragon Diamond
+110400	Rough Dragon Diamond
+111000	Cut Dragon Diamond
+111100	Cut Dragon Diamond
+111200	Cut Dragon Diamond
+111300	Cut Dragon Diamond
+111400	Cut Dragon Diamond
+112000	Rare Dragon Diamond
+112100	Rare Dragon Diamond
+112200	Rare Dragon Diamond
+112300	Rare Dragon Diamond
+112400	Rare Dragon Diamond
+113000	Antique Dragon Diamond
+113100	Antique Dragon Diamond
+113200	Antique Dragon Diamond
+113300	Antique Dragon Diamond
+113400	Antique Dragon Diamond
+114000	Legendary Dragon Diamond
+114100	Legendary Dragon Diamond
+114200	Legendary Dragon Diamond
+114300	Legendary Dragon Diamond
+114400	Legendary Dragon Diamond
+120000	Rough Dragon Ruby
+120100	Rough Dragon Ruby
+120200	Rough Dragon Ruby
+120300	Rough Dragon Ruby
+120400	Rough Dragon Ruby
+121000	Cut Dragon Ruby
+121100	Cut Dragon Ruby
+121200	Cut Dragon Ruby
+121300	Cut Dragon Ruby
+121400	Cut Dragon Ruby
+122000	Rare Dragon Ruby
+122100	Rare Dragon Ruby
+122200	Rare Dragon Ruby
+122300	Rare Dragon Ruby
+122400	Rare Dragon Ruby
+123000	Antique Dragon Ruby
+123100	Antique Dragon Ruby
+123200	Antique Dragon Ruby
+123300	Antique Dragon Ruby
+123400	Antique Dragon Ruby
+124000	Legendary Dragon Ruby
+124100	Legendary Dragon Ruby
+124200	Legendary Dragon Ruby
+124300	Legendary Dragon Ruby
+124400	Legendary Dragon Ruby
+130000	Rough Dragon Jade
+130100	Rough Dragon Jade
+130200	Rough Dragon Jade
+130300	Rough Dragon Jade
+130400	Rough Dragon Jade
+131000	Cut Dragon Jade
+131100	Cut Dragon Jade
+131200	Cut Dragon Jade
+131300	Cut Dragon Jade
+131400	Cut Dragon Jade
+132000	Rare Dragon Jade
+132100	Rare Dragon Jade
+132200	Rare Dragon Jade
+132300	Rare Dragon Jade
+132400	Rare Dragon Jade
+133000	Antique Dragon Jade
+133100	Antique Dragon Jade
+133200	Antique Dragon Jade
+133300	Antique Dragon Jade
+133400	Antique Dragon Jade
+134000	Legendary Dragon Jade
+134100	Legendary Dragon Jade
+134200	Legendary Dragon Jade
+134300	Legendary Dragon Jade
+134400	Legendary Dragon Jade
+140000	Rough Dragon Sapphire
+140100	Rough Dragon Sapphire
+140200	Rough Dragon Sapphire
+140300	Rough Dragon Sapphire
+140400	Rough Dragon Sapphire
+141000	Cut Dragon Sapphire
+141100	Cut Dragon Sapphire
+141200	Cut Dragon Sapphire
+141300	Cut Dragon Sapphire
+141400	Cut Dragon Sapphire
+142000	Rare Dragon Sapphire
+142100	Rare Dragon Sapphire
+142200	Rare Dragon Sapphire
+142300	Rare Dragon Sapphire
+142400	Rare Dragon Sapphire
+143000	Antique Dragon Sapphire
+143100	Antique Dragon Sapphire
+143200	Antique Dragon Sapphire
+143300	Antique Dragon Sapphire
+143400	Antique Dragon Sapphire
+144000	Legendary Dragon Sapphire
+144100	Legendary Dragon Sapphire
+144200	Legendary Dragon Sapphire
+144300	Legendary Dragon Sapphire
+144400	Legendary Dragon Sapphire
+150000	Rough Dragon Garnet
+150100	Rough Dragon Garnet
+150200	Rough Dragon Garnet
+150300	Rough Dragon Garnet
+150400	Rough Dragon Garnet
+151000	Cut Dragon Garnet
+151100	Cut Dragon Garnet
+151200	Cut Dragon Garnet
+151300	Cut Dragon Garnet
+151400	Cut Dragon Garnet
+152000	Rare Dragon Garnet
+152100	Rare Dragon Garnet
+152200	Rare Dragon Garnet
+152300	Rare Dragon Garnet
+152400	Rare Dragon Garnet
+153000	Antique Dragon Garnet
+153100	Antique Dragon Garnet
+153200	Antique Dragon Garnet
+153300	Antique Dragon Garnet
+153400	Antique Dragon Garnet
+154000	Legendary Dragon Garnet
+154100	Legendary Dragon Garnet
+154200	Legendary Dragon Garnet
+154300	Legendary Dragon Garnet
+154400	Legendary Dragon Garnet
+160000	Rough Dragon Onyx
+160100	Rough Dragon Onyx
+160200	Rough Dragon Onyx
+160300	Rough Dragon Onyx
+160400	Rough Dragon Onyx
+161000	Cut Dragon Onyx
+161100	Cut Dragon Onyx
+161200	Cut Dragon Onyx
+161300	Cut Dragon Onyx
+161400	Cut Dragon Onyx
+162000	Rare Dragon Onyx
+162100	Rare Dragon Onyx
+162200	Rare Dragon Onyx
+162300	Rare Dragon Onyx
+162400	Rare Dragon Onyx
+163000	Antique Dragon Onyx
+163100	Antique Dragon Onyx
+163200	Antique Dragon Onyx
+163300	Antique Dragon Onyx
+163400	Antique Dragon Onyx
+164000	Legendary Dragon Onyx
+164100	Legendary Dragon Onyx
+164200	Legendary Dragon Onyx
+164300	Legendary Dragon Onyx
+164400	Legendary Dragon Onyx

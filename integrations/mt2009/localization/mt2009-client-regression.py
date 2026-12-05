@@ -21,6 +21,14 @@ def extract(path, name, class_body=False):
     return "\n".join(result)
 
 
+guard_target = SimpleNamespace(name=SimpleNamespace(SetText=lambda value: None))
+target_context = {}
+exec(extract("uitarget.py", "SetTargetName", class_body=True), target_context)
+for npc_name in ("Köy Gardiyanı", "Village Guard"):
+    target_context["SetTargetName"](guard_target, npc_name, 11005)
+    assert guard_target.nameString == npc_name
+    assert guard_target.nameLength == len(npc_name)
+
 for language, encoding, expected in (
     ("tr", "cp1254", "22 Yang kazandın."),
     ("en", "cp1252", "You received 22 Yang."),
@@ -28,6 +36,44 @@ for language, encoding, expected in (
     game_text = dict(line.split("\t", 2)[:2] for line in
                      (locale / language / "locale_game.txt").read_text(encoding=encoding).splitlines()
                      if "\t" in line)
+    effects = {}
+    for line in (Path(__file__).with_name("mt2009-effect-labels.tsv")).read_text(encoding="utf-8").splitlines():
+        key, english, turkish = line.split("\t")
+        effects[key] = english if language == "en" else turkish
+    mapping = dict(re.findall(r"(?m)^\s*player\.(POINT_\w+): localeInfo\.(\w+),", (root / "localeinfo_point.py").read_text(encoding="cp1250")))
+    for point, key in mapping.items():
+        assert game_text[key] == effects[key], (language, point, key)
+        fields = re.findall(r"%%|%[+\-\d.]*[dfs]", effects[key])
+        args = tuple({"d": 15, "f": 1.5, "s": "fixture"}[field[-1]] for field in fields if field != "%%")
+        if args:
+            assert effects[key] % args
+        if fields and fields[0].endswith("d") and "%+d" in effects[key]:
+            assert "+-" not in effects[key] % (-15,)
+    effects_code = (root / "localeinfo_point.py").read_text(encoding="cp1250")
+    assert "51: localeInfo.TOOLTIP_APPLY_ATTBONUS_ICE" in effects_code
+    assert "127: localeInfo.TOOLTIP_RAMADAN_CANDY_BONUS_EXP" in effects_code
+    runtime_effects = {
+        "player": SimpleNamespace(POINT_POLYMORPH=-1, POINT_LEARN_CHANCE=158),
+        "localeInfo": SimpleNamespace(**game_text),
+        "POINT_1000PCT_Tuple": (142,),
+        "AFFECT_DICT": {
+            code: (lambda value, label=game_text[key]: label % value)
+            for code, key in (
+                (51, "TOOLTIP_APPLY_ATTBONUS_ICE"),
+                (127, "TOOLTIP_RAMADAN_CANDY_BONUS_EXP"),
+                (121, "TOOLTIP_SKILL_DAMAGE_BONUS"),
+                (142, "TOOLTIP_RESIST_MONSTER_1000PCT"),
+            )
+        },
+    }
+    for function in ("Is1000PCT", "GetApplyString"):
+        exec(extract("localeinfo_point.py", function), runtime_effects)
+    render_effect = runtime_effects["GetApplyString"]
+    assert render_effect(51, 15) == game_text["TOOLTIP_APPLY_ATTBONUS_ICE"] % 15
+    assert render_effect(127, 20) == game_text["TOOLTIP_RAMADAN_CANDY_BONUS_EXP"] % 20
+    assert render_effect(121, -15) == game_text["TOOLTIP_SKILL_DAMAGE_BONUS"] % -15
+    assert render_effect(142, 15) == game_text["TOOLTIP_RESIST_MONSTER_1000PCT"] % 1.5
+    assert render_effect(203, -15) == game_text["TOOLTIP_UNKNOWN_EFFECT"] % (203, -15)
     interface = dict(line.split("\t", 2)[:2] for line in
                      (locale / language / "locale_interface.txt").read_text(encoding=encoding).splitlines()
                      if "\t" in line)
@@ -110,6 +156,14 @@ for language, encoding, expected in (
                 (locale / language / "mob_names.txt").read_text(encoding=encoding).splitlines()
                 if "\t" in line)
     assert mobs["101"] == ("Yabani Köpek" if language == "tr" else "Wild Dog")
+    assert mobs["11004"] == ("Köy Gardiyanı" if language == "tr" else "Village Guard")
+    assert mobs["11005"] == ("Savaş Sorumlusu" if language == "tr" else "Battle Officer")
+    assert tuple(mobs[key] for key in ("9001", "9002", "9003")) == (
+        ("Silahçı", "Zırhçı", "Satıcı") if language == "tr" else
+        ("Weapon Dealer", "Armour Dealer", "General Store Merchant")
+    )
+    assert interface["SHOP_GET_YANG"] == ("Yang çek" if language == "tr" else "Withdraw Yang")
+    assert interface["SHOP_YANG_QUEST"] % ("50", "fixture")
 
     env = {
         "MONETARY_UNIT0": "Yang",
