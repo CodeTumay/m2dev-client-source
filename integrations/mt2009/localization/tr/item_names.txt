@@ -1723,16 +1723,16 @@
 11697	Kara Büyü Zýrh+7
 11698	Kara Büyü Zýrh+8
 11699	Kara Büyü Zýrh+9
-11700	Gang-Ryoungng-Gab
-11701	Geuk-Hon-Gab
-11702	Ha-An-Gab
-11703	Bi-Sang-Gab
-11704	Ya-Sang-Gab
-11705	Noe-Un- Gab
-11706	Zeok-Sang-Gab
-11707	Heuk-Gui-Gab
-11708	Ma-Sin-Gab
-11709	Ma-Ryoung-Sin-Gab
+11700	Ruh Çaðýrma Zýrhý
+11701	Sura Zýrhý (Seviye 11)
+11702	Sura Zýrhý (Seviye 17)
+11703	Sura Zýrhý (Seviye 25)
+11704	Sura Zýrhý (Seviye 34)
+11705	Fýrtýna Bulutu Zýrhý
+11706	Sura Zýrhý (Seviye 51)
+11707	Kara Hayalet Zýrhý
+11708	Ýblis Tanrýsý Zýrhý
+11709	Ýblis Ruhu Tanrýsý Zýrhý
 11800	Gök Mavisi Elbise+0
 11801	Gök Mavisi Elbise+1
 11802	Gök Mavisi Elbise+2
@@ -4367,7 +4367,7 @@
 50024	Gül
 50025	Çikolata
 50026	Madeni Para
-50027	Lottery Lot
+50027	Piyango Bileti
 50028	24 Ayar Altýn Yüzük
 50029	18 Ayar Altýn Yüzük
 50030	14 Ayar Altýn Yüzük
@@ -4518,15 +4518,15 @@
 50215	Cadýlar Bayramý Sandýðý
 50216	Punç
 50249	Zafer Sandýðý
-50252	Cor Draconis
+50252	Ejderha Kalbi
 50253	Altýn Kaplamalý Mor Sandýk
 50254	Karanlýðýn Sandýðý
-50255	Cor Draconis; Ýþlenmemiþ
-50256	Cor Draconis; Yontulmuþ
-50257	Cor Draconis; Ender
-50258	Cor Draconis; Antika
-50259	Cor Draconis; Efsanevi
-50260	Cor Draconis; Ýþlenmemiþ
+50255	Ejderha Kalbi; Ýþlenmemiþ
+50256	Ejderha Kalbi; Yontulmuþ
+50257	Ejderha Kalbi; Ender
+50258	Ejderha Kalbi; Antika
+50259	Ejderha Kalbi; Efsanevi
+50260	Ejderha Kalbi; Ýþlenmemiþ
 50300	Beceri Kitabý
 50301	Sun zi Savaþ Sanatý
 50302	Wu zi Savaþ Sanatý
@@ -4695,144 +4695,144 @@
 50910	Hwal SuyuReçetesi
 51001	Enerji Parçasý
 51002	Enerji Kristali
-51501	Cor Draconis (iþlenmemiþ)
-51502	Cor Draconis (iþlenmemiþ)
-51503	Cor Draconis (normal)
-51504	Cor Draconis (soylu)
-51505	Cor Draconis (deðerli)
-51506	Cor Draconis (destansý)
-51507	Cor Draconis (yontulmuþ)
-51508	Cor Draconis (ender)
-51509	Cor Draconis (antika)
-51510	Cor Draconis (efsanevi)
-51511	Cor Diamas
-51512	Cor Rubinum
-51513	Cor Jadeit
-51514	Cor Saphirum
-51515	Cor Granatum
-51516	Cor Atrum
-51517	Cor Diamas (normal)
-51518	Cor Rubinum (normal)
-51519	Cor Jadeit (normal)
-51520	Cor Saphirum (normal)
-51521	Cor Granatum (normal)
-51522	Cor Atrum (normal)
-51523	Cor Diamas (soylu)
-51524	Cor Rubinum (soylu)
-51525	Cor Jadeit (soylu)
-51526	Cor Saphirum (soylu)
-51527	Cor Granatum (soylu)
-51528	Cor Atrum (deðerli)
-51529	Cor Diamas (deðerli)
-51530	Cor Rubinum (deðerli)
-51531	Cor Jadeit (deðerli)
-51532	Cor Saphirum (deðerli)
-51533	Cor Granatum (deðerli)
-51534	Cor Atrum (deðerli)
-51535	Cor Diamas (kusursuz)
-51536	Cor Rubinum (kusursuz)
-51537	Cor Jadeit (kusursuz)
-51538	Cor Saphirum (kusursuz)
-51539	Cor Granatum (kusursuz)
-51540	Cor Atrum (kusursuz)
-51541	Cor Draconis (kor)
-51542	Cor Diamas (kor)
-51543	Cor Rubinum (kor)
-51544	Cor Jadeit (kor)
-51545	Cor Saphirum (kor)
-51546	Cor Granatum (kor)
-51547	Cor Atrum (kor)
-51548	Cor Draconis (kusursuz)
-51549	Cor Draconis (sonsuz)
-51550	Cor Diamas (sonsuz)
-51551	Cor Rubinum (sonsuz)
-51552	Cor Jadeit (sonsuz)
-51553	Cor Saphirum (sonsuz)
-51554	Cor Granatum (sonsuz)
-51555	Cor Atrum (sonsuz)
-51556	Cor Diamas (destansý)
-51557	Cor Rubinum (destansý)
-51558	Cor Jadeit (destansý)
-51559	Cor Saphirum (destansý)
-51560	Cor Granatum (destansý)
-51561	Cor Atrum (destansý)
-51562	Cor Draconis (epik)
-51563	Cor Diamas (epik)
-51564	Cor Rubinum (epik)
-51565	Cor Jadeit (epik)
-51566	Cor Saphirum (epik)
-51567	Cor Granatum (epik)
-51568	Cor Atrum (epik)
-51569	Cor Draconis (tanrýsal)
-51570	Cor Diamas (tanrýsal)
-51571	Cor Rubinum (tanrýsal)
-51572	Cor Jadeit (tanrýsal)
-51573	Cor Saphirum (tanrýsal)
-51574	Cor Granatum (tanrýsal)
-51575	Cor Atrum (tanrýsal)
-51576	Cor Draconis+ (normal)
-51577	Cor Diamas+ (normal)
-51578	Cor Rubinum+ (normal)
-51579	Cor Jadeit+ (normal)
-51580	Cor Saphirum+ (normal)
-51581	Cor Granatum+ (normal)
-51582	Cor Atrum+ (normal)
-51583	Cor Draconis+ (soylu)
-51584	Cor Diamas+ (soylu)
-51585	Cor Rubinum+ (soylu)
-51586	Cor Jadeit+ (soylu)
-51587	Cor Saphirum+ (soylu)
-51588	Cor Granatum+ (soylu)
-51589	Cor Atrum+ (soylu)
-51590	Cor Draconis+ (deðerli)
-51591	Cor Diamas+ (deðerli)
-51592	Cor Rubinum+ (deðerli)
-51593	Cor Jadeit+ (deðerli)
-51594	Cor Saphirum+ (deðerli)
-51595	Cor Granatum+ (deðerli)
-51596	Cor Atrum+ (deðerli)
-51597	Cor Draconis+ (kusursuz)
-51598	Cor Diamas+ (kusursuz)
-51599	Cor Rubinum+ (kusursuz)
-51600	Cor Jadeit+ (kusursuz)
-51601	Cor Saphirum+ (kusursuz)
-51602	Cor Granatum+ (kusursuz)
-51603	Cor Atrum+ (kusursuz)
-51604	Cor Draconis+ (kor)
-51605	Cor Diamas+ (kor)
-51606	Cor Rubinum+ (kor)
-51607	Cor Jadeit+ (kor)
-51608	Cor Saphirum+ (kor)
-51609	Cor Granatum+ (kor)
-51610	Cor Atrum+ (kor)
-51611	Cor Draconis+ (sonsuz)
-51612	Cor Diamas+ (sonsuz)
-51613	Cor Rubinum+ (sonsuz)
-51614	Cor Jadeit+ (sonsuz)
-51615	Cor Saphirum+ (sonsuz)
-51616	Cor Granatum+ (sonsuz)
-51617	Cor Atrum+ (sonsuz)
-51618	Cor Draconis+ (destansý)
-51619	Cor Diamas+ (destansý)
-51620	Cor Rubinum+ (destansý)
-51621	Cor Jadeit+ (destansý)
-51622	Cor Saphirum+ (destansý)
-51623	Cor Granatum+ (destansý)
-51624	Cor Atrum+ (destansý)
-51625	Cor Draconis+ (epik)
-51626	Cor Diamas+ (epik)
-51627	Cor Rubinum+ (epik)
-51628	Cor Jadeit+ (epik)
-51629	Cor Saphirum+ (epik)
-51630	Cor Granatum+ (epik)
-51631	Cor Atrum+ (epik)
-51632	Cor Draconis+ (tanrýsal)
-51633	Cor Diamas+ (tanrýsal)
-51634	Cor Rubinum+ (tanrýsal)
-51635	Cor Jadeit+ (tanrýsal)
-51636	Cor Saphirum+ (tanrýsal)
-51637	Cor Granatum+ (tanrýsal)
-51638	Cor Atrum+ (tanrýsal)
+51501	Ejderha Kalbi (iþlenmemiþ)
+51502	Ejderha Kalbi (iþlenmemiþ)
+51503	Ejderha Kalbi (normal)
+51504	Ejderha Kalbi (soylu)
+51505	Ejderha Kalbi (deðerli)
+51506	Ejderha Kalbi (destansý)
+51507	Ejderha Kalbi (yontulmuþ)
+51508	Ejderha Kalbi (ender)
+51509	Ejderha Kalbi (antika)
+51510	Ejderha Kalbi (efsanevi)
+51511	Elmas Kalbi
+51512	Yakut Kalbi
+51513	Yeþim Kalbi
+51514	Safir Kalbi
+51515	Grena Kalbi
+51516	Oniks Kalbi
+51517	Elmas Kalbi (normal)
+51518	Yakut Kalbi (normal)
+51519	Yeþim Kalbi (normal)
+51520	Safir Kalbi (normal)
+51521	Grena Kalbi (normal)
+51522	Oniks Kalbi (normal)
+51523	Elmas Kalbi (soylu)
+51524	Yakut Kalbi (soylu)
+51525	Yeþim Kalbi (soylu)
+51526	Safir Kalbi (soylu)
+51527	Grena Kalbi (soylu)
+51528	Oniks Kalbi (deðerli)
+51529	Elmas Kalbi (deðerli)
+51530	Yakut Kalbi (deðerli)
+51531	Yeþim Kalbi (deðerli)
+51532	Safir Kalbi (deðerli)
+51533	Grena Kalbi (deðerli)
+51534	Oniks Kalbi (deðerli)
+51535	Elmas Kalbi (kusursuz)
+51536	Yakut Kalbi (kusursuz)
+51537	Yeþim Kalbi (kusursuz)
+51538	Safir Kalbi (kusursuz)
+51539	Grena Kalbi (kusursuz)
+51540	Oniks Kalbi (kusursuz)
+51541	Ejderha Kalbi (kor)
+51542	Elmas Kalbi (kor)
+51543	Yakut Kalbi (kor)
+51544	Yeþim Kalbi (kor)
+51545	Safir Kalbi (kor)
+51546	Grena Kalbi (kor)
+51547	Oniks Kalbi (kor)
+51548	Ejderha Kalbi (kusursuz)
+51549	Ejderha Kalbi (sonsuz)
+51550	Elmas Kalbi (sonsuz)
+51551	Yakut Kalbi (sonsuz)
+51552	Yeþim Kalbi (sonsuz)
+51553	Safir Kalbi (sonsuz)
+51554	Grena Kalbi (sonsuz)
+51555	Oniks Kalbi (sonsuz)
+51556	Elmas Kalbi (destansý)
+51557	Yakut Kalbi (destansý)
+51558	Yeþim Kalbi (destansý)
+51559	Safir Kalbi (destansý)
+51560	Grena Kalbi (destansý)
+51561	Oniks Kalbi (destansý)
+51562	Ejderha Kalbi (epik)
+51563	Elmas Kalbi (epik)
+51564	Yakut Kalbi (epik)
+51565	Yeþim Kalbi (epik)
+51566	Safir Kalbi (epik)
+51567	Grena Kalbi (epik)
+51568	Oniks Kalbi (epik)
+51569	Ejderha Kalbi (tanrýsal)
+51570	Elmas Kalbi (tanrýsal)
+51571	Yakut Kalbi (tanrýsal)
+51572	Yeþim Kalbi (tanrýsal)
+51573	Safir Kalbi (tanrýsal)
+51574	Grena Kalbi (tanrýsal)
+51575	Oniks Kalbi (tanrýsal)
+51576	Ejderha Kalbi+ (normal)
+51577	Elmas Kalbi+ (normal)
+51578	Yakut Kalbi+ (normal)
+51579	Yeþim Kalbi+ (normal)
+51580	Safir Kalbi+ (normal)
+51581	Grena Kalbi+ (normal)
+51582	Oniks Kalbi+ (normal)
+51583	Ejderha Kalbi+ (soylu)
+51584	Elmas Kalbi+ (soylu)
+51585	Yakut Kalbi+ (soylu)
+51586	Yeþim Kalbi+ (soylu)
+51587	Safir Kalbi+ (soylu)
+51588	Grena Kalbi+ (soylu)
+51589	Oniks Kalbi+ (soylu)
+51590	Ejderha Kalbi+ (deðerli)
+51591	Elmas Kalbi+ (deðerli)
+51592	Yakut Kalbi+ (deðerli)
+51593	Yeþim Kalbi+ (deðerli)
+51594	Safir Kalbi+ (deðerli)
+51595	Grena Kalbi+ (deðerli)
+51596	Oniks Kalbi+ (deðerli)
+51597	Ejderha Kalbi+ (kusursuz)
+51598	Elmas Kalbi+ (kusursuz)
+51599	Yakut Kalbi+ (kusursuz)
+51600	Yeþim Kalbi+ (kusursuz)
+51601	Safir Kalbi+ (kusursuz)
+51602	Grena Kalbi+ (kusursuz)
+51603	Oniks Kalbi+ (kusursuz)
+51604	Ejderha Kalbi+ (kor)
+51605	Elmas Kalbi+ (kor)
+51606	Yakut Kalbi+ (kor)
+51607	Yeþim Kalbi+ (kor)
+51608	Safir Kalbi+ (kor)
+51609	Grena Kalbi+ (kor)
+51610	Oniks Kalbi+ (kor)
+51611	Ejderha Kalbi+ (sonsuz)
+51612	Elmas Kalbi+ (sonsuz)
+51613	Yakut Kalbi+ (sonsuz)
+51614	Yeþim Kalbi+ (sonsuz)
+51615	Safir Kalbi+ (sonsuz)
+51616	Grena Kalbi+ (sonsuz)
+51617	Oniks Kalbi+ (sonsuz)
+51618	Ejderha Kalbi+ (destansý)
+51619	Elmas Kalbi+ (destansý)
+51620	Yakut Kalbi+ (destansý)
+51621	Yeþim Kalbi+ (destansý)
+51622	Safir Kalbi+ (destansý)
+51623	Grena Kalbi+ (destansý)
+51624	Oniks Kalbi+ (destansý)
+51625	Ejderha Kalbi+ (epik)
+51626	Elmas Kalbi+ (epik)
+51627	Yakut Kalbi+ (epik)
+51628	Yeþim Kalbi+ (epik)
+51629	Safir Kalbi+ (epik)
+51630	Grena Kalbi+ (epik)
+51631	Oniks Kalbi+ (epik)
+51632	Ejderha Kalbi+ (tanrýsal)
+51633	Elmas Kalbi+ (tanrýsal)
+51634	Yakut Kalbi+ (tanrýsal)
+51635	Yeþim Kalbi+ (tanrýsal)
+51636	Safir Kalbi+ (tanrýsal)
+51637	Grena Kalbi+ (tanrýsal)
+51638	Oniks Kalbi+ (tanrýsal)
 51639	Ejderha Kutusu
 51640	Ejderha Kutusu+
 51641	Ejderha Kutusu+ (renkli)
