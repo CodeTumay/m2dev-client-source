@@ -62,6 +62,16 @@ def game(body):
     )
 
 
+def music(body):
+    body = replace_once(body, b'METIN2THEMA = "M2BG.mp3"',
+                        b'import os\n\nMETIN2THEMA = "enter_the_east.mp3"')
+    return replace_once(
+        body,
+        b'\ttry:\n\t\tlastPlayFile=old_open("BGM/lastplay.inf", "r")\n\texcept IOError:\n\t\treturn\n\n\tfieldMusic=lastPlayFile.read()',
+        b'\ttry:\n\t\twith old_open("BGM/lastplay.inf", "r") as lastPlayFile:\n\t\t\tprevious = lastPlayFile.read().strip()\n\texcept IOError:\n\t\treturn\n\n\tif previous and os.path.basename(previous) == previous and os.path.isfile(os.path.join("BGM", previous)):\n\t\tfieldMusic = previous',
+    )
+
+
 def mitigations(body):
     marker = b"int APIENTRY WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nCmdShow)\n{"
     function = b"""static void EnableClientMitigations()
@@ -115,5 +125,6 @@ def project(body):
 edit(root / "uitooltip.py", tooltip)
 edit(root / "uiinventory.py", inventory)
 edit(root / "game.py", game)
+edit(root / "musicinfo.py", music)
 edit(native / "UserInterface.cpp", mitigations)
 edit(native / "UserInterface.vcxproj", project)
