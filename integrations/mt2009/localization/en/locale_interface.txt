@@ -14,9 +14,9 @@ CHARACTER_NORMAL_ACTION	Normal Emotion
 CHARACTER_QUEST	Missions
 CHARACTER_SKILL	Skill
 CLOSE	Close
-COMB_APPEARANCE	?Costume 1
-COMB_ATTRIBUTE	?Costume 2
-COMB_SKILLBOOK_TILE	?Exchange?Books
+COMB_APPEARANCE	 Costume 1
+COMB_ATTRIBUTE	 Costume 2
+COMB_SKILLBOOK_TILE	 Exchange Books
 COMB_TITLE	
 COSTUME_TITLE	Costumes
 COSTUME_WINDOW_TITLE	Costumes
@@ -87,7 +87,7 @@ GUILD_BUILDING_PRICE	Price
 GUILD_BUILDING_REFRESH	Refresh (F5)
 GUILD_BUILDING_STONE	Stone
 GUILD_BUILDING_TITLE	Guild House Building
-GUILD_WAR_EXIT	?Leave the?war
+GUILD_WAR_EXIT	 Leave the war
 GUILD_CRYSTAL	Crystal
 GUILD_DEPOSIT	Deposit
 GUILD_DROP_RESOURCE1	Here
@@ -115,7 +115,7 @@ GUILD_INFO_MEMBER_NUM	No. of members
 GUILD_INFO_NAME	Guild name
 GUILD_INFO_NAME_VALUE	This is a Guild Name
 GUILD_INFO_OFFER_EXP	Invest
-GUILD_INFO_WITHDRAW_GOLD	?Pay
+GUILD_INFO_WITHDRAW_GOLD	 Pay
 GUILD_INFO_REST_EXP	Needed Exp.
 GUILD_INFO_UPLOAD_MARK	Upload Sign
 GUILD_INFO_UPLOAD_SYMBOL	Upload Flag
@@ -177,7 +177,7 @@ HELP_SCREEN_CAPTURE	Save Screenshot: Print (will be saved in file "Metin2\screen
 HELP_SHOW_ALL_NAME	Display Names: Alt
 HELP_SP	Spell Points (SP)
 HELP_SYSTEM_BUTTON	System buttons
-HELP_STATS	Open the?Statistics?Window: Y
+HELP_STATS	Open the Statistics Window: Y
 INVENTORY_PAGE_BUTTON_TOOLTIP_1	1. Inventory
 INVENTORY_PAGE_BUTTON_TOOLTIP_2	2. Inventory
 INVENTORY_TITLE	Inventory
@@ -198,7 +198,7 @@ MARKET_TITLE	Load
 MARKLIST_REFRESH	Refresh
 MARKLIST_TITLE	Register Guild Sign
 MESSAGE	This is a Message
-MESSENGER_BLOCK	?Lock Player
+MESSENGER_BLOCK	 Lock Player
 MESSENGER_ADD_FRIEND	Add friend
 MESSENGER_DELETE_FRIEND	Delete friend
 MESSENGER_MOBILE	Send Text Message
@@ -214,74 +214,74 @@ MOUSEBUTTON_SKILL	Skills
 MUSICLIST_TITLE	Music Choices
 NO	No
 OK	OK
-OPTION_ALWAYS_SHOW_NAME	Name
+OPTION_ALWAYS_SHOW_NAME	Character names
 OPTION_ALWAYS_SHOW_NAME_OFF	Limited
-OPTION_ALWAYS_SHOW_NAME_GROUP	Group
+OPTION_ALWAYS_SHOW_NAME_GROUP	Party
 OPTION_ALWAYS_SHOW_NAME_ON	Always
 OPTION_BLOCK	Block
 OPTION_BLOCK_EXCHANGE	Trade
-OPTION_BLOCK_FRIEND	Friends
+OPTION_BLOCK_FRIEND	Friend
 OPTION_BLOCK_GUILD	Guild
-OPTION_BLOCK_PARTY	Group
+OPTION_BLOCK_PARTY	Party
 OPTION_BLOCK_PARTY_REQUEST	Request
 OPTION_BLOCK_WHISPER	Whisper
 OPTION_CAMERA_DISTANCE	Camera
 OPTION_CAMERA_DISTANCE_LONG	Far
-OPTION_CAMERA_DISTANCE_SHORT	Close
-OPTION_DELETE_MOBILE_BUTTON	Delete Cell Phone Number
-OPTION_EFFECT	Hit Info
-OPTION_ENV_EFFECT	?Ambient
-OPTION_ENV_EFFECT_OFF	EY
-OPTION_ENV_EFFECT_ON	WLO
+OPTION_CAMERA_DISTANCE_SHORT	Near
+OPTION_DELETE_MOBILE_BUTTON	Remove mobile number
+OPTION_EFFECT	Damage display
+OPTION_ENV_EFFECT	Environment effects
+OPTION_ENV_EFFECT_OFF	Off
+OPTION_ENV_EFFECT_ON	On
 OPTION_FOG	Fog
 OPTION_FOG_DENSE	Dense
 OPTION_FOG_LIGHT	Light
-OPTION_FOG_MIDDLE	Middle
-OPTION_INPUT_MOBILE_BUTTON	Enter Cell Phone Number
-OPTION_MOBILE	Cell Phone
-OPTION_MOB_INFO	?Info?sweat.
+OPTION_FOG_MIDDLE	Medium
+OPTION_INPUT_MOBILE_BUTTON	Enter mobile number
+OPTION_MOBILE	Mobile phone
+OPTION_MOB_INFO	Monster information
 OPTION_MOB_INFO_AGGR	Aggressive
-OPTION_MOB_INFO_LEVEL	?Level
+OPTION_MOB_INFO_LEVEL	Level
 OPTION_MUSIC	Music
 OPTION_MUSIC_CHANGE	Change
-OPTION_MUSIC_DEFAULT_THEMA	Standard Music of Metin2
-OPTION_NAME_COLOR	Name Color
-OPTION_NAME_COLOR_EMPIRE	Kingdom Color
+OPTION_MUSIC_DEFAULT_THEMA	Default music
+OPTION_NAME_COLOR	Name colors
+OPTION_NAME_COLOR_EMPIRE	Empire
 OPTION_NAME_COLOR_NORMAL	Normal
-OPTION_NIGHT_MODE	Night
-OPTION_NIGHT_MODE_OFF	EY
-OPTION_NIGHT_MODE_ON	WLO
-OPTION_PVPMODE	PvP Mode
+OPTION_NIGHT_MODE	Night mode
+OPTION_NIGHT_MODE_OFF	Off
+OPTION_NIGHT_MODE_ON	On
+OPTION_PVPMODE	PvP mode
 OPTION_PVPMODE_FREE	Free
-OPTION_PVPMODE_FREE_TOOLTIP	You are allowed to attack all players.
+OPTION_PVPMODE_FREE_TOOLTIP	You can attack all players.
 OPTION_PVPMODE_GUILD	Guild
-OPTION_PVPMODE_GUILD_TOOLTIP	You are allowed to attack all players but your Guild members.
+OPTION_PVPMODE_GUILD_TOOLTIP	You can attack players outside your guild.
 OPTION_PVPMODE_PEACE	Peace
-OPTION_PVPMODE_PEACE_TOOLTIP	You cannot attack players from your kingdom.
+OPTION_PVPMODE_PEACE_TOOLTIP	You cannot attack players from your own empire.
 OPTION_PVPMODE_REVENGE	Hostile
-OPTION_PVPMODE_REVENGE_TOOLTIP	You can only attack those who have another Ethos.
-OPTION_SALESTEXT	Shop name
+OPTION_PVPMODE_REVENGE_TOOLTIP	You can attack players with a negative rank.
+OPTION_SALESTEXT	Shop signs
 OPTION_SALESTEXT_VIEW_OFF	Hide
 OPTION_SALESTEXT_VIEW_ON	Show
-OPTION_VIEW_SHOP	Shop?View
+OPTION_VIEW_SHOP	Shops
 OPTION_VIEW_SHOP_ON	Show
 OPTION_VIEW_SHOP_FOUND	Search
 OPTION_SNOW_MODE	Snowfall
-OPTION_SNOW_MODE_OFF	EY
-OPTION_SNOW_MODE_ON	WLO
-OPTION_SNOW_TEXTURE_MODE	Snow
-OPTION_SNOW_TEXTURE_MODE_OFF	EY
-OPTION_SNOW_TEXTURE_MODE_ON	WLO
-OPTION_SOUND	Sound Effects
-OPTION_TARGET_BOARD	Target Menu
-OPTION_TARGET_BOARD_NO_VIEW	Close
+OPTION_SNOW_MODE_OFF	Off
+OPTION_SNOW_MODE_ON	On
+OPTION_SNOW_TEXTURE_MODE	Snow textures
+OPTION_SNOW_TEXTURE_MODE_OFF	Off
+OPTION_SNOW_TEXTURE_MODE_ON	On
+OPTION_SOUND	Sound effects
+OPTION_TARGET_BOARD	Target information
+OPTION_TARGET_BOARD_NO_VIEW	Hide
 OPTION_TARGET_BOARD_VIEW	Show
-OPTION_TILING	Graphic
+OPTION_TILING	Terrain rendering
 OPTION_TILING_APPLY	Apply
 OPTION_TILING_CPU	CPU
 OPTION_TILING_GPU	GPU
 OPTION_TITLE	Options
-OPTION_VIEW_CHAT	Chat Line
+OPTION_VIEW_CHAT	Chat
 OPTION_VIEW_CHAT_OFF	Hide
 OPTION_VIEW_CHAT_ON	Show
 PARTY_MEMBER_INFO_NAME	Name of the Group member
@@ -291,7 +291,7 @@ PASSWORD_DESC_3	Already changed your password?
 PASSWORD_DESC_4	If not, your password will be '000000'.
 PASSWORD_DESC_5	Change your password in storage.
 PASSWORD_TITLE	Saving Password
-PICK_MONEY_TITLE	Divide
+PICK_MONEY_TITLE	Amount
 PRIVATE_SHOP_CLOSE_BUTTON	Close shop
 PRIVATE_SHOP_NAME	Name of the shop
 PRIVATE_SHOP_TITLE	Open private shop
@@ -329,10 +329,10 @@ STEP_SELECT	Clarity grade
 STRENGTH	Strengthen
 STRENGTH_SELECT	Level
 SYSTEMOPTION_TITLE	System Options
-SYSTEM_CHANGE	Change Character
-SYSTEM_EXIT	Exit Game
+SYSTEM_CHANGE	Change character
+SYSTEM_EXIT	Exit game
 SYSTEM_HELP	Help
-SYSTEM_LOGOUT	Log Out
+SYSTEM_LOGOUT	Log out
 SYSTEM_MALL	Item Shop
 SYSTEM_OPTION	System Options
 TASKBAR_CHARACTER	Character [C/V/B/N]
@@ -351,192 +351,192 @@ WHISPER_REPORT
 WHISPER_SEND	Send
 YES	Yes
 ZONE_MAP	Large Map
-OPTION_SALESTEXT_RANGE	?Scope of?shops
-OPTION_SHADOW	?Shadow?quality
-SHOP_NAME	Store?name
-SHOP_TIMEOUT	Store?duration
-SHOP_CREATE	?Create
-SHOP_CREATE_PRICE	?Cost: 
-SHOP_CREATE_DAY	?day
-SHOP_CREATE_DAYS	?days
-SHOP_CREATE_HOUR	?hour
-SHOP_CREATE_HOURS	?hour
-SHOP_CREATE_NORMAL	Just a?store.
-SHOP_CREATE_SELECT_OFFLINE	%d  ?  %s
-SHOP_CREATE_SELECT_OFFLINE_DAYS	%d ?days of  ?  %s
-SHOP_CREATE_SELECT_NORMAL	A?simple?shop of  ?  %s
-SHOP_CREATE_SELECT_DEFAULT	?Choose Time
-SHOP_NAME_EMPTY	?Please?enter the?name of the?store
-SHOP_TIMEOUT_EMPTY	?Please select the?duration of the?store
-SHOP_WINDOW_NAME	Your?stores
-SHOP_WINDOW_CREATE	Store?creation
+OPTION_SALESTEXT_RANGE	Shop sign range
+OPTION_SHADOW	Shadow quality
+SHOP_NAME	Store name
+SHOP_TIMEOUT	Store duration
+SHOP_CREATE	 Create
+SHOP_CREATE_PRICE	 Cost: 
+SHOP_CREATE_DAY	 day
+SHOP_CREATE_DAYS	 days
+SHOP_CREATE_HOUR	 hour
+SHOP_CREATE_HOURS	 hour
+SHOP_CREATE_NORMAL	Just a store.
+SHOP_CREATE_SELECT_OFFLINE	%d  ??  %s
+SHOP_CREATE_SELECT_OFFLINE_DAYS	%d  days of  ??  %s
+SHOP_CREATE_SELECT_NORMAL	A simple shop of  ??  %s
+SHOP_CREATE_SELECT_DEFAULT	 Choose Time
+SHOP_NAME_EMPTY	 Please enter the name of the store
+SHOP_TIMEOUT_EMPTY	 Please select the duration of the store
+SHOP_WINDOW_NAME	Your stores
+SHOP_WINDOW_CREATE	Store creation
 SHOP_GET_YANG	Download Yang
 SHOP_CHANGE_NAME	Rename
-SHOP_ENTER_NEW_NAME	?Enter a new?name
-SHOP_CLOSE	?Close the?shop
-SHOP_CLOSE_QUEST	?Are you?sure you?want to?close the?store?"%s"?
+SHOP_ENTER_NEW_NAME	 Enter a new name
+SHOP_CLOSE	 Close the shop
+SHOP_CLOSE_QUEST	 Are you sure you want to close the store?"%s"?
 SHOP_OPEN	Open Store
 SHOP_MANAGE	Shop
-SHOP_MANAGE_TITLE	?Manage Store
-SHOP_EDIT	?Edit
-SHOP_REMOVE_ITEM	?Delete
-SHOP_CHANGE_PRICE	Change?Price
-SHOP_EDIT_SHOP_WINDOW	?Editing Store
-SHOP_EDIT_SHOP_CANCEL	?Cancel?edits
-SHOP_SELECT	?Select
-SHOP_REMOVE_ITEM_QUEST	?Are you?sure you?want to?remove this?item?
-SHOP_NOT_EARNED_YANG	The?store?hasn't?earned?any Yangs so?far!
-SHOP_YANG_QUEST	?Are you?sure you?want to?download %s from the?store."%s" ?
+SHOP_MANAGE_TITLE	 Manage Store
+SHOP_EDIT	 Edit
+SHOP_REMOVE_ITEM	 Delete
+SHOP_CHANGE_PRICE	Change Price
+SHOP_EDIT_SHOP_WINDOW	 Editing Store
+SHOP_EDIT_SHOP_CANCEL	 Cancel edits
+SHOP_SELECT	 Select
+SHOP_REMOVE_ITEM_QUEST	 Are you sure you want to remove this item?
+SHOP_NOT_EARNED_YANG	The store hasn't earned any Yangs so far!
+SHOP_YANG_QUEST	 Are you sure you want to download %s from the store."%s" ?
 SHOP_INFORMATION	Shop Information 
-SHOP_EARNED_YANG	?Earned yang: 
-SHOP_SOLD_ITEMS	?Sold?items: 
-SHOP_REST_ITEMS	?Other?items: 
-SHOP_TIME_TO_CLOSE	?Remains?until?closing: 
-GIFT_WINDOW_NAME	Your?gifts
-GIFT_PREV_PAGE	?Previous Page
-GIFT_NEXT_PAGE	?Next Page
-GIFT_FROM	He?sent
-GIFT_REASON	?Reason
-GIFT_GET_ALL	?Pick up all of?them
-GIFT_GET_QUEST	?Are you?sure you?want to?pick up the?item "%s"?
-GIFT_GET_QUEST_ALL	?Are you?sure you?want to?pick up all the?items?
-GIFT_MONEY_DESC	Your?earned Yangi from the?store.
-SYSTEM_MOVE_CHANNEL	Change?Channel
-POCKET_DEPOSIT	?Deposit?ItemShop
+SHOP_EARNED_YANG	 Earned yang: 
+SHOP_SOLD_ITEMS	 Sold items: 
+SHOP_REST_ITEMS	 Other items: 
+SHOP_TIME_TO_CLOSE	 Remains until closing: 
+GIFT_WINDOW_NAME	Your gifts
+GIFT_PREV_PAGE	 Previous Page
+GIFT_NEXT_PAGE	 Next Page
+GIFT_FROM	He sent
+GIFT_REASON	 Reason
+GIFT_GET_ALL	 Pick up all of them
+GIFT_GET_QUEST	 Are you sure you want to pick up the item "%s"?
+GIFT_GET_QUEST_ALL	 Are you sure you want to pick up all the items?
+GIFT_MONEY_DESC	Your earned Yangi from the store.
+SYSTEM_MOVE_CHANNEL	Change channel
+POCKET_DEPOSIT	 Deposit ItemShop
 SHOP_MANAGE_TOOLTIP_REOPEN	Reopen
-SHOP_MANAGE_TOOLTIP_LOGS	History of the?store
-SHOP_MANAGE_TOOLTIP_EDIT_SHOP	?Edit Store
-SHOP_MANAGE_TOOLTIP_FIND_SHOP	?Find a Shop
-SHOP_MANAGE_TOOLTIP_EDIT_SIGN	?Edit?Name
-SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	?Close the?shop
-SHOP_MANAGE_TOOLTIP_WITHDRAW	?Pay up, Yang.
-SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	?Pick up all?items
-SHOP_CLOSED	?Closed
-SHOP_NEAR_CLOSED	below %d ?minutes
-SHOP_PREMIUM_SLOT	You can?unlock?these?places with the Premium Store.
-SHOP_LOCKED_SLOT	?These?places?will?unlock the?activity in the?game.
-SHOP_OWNER_ONLINE	The?owner of the?store?is online.?Send PW.
-SHOP_OWNER_OFFLINE	The?store?owner?is?offline.
-HELP_FISHING_GAME1	You?control the?fish?using?space
-HELP_FISHING_GAME2	?Fish?cannot go?beyond the?field
-REFRESH	?Refresh
-SEARCH_ITEM	Search?Object
-CRAFT_QUANTITY	?Quantity
-CRAFTING_WINDOW	?Manufacture of?objects
-CRAFT	?Create
-RULES_TITLE	?Terms of?Use
-ACCEPT_RULES	I?read the?rules and?accepted?them.
-CONFIG_TITLE	?Settings
-CONFIG_RESOLUTION	?Resolution
+SHOP_MANAGE_TOOLTIP_LOGS	History of the store
+SHOP_MANAGE_TOOLTIP_EDIT_SHOP	 Edit Store
+SHOP_MANAGE_TOOLTIP_FIND_SHOP	 Find a Shop
+SHOP_MANAGE_TOOLTIP_EDIT_SIGN	 Edit Name
+SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	 Close the shop
+SHOP_MANAGE_TOOLTIP_WITHDRAW	 Pay up, Yang.
+SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	 Pick up all items
+SHOP_CLOSED	 Closed
+SHOP_NEAR_CLOSED	below %d  minutes
+SHOP_PREMIUM_SLOT	You can unlock these places with the Premium Store.
+SHOP_LOCKED_SLOT	 These places will unlock the activity in the game.
+SHOP_OWNER_ONLINE	The owner of the store is online. Send PW.
+SHOP_OWNER_OFFLINE	The store owner is offline.
+HELP_FISHING_GAME1	You control the fish using space
+HELP_FISHING_GAME2	 Fish cannot go beyond the field
+REFRESH	 Refresh
+SEARCH_ITEM	Search Object
+CRAFT_QUANTITY	 Quantity
+CRAFTING_WINDOW	 Manufacture of objects
+CRAFT	 Create
+RULES_TITLE	 Terms of Use
+ACCEPT_RULES	I read the rules and accepted them.
+CONFIG_TITLE	Settings
+CONFIG_RESOLUTION	Resolution
 CONFIG_SOUND	Sound
-CONFIG_WINDOW	?Screen?Mode
-CONFIG_CUSTOM_RESOLUTION	Custom?Resolution
+CONFIG_WINDOW	Display mode
+CONFIG_CUSTOM_RESOLUTION	Custom resolution
 CONFIG_FONT	Font
 CONFIG_FONT_SMALL	Tahoma
 CONFIG_FONT_BIG	Arial
-CONFIG_WINDOW_WINDOWED	?Window
+CONFIG_WINDOW_WINDOWED	Windowed
 CONFIG_WINDOW_FULL	Fullscreen
-CONFIG_WINDOW_FULL_WINDOWED	Full?Window
-CONFIG_SAVE	?Save
-CONFIG_RENDER_DISTANCE	?Drawing?range
-CONFIG_RENDER_DISTANCE_LEVEL1	?Very?short
-CONFIG_RENDER_DISTANCE_LEVEL2	?Short
-CONFIG_RENDER_DISTANCE_LEVEL3	?Medium
-CONFIG_RENDER_DISTANCE_LEVEL4	?Debt
-CONFIG_RENDER_DISTANCE_LEVEL5	?Very?long
+CONFIG_WINDOW_FULL_WINDOWED	Borderless
+CONFIG_SAVE	Save
+CONFIG_RENDER_DISTANCE	View distance
+CONFIG_RENDER_DISTANCE_LEVEL1	Very near
+CONFIG_RENDER_DISTANCE_LEVEL2	Near
+CONFIG_RENDER_DISTANCE_LEVEL3	Medium
+CONFIG_RENDER_DISTANCE_LEVEL4	Far
+CONFIG_RENDER_DISTANCE_LEVEL5	Very far
 CONFIG_RENDER_DISTANCE_LEVEL6	Ultra
-CONFIG_RENDER_DISTANCE_LEVEL7	?Maximum
-CONFIG_MULTISAMPLING	?Edge?smoothing
-CONFIG_MUTLISAMPLING_LEVEL0	?Off
+CONFIG_RENDER_DISTANCE_LEVEL7	Maximum
+CONFIG_MULTISAMPLING	Anti-aliasing
+CONFIG_MUTLISAMPLING_LEVEL0	Off
 CONFIG_MUTLISAMPLING_LEVEL1	2x
 CONFIG_MUTLISAMPLING_LEVEL2	4x
 CONFIG_MUTLISAMPLING_LEVEL3	8x
-CONFIG_NEED_RESTART	?Some?changes?require?restarting the?game,?continue?
-CONFIG_SCALE_MODE	?Scale?Interface
-CONFIG_SCALE_MODE_NONE	Do?Not?Scale
-CONFIG_SCALE_MODE_YES	?Scale
-CONFIG_SHADOWS	?Shadows
-CONFIG_SHADOW_NONE	?None
-CONFIG_SHADOW_GROUND	?Area
-CONFIG_SHADOW_GROUND_AND_SOLO	Land and Player
-CONFIG_SHADOW_GROUND_ALL	Land, Player and NPC
-CONFIG_SHADOW_GROUND_ALL_HIGH	?Quality?Low
-CONFIG_SHADOW_GROUND_ALL_MAX	?Average?Quality
-CONFIG_SHADOW_GROUND_ALL_MAX_4K	High?Quality
-CONFIG_SHADOW_GROUND_ALL_MAX_8K	Ultra?Quality
-CONFIG_TEXTURE	?Textures
-CONFIG_TEXTURE_0	?Default
-CONFIG_TEXTURE_1	Old?Textures
-CONFIG_TEXTURE_2	Old?Effects
-CONFIG_TEXTURE_3	Old?Textures and?Effects
+CONFIG_NEED_RESTART	Some changes require restarting the game. Continue?
+CONFIG_SCALE_MODE	Interface scaling
+CONFIG_SCALE_MODE_NONE	Off
+CONFIG_SCALE_MODE_YES	On
+CONFIG_SHADOWS	Shadows
+CONFIG_SHADOW_NONE	Off
+CONFIG_SHADOW_GROUND	Ground only
+CONFIG_SHADOW_GROUND_AND_SOLO	Ground and player
+CONFIG_SHADOW_GROUND_ALL	Ground and all characters
+CONFIG_SHADOW_GROUND_ALL_HIGH	Low quality
+CONFIG_SHADOW_GROUND_ALL_MAX	Medium quality
+CONFIG_SHADOW_GROUND_ALL_MAX_4K	High quality
+CONFIG_SHADOW_GROUND_ALL_MAX_8K	Ultra quality
+CONFIG_TEXTURE	Textures
+CONFIG_TEXTURE_0	Default
+CONFIG_TEXTURE_1	Classic textures
+CONFIG_TEXTURE_2	Classic effects
+CONFIG_TEXTURE_3	Classic textures and effects
 CONFIG_LANGUAGE	Language
 LANGUAGE_OPTION_DEFAULT	Türkçe
 LANGUAGE_OPTION_ENGLISH	English
-CREDENTIALS_SAVE	?Save
-CREDENTIALS_LOAD	?Connect
-CREDENTIALS_DELETE	?Delete
+CREDENTIALS_SAVE	 Save
+CREDENTIALS_LOAD	 Connect
+CREDENTIALS_DELETE	 Delete
 BUTTON_HOMEPAGE	Website
-CLASS_INFO_TITLE	Available?professions
-CLASS_INFO_TOOLTIP	(Invade the?icon with your?mouse)
-GAME_OPTIONS_NIGHT_TITLE	Night?Mode
-GAME_OPTIONS_NIGHT_0	?Off
-GAME_OPTIONS_NIGHT_1	?Enabled
+CLASS_INFO_TITLE	Available professions
+CLASS_INFO_TOOLTIP	(Invade the icon with your mouse)
+GAME_OPTIONS_NIGHT_TITLE	Night mode
+GAME_OPTIONS_NIGHT_0	Off
+GAME_OPTIONS_NIGHT_1	On
 GAME_OPTIONS_NIGHT_2	Auto
-GAME_OPTIONS_NIGHT_INFO1	?Turns the?night?mode on most?maps.
-GAME_OPTIONS_NIGHT_INFO_AUTO1	The?night?will be 10:00 to?6:00.
-GAME_OPTIONS_NIGHT_INFO_AUTO2	?According to the system?clock.
-GAME_OPTIONS_QUEST_TEXT_TITLE	?Text of the?mission
-GAME_OPTIONS_QUEST_TEXT_DELAY_0	?Default
-GAME_OPTIONS_QUEST_TEXT_DELAY_1	Quick
-GAME_OPTIONS_QUEST_TEXT_DELAY_2	?Lightning.
-PLAYER_STATS_TITLE	?Statistics
+GAME_OPTIONS_NIGHT_INFO1	Enables night mode on supported maps.
+GAME_OPTIONS_NIGHT_INFO_AUTO1	Night mode is active from 22:00 to 06:00.
+GAME_OPTIONS_NIGHT_INFO_AUTO2	Uses your system clock.
+GAME_OPTIONS_QUEST_TEXT_TITLE	Quest text speed
+GAME_OPTIONS_QUEST_TEXT_DELAY_0	Default
+GAME_OPTIONS_QUEST_TEXT_DELAY_1	Fast
+GAME_OPTIONS_QUEST_TEXT_DELAY_2	Instant
+PLAYER_STATS_TITLE	 Statistics
 PLAYER_STATS_GENERAL	General
-PLAYER_STATS_CURRENT_SESSION	?Current?session
-PLAYER_STATS_RESET_SESSION	?Reset
-GAME_OPTIONS_FLOATING_TEXT	?It's about the?effect.
-GAME_OPTIONS_FLOATING_TEXT_0	On the?Left
-GAME_OPTIONS_FLOATING_TEXT_1	On the?Right
-GAME_OPTIONS_FLOATING_TEXT_2	?Hide
+PLAYER_STATS_CURRENT_SESSION	 Current session
+PLAYER_STATS_RESET_SESSION	 Reset
+GAME_OPTIONS_FLOATING_TEXT	Damage numbers
+GAME_OPTIONS_FLOATING_TEXT_0	Left
+GAME_OPTIONS_FLOATING_TEXT_1	Right
+GAME_OPTIONS_FLOATING_TEXT_2	Hidden
 SHOP_HISTORY_TITLE	History of the Store
-SHOP_HISTORY_CLEAR	?Clear the?story.
-SHOP_COLUMN_FIRST	?Action
-SHOP_COLUMN_SECOND	?Date
-GAMEMASTER_WHIPSER_TITLE	You're?talking to |cffffb514Master of the Game|r.
-GAMEMASTER_WHIPSER_TIP1	-?Ask?questions?right?away, no?introductions.
-GAMEMASTER_WHIPSER_TIP2	-?Write?briefly and in?detail.
-GAMEMASTER_WHIPSER_TIP3	-?Wait?patiently for your?answer.
-ATTRIBUTE_LIST_TITLE	?Character?bonuses
-POTION_RECHARGE_TITLE	?Loading of the?potion
-POTION_RECHARGE_BUTTON_TOOLTIP	?Charge the?potion
-OPTION_SHOW_DAMAGE_TARGET	?Objective
-MAINTENANCE_DIALOG_TITLE	?Maintenance work
-MAINTENANCE_DIALOG_INFO1	A?interruption in?access to?services?has?been?planned.
-MAINTENANCE_DIALOG_INFO2	We?apologize for?any?inconvenience.
-CAPTCHA_REQUEST_NEW_IMAGE	?Request new?code (max 2?times)
-CAPTCHA_TIP1	|cfff58742?Attention!|r Security check!
-CAPTCHA_TIP2	Game Master?requires?verification by?typing
-CAPTCHA_TIP3	Captch?code.?Please?correct?it
-CAPTCHA_TIP4	?introduction to?continue the?game.
-CAPTCHA_TIP5	?Invalid?code?entry?may?result in
-CAPTCHA_TIP6	a?permanent?account?block.
-SYSTEM_ESCAPE	Free?yourself
-SPRINT_ONBOARDING	?Check your Sprint?skill!
-SHOP_SEARCH_ATTR	?With bonus
+SHOP_HISTORY_CLEAR	 Clear the story.
+SHOP_COLUMN_FIRST	 Action
+SHOP_COLUMN_SECOND	 Date
+GAMEMASTER_WHIPSER_TITLE	You're talking to |cffffb514Master of the Game|r.
+GAMEMASTER_WHIPSER_TIP1	- Ask questions right away, no introductions.
+GAMEMASTER_WHIPSER_TIP2	- Write briefly and in detail.
+GAMEMASTER_WHIPSER_TIP3	- Wait patiently for your answer.
+ATTRIBUTE_LIST_TITLE	 Character bonuses
+POTION_RECHARGE_TITLE	 Loading of the potion
+POTION_RECHARGE_BUTTON_TOOLTIP	 Charge the potion
+OPTION_SHOW_DAMAGE_TARGET	Target
+MAINTENANCE_DIALOG_TITLE	 Maintenance work
+MAINTENANCE_DIALOG_INFO1	A interruption in access to services has been planned.
+MAINTENANCE_DIALOG_INFO2	We apologize for any inconvenience.
+CAPTCHA_REQUEST_NEW_IMAGE	 Request new code (max 2 times)
+CAPTCHA_TIP1	|cfff58742 Attention!|r Security check!
+CAPTCHA_TIP2	Game Master requires verification by typing
+CAPTCHA_TIP3	Captch code. Please correct it
+CAPTCHA_TIP4	 introduction to continue the game.
+CAPTCHA_TIP5	 Invalid code entry may result in
+CAPTCHA_TIP6	a permanent account block.
+SYSTEM_ESCAPE	Unstuck
+SPRINT_ONBOARDING	 Check your Sprint skill!
+SHOP_SEARCH_ATTR	 With bonus
 SHOP_SEARCH	Search
-SHOP_SEARCH_TITLE	Search for?items
-SHOP_SEARCH_TOOLTIP	Search for?items [F5]
-SHOP_SEARCH_CLEAR	?Clear
-HORSE_INVENTORY	?Horse Juki
-INVENTORY_AUTOSTACK	?Connect all?items
+SHOP_SEARCH_TITLE	Search for items
+SHOP_SEARCH_TOOLTIP	Search for items [F5]
+SHOP_SEARCH_CLEAR	 Clear
+HORSE_INVENTORY	 Horse Juki
+INVENTORY_AUTOSTACK	 Connect all items
 REPORT_PLAYER_TITLE	Report Player
-REPORT_PLAYER_REASON	?Reason for the?application:
+REPORT_PLAYER_REASON	 Reason for the application:
 REPORT_PLAYER_SUBMIT	Report
-SOCKET_EXTRACT_TITLE	?Take?out the Stone of?Souls
-SOCKET_EXTRACT_BUTTON	?Remove
+SOCKET_EXTRACT_TITLE	 Take out the Stone of Souls
+SOCKET_EXTRACT_BUTTON	 Remove
 OPTION_FOG_MODE	Fog
-OPTION_FOG_MODE_OFF	?Disable
-OPTION_FOG_MODE_ON	?Enable
-OPTION_VIEW_DISTANCE	?View?Range
+OPTION_FOG_MODE_OFF	Off
+OPTION_FOG_MODE_ON	On
+OPTION_VIEW_DISTANCE	View distance
 AERVYRON_SETTINGS	Settings
 AERVYRON_RULES	Rules
 AERVYRON_VERSION	Version

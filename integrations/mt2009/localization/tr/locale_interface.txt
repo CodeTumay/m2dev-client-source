@@ -59,7 +59,7 @@ EMPIRE_PREV	Önceki
 EMPIRE_SELECT	Seçim
 EXCHANGE_ACCEPT	Kabul
 EXCHANGE_TITLE	Ticaret
-GAMEOPTION_TITLE	Seçenekler
+GAMEOPTION_TITLE	Oyun Seçenekleri
 GAME_EXIT_OBSERVER	Ýzlemeyi Bitir
 GAME_HELP	Yardým
 GAME_QUEST	Görevler
@@ -87,7 +87,7 @@ GUILD_BUILDING_PRICE	Fiyat
 GUILD_BUILDING_REFRESH	Yenile
 GUILD_BUILDING_STONE	Taþ
 GUILD_BUILDING_TITLE	Lonca Meclis Binalarý
-GUILD_WAR_EXIT	Savaþtan vazgeçin
+GUILD_WAR_EXIT	 Savaþtan vazgeçin
 GUILD_CRYSTAL	Kristal
 GUILD_DEPOSIT	Depozit
 GUILD_DROP_RESOURCE1	Burada
@@ -115,7 +115,7 @@ GUILD_INFO_MEMBER_NUM	Üye Sayýsý
 GUILD_INFO_NAME	Lonca Ýsmi
 GUILD_INFO_NAME_VALUE	Bu bir Lonca ismi
 GUILD_INFO_OFFER_EXP	Yatýrým
-GUILD_INFO_WITHDRAW_GOLD	Pay Pay Pay
+GUILD_INFO_WITHDRAW_GOLD	 Pay
 GUILD_INFO_REST_EXP	Gereken Tecrübe
 GUILD_INFO_UPLOAD_MARK	Ýmza Yükle
 GUILD_INFO_UPLOAD_SYMBOL	Bayrak Yükle
@@ -214,74 +214,74 @@ MOUSEBUTTON_SKILL	Beceriler
 MUSICLIST_TITLE	Müzik Seçimi
 NO	Hayýr
 OK	Tamam
-OPTION_ALWAYS_SHOW_NAME	Isim
+OPTION_ALWAYS_SHOW_NAME	Karakter adlarý
 OPTION_ALWAYS_SHOW_NAME_OFF	Sýnýrlý
-OPTION_ALWAYS_SHOW_NAME_GROUP	Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup Grup
-OPTION_ALWAYS_SHOW_NAME_ON	Her Zaman
+OPTION_ALWAYS_SHOW_NAME_GROUP	Grup
+OPTION_ALWAYS_SHOW_NAME_ON	Her zaman
 OPTION_BLOCK	Engelle
 OPTION_BLOCK_EXCHANGE	Ticaret
-OPTION_BLOCK_FRIEND	Arkadaþlar
+OPTION_BLOCK_FRIEND	Arkadaþ
 OPTION_BLOCK_GUILD	Lonca
 OPTION_BLOCK_PARTY	Grup
-OPTION_BLOCK_PARTY_REQUEST	Rica
+OPTION_BLOCK_PARTY_REQUEST	Ýstek
 OPTION_BLOCK_WHISPER	Fýsýltý
 OPTION_CAMERA_DISTANCE	Kamera
-OPTION_CAMERA_DISTANCE_LONG	Uzak Mesafe
-OPTION_CAMERA_DISTANCE_SHORT	Kýsa Mesafe
-OPTION_DELETE_MOBILE_BUTTON	Cep Telefonu Numaraný Sil
-OPTION_EFFECT	Önemli Bilgiler
-OPTION_ENV_EFFECT	Çevre
-OPTION_ENV_EFFECT_OFF	Off
-OPTION_ENV_EFFECT_ON	On
+OPTION_CAMERA_DISTANCE_LONG	Uzak
+OPTION_CAMERA_DISTANCE_SHORT	Yakýn
+OPTION_DELETE_MOBILE_BUTTON	Cep numarasýný sil
+OPTION_EFFECT	Hasar gösterimi
+OPTION_ENV_EFFECT	Çevre efektleri
+OPTION_ENV_EFFECT_OFF	Kapalý
+OPTION_ENV_EFFECT_ON	Açýk
 OPTION_FOG	Sis
 OPTION_FOG_DENSE	Yoðun
 OPTION_FOG_LIGHT	Hafif
-OPTION_FOG_MIDDLE	Normal
-OPTION_INPUT_MOBILE_BUTTON	Cep Telefonu Numarasý Gir
-OPTION_MOBILE	Cep Telefonu
-OPTION_MOB_INFO	Canavar Bil.
+OPTION_FOG_MIDDLE	Orta
+OPTION_INPUT_MOBILE_BUTTON	Cep numarasý gir
+OPTION_MOBILE	Cep telefonu
+OPTION_MOB_INFO	Canavar bilgisi
 OPTION_MOB_INFO_AGGR	Saldýrgan
 OPTION_MOB_INFO_LEVEL	Seviye
 OPTION_MUSIC	Müzik
 OPTION_MUSIC_CHANGE	Deðiþtir
-OPTION_MUSIC_DEFAULT_THEMA	Metin2 Standart Müziði
-OPTION_NAME_COLOR	Renk ismi
-OPTION_NAME_COLOR_EMPIRE	Ülke Rengi
+OPTION_MUSIC_DEFAULT_THEMA	Varsayýlan müzik
+OPTION_NAME_COLOR	Ýsim renkleri
+OPTION_NAME_COLOR_EMPIRE	Bayrak
 OPTION_NAME_COLOR_NORMAL	Normal
-OPTION_NIGHT_MODE	Gece
-OPTION_NIGHT_MODE_OFF	Off
-OPTION_NIGHT_MODE_ON	On
-OPTION_PVPMODE	PvP Modu
+OPTION_NIGHT_MODE	Gece modu
+OPTION_NIGHT_MODE_OFF	Kapalý
+OPTION_NIGHT_MODE_ON	Açýk
+OPTION_PVPMODE	PvP modu
 OPTION_PVPMODE_FREE	Serbest
-OPTION_PVPMODE_FREE_TOOLTIP	Tüm oyunculara saldýrma izni var.
+OPTION_PVPMODE_FREE_TOOLTIP	Bütün oyunculara saldýrabilirsin.
 OPTION_PVPMODE_GUILD	Lonca
-OPTION_PVPMODE_GUILD_TOOLTIP	Lonca üyeleri hariç tüm oyunculara saldýrma izni var.
+OPTION_PVPMODE_GUILD_TOOLTIP	Loncanýn dýþýndaki oyunculara saldýrabilirsin.
 OPTION_PVPMODE_PEACE	Barýþ
-OPTION_PVPMODE_PEACE_TOOLTIP	Kendi krallýðýnýn oyuncularýna saldýramazsýn.
+OPTION_PVPMODE_PEACE_TOOLTIP	Kendi bayraðýndaki oyunculara saldýramazsýn.
 OPTION_PVPMODE_REVENGE	Düþman
-OPTION_PVPMODE_REVENGE_TOOLTIP	Sadece farklý ülkelerden olanlara saldýrabilirsiniz.
-OPTION_SALESTEXT	Market Ýsmi
+OPTION_PVPMODE_REVENGE_TOOLTIP	Derecesi negatif olan oyunculara saldýrabilirsin.
+OPTION_SALESTEXT	Pazar tabelalarý
 OPTION_SALESTEXT_VIEW_OFF	Gizle
 OPTION_SALESTEXT_VIEW_ON	Göster
-OPTION_VIEW_SHOP	Shop View Shop
-OPTION_VIEW_SHOP_ON	Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show Show
-OPTION_VIEW_SHOP_FOUND	Arama Arama Arama Arama Arama Arama Arama Arama
-OPTION_SNOW_MODE	Kar Yaðýþý
-OPTION_SNOW_MODE_OFF	Off
-OPTION_SNOW_MODE_ON	On
-OPTION_SNOW_TEXTURE_MODE	Kar
-OPTION_SNOW_TEXTURE_MODE_OFF	Off
-OPTION_SNOW_TEXTURE_MODE_ON	On
-OPTION_SOUND	Efektler
-OPTION_TARGET_BOARD	Hedef Tahtasý
-OPTION_TARGET_BOARD_NO_VIEW	Kapat
+OPTION_VIEW_SHOP	Pazarlar
+OPTION_VIEW_SHOP_ON	Göster
+OPTION_VIEW_SHOP_FOUND	Ara
+OPTION_SNOW_MODE	Kar yaðýþý
+OPTION_SNOW_MODE_OFF	Kapalý
+OPTION_SNOW_MODE_ON	Açýk
+OPTION_SNOW_TEXTURE_MODE	Kar dokularý
+OPTION_SNOW_TEXTURE_MODE_OFF	Kapalý
+OPTION_SNOW_TEXTURE_MODE_ON	Açýk
+OPTION_SOUND	Ses efektleri
+OPTION_TARGET_BOARD	Hedef bilgisi
+OPTION_TARGET_BOARD_NO_VIEW	Gizle
 OPTION_TARGET_BOARD_VIEW	Göster
-OPTION_TILING	Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik Grafik
-OPTION_TILING_APPLY	Baþvuru Baþvuru Baþvuru Baþvuru Baþvuru Baþvuru
-OPTION_TILING_CPU	CPU CPU CPU CPU
-OPTION_TILING_GPU	GPU GPU GPU
+OPTION_TILING	Arazi iþleme
+OPTION_TILING_APPLY	Uygula
+OPTION_TILING_CPU	CPU
+OPTION_TILING_GPU	GPU
 OPTION_TITLE	Seçenekler
-OPTION_VIEW_CHAT	Sohbet Satýrý
+OPTION_VIEW_CHAT	Sohbet
 OPTION_VIEW_CHAT_OFF	Gizle
 OPTION_VIEW_CHAT_ON	Göster
 PARTY_MEMBER_INFO_NAME	Grup Üyesinin Ýsmi
@@ -291,7 +291,7 @@ PASSWORD_DESC_3	Þifreni deðiþtirdin mi?
 PASSWORD_DESC_4	Deðiþtirmediysen þifren þudur: "000000".
 PASSWORD_DESC_5	Þifreni depoda deðiþtir.
 PASSWORD_TITLE	Þifre Kaydetme
-PICK_MONEY_TITLE	Bölmek
+PICK_MONEY_TITLE	Miktar
 PRIVATE_SHOP_CLOSE_BUTTON	Dükkaný kapat
 PRIVATE_SHOP_NAME	Dükkan ismi
 PRIVATE_SHOP_TITLE	Özel dükkan aç
@@ -329,10 +329,10 @@ STEP_SELECT	Saflýk Derecesi
 STRENGTH	Güçlendirme
 STRENGTH_SELECT	Seviye
 SYSTEMOPTION_TITLE	Sistem Seçenekleri
-SYSTEM_CHANGE	Karakter Deðiþikliði
-SYSTEM_EXIT	Oyun Sonu
+SYSTEM_CHANGE	Karakter deðiþtir
+SYSTEM_EXIT	Oyundan çýk
 SYSTEM_HELP	Yardým
-SYSTEM_LOGOUT	Çýkýþ
+SYSTEM_LOGOUT	Oturumu kapat
 SYSTEM_MALL	Nesne Market
 SYSTEM_OPTION	Sistem Seçenekleri
 TASKBAR_CHARACTER	Karakter
@@ -351,125 +351,125 @@ WHISPER_REPORT
 WHISPER_SEND	Gönder
 YES	Evet
 ZONE_MAP	Genel Görünüm Haritasý
-OPTION_SALESTEXT_RANGE	Maðazalarýn Kapsamý
-OPTION_SHADOW	Shadow kaliteli
+OPTION_SALESTEXT_RANGE	Tabela mesafesi
+OPTION_SHADOW	Gölge kalitesi
 SHOP_NAME	Store name name
 SHOP_TIMEOUT	Maðaza süresi
-SHOP_CREATE	Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create
-SHOP_CREATE_PRICE	Maliyet: 
-SHOP_CREATE_DAY	gün gün gün gün gün gün gün
-SHOP_CREATE_DAYS	günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler günler
-SHOP_CREATE_HOUR	Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat
-SHOP_CREATE_HOURS	Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat
+SHOP_CREATE	 Create
+SHOP_CREATE_PRICE	 Maliyet: 
+SHOP_CREATE_DAY	 gün
+SHOP_CREATE_DAYS	 günler
+SHOP_CREATE_HOUR	 Saat
+SHOP_CREATE_HOURS	 Saat
 SHOP_CREATE_NORMAL	Sadece bir maðaza.
-SHOP_CREATE_SELECT_OFFLINE	%d  ?  %s
-SHOP_CREATE_SELECT_OFFLINE_DAYS	%d Günler?  %s
+SHOP_CREATE_SELECT_OFFLINE	%d  ??  %s
+SHOP_CREATE_SELECT_OFFLINE_DAYS	%d  Günler?  %s
 SHOP_CREATE_SELECT_NORMAL	Basit bir dükkan mý?  %s
-SHOP_CREATE_SELECT_DEFAULT	Zaman Seçin
-SHOP_NAME_EMPTY	Lütfen maðazanýn adýný girin
-SHOP_TIMEOUT_EMPTY	Lütfen maðazanýn süresini seçin
+SHOP_CREATE_SELECT_DEFAULT	 Zaman Seçin
+SHOP_NAME_EMPTY	 Lütfen maðazanýn adýný girin
+SHOP_TIMEOUT_EMPTY	 Lütfen maðazanýn süresini seçin
 SHOP_WINDOW_NAME	Maðazalarýnýz
 SHOP_WINDOW_CREATE	Maðaza oluþturma
 SHOP_GET_YANG	Yang Download Yang Download
 SHOP_CHANGE_NAME	Rename
-SHOP_ENTER_NEW_NAME	Yeni bir isim girin
-SHOP_CLOSE	Dükkaný kapat
-SHOP_CLOSE_QUEST	Maðazayý kapatmak istediðinizden emin misiniz?”%s"?
+SHOP_ENTER_NEW_NAME	 Yeni bir isim girin
+SHOP_CLOSE	 Dükkaný kapat
+SHOP_CLOSE_QUEST	 Maðazayý kapatmak istediðinizden emin misiniz?”%s"?
 SHOP_OPEN	Open Store
-SHOP_MANAGE	Shop Shop Shop
-SHOP_MANAGE_TITLE	Planlama Maðaza
-SHOP_EDIT	Edit Edit
-SHOP_REMOVE_ITEM	Delete
+SHOP_MANAGE	Shop
+SHOP_MANAGE_TITLE	 Planlama Maðaza
+SHOP_EDIT	 Edit Edit
+SHOP_REMOVE_ITEM	Sil
 SHOP_CHANGE_PRICE	Deðiþtir Fiyat Deðiþimi
-SHOP_EDIT_SHOP_WINDOW	Editing Store
-SHOP_EDIT_SHOP_CANCEL	Ýptal düzenlemeleri
-SHOP_SELECT	Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select Select
-SHOP_REMOVE_ITEM_QUEST	Bu öðeyi kaldýrmak istediðinizden emin misiniz?
+SHOP_EDIT_SHOP_WINDOW	 Editing Store
+SHOP_EDIT_SHOP_CANCEL	 Ýptal düzenlemeleri
+SHOP_SELECT	Seç
+SHOP_REMOVE_ITEM_QUEST	 Bu öðeyi kaldýrmak istediðinizden emin misiniz?
 SHOP_NOT_EARNED_YANG	Maðaza þimdiye kadar herhangi bir Yang kazanamadý!
-SHOP_YANG_QUEST	Ýndirmek istediðinizden emin misiniz %s Maðazadan.”%s" ?
+SHOP_YANG_QUEST	 Ýndirmek istediðinizden emin misiniz %s Maðazadan.”%s" ?
 SHOP_INFORMATION	Shop Information 
-SHOP_EARNED_YANG	yang: 
-SHOP_SOLD_ITEMS	Pikya ürünleri: 
-SHOP_REST_ITEMS	Diðer öðeler: 
-SHOP_TIME_TO_CLOSE	Kapanýþa kadar kalanlar: 
+SHOP_EARNED_YANG	 yang: 
+SHOP_SOLD_ITEMS	 Pikya ürünleri: 
+SHOP_REST_ITEMS	 Diðer öðeler: 
+SHOP_TIME_TO_CLOSE	 Kapanýþa kadar kalanlar: 
 GIFT_WINDOW_NAME	Hediyeleriniz
-GIFT_PREV_PAGE	Önceki Sayfa
-GIFT_NEXT_PAGE	Sonraki Sayfa
+GIFT_PREV_PAGE	 Önceki Sayfa
+GIFT_NEXT_PAGE	 Sonraki Sayfa
 GIFT_FROM	O gönderdi
-GIFT_REASON	Sebep Sebep Sebep Sebep Sebep Sebep Sebep Sebep Sebep Sebep Sebep Sebep
-GIFT_GET_ALL	Hepsine göz atýn
-GIFT_GET_QUEST	“Kitapý almak istediðinizden emin misiniz”%s"?
-GIFT_GET_QUEST_ALL	Tüm eþyalarý almak istediðinizden emin misiniz?
+GIFT_REASON	 Sebep
+GIFT_GET_ALL	 Hepsine göz atýn
+GIFT_GET_QUEST	 “Kitapý almak istediðinizden emin misiniz”%s"?
+GIFT_GET_QUEST_ALL	 Tüm eþyalarý almak istediðinizden emin misiniz?
 GIFT_MONEY_DESC	kazandýnýz Yangi maðazadan.
 SYSTEM_MOVE_CHANNEL	Kanal deðiþtir
-POCKET_DEPOSIT	Geri bildirim
-SHOP_MANAGE_TOOLTIP_REOPEN	Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden Yeniden
+POCKET_DEPOSIT	 Geri bildirim
+SHOP_MANAGE_TOOLTIP_REOPEN	Yeniden
 SHOP_MANAGE_TOOLTIP_LOGS	Maðazanýn tarihi
-SHOP_MANAGE_TOOLTIP_EDIT_SHOP	Edit Store
-SHOP_MANAGE_TOOLTIP_FIND_SHOP	Bir Dükkan Bul
-SHOP_MANAGE_TOOLTIP_EDIT_SIGN	Ad
-SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	Dükkaný kapat
-SHOP_MANAGE_TOOLTIP_WITHDRAW	Öpün Yang.
-SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	Tüm öðeleri alýn
-SHOP_CLOSED	Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý Kapalý
-SHOP_NEAR_CLOSED	Aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda %d dakika dakika dakika dakika dakika dakika dakika dakika dakika dakika dakika dakika dakika dakika dakika dakika
+SHOP_MANAGE_TOOLTIP_EDIT_SHOP	 Edit Store
+SHOP_MANAGE_TOOLTIP_FIND_SHOP	 Bir Dükkan Bul
+SHOP_MANAGE_TOOLTIP_EDIT_SIGN	 Ad
+SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	 Dükkaný kapat
+SHOP_MANAGE_TOOLTIP_WITHDRAW	 Öpün Yang.
+SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	 Tüm öðeleri alýn
+SHOP_CLOSED	 Kapalý
+SHOP_NEAR_CLOSED	Aþaðýda %d  dakika
 SHOP_PREMIUM_SLOT	Bu yerleri Premium Store ile açabilirsiniz.
-SHOP_LOCKED_SLOT	Bu yerler oyunda aktiviteyi açacak.
+SHOP_LOCKED_SLOT	 Bu yerler oyunda aktiviteyi açacak.
 SHOP_OWNER_ONLINE	Dükkanýn sahibi online. Gönder PW.
 SHOP_OWNER_OFFLINE	Maðaza sahibi çevrimdýþý.
 HELP_FISHING_GAME1	Balýklarý uzay kullanarak kontrol edersiniz
-HELP_FISHING_GAME2	Balýk alanýn ötesine geçemez
-REFRESH	Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni Yeni
+HELP_FISHING_GAME2	 Balýk alanýn ötesine geçemez
+REFRESH	 Yeni
 SEARCH_ITEM	Arama Object
-CRAFT_QUANTITY	Sayý Sayý
-CRAFTING_WINDOW	Nesnelerin Üretilmesi
-CRAFT	Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create Create
-RULES_TITLE	Kullaným Þartlarý
+CRAFT_QUANTITY	 Sayý Sayý
+CRAFTING_WINDOW	 Nesnelerin Üretilmesi
+CRAFT	 Create
+RULES_TITLE	 Kullaným Þartlarý
 ACCEPT_RULES	Kurallarý okudum ve onlarý kabul ettim.
 CONFIG_TITLE	Ayarlar
-CONFIG_RESOLUTION	Karar
-CONFIG_SOUND	Ses Ses Ses Ses Ses Ses Ses Ses Ses Ses Ses Ses
-CONFIG_WINDOW	Ekran Modu
-CONFIG_CUSTOM_RESOLUTION	Özel Karar
-CONFIG_FONT	Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font Font
+CONFIG_RESOLUTION	Çözünürlük
+CONFIG_SOUND	Ses
+CONFIG_WINDOW	Ekran modu
+CONFIG_CUSTOM_RESOLUTION	Özel çözünürlük
+CONFIG_FONT	Yazý tipi
 CONFIG_FONT_SMALL	Tahoma
-CONFIG_FONT_BIG	Arial Arial
-CONFIG_WINDOW_WINDOWED	Pencere Pencere Pencere Pencere Pencere Pencere Pencere Pencere Pencere Pencere
-CONFIG_WINDOW_FULL	Fullscreen Full Full Full Full
-CONFIG_WINDOW_FULL_WINDOWED	Full Pencere Full Full Full Full Full
-CONFIG_SAVE	Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Kaydet Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save
-CONFIG_RENDER_DISTANCE	Çizim aralýðý
-CONFIG_RENDER_DISTANCE_LEVEL1	Çok kýsa
-CONFIG_RENDER_DISTANCE_LEVEL2	Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa
-CONFIG_RENDER_DISTANCE_LEVEL3	Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta
-CONFIG_RENDER_DISTANCE_LEVEL4	Borç Borç Borç Borç Borç
-CONFIG_RENDER_DISTANCE_LEVEL5	Çok uzun uzun uzun uzun
-CONFIG_RENDER_DISTANCE_LEVEL6	Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra Ultra
-CONFIG_RENDER_DISTANCE_LEVEL7	En fazla maksimum maksimum maksimum maksimum
-CONFIG_MULTISAMPLING	Edge pürüzsüzinging
-CONFIG_MUTLISAMPLING_LEVEL0	Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off
+CONFIG_FONT_BIG	Arial
+CONFIG_WINDOW_WINDOWED	Pencere
+CONFIG_WINDOW_FULL	Tam ekran
+CONFIG_WINDOW_FULL_WINDOWED	Pencereli tam ekran
+CONFIG_SAVE	Kaydet
+CONFIG_RENDER_DISTANCE	Görüþ mesafesi
+CONFIG_RENDER_DISTANCE_LEVEL1	Çok yakýn
+CONFIG_RENDER_DISTANCE_LEVEL2	Yakýn
+CONFIG_RENDER_DISTANCE_LEVEL3	Orta
+CONFIG_RENDER_DISTANCE_LEVEL4	Uzak
+CONFIG_RENDER_DISTANCE_LEVEL5	Çok uzak
+CONFIG_RENDER_DISTANCE_LEVEL6	Ultra
+CONFIG_RENDER_DISTANCE_LEVEL7	En uzak
+CONFIG_MULTISAMPLING	Kenar yumuþatma
+CONFIG_MUTLISAMPLING_LEVEL0	Kapalý
 CONFIG_MUTLISAMPLING_LEVEL1	2x
 CONFIG_MUTLISAMPLING_LEVEL2	4x
 CONFIG_MUTLISAMPLING_LEVEL3	8x
-CONFIG_NEED_RESTART	Bazý deðiþiklikler oyunu yeniden baþlatmalý, devam ediyor mu?
-CONFIG_SCALE_MODE	Scale Interface
-CONFIG_SCALE_MODE_NONE	Ölmüyor
-CONFIG_SCALE_MODE_YES	Ölçeði
+CONFIG_NEED_RESTART	Bazý deðiþiklikler oyunun yeniden baþlatýlmasýný gerektiriyor. Devam edilsin mi?
+CONFIG_SCALE_MODE	Arayüz ölçeði
+CONFIG_SCALE_MODE_NONE	Kapalý
+CONFIG_SCALE_MODE_YES	Açýk
 CONFIG_SHADOWS	Gölgeler
-CONFIG_SHADOW_NONE	Hiçbir þey yok
-CONFIG_SHADOW_GROUND	Alan Alan Alan Alan Alan Alan Alan Alan Alan Alan Alan Alan
-CONFIG_SHADOW_GROUND_AND_SOLO	Arazi ve Oyuncu
-CONFIG_SHADOW_GROUND_ALL	Arazi, Oyuncu ve NPC
-CONFIG_SHADOW_GROUND_ALL_HIGH	Kalite Low Low
-CONFIG_SHADOW_GROUND_ALL_MAX	Ortalama Kalite Ortalama
-CONFIG_SHADOW_GROUND_ALL_MAX_4K	Yüksek kaliteli
-CONFIG_SHADOW_GROUND_ALL_MAX_8K	Ultra Quality
-CONFIG_TEXTURE	Textures
-CONFIG_TEXTURE_0	Varsayýlan olarak sýralayýcý
-CONFIG_TEXTURE_1	Eski Textures
-CONFIG_TEXTURE_2	Eski Etkileri
-CONFIG_TEXTURE_3	Eski Metinler ve Etkileri
-CONFIG_LANGUAGE	Dili Dili Dili
+CONFIG_SHADOW_NONE	Kapalý
+CONFIG_SHADOW_GROUND	Yalnýzca zemin
+CONFIG_SHADOW_GROUND_AND_SOLO	Zemin ve oyuncu
+CONFIG_SHADOW_GROUND_ALL	Zemin ve karakterler
+CONFIG_SHADOW_GROUND_ALL_HIGH	Düþük kalite
+CONFIG_SHADOW_GROUND_ALL_MAX	Orta kalite
+CONFIG_SHADOW_GROUND_ALL_MAX_4K	Yüksek kalite
+CONFIG_SHADOW_GROUND_ALL_MAX_8K	Ultra kalite
+CONFIG_TEXTURE	Dokular
+CONFIG_TEXTURE_0	Varsayýlan
+CONFIG_TEXTURE_1	Klasik dokular
+CONFIG_TEXTURE_2	Klasik efektler
+CONFIG_TEXTURE_3	Klasik doku ve efektler
+CONFIG_LANGUAGE	Dil
 LANGUAGE_OPTION_DEFAULT	Türkçe
 LANGUAGE_OPTION_ENGLISH	English
 CREDENTIALS_SAVE	Kaydet
@@ -478,61 +478,61 @@ CREDENTIALS_DELETE	Sil
 BUTTON_HOMEPAGE	Web sitesi
 CLASS_INFO_TITLE	Mevcut meslekler
 CLASS_INFO_TOOLTIP	(Invade the icon with your fare)
-GAME_OPTIONS_NIGHT_TITLE	Gece Modu
-GAME_OPTIONS_NIGHT_0	Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off Off
-GAME_OPTIONS_NIGHT_1	Enabled
-GAME_OPTIONS_NIGHT_2	Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto Auto
-GAME_OPTIONS_NIGHT_INFO1	Gece modunu çoðu haritada döndürür.
-GAME_OPTIONS_NIGHT_INFO_AUTO1	Gece saat 10:00 ila 6:00 olacak.
-GAME_OPTIONS_NIGHT_INFO_AUTO2	Sistem saatine göre.
-GAME_OPTIONS_QUEST_TEXT_TITLE	Görevin Metinleri
-GAME_OPTIONS_QUEST_TEXT_DELAY_0	Varsayýlan olarak sýralayýcý
-GAME_OPTIONS_QUEST_TEXT_DELAY_1	Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý Hýzlý
-GAME_OPTIONS_QUEST_TEXT_DELAY_2	Yýldýrým.
-PLAYER_STATS_TITLE	Ýstatistik Ýstatistikler
-PLAYER_STATS_GENERAL	Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel
-PLAYER_STATS_CURRENT_SESSION	Þimdiki oturum
-PLAYER_STATS_RESET_SESSION	reset
-GAME_OPTIONS_FLOATING_TEXT	Bu etki hakkýnda.
-GAME_OPTIONS_FLOATING_TEXT_0	Sol tarafta
-GAME_OPTIONS_FLOATING_TEXT_1	Saðda
-GAME_OPTIONS_FLOATING_TEXT_2	Gizle Gizle Gizle Gizle Gizle
+GAME_OPTIONS_NIGHT_TITLE	Gece modu
+GAME_OPTIONS_NIGHT_0	Kapalý
+GAME_OPTIONS_NIGHT_1	Açýk
+GAME_OPTIONS_NIGHT_2	Otomatik
+GAME_OPTIONS_NIGHT_INFO1	Desteklenen haritalarda gece görünümünü açar.
+GAME_OPTIONS_NIGHT_INFO_AUTO1	Gece modu 22.00 ile 06.00 arasýnda açýktýr.
+GAME_OPTIONS_NIGHT_INFO_AUTO2	Bilgisayarýnýn saatini kullanýr.
+GAME_OPTIONS_QUEST_TEXT_TITLE	Görev metni hýzý
+GAME_OPTIONS_QUEST_TEXT_DELAY_0	Varsayýlan
+GAME_OPTIONS_QUEST_TEXT_DELAY_1	Hýzlý
+GAME_OPTIONS_QUEST_TEXT_DELAY_2	Anýnda
+PLAYER_STATS_TITLE	 Ýstatistik Ýstatistikler
+PLAYER_STATS_GENERAL	Genel
+PLAYER_STATS_CURRENT_SESSION	 Þimdiki oturum
+PLAYER_STATS_RESET_SESSION	 reset
+GAME_OPTIONS_FLOATING_TEXT	Hasar sayýlarý
+GAME_OPTIONS_FLOATING_TEXT_0	Sol
+GAME_OPTIONS_FLOATING_TEXT_1	Sað
+GAME_OPTIONS_FLOATING_TEXT_2	Gizle
 SHOP_HISTORY_TITLE	Maðazanýn Tarihi
-SHOP_HISTORY_CLEAR	Hikayeyi açýklayýn.
-SHOP_COLUMN_FIRST	Eylem Eylem
-SHOP_COLUMN_SECOND	Tarih Tarihi
+SHOP_HISTORY_CLEAR	 Hikayeyi açýklayýn.
+SHOP_COLUMN_FIRST	 Eylem Eylem
+SHOP_COLUMN_SECOND	 Tarih Tarihi
 GAMEMASTER_WHIPSER_TITLE	Sen konuþuyorsun |cffffb514Oyun Master of the Game|r.
 GAMEMASTER_WHIPSER_TIP1	- Hemen sorular sorun, giriþ yok.
 GAMEMASTER_WHIPSER_TIP2	- kýsaca ve ayrýntýlý yazýn.
 GAMEMASTER_WHIPSER_TIP3	- Sabýrlý olarak cevabýnýz için bekleyin.
-ATTRIBUTE_LIST_TITLE	Karakter bonus bonus bonus bonus
-POTION_RECHARGE_TITLE	Yükümlülükten Yükleniyor
-POTION_RECHARGE_BUTTON_TOOLTIP	Tahtýn
-OPTION_SHOW_DAMAGE_TARGET	Hedef Hedef Hedef Hedef Hedef Hedef Hedef Hedef
-MAINTENANCE_DIALOG_TITLE	Bakým Çalýþmasý
+ATTRIBUTE_LIST_TITLE	 Karakter bonus
+POTION_RECHARGE_TITLE	 Yükümlülükten Yükleniyor
+POTION_RECHARGE_BUTTON_TOOLTIP	 Tahtýn
+OPTION_SHOW_DAMAGE_TARGET	Hedef
+MAINTENANCE_DIALOG_TITLE	 Bakým Çalýþmasý
 MAINTENANCE_DIALOG_INFO1	Servislere eriþimde kesinti planlandý.
 MAINTENANCE_DIALOG_INFO2	Herhangi bir rahatsýzlýktan özür dileriz.
-CAPTCHA_REQUEST_NEW_IMAGE	Yeni kod (max 2 kez)
-CAPTCHA_TIP1	|cfff58742Dikkat!|r Güvenlik kontrolü!
+CAPTCHA_REQUEST_NEW_IMAGE	 Yeni kod (max 2 kez)
+CAPTCHA_TIP1	|cfff58742 Dikkat!|r Güvenlik kontrolü!
 CAPTCHA_TIP2	Oyun Master, tipleme ile doðrulama gerektirir
 CAPTCHA_TIP3	Captch kodu. Lütfen doðrulayýn
-CAPTCHA_TIP4	Oyuna devam etmek için giriþ.
-CAPTCHA_TIP5	Invalid kodu giriþi sonuçlanabilir
+CAPTCHA_TIP4	 Oyuna devam etmek için giriþ.
+CAPTCHA_TIP5	 Invalid kodu giriþi sonuçlanabilir
 CAPTCHA_TIP6	Kalýcý bir hesap bloðu.
-SYSTEM_ESCAPE	Kendinizi özgürleþtirmek
-SPRINT_ONBOARDING	Sprint yeteneðinizi kontrol edin!
-SHOP_SEARCH_ATTR	bonus ile
-SHOP_SEARCH	Arama Arama Arama Arama Arama Arama Arama Arama
+SYSTEM_ESCAPE	Sýkýþtýðýn yerden çýk
+SPRINT_ONBOARDING	 Sprint yeteneðinizi kontrol edin!
+SHOP_SEARCH_ATTR	 bonus ile
+SHOP_SEARCH	Ara
 SHOP_SEARCH_TITLE	Eþyalar için Arama
 SHOP_SEARCH_TOOLTIP	Maddeler için Arama [F5]
-SHOP_SEARCH_CLEAR	Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear Clear
-HORSE_INVENTORY	At Juki
-INVENTORY_AUTOSTACK	Tüm öðeleri birbirine baðlayýn
+SHOP_SEARCH_CLEAR	 Clear
+HORSE_INVENTORY	 At Juki
+INVENTORY_AUTOSTACK	 Tüm öðeleri birbirine baðlayýn
 REPORT_PLAYER_TITLE	Report Player
-REPORT_PLAYER_REASON	Uygulama için neden:
+REPORT_PLAYER_REASON	 Uygulama için neden:
 REPORT_PLAYER_SUBMIT	Rapor
-SOCKET_EXTRACT_TITLE	Ruhlarýn Taþýný Çýkarýn
-SOCKET_EXTRACT_BUTTON	Kaldýrýn
+SOCKET_EXTRACT_TITLE	 Ruhlarýn Taþýný Çýkarýn
+SOCKET_EXTRACT_BUTTON	 Kaldýrýn
 OPTION_FOG_MODE	Sis
 OPTION_FOG_MODE_OFF	Kapalý
 OPTION_FOG_MODE_ON	Açýk

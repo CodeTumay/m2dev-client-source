@@ -1,13 +1,13 @@
-OPTION_TILING	GPU GPU GPU
-OPTION_TILING_APPLY	Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam Tamam
-OPTION_TILING_CPU	CPU CPU CPU CPU
-OPTION_TILING_GPU	GPU GPU GPU
+OPTION_TILING	Arazi iþleme
+OPTION_TILING_APPLY	Uygula
+OPTION_TILING_CPU	CPU
+OPTION_TILING_GPU	GPU
 GUILD_GRADE_PERMISSION_BANK	Banka Bankasý
-SAVE_ACCOUNT_CONNECT2	|cffFF0000 ?{}|r Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect Connect {}
-SAVE_ACCOUNT_TITLE	Kaydet Hesabý Kurulu
-SAVE_ACCOUNT_SAVE	Kaydet Hesabý
-SAVE_ACCOUNT_CONNECT	Connect #{}
-SAVE_ACCOUNT_REMOVE	Kaldýrýn
-WONEXCHANGE_TITLE	Para Deðiþimi
-WONEXCHANGE_TITLE_SELL	Satmak Satmak Satmak
-WONEXCHANGE_TITLE_BUY	Satýn almak için satýn alýn
+SAVE_ACCOUNT_CONNECT2	|cffFF0000 ?{}|r  Connect {}
+SAVE_ACCOUNT_TITLE	 Kaydet Hesabý Kurulu
+SAVE_ACCOUNT_SAVE	 Kaydet Hesabý
+SAVE_ACCOUNT_CONNECT	 Connect #{}
+SAVE_ACCOUNT_REMOVE	 Kaldýrýn
+WONEXCHANGE_TITLE	 Para Deðiþimi
+WONEXCHANGE_TITLE_SELL	 Satmak
+WONEXCHANGE_TITLE_BUY	 Satýn almak için satýn alýn

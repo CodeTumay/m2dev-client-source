@@ -210,7 +210,7 @@
 1093	Death Reaper
 1094	Elite Vile Demon King
 1095	Blue Death
-1096	????
+1096	Skeleton King
 1101	Enchanted Ice
 1102	Ice Killer Whale
 1103	Ice Bug
@@ -359,14 +359,14 @@
 2412	Setaou Archer
 2413	Setaou Magistrate
 2414	Setaou Commander
-2431	????
-2432	????
-2433	????
-2434	????
-2451	?????
-2452	?????
-2453	?????
-2454	?????
+2431	Foot Soldier
+2432	Archer
+2433	Mage
+2434	Officer
+2451	Veteran Foot Soldier
+2452	Veteran Archer
+2453	Veteran Mage
+2454	Veteran Officer
 2491	Captain Yonghan
 2492	General Yonghan
 2493	Beran-Setaou
@@ -721,22 +721,22 @@
 8509	Esoteric Summoner
 8510	Flame Warrior
 8511	Ice Golem
-8600	?????
-8601	?????
-8602	?????
-8603	?????
-8604	????
-8605	????
-8606	??
-8607	??
-8608	???
-8609	???
-8610	?????
-8611	?????
-8612	????
-8613	????
-8614	??????
-8615	??????
+8600	Chief Orc
+8601	Elite Chief Orc
+8602	Milgyo Founder
+8603	Elite Milgyo Founder
+8604	Skeleton King
+8605	Elite Skeleton King
+8606	Skeleton God
+8607	Elite Skeleton God
+8608	Nine-Tailed Fox
+8609	Elite Nine-Tailed Fox
+8610	Yellow Tiger Ghost
+8611	Elite Yellow Tiger Ghost
+8612	Spider Queen
+8613	Elite Spider Queen
+8614	Giant Desert Turtle
+8615	Elite Giant Desert Turtle
 9001	Weapon Shop Dealer
 9002	Armour Shop Dealer
 9003	General Store Saleswoman
@@ -785,36 +785,36 @@
 10034	2_Zin-Grotto 10594 7525
 10035	Deon-Zeon 917 5253
 10036	2_Deon-Zeon 7041 4642
-10037	??? 3809 8233
-10038	??? 9752 1330
-10039	??? 1917 2900
-10040	??? 9239 1836
-10041	??? 8316 2154
-10042	??? 9772 1850
-10043	??? 3819 2969
-10044	??? 10189 1484
-10045	??? 3819 2969
-10046	??? 9774 1501
-10047	??? 2699 6752
-10048	??? 9679 1994
-10049	??? 2699 6752
-10050	??? 9256 2012
-10051	???? 3478 6189
-10052	??? 9780 1995
-10053	???? 3478 6189
-10054	??? 10190 2002
-10055	???? 6011 6874
-10056	??? 4368 2158
-10057	??? 3355 7558
-10058	???? 5943 1337
-10059	???1 0 10496
-10060	????1 1536 10496
-10061	????1 4608 10496
-10062	???1 6144 10496
-10063	??? 3031 266
-10064	???? 11133 534
-10065	???? 7754 10553
-10066	????? 9915 11195
+10037	Portal
+10038	Portal
+10039	Portal
+10040	Portal
+10041	Portal
+10042	Portal
+10043	Portal
+10044	Portal
+10045	Portal
+10046	Portal
+10047	Portal
+10048	Portal
+10049	Portal
+10050	Portal
+10051	Portal
+10052	Portal
+10053	Portal
+10054	Portal
+10055	Portal
+10056	Portal
+10057	Portal
+10058	Portal
+10059	Portal
+10060	Portal
+10061	Portal
+10062	Portal
+10063	Portal
+10064	Portal
+10065	Portal
+10066	Portal
 10067	MonkeyDungeon 7752 4477
 10068	Yayang_Area 4062 8756
 10069	MonkeyDungeon 8520 4477
@@ -825,28 +825,28 @@
 10074	MonkeyDungeon 1352 6532
 10075	Yongbi_Desert 2879 5407
 10076	MonkeyDungeon 1352 7300
-10077	????1? 9 12078
-10078	??? 2842 8106
-10079	????1? 1459 13236
-10080	????2? 2413 12755
-10081	????1? 99 13618
-10082	???? 5028 9998
-10083	????1? 1360 14972
-10084	????2? 2414 14289
-10085	????1? 99 15154
-10086	???? 616 1148
-10087	????1? 1360 16508
-10088	????2? 2414 15825
-10089	????1? 99 16690
-10090	???? 9609 3188
-10091	????1? 1360 18044
-10092	????2? 2414 17361
+10077	Portal
+10078	Portal
+10079	Portal
+10080	Portal
+10081	Portal
+10082	Portal
+10083	Portal
+10084	Portal
+10085	Portal
+10086	Portal
+10087	Portal
+10088	Portal
+10089	Portal
+10090	Portal
+10091	Portal
+10092	Portal
 10093	Dragon_Gate 1731 12205
 10094	Dragon_Gate 1733 13743
 10095	Dragon_Gate 1728 15277
 10096	Dragon_Gate 1724 16824
-10097	 ??   2   7040 5235 
-10098	 ??   3   984 5711
+10097	 Z   2   7040 5235 
+10098	 Z   3   984 5711
 10099	Cape 11043 17885
 10100	Cape 10963 16744
 10101	Nephrite 10869 16558
@@ -977,24 +977,24 @@
 11103	Battle Bailiff
 11104	Guardian
 11105	Battle Bailiff
-11106	???
-11107	???
-11108	???
-11109	???
-11110	???
-11111	???
-11112	???
-11113	???
-11114	???
-11115	???
-11116	???
-11117	???
+11106	Monster (11106)
+11107	Monster (11107)
+11108	Monster (11108)
+11109	Monster (11109)
+11110	Monster (11110)
+11111	Monster (11111)
+11112	Monster (11112)
+11113	Monster (11113)
+11114	Monster (11114)
+11115	Monster (11115)
+11116	Monster (11116)
+11117	Monster (11117)
 11505	Gold Frog
-11506	??
-11507	??
-11508	??
-11509	??
-11510	??
+11506	Monster (11506)
+11507	Monster (11507)
+11508	Monster (11508)
+11509	Monster (11509)
+11510	Monster (11510)
 12000	Campfire
 13000	Wooden Gate
 13001	Stone Gate
@@ -1143,7 +1143,7 @@
 20093	Koe-Pung
 20094	Hong-Hae
 20095	Seon-Hae
-20096	??? ???
+20096	NPC (20096)
 20097	Castle Gate
 20098	Castle Gate
 20099	Castle Gate
@@ -1166,40 +1166,40 @@
 20117	Storm Tiger
 20118	Battle Lion
 20119	NoNAme
-20120	?????
-20121	?????
-20122	?????
-20123	?????
-20124	?????
-20125	?????
+20120	Pony
+20121	Pony
+20122	Pony
+20123	Pony
+20124	Pony
+20125	Pony
 20126	Santa Claus
-20201	??????
-20202	??????
-20203	?????
-20204	???????
-20205	?????? ??????
-20206	?????? ??????
-20207	?????? ?????
-20208	?????? ???????
-20209	?????? ??????
-20210	?????? ??????
-20211	?????? ?????
-20212	?????? ???????
-20213	?????????
-20214	?????? ?????????
-20215	?????? ?????????
-20216	????????
-20217	?????? ????????
-20218	?????? ????????
+20201	Boar Mount
+20202	Canine Mount
+20203	Mount (20203)
+20204	Lion Mount
+20205	Boar Mount
+20206	Canine Mount
+20207	Mount (20207)
+20208	Lion Mount
+20209	Boar Mount
+20210	Canine Mount
+20211	Mount (20211)
+20212	Lion Mount
+20213	Mount (20213)
+20214	Mount (20214)
+20215	Mount (20215)
+20216	Mount (20216)
+20217	Mount (20217)
+20218	Mount (20218)
 20219	blackpony
-20220	?             
-20221	       
-20222	     ? 
-20223	          
-20224	                 
-20225	                
-20226	        
-20227	        
+20220	u             
+20221	NPC (20221)
+20222	      
+20223	NPC (20223)
+20224	NPC (20224)
+20225	NPC (20225)
+20226	NPC (20226)
+20227	NPC (20227)
 20300	Body-Force Teacher
 20301	Mental-Fight Teacher
 20302	Blade-Fight Teacher
@@ -1272,8 +1272,8 @@
 20393	Wounded Soldier
 20394	Fireland Guard
 20395	Ice Land Guardian
-30000	????
-30001	????
+30000	NPC (30000)
+30001	NPC (30001)
 30101	Kud Statue
 30102	Basalt Obelisk
 30103	Tortoise Rock
@@ -1303,7 +1303,7 @@
 30303	Vein of Garnet Ore
 30304	Vein of Emerald Ore
 30305	Vein of Sapphire Ore
-33001	?????? ???
+33001	NPC (33001)
 33002	Historian
 33003	NoNAme
 33004	NoNAme
@@ -1312,21 +1312,21 @@
 33007	NoNAme
 33008	Jack Pumpkin
 34001	phoenix1
-34002	??? ???
-34003	?????????
-34004	  ?
+34002	Young Reindeer
+34003	Phoenix
+34004	  Y
 34005	Porky
 34006	Rufus
 34007	Khan
 34008	Leonidas
-34009	  ?
+34009	  Y
 34010	Bambi
-34011	 ?     
-34012	 ?   ? 
-34013	         ??    
-34014	          ? ??    
-34015	 ?           
-34016	 ? ?   
+34011	      
+34012	     
+34013	             
+34014	          Y     
+34015	            
+34016	     
 33009	Soul Crystal Alchemist
 33010	Rubin Alchemist
 33011	Garnet Alchemist

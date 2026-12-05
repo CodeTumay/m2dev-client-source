@@ -810,16 +810,16 @@
 3097	Glacial Pick+7
 3098	Glacial Pick+8
 3099	Glacial Pick+9
-3100	12 Ruh Kýlý Kýlý Kýlý Kýlý+0
-3101	12 Ruh Kýlý Kýlý Kýlý Kýlý+1
-3102	12 Ruh Kýlý Kýlý Kýlý Kýlý+2
-3103	12 Ruh Kýlý Kýlý Kýlý Kýlý+3
-3104	12 Ruh Kýlý Kýlý Kýlý Kýlý+4
-3105	12 Ruh Kýlý Kýlý Kýlý Kýlý+5
-3106	12 Ruh Kýlý Kýlý Kýlý Kýlý+6
-3107	12 Ruh Kýlý Kýlý Kýlý Kýlý+7
-3108	12 Ruh Kýlý Kýlý Kýlý Kýlý+8
-3109	12 Ruh Kýlý Kýlý Kýlý Kýlý+9
+3100	12 Ruh Kýlý+0
+3101	12 Ruh Kýlý+1
+3102	12 Ruh Kýlý+2
+3103	12 Ruh Kýlý+3
+3104	12 Ruh Kýlý+4
+3105	12 Ruh Kýlý+5
+3106	12 Ruh Kýlý+6
+3107	12 Ruh Kýlý+7
+3108	12 Ruh Kýlý+8
+3109	12 Ruh Kýlý+9
 3110	Kurtuluþ Blade+0
 3111	Kurtuluþ Blade+1
 3112	Kurtuluþ Blade+2
@@ -1360,16 +1360,16 @@
 7197	Þeytan Fan Fan+7
 7198	Þeytan Fan Fan+8
 7199	Þeytan Fan Fan+9
-7200	Lance Lance Lance+0
-7201	Lance Lance Lance+1
-7202	Lance Lance Lance+2
-7203	Lance Lance Lance+3
-7204	Lance Lance Lance+4
-7205	Lance Lance Lance+5
-7206	Lance Lance Lance+6
-7207	Lance Lance Lance+7
-7208	Lance Lance Lance+8
-7209	Lance Lance Lance+9
+7200	Lance+0
+7201	Lance+1
+7202	Lance+2
+7203	Lance+3
+7204	Lance+4
+7205	Lance+5
+7206	Lance+6
+7207	Lance+7
+7208	Lance+8
+7209	Lance+9
 7370	Lying Dragon Fan+0
 7371	Lying Dragon Fan+1
 7372	Lying Dragon Fan+2
@@ -1380,7 +1380,7 @@
 7377	Lying Dragon Fan+7
 7378	Lying Dragon Fan+8
 7379	Lying Dragon Fan+9
-8000	Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok
+8000	Ok
 8001	Banyo
 8002	Stone Ok
 8003	Demir Okçu
@@ -2299,16 +2299,16 @@
 14147	Beyaz Altýn Elbise+7
 14148	Beyaz Altýn Elbise+8
 14149	Beyaz Altýn Elbise+9
-14160	Kristal Kristal Kristal+0
-14161	Kristal Kristal Kristal+1
-14162	Kristal Kristal Kristal+2
-14163	Kristal Kristal Kristal+3
-14164	Kristal Kristal Kristal+4
-14165	Kristal Kristal Kristal+5
-14166	Kristal Kristal Kristal+6
-14167	Kristal Kristal Kristal+7
-14168	Kristal Kristal Kristal+8
-14169	Kristal Kristal Kristal+9
+14160	Kristal+0
+14161	Kristal+1
+14162	Kristal+2
+14163	Kristal+3
+14164	Kristal+4
+14165	Kristal+5
+14166	Kristal+6
+14167	Kristal+7
+14168	Kristal+8
+14169	Kristal+9
 14180	Amethyst Dress+0
 14181	Amethyst Dress+1
 14182	Amethyst Dress+2
@@ -2379,16 +2379,16 @@
 14567	Saf Elbise+7
 14568	Saf Elbise+8
 14569	Saf Elbise+9
-15000	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+0
-15001	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+1
-15002	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+2
-15003	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+3
-15004	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+4
-15005	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+5
-15006	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+6
-15007	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+7
-15008	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+8
-15009	Deri Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý+9
+15000	Deri Ayakkabý+0
+15001	Deri Ayakkabý+1
+15002	Deri Ayakkabý+2
+15003	Deri Ayakkabý+3
+15004	Deri Ayakkabý+4
+15005	Deri Ayakkabý+5
+15006	Deri Ayakkabý+6
+15007	Deri Ayakkabý+7
+15008	Deri Ayakkabý+8
+15009	Deri Ayakkabý+9
 15020	Banyo Ayakkabýsý+0
 15021	Banyo Ayakkabýsý+1
 15022	Banyo Ayakkabýsý+2
@@ -2399,16 +2399,16 @@
 15027	Banyo Ayakkabýsý+7
 15028	Banyo Ayakkabýsý+8
 15029	Banyo Ayakkabýsý+9
-15040	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+0
-15041	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+1
-15042	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+2
-15043	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+3
-15044	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+4
-15045	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+5
-15046	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+6
-15047	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+7
-15048	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+8
-15049	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabýsý Ahþap Ahþap Ahþap Ahþap+9
+15040	Ayakkabý Ayakkabýsý Ahþap+0
+15041	Ayakkabý Ayakkabýsý Ahþap+1
+15042	Ayakkabý Ayakkabýsý Ahþap+2
+15043	Ayakkabý Ayakkabýsý Ahþap+3
+15044	Ayakkabý Ayakkabýsý Ahþap+4
+15045	Ayakkabý Ayakkabýsý Ahþap+5
+15046	Ayakkabý Ayakkabýsý Ahþap+6
+15047	Ayakkabý Ayakkabýsý Ahþap+7
+15048	Ayakkabý Ayakkabýsý Ahþap+8
+15049	Ayakkabý Ayakkabýsý Ahþap+9
 15060	Altýn Threaded Shoes+0
 15061	Altýn Threaded Shoes+1
 15062	Altýn Threaded Shoes+2
@@ -2579,16 +2579,16 @@
 16047	Gümüþ Gümüþ+7
 16048	Gümüþ Gümüþ+8
 16049	Gümüþ Gümüþ+9
-16060	Altýn Altýn Altýn Altýn+0
-16061	Altýn Altýn Altýn Altýn+1
-16062	Altýn Altýn Altýn Altýn+2
-16063	Altýn Altýn Altýn Altýn+3
-16064	Altýn Altýn Altýn Altýn+4
-16065	Altýn Altýn Altýn Altýn+5
-16066	Altýn Altýn Altýn Altýn+6
-16067	Altýn Altýn Altýn Altýn+7
-16068	Altýn Altýn Altýn Altýn+8
-16069	Altýn Altýn Altýn Altýn+9
+16060	Altýn+0
+16061	Altýn+1
+16062	Altýn+2
+16063	Altýn+3
+16064	Altýn+4
+16065	Altýn+5
+16066	Altýn+6
+16067	Altýn+7
+16068	Altýn+8
+16069	Altýn+9
 16080	Jade,+0
 16081	Jade,+1
 16082	Jade,+2
@@ -3004,8 +3004,8 @@
 22001	Þehire geri dön
 22010	Yerin Arkasý
 22011	Yerin Arkasý
-22020	Paper Paper Paper Paper
-22030	Teleport Scroll
+22020	Iþýnlanma Parþömeni
+22030	Iþýnlanma Tomarý
 22040	Life Scroll
 22050	Incarnation Scroll
 25040	Selam
@@ -3063,7 +3063,7 @@
 27610	Fishing Mermer
 27620	Balýklar
 27799	Balýklar
-27800	Paste Paste Paste
+27800	Paste
 27801	Worm
 27802	Minnow
 27803	Zander
@@ -3103,7 +3103,7 @@
 27846	Dead Catfish
 27847	Dead Loach
 27848	Dead Lotus Fish
-27849	Dead Sweet Fish Fish Fish
+27849	Dead Sweet Fish
 27850	Dead Smelt
 27851	Dead Shiri
 27852	Dead Mirror Carp
@@ -3399,7 +3399,7 @@
 30008	Esoteric Primer
 30009	Bilinmeyen Týp
 30010	Ayý Gall
-30011	Ball Ball Ball Ball
+30011	Ball
 30012	Þarap Þiþesi
 30013	Liquor Jug
 30014	Yine de
@@ -3440,8 +3440,8 @@
 30049	Buz Katili Bali Horn
 30050	Buz Mermeri
 30051	Bilinmeyen Talisman
-30052	Bayrak Bayrak Bayrak Bayrak
-30053	Ayý Foot Skin Skin Skin Skin Skin
+30052	Bayrak
+30053	Ayý Foot Skin
 30054	Düðün Ring
 30055	Akrep Claw
 30056	Örümcek Web
@@ -3528,19 +3528,19 @@
 30137	Maymun kaný
 30138	Çöl kumu
 30139	Ya da
-30140	Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread Thread
+30140	Thread
 30141	Jewellery
 30142	Mektup Mektup
 30143	Medicinal Herbs
 30144	Tiger Liver
 30145	B ayrýca Týp
 30146	Chunk Buz
-30147	Temple ? 
+30147	Temple ?? 
 30148	Temple
 30149	Buz Kremi Syrup
 30150	Daily Page
 30151	Wolf Pelt
-30152	Týp Týp Týp
+30152	Týp
 30153	Çiçekler
 30154	Gizli Temple Book
 30155	Mirine'nin Yýkýmlarý
@@ -3569,7 +3569,7 @@
 30178	Glyph Stone
 30179	Seslendiren Anahtar
 30180	Dragon God Amulet
-30181	Page Page Page Page Page
+30181	Page
 30182	Efsanevi Günlüðü
 30183	Sombre Maske Ahþap
 30184	Bewitched Ashes
@@ -3590,7 +3590,7 @@
 30199	Blue Crystal
 30201	Vengeance Ring
 30202	Tanaka'nýn Kulaklarý
-30203	Kristal Kristal Kristal Kristal Kristal Kristal Kristal Kristal
+30203	Kristal
 30204	Kristal Kristal Kristalin Parçasý
 30205	Üretim Malzeme
 30210	Gemstone'un bir parçasý
@@ -3759,8 +3759,8 @@
 31026	Crustacean Armour
 31027	Güzel Sand
 31028	Clay Brick
-31029	Ýç Iþýk Ýç Iþýk Ýç Iþýk Ýç Iþýk
-31030	Ýç Iþýk Ýç Iþýk Ýç Iþýk Ýç Iþýk
+31029	Ýç Iþýk
+31030	Ýç Iþýk
 31031	Millennium Essence
 31032	Leviathan Pearls
 31033	Þef Cape
@@ -3807,7 +3807,7 @@
 31074	Rive,
 31075	Barb Dress
 31076	Sun Herbs
-31077	Foundation Stone Toz Toz Toz
+31077	Foundation Stone Toz
 31078	Saf Lumen
 31079	Yak-Hwan'a Mektup
 31080	Flame King Blood
@@ -4197,7 +4197,7 @@
 41316	Azrael'in Armour (f)
 41317	Azrael'in Armour+ (m)
 41318	Azrael'in Armour+ (f)
-41319	   ? 
+41319	   ?? 
 41320	Candy Jack Suit (m)
 41321	Candy Jack Dress (f)
 41322	Candy Jack Suit + (m)
@@ -4364,15 +4364,15 @@
 50021	Þeker Kek
 50022	Meyve Keki
 50023	Para Pouch
-50024	Gül Gül Gül Gül Gül Gül Gül Gül Gül
-50025	Çikolata Çikolata Çikolata
+50024	Gül
+50025	Çikolata
 50026	Coins
 50027	Lottery Ticket
 50028	24k Gold Ring
 50029	18k Gold Ring
 50030	14k Gold Ring
-50031	Gül Gül Gül Gül Gül Gül Gül Gül Gül
-50032	Candy Candy Candy Candy
+50031	Gül
+50032	Candy
 50033	Gizemli Göðüs
 50034	Puzzle Box
 50035	Hediye (yellow)
@@ -4384,7 +4384,7 @@
 50041	Hediye Parcel
 50042	Kahramanlarýn Altýn Madalyasý
 50050	At Madalyasý
-50051	At Picture At Picture At Picture At Picture At Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture Horse Picture
+50051	At Picture Horse Picture
 50052	Silahlý At Kitabý
 50053	Askeri At Kitabý
 50054	Hay Hay
@@ -4424,7 +4424,7 @@
 50093	Salmon Sushi
 50094	Catfish Sushi
 50095	Riley
-50096	Futbol Futbol Futbol
+50096	Futbol
 50100	Ateþ Crackers
 50101	Ateþ Crackers
 50102	Ateþ Crackers
@@ -4518,12 +4518,12 @@
 50215	Halloween Chest
 50216	Þarap
 50249	Triumph'in göðüsleri
-50252	 ? 
+50252	 ?? 
 50253	NoNAme
 50254	Karanlýk
 50255	Corlorannis (Rough)
-50256	 ?   ?   ?   ? 
-50257	 ?   ?   ?   ? 
+50256	 ??   ??   ??   ?? 
+50257	 ??   ??   ??   ?? 
 50258	Corlorannis (Antique)
 50259	Corlorennis (Legendary)
 50260	Corlorannis (Rough)
@@ -4549,7 +4549,7 @@
 50319	Misyon Kitabý (Normal)
 50320	Misyon Kitabý (Hard)
 50321	Misyon Kitabý (Expert)
-50322	Dönüþüm Rol Rol Rol Rol
+50322	Dönüþüm Rol
 50401	Üç- Yolu Cut Manual
 50402	Kýlýç
 50403	Berserk Manual
@@ -4615,17 +4615,17 @@
 50616	Garnet Ore
 50617	Zührü Ore
 50618	Saf Ore
-50621	Elmas Elmas Elmas
+50621	Elmas
 50622	Amber Amber
 50623	Fossil Wood
 50624	Bakýr
 50625	Silver Silver
-50626	Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn Altýn
+50626	Altýn
 50627	Jade
 50628	Videos
 50629	Pearl Pearl
 50630	Beyaz Altýn
-50631	Kristal Kristal Kristal Kristal Kristal Kristal Kristal Kristal
+50631	Kristal
 50632	Amethystst
 50633	Cennetin Çayr
 50634	Ruh Kristali
@@ -4698,11 +4698,11 @@
 51501	Corlorannis (Rough)
 51502	Corlorannis (Rough)
 51503	Cor Draconis (Normal)
-51504	 ?   ?  (Noble)
+51504	 ??   ??  (Noble)
 51505	Corlorannis (Precious)
 51506	Cor Draconis (Mystical)
-51507	 ?   ?   ?   ? 
-51508	 ?   ?   ?   ? 
+51507	 ??   ??   ??   ?? 
+51508	 ??   ??   ??   ?? 
 51509	Corlorannis (Antique)
 51510	Corlorennis (Legendary)
 51511	Cor Diamas
@@ -4742,8 +4742,8 @@
 51545	Cor Saphirum (Glowing)
 51546	Cor Granatum (Glowing)
 51547	Cor Atrum (Glowing)
-51548	 ?   ?   ?   ?   ? 
-51549	 ?   ?   ?   ?   ? 
+51548	 ??   ??   ??   ??   ?? 
+51549	 ??   ??   ??   ??   ?? 
 51550	Cor Diamas (Eternal)
 51551	Cor Rubinum (Eternal)
 51552	Cor Jadeit (Eternal)
@@ -4791,7 +4791,7 @@
 51594	Cor Saphirum+ (Precious)
 51595	Cor Granatum+ (Precious)
 51596	Cor Atrum+ (Precious)
-51597	 ?   ?   ?   ? 
+51597	 ??   ??   ??   ?? 
 51598	Cor Diamas+ (Flawless)
 51599	Cor Rubinum + (Flawless)
 51600	Cor Jadeit+ (Flawless)
@@ -4975,15 +4975,15 @@
 53504	NoNAme
 53505	NoNAme
 53506	NoNAme
-53507	  ?        
-53508	  ?        
-53509	  ?        
-53510	  ?        
-53511	  ?        
-53512	  ?        
-53513	  ?        
-53514	  ?        
-53515	  ?        
+53507	  ??        
+53508	  ??        
+53509	  ??        
+53510	  ??        
+53511	  ??        
+53512	  ??        
+53513	  ??        
+53514	  ??        
+53515	  ??        
 53516	Kemik Göðüs
 53517	Jade Cage
 60001	Gall
@@ -5011,7 +5011,7 @@
 70004	Diligence
 70005	Deneyim Ring
 70006	Dilim
-70007	Warp Ring
+70007	Gizlilik Yüzüðü
 70008	Beyaz Bayrak
 70009	Hazine
 70010	Depolama Bileti
@@ -5061,7 +5061,7 @@
 70054	Charm3
 70056	Pomegranate Juice+
 70057	Cesur Cape
-70058	Teleportation Ring
+70058	Iþýnlanma Yüzüðü
 70101	Providence Book of Providence
 70102	Zen Bean
 70103	Sutra
@@ -5173,7 +5173,7 @@
 71092	Polymorph Book
 71093	Polymorph Mermer
 71094	Yoðun okuma
-71095	Geç bilet bilet bilet
+71095	Geç bilet
 71096	Geçti Tablet
 71099	Baþarýya Sahip Ring of Successor
 71100	Lore Change
@@ -5204,7 +5204,7 @@
 71127	Fýrtýna
 71128	Savaþ Aslan Seal
 71129	Dragon Claw
-71130	Geç bilet bilet bilet
+71130	Geç bilet
 71131	NoNAme
 71132	NoNAme
 71133	NoNAme
@@ -5552,7 +5552,7 @@
 76016	Selam
 76017	Saldýrýnýn Yokluðu +10
 76018	Saldýrýnýn Yokluðu +15
-76019	Geç bilet bilet bilet
+76019	Geç bilet
 76020	Araþtýrmacýnýn Elixir
 76021	Sun Elixir (S)
 76022	Sun Elixir (M)
@@ -5572,11 +5572,11 @@
 80017	DR Voucher (50)
 90001	Boþ su Þiþesi
 90002	Su Þiþesi
-90003	Kristal Kristal Kristal Kristal Kristal Kristal Kristal Kristal
+90003	Kristal
 90004	Gem Gem
 90005	Su Taþý
 90006	Ruh Stone
-90007	Mineral Mineral Mineral Mineral
+90007	Mineral
 90010	Foundation Stone Stone
 90011	Trunk
 90012	Plywood
@@ -5594,11 +5594,11 @@
 110200~110299	kaba Dragon Diamond Diamond
 110300~110399	kaba Dragon Diamond Diamond
 110400~110499	kaba Dragon Diamond Diamond
-111000~111099	Cut Dragon Diamond Diamond Diamond Diamond Diamond
-111100~111199	Cut Dragon Diamond Diamond Diamond Diamond Diamond
-111200~111299	Cut Dragon Diamond Diamond Diamond Diamond Diamond
-111300~111399	Cut Dragon Diamond Diamond Diamond Diamond Diamond
-111400~111499	Cut Dragon Diamond Diamond Diamond Diamond Diamond
+111000~111099	Cut Dragon Diamond
+111100~111199	Cut Dragon Diamond
+111200~111299	Cut Dragon Diamond
+111300~111399	Cut Dragon Diamond
+111400~111499	Cut Dragon Diamond
 112000~112099	Nadir Ejderha Elmas Elmas
 112100~112199	Nadir Ejderha Elmas Elmas
 112200~112299	Nadir Ejderha Elmas Elmas
@@ -5609,11 +5609,11 @@
 113200~113299	Antik Ejderha Elmas Elmas
 113300~113399	Antik Ejderha Elmas Elmas
 113400~113499	Antik Ejderha Elmas Elmas
-114000~114099	Efsanevi Ejderha Elmas Elmas Elmas
-114100~114199	Efsanevi Ejderha Elmas Elmas Elmas
-114200~114299	Efsanevi Ejderha Elmas Elmas Elmas
-114300~114399	Efsanevi Ejderha Elmas Elmas Elmas
-114400~114499	Efsanevi Ejderha Elmas Elmas Elmas
+114000~114099	Efsanevi Ejderha Elmas
+114100~114199	Efsanevi Ejderha Elmas
+114200~114299	Efsanevi Ejderha Elmas
+114300~114399	Efsanevi Ejderha Elmas
+114400~114499	Efsanevi Ejderha Elmas
 120000~120099	kaba Dragon Ruby
 120100~120199	kaba Dragon Ruby
 120200~120299	kaba Dragon Ruby

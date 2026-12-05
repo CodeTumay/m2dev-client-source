@@ -137,25 +137,25 @@
 22000	Þehre Dönüþ Kaðýdý	Bu kaðýt sizi köye ýþýnlar.
 22001	Þehire Dönüþün Arkasý	Ýlk krallýðýnýzýn þehre telgraf açmanýza izin veren bir kaydýrma. Her 15 dakika kullanabilirsiniz.
 22010	Geri Dönüþ Kaðýdý	Bu Kaðýt þehre dönmenizi veya þehirden bulunduðunuz alana dönmenizi saðlar.
-22011	Return Scroll	Gemi, mevcut pozisyonun daha sonra mevcut yere geri dönmesine izin verir. Her 15 dakika kullanabilirsiniz.
-25040	Kutsama Kaðýdý	Yükseltme baþarýsýz olursa bir Bir Bir Ödevün yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana indirgenmesidir.
+22011	 Return Scroll	Gemi, mevcut pozisyonun daha sonra mevcut yere geri dönmesine izin verir. Her 15 dakika kullanabilirsiniz.
+25040	Kutsama Kaðýdý	Yükseltme baþarýsýz olursa bir Ödevün yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana indirgenmesidir.
 25041	Büyülü Metal	Bir nesnenin en iyi þekilde geliþtirilmesini saðlayan bir efsanevi metal topaðý. Bunun dýþýnda, geliþtirilmiþ olan nesne, ne yok edilir ne de deðerden düþürülür.
 25042	Magic Stone	nesneleri geliþtirirken en iyi sonuçlarý saðlayan efsanevi metal bir parça. Böylece, geliþmiþ nesne yok edilemez veya kötüleþtirilemez.
 25043	Blacksmith'in Handbook	Kitap yaþlý bir karasmith ruhu içeriyor.Eðer kullanýrsanýz,% 15'in baþarýlý bir iyileþme þansý artacak. Bu nesne, iyileþme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr.	
 25044	Savaþýn Arkasý	Savaþ Tanrýsý tarafýndan kutsanma için gezi. Bu, konunun baþarýlý bir þekilde iyileþtirilmesini garanti eder ( +0'dan +3).	
-25045	Ejderha Tanrýsýnýn Arkasý	10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne yükseltme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr.	
-25051	Craft Garanti Garanti	Gemicilik her köy saygýsýnýn Blacksmith'inin iyileþmeye karþý kullandýðý garanti eder.
-25052	Craft Garanti Garanti	Gemicilik her köy saygýsýnýn Blacksmith'inin iyileþmeye karþý kullandýðý garanti eder. object can be captured.
-25053	Craft Garanti Garanti	Gemicilik her köy saygýsýnýn Blacksmith'inin iyileþmeye karþý kullandýðý garanti eder. object can be captured.
-25054	Craft Garanti Garanti	Her köy saygýsýnýn Blacksmith'in geliþtirilmesine yönelik bir þey garanti eder. 30 seviyede silah üzerinde çalýþmaz. nesne yok edilebilir.
+25045	Ejderha Tanrýsýnýn Arkasý	 10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne yükseltme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr.	
+25051	 Craft Garanti Garanti	Gemicilik her köy saygýsýnýn Blacksmith'inin iyileþmeye karþý kullandýðý garanti eder.
+25052	 Craft Garanti Garanti	Gemicilik her köy saygýsýnýn Blacksmith'inin iyileþmeye karþý kullandýðý garanti eder. object can be captured.
+25053	 Craft Garanti Garanti	Gemicilik her köy saygýsýnýn Blacksmith'inin iyileþmeye karþý kullandýðý garanti eder. object can be captured.
+25054	 Craft Garanti Garanti	Her köy saygýsýnýn Blacksmith'in geliþtirilmesine yönelik bir þey garanti eder. 30 seviyede silah üzerinde çalýþmaz. nesne yok edilebilir.
 25100	Zihin Taþý Kaðýdý	Bu Kaðýt, silah ve zýrhlardan zihin taþý çýkarmaya yarar. Taþý çýkardýktan sonra izi kalýr.
 27051	Kýrmýzý iksir (K)	300 saðlýk puaný doldurur. Ticareti yok.
 27052	Mavi Ýksir (K)	100 mana puanýný doldurur. Ticareti yok.
 27053	Yeþil Ýksir (K)	Saldýrý hýzýný 10 dakika boyunca +10 artýrýr. Ticareti yok.
 27054	Mor Ýksir (K)	Hareket hýzýný 10 dakika boyunca +10 artýrýr. Ticareti yok.
-27122	Red Mixtura (M)	300 Yaþam Noktalarý, ticaret için uygun olmayan.
-27123	Green Mixtura (M)	Saldýrý hýzýnýzý 10 dakika boyunca +10'a yükseltin. Ticari olarak uygulanabilir deðil.
-27124	Kumaþ	Hemen kanamayý durdurur.
+27122	Red Mixtura (M)	 300 Yaþam Noktalarý, ticaret için uygun olmayan.
+27123	Green Mixtura (M)	 Saldýrý hýzýnýzý 10 dakika boyunca +10'a yükseltin. Ticari olarak uygulanabilir deðil.
+27124	Kumaþ	 Hemen kanamayý durdurur.
 27600	Kamp Ateþi	Ateþ yakmak için kesilmiþ aðaç.
 27610	Balýkçýlýk Küresi	Bu sihirli küre oltaya takýlan balýk hakkýnda bilgi verir.
 27620	Balýkçýlýk Sýrlarý	Bu kitap balýklar hakkýnda bilgi verir.
@@ -201,7 +201,7 @@
 27846	Ölü Yayýn Balýðý	Ölü Yayýn Balýðý|Kamp Ateþinde ýzgara yapýlabilir.
 27847	Ölü Çopra Balýðý	Ölü Çopra Balýðý|Kamp Ateþinde ýzgara yapýlabilir.
 27848	Ölü Lüfer Balýðý	Ölü Lüfer Balýðý|Kamp Ateþinde ýzgara yapýlabilir.
-27849	Dead Sweet Fish Fish Fish	Ölü Sevimli balýk|Kamp Ateþinde ýzgara yapýlabilir.
+27849	Dead Sweet Fish	Ölü Sevimli balýk|Kamp Ateþinde ýzgara yapýlabilir.
 27850	Ölü Palamut Balýðý	Ölü Palamut Balýðý|Kamp Ateþinde ýzgara yapýlabilir.
 27851	Ölü Kadife Balýðý	Ölü Kadife Balýðý|Kamp Ateþinde ýzgara yapýlabilir.
 27852	Ölü Aynalý Sazan	Ölü Aynalý Sazan|Kamp Ateþinde ýzgara yapýlabilir.
@@ -273,7 +273,7 @@
 30015	Þeytan Hatýrasý	Þeytanýn karanlýk hatýrasý.
 30016	Þeytan Mücevheri	Ölülerin ruhunun içine konulduðu bilinen mücevher.
 30017	Süslü Saç Tokasý	Bayan saç tokasý.
-30271	Dekoratif Saçpin	Kadýn saç klibi, konu bir görevden geliyor.
+30271	 Dekoratif Saçpin	Kadýn saç klibi, konu bir görevden geliyor.
 30018	K. Domuzkuyruðu Kurdele	Bayanlarýn saçlarýný baðladýðý parlak renkli kurdele.
 30019	Alev Yelesi	Alev yelesi iplikleri, kýþlýk giysilerin yapýmýnda kullanýlýr.
 30020	Þeftali Tohumu	Cilt hastalýklarýný iyileþtirmede kullanýlýr.
@@ -374,7 +374,7 @@
 30147	Tapýnak Tarihçesi	Bu kitap karanlýk tapýnak hakkýnda detaylý bilgi içermektedir.
 30148	Tapýnak Atkýsý	Dua etmek için kullanýlan atký.
 30149	Þuruplu Dondurma	Dondurma ve þuruptan hazýrlanan bir yiyecek. Yaz için ideal.	Wydarzenie Wakacyjne
-30120	Syrup ile dondurma	Bir parça buz ve sirup içeren bir içecek.
+30120	 Syrup ile dondurma	Bir parça buz ve sirup içeren bir içecek.
 30150	Günlük Sayfasý	Eski hanedan tarafýndan yazýlan günlüðün bir sayfasý.
 30151	Kurt Postu	Sýklýkla toz fýrçasý yapýmýnda kullanýlýr.
 30152	Ýlaç	Bilinmeyen bir hastalýgý tedavi edebilir. Ýçeriði bilinmiyor.
@@ -434,10 +434,10 @@
 30270	Ejderha Taþý Parçasý	Ender bulunan bir ejderha taþý limesi
 30311	Ruh Kristali Anahtarý	Ýnce iþlenen mavi ruh kristalli bu anahtar Þeytan Katakombu'nun 2. katýný açar.
 30312	Surat Totemi	Surat kakmalý bu tahta levha Þeytan Katakombu'nun 6. katýnýn anahtarýdýr.
-30315	Ekmek	Yazýyý kýrmak için ekmek.
+30315	Simit	 Yazýyý kýrmak için ekmek.
 30316	Charity Plaklarý	Zengin dekore edilmiþ bir plaka.
-30317	Ekmek baðýþý	Öpünmeyi durdurmak için ekmek baðýþý.
-30318	Selam olsun	Yeterli toplayýn ve bir ödül alacaksýnýz.
+30317	 Ekmek baðýþý	Öpünmeyi durdurmak için ekmek baðýþý.
+30318	Selam olsun	 Yeterli toplayýn ve bir ödül alacaksýnýz.
 30319	Küçülen Kafa	Küçülen bu iblis kafasý Þeytan Katakomb'un 3. katýnýn mührünü açar. Bu eþyanýn ticareti var.
 30320	Küçülen Kafa	Küçülen Þeytan Kafasý Þeytan Katakombu'nun 3. katýnýn mührünü açar.
 30321	Cadýlar Bayramý Kabaðý	Balkabaðý sayesinde HP ile SP dolar. Büyü asasýyla dokununca da Cadýlar Bayramý Sandýðý'na dönüþür.
@@ -479,7 +479,7 @@
 30524	Alev Taþý	
 30525	Buz Alevi Taþý	
 30526	Kardeþ Mirine'nin Memoir	Bir zamanlar ölü erkek kardeþi Mirine'ye ait olan bir üniforma.
-30527	Mirane'nin Dekoratif Kýlýcý	Bir zamanlar Mirine'ye ait olan altýn kaplama kýlýcý, savaþ için uygun deðil, çok deðerli görünüyor.
+30527	 Mirane'nin Dekoratif Kýlýcý	Bir zamanlar Mirine'ye ait olan altýn kaplama kýlýcý, savaþ için uygun deðil, çok deðerli görünüyor.
 30528		
 30529		
 30530		
@@ -589,7 +589,7 @@
 31048		
 31049		
 31050		
-31051	Demir Demir Demir Demir	
+31051	 Demir	
 31052		
 31053		
 31054		
@@ -631,7 +631,7 @@
 31090		
 31091	Flame King Blood	Kan þeytanýn venleri lava kadar sýcak akar.
 31092		
-31093	Bilinmeyen Stone	Bu ne tür bir taþ olduðunu bilmiyorsunuz, ama soðuk ve karanlýk ile yayýlýr.
+31093	Bilinmeyen Taþ	Bu ne tür bir taþ olduðunu bilmiyorsunuz, ama soðuk ve karanlýk ile yayýlýr.
 31094	Parçacýk	Bir þeytan meteorunun bir parçasý
 31095		
 31096		
@@ -644,7 +644,7 @@
 31103		
 35000	Þifalý Bitkiler+	Ýyileþtirici kurutulmuþ bitkilerin karýþýmý. Ne yazýk ki biraz tozlanmýþlar.
 35001	Kaplan Karaciðeri+	Yetiþkin bir yýrtýcýnýn el büyüklüðünde, kýrmýzýmsý kahverengi ciðeri.
-35002	Bilinmeyen Týp	Þeytan Þafak için tedavi.
+35002	 Bilinmeyen Týp	Þeytan Þafak için tedavi.
 38010	Yang Paketi	Savaþ kasasýný Yang'la doldurmak için paketi kullan. Ticareti yok.
 38011	Yang Paketi	Savaþ kasasýný Yang'la doldurmak için paketi kullan. Ticareti yok.
 38050	Güç Sandýðý	Hayret! Sandýk çok hafif, sanki içi boþ...
@@ -661,7 +661,7 @@
 38200	Rufus Seal	Kurt yavrusu Rufus'u yanýna çaðýran bir mühür.
 38201	Rufus Seal	Kurt yavrusu Rufus'u yanýna çaðýran bir mühür.
 39001	Büyülü Metal	Bu taþ, öðe geliþtirmesinde en büyük baþarý þansý garanti eder. Bunun üzerine, eþya yok edilmeyecek ya da aþaðýlanmýþ olacaktýr. Bu öðe ticarileþtirilebilir.
-39002	Deneyim Ring	Deneyim Puanlarýný 60 dakika baþýna% 50 oranýnda artýrýn. Bu konu ticari olarak uygulanabilir.
+39002	Deneyim Ring	 Deneyim Puanlarýný 60 dakika baþýna% 50 oranýnda artýrýn. Bu konu ticari olarak uygulanabilir.
 39003	Þeftali Çiçeði Þurubu	HP'ni anýnda 500 puan yenileyen iksir. Bu eþyanýn ticareti var.
 39004	Kutsama Küresi	Bu efsanevi küre, dört öznitelikli bir eþyaya beþincisini ekler. Ancak ekleme baþarýsýz olabilir. Bu eþyanýn ticareti var.
 39005	Büyülü Bakýr	Bu demir maden ve kutsama kaðýdý ile demircide savaþ kaðýdý yaptýrýlabilir. Bu eþyanýn ticareti var.
@@ -669,22 +669,22 @@
 39007	Demircinin El Kitabý	Yaþlý bir demircinin ruhuyla baðlý olan bir kitap. Nesne yükseltme þansýný artýrýr. Bu eþyanýn ticareti var.
 39008	Kötü Ruh Kovma Kaðýdý	Öðrenme baþarýsýz olursa, seni kötü ruhun lanetinden korur. Bu kaðýdýn yardýmýyla ayný gün bir beceri belgesi daha okuyabilirsin. Bu eþyanýn ticareti var.
 39009	Beceri Sýfýrlama Kaðýdý	Herhangi bir yeteneðinin puanlarý bu nesne sayesinde yeniden daðýtýlýr. Bu eþyanýn ticareti var.
-39010	Saldýrý Ýksiri +10	Zwi ? ksza twoj ?  Szybko ?  Ataku o% 10 na tamamres 30 minut. Przedmiot on jest zdatny do handlu.
+39010	Saldýrý Ýksiri +10	Zwi ?? ksza twoj ??  Szybko ??  Ataku o% 10 na tamamres 30 minut. Przedmiot on jest zdatny do handlu.
 39011	Yaþam Kutsamasý	HP'ni anýnda tamamen yenileyen bir kutsama. Bu eþyanýn ticareti var.
 39012	Sihir Kutsamasý	SP'ni anýnda tamamen yenileyen bir kutsama. Bu eþyanýn ticareti var.
 39013	Ejderha Kutsamasý	HP ve SP'ni anýnda tamamen yenileyen bir kutsama. Bu eþyanýn ticareti var.
 39014	Savaþ Kaðýdý	Nesne geliþtirmede tamamen baþarý saðlanýr. Sadece +0 ile +3 arasý nesnelerde uygulanabilir. Bu eþyanýn ticareti var.
 39015	Demirci Taþý	Bu taþ ve kutsama kaðýdý ile demircide demircinin el kitabý yaptýrýlabilir. Bu eþyanýn ticareti var.
 39016	Büyülü Demir Maden	Bu demir maden ve kutsama kaðýdý ile demircide ejderha parþömeni yaptýrýlabilir. Bu eþyanýn ticareti var.
-39017	Ejderha Tanrý Yaþamý	Zwi ? ksza ilo ?  Punktów  ? ycia o% 20 na tamamres 30 minut. Przedmiot on jest zdatny do handlu.
-39018	Ejderha Tanrý Saldýrýsý	Zwi ? ksza obra ? enie jakie zadajesz podczas yürüyüþi o 12-15% przez 30 min. Przedmiot on en iyi zdatny do handlu.
-39019	Ejderha Tanrý Zekasý	Zwi ? ksza ilo ?  Punktów Energii o% 20 przez 30 min. Przedmiot on jest zdatny do handlu.
-39020	Ejderha Tanrý Savunmasý	Zmniejsza obra ? enia jakie otrzymujesz podczas yürüyüþi o 12-15% przez 30 min. Przedmiot on jest zdatny do handlu.
+39017	Ejderha Tanrý Yaþamý	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 20 na tamamres 30 minut. Przedmiot on jest zdatny do handlu.
+39018	Ejderha Tanrý Saldýrýsý	Zwi ?? ksza obra ?? enie jakie zadajesz podczas yürüyüþi o 12-15% przez 30 min. Przedmiot on en iyi zdatny do handlu.
+39019	Ejderha Tanrý Zekasý	Zwi ?? ksza ilo ??  Punktów Energii o% 20 przez 30 min. Przedmiot on jest zdatny do handlu.
+39020	Ejderha Tanrý Savunmasý	Zmniejsza obra ?? enia jakie otrzymujesz podczas yürüyüþi o 12-15% przez 30 min. Przedmiot on jest zdatny do handlu.
 39021	Ejderha Tanrý Desteði	Karakterinin canlýlýðý, gücü, zekasý ve çevikliði geçici olarak beþ katýna çýkar. Bu eþyanýn ticareti var.
-39022	Ejderha Parþömeni	10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne, iyileþme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr. Bu nesne ticari olarak uygulanabilir.
+39022	Ejderha Parþömeni	 10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne, iyileþme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr. Bu nesne ticari olarak uygulanabilir.
 39023	Araþtýrmacýnýn Özütü	Bu elxir, topladýðýnýz araþtýrma nesnelerin kalitesini artýrýr, böylece kabul edilme olasýlýðýný artýrýr. Bu öðe ticarileþtirilebilir.
-39024	Kritik Ýsabet	Podnosi szans ?  na zadanie krytycznego uderzenia podczas yürüyüþe %20 przez 10 minut. Przedmiot on jest zdatny do handlu.
-39025	Delici Ýsabet	Podnosi szans ?  na zadanie przeszywaj ? cego uderzenia podczas walki o% 20 przez 10 minut. Przedmiot on jest zdatny do handlu.
+39024	Kritik Ýsabet	Podnosi szans ??  na zadanie krytycznego uderzenia podczas yürüyüþe %20 przez 10 minut. Przedmiot on jest zdatny do handlu.
+39025	Delici Ýsabet	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas walki o% 20 przez 10 minut. Przedmiot on jest zdatny do handlu.
 39026	Hýz Ýksiri	30 dakika boyunca hareket hýzýný 60 artýrýr. Bu eþyanýn ticareti var.
 39027	Taþ Sanatý Kitabý	Bir eþyada bulunan tüm kýrýk taþlarý çýkarýr. Bu sayede bir kere daha silah ve zýrhý yükseltme þansýn olur. Bu eþyanýn ticareti var.
 39028	Efsun Nesnesi	Eþyalarýnýn birindeki bonuslarý siler ve yenilerini ekler. Bu eþyanýn ticareti var.
@@ -705,7 +705,7 @@
 39043	Geri Dönüþ Kaðýdý	Bu kaðýt, en son belirlediðin yere geri dönmeni saðlar. Bu eþyanýn ticareti var.
 39044	Lican davasý (m)	Licans için faydalý maddelerle ekipman paketi.
 39045	Lican davasý (d)	Licans için faydalý öðelerle büyük bir ekipman paketi.
-39046	Deðiþiklikler Sertifikasý+	sash'tan bonuslarý kaldýrmak için deðiþim sertifikasý kullanýn.
+39046	 Deðiþiklikler Sertifikasý+	 sash'tan bonuslarý kaldýrmak için deðiþim sertifikasý kullanýn.
 41001	Tavþan Kostümü e (kahve)	Baylara özel kahverengi pelüþten tavþan kostümü.
 41002	Tavþancýk kostümü (kv)	Bayanlara özel kahverengi pelüþten tavþan kostümü.
 41003	Çöl Savaþçýsý (e)	Erkeklere özel bu savaþ giysisiyle zorlu çöl koþullarýna karþý koyulur.
@@ -1144,38 +1144,38 @@
 41453	URU W. Cup Kit (F/Bonus)	Uruguay milli futbol takýmýnýn renginde Dünya Þampiyonluðu formasý. Sana en az bir rastgele bonus kazandýrýr.
 41454	ABD W. Cup Kit (M/Bonus)	ABD ulusal renklerde dünya kupasý futbol takýmý. en azýndan bir rastgele bonus saðlar.
 41455	ABD W. Cup Kit (F/Bonus)	ABD milli futbol takýmýnýn renginde Dünya Þampiyonluðu formasý. Sana en az bir rastgele bonus kazandýrýr.
-41472	Zombie Suit	Kanilanmýþ kýyafetler, deri çürüttü ve beyaz kemik size zombilerin bakýþýný verir.
-41473	Zombi Elbisesi	Kanilý kýyafetler, deri çürütme ve beyaz kemik size bir zombi gelininin görünümünü verir.
-41474	Zombi Suit+	Kanilý kýyafetler, deri ve beyaz kemikleri çürütme size zombilerin bakýþýný verir, en azýndan bir rastgele bonus alýrsýnýz.
-41475	Zombie+ Elbise	Kanilý kýyafetler, deri ve beyaz kemikleri çürütme size bir zombi gelininin görünümünü verir, en azýndan bir rastgele bonus alýrsýnýz.
+41472	Zombi Kýyafeti	 Kanilanmýþ kýyafetler, deri çürüttü ve beyaz kemik size zombilerin bakýþýný verir.
+41473	Zombi Elbisesi	 Kanilý kýyafetler, deri çürütme ve beyaz kemik size bir zombi gelininin görünümünü verir.
+41474	Zombi Kýyafeti+	 Kanilý kýyafetler, deri ve beyaz kemikleri çürütme size zombilerin bakýþýný verir, en azýndan bir rastgele bonus alýrsýnýz.
+41475	Zombie+ Elbise	 Kanilý kýyafetler, deri ve beyaz kemikleri çürütme size bir zombi gelininin görünümünü verir, en azýndan bir rastgele bonus alýrsýnýz.
 41476	Büyücünün Elbisesi	Black, gizemli kýyafetler, sadece büyücü için zamanýnda.
-41477	Cadý Elbise	Siyah, gizemli elbise - sadece bir cadý için doðru bir elbise.
-41478	Sihirbazlar	Black, gizemli kýyafetler, sadece büyücü için zamanýnda, en azýndan bir rastgele bonus alýrsýnýz.
-41479	Cadý Elbise+	Siyah, gizemli elbise - sadece bir cadý için doðru bir elbise. en azýndan bir rastgele bonus alýrsýnýz.
-41480	Grandpa Frost kostüm kostüm kostüm	Bir karman kostümü, kýrmýzý velvety elbiseleyici, Grandpa Bayoz, ticaret için uygun olmayan bir elbise.
-41481	Karman kostümü	Beyaz velvet karman kostümü, ticaret için uygun deðil.
+41477	 Cadý Elbise	Siyah, gizemli elbise - sadece bir cadý için doðru bir elbise.
+41478	 Sihirbazlar	Black, gizemli kýyafetler, sadece büyücü için zamanýnda, en azýndan bir rastgele bonus alýrsýnýz.
+41479	 Cadý Elbise+	Siyah, gizemli elbise - sadece bir cadý için doðru bir elbise. en azýndan bir rastgele bonus alýrsýnýz.
+41480	 Grandpa Frost kostüm	Bir karman kostümü, kýrmýzý velvety elbiseleyici, Grandpa Bayoz, ticaret için uygun olmayan bir elbise.
+41481	Kardan Adam Kostümü	Beyaz velvet karman kostümü, ticaret için uygun deðil.
 41482	Allah'ýn giyin.	Beyaz mini elbise stoklama ve aksesuarlarla uygun deðil.
-41483	Tanrý'nýn giyin.	Kýrmýzý mini elbise stoklama ve aksesuarlarla. Ticaret edilemez.
-41484	Grandpa Frosty kostüm+	Bir karman kostümü, kýrmýzý venvetli bir elbiseden oluþuyordu, Grandpa Bayoz. Size bir min. rastgele bir bonus veriyor.
-41485	Karman kostüm+	Beyaz velvet karman kostümü, size bir rastgele bonus, ticaret için uygun olmayan bir bonus veriyor.
+41483	Tanrý'nýn giyin.	Çoraplý ve aksesuarlý kýrmýzý mini elbise. Ticareti yok.
+41484	 Grandpa Frosty kostüm+	Bir karman kostümü, kýrmýzý venvetli bir elbiseden oluþuyordu, Grandpa Bayoz. Size bir min. rastgele bir bonus veriyor.
+41485	Kardan Adam Kostümü+	Beyaz velvet karman kostümü, size bir rastgele bonus, ticaret için uygun olmayan bir bonus veriyor.
 41486	Tanrý'nýn elbiseleri.	Beyaz mini elbise stoklama ve aksesuarlarla. Size bir min. bir rastgele bonus verin. ticaret için uygun deðil.
 41487	Tanrý'nýn elbisesi.	Kýrmýzý mini elbise stoklama ve aksesuarlarla. Size bir min. rastgele bonus verin.
-41496	Desert Prince (brown)	Savaþçýnýn kahverengi malzemeden soyuyor - liderlere sahip olduðu gibi!
-41497	Desert Prince (beyaz)	Savaþçýnýn beyaz malzemeden soyuyor - liderler için iyileþtiði gibi!
+41496	Çöl Prensi (kahverengi)	Savaþçýnýn kahverengi malzemeden soyuyor - liderlere sahip olduðu gibi!
+41497	Çöl Prensi (beyaz)	Savaþçýnýn beyaz malzemeden soyuyor - liderler için iyileþtiði gibi!
 41498	P. Prenses (kahve)	Savaþçýnýn kahverengi malzemeden yaptýðý soygunlarý - liderlere sahip olduðu gibi!
 41499	P. Prenses (beyaz)	Savaþçýnýn beyaz malzemeden soyuyor - liderlere sahip olduðu gibi!
 41500	P. Prince+ (kahve)	Savaþçýnýn kahverengi malzemeyle soyuyor - liderler için iyileþtiði gibi! Size bir min. rastgele bir bonus verin.
 41501	P. Prince + (beyaz)	Savaþçýnýn beyaz malzemeden soyuyor - liderler için iyileþtiði gibi! Size bir min. rastgele bir bonus verin.
 41502	P. Prenses+ (kahve)	Savaþçýnýn kahverengi malzemeyle soyuyor - liderlere sahip olduðu gibi! Size bir min. rastgele bir bonus verin.
 41503	P. Prenses+ (beyaz)	Savaþçýnýn beyaz malzemeden yapýlmýþ soylarý - liderlere sahip olduðu gibi! Size bir min. rastgele bir bonus verin.
-41504	At kostümü (grey)	Rahat ve yumuþak gri kürkten yapýlmýþ bir kostüm. Model: tavþan.
-41505	Tavþan kostümü (kahve)	Rahat ve yumuþak kahverengi kürkten yapýlmýþ bir kostüm. Model: tavþan. Ticaret edilemez.
+41504	 At kostümü (grey)	Rahat ve yumuþak gri kürkten yapýlmýþ bir kostüm. Model: tavþan.
+41505	 Tavþan kostümü (kahve)	Rahat ve yumuþak kahverengi kürkten yapýlmýþ bir kostüm. Model: tavþan. Ticaret edilemez.
 41506	Büyük elbise. (col.)	Paskalya desenleri ile renkli bir elbise, ticaret için uygun deðil.
 41507	Büyük elbise.	Blue dress with beautiful Paskalya kalýplarý.
-41508	Tavþan kostümü + (grey)	Rahat ve yumuþak gri kürkten yapýlmýþ bir kostüm. Model: tavþan. Size en az bir rastgele bonus verin. Bu öðe ticari olarak uygulanabilir.
-41509	Tavþan kostümü + (kahve)	Rahat ve yumuþak kahverengi kürkten yapýlmýþ bir kostüm. Model: tavþan. Size en az bir rastgele bonus verin. Bu öðe ticari olarak uygulanabilir.
+41508	 Tavþan kostümü + (grey)	Rahat ve yumuþak gri kürkten yapýlmýþ bir kostüm. Model: tavþan. Size en az bir rastgele bonus verin. Bu öðe ticari olarak uygulanabilir.
+41509	 Tavþan kostümü + (kahve)	Rahat ve yumuþak kahverengi kürkten yapýlmýþ bir kostüm. Model: tavþan. Size en az bir rastgele bonus verin. Bu öðe ticari olarak uygulanabilir.
 41510	Büyük elbise.	Renkli Paskalya elbise en az bir rastgele bonus ile. Bu öðe ticari olarak uygulanabilir.
-41511	Büyük elbise.	Güzel Paskalya desenlerinde mavi elbise size en az bir rastgele bonus verir. Bu öðe ticari olarak uygulanabilir.
+41511	Büyük elbise.	Güzel Paskalya modellerinde mavi elbise size en az bir rastgele bonus verir. Bu öðe ticari olarak uygulanabilir.
 45001	Tavþancýk kulaklarý (kv)	Kahverengi tavþan kulaklarý.
 45002	Tavþan Kulaðý e (kahve)	Baylara özel tavþan kulaklý kahverengi þapka
 45003	Baþlýk (e)	Erkekler için zarif kumaþtan yapýlmýþ bir baþlýk.
@@ -1324,32 +1324,32 @@
 45167	Kar Tavþaný Þapkasý+	Kar tavþaný þeklinde bir baþlýk. Sana en az bir tane rastgele bonus kazandýrýr.
 45168	Kutup Ayýsý Þapkasý+	Kutup ayýsý þeklinde bir baþlýk. Sana en az bir tane rastgele bonus kazandýrýr.
 45169	Kar Parsý Þapkasý+	Kar parsý þeklinde bir baþlýk. Sana en az bir tane rastgele bonus kazandýrýr.
-45170	Candy Zombie Maske	Bir canavar pompasýkin maskesi Halloween kostümü olarak.
-45171	Cadý Hat	Geniþ bir yuvarlak, cadýlar ve cadýlar için mükemmel bir keskin þapka.
-45172	Candy Zombi Maske+	Bir canavar pompasýkin maskesi Halloween kostümü olarak, en azýndan bir rastgele bonus alýrsýnýz.
-45173	Cadý Hat+	Geniþ bir yuvarlak, cadýlar ve cadýlar için mükemmel bir keskin þapka. En azýndan rastgele bir bonus elde edersiniz.
-45174	Karman Maske	Bir karman maskesi tadýlý siyah matt oturma makinesi, ticaret için uygun olmayan bir.
+45170	 Candy Zombie Maske	Bir canavar pompasýkin maskesi Halloween kostümü olarak.
+45171	 Cadý Hat	Geniþ bir yuvarlak, cadýlar ve cadýlar için mükemmel bir keskin þapka.
+45172	 Candy Zombi Maske+	Bir canavar pompasýkin maskesi Halloween kostümü olarak, en azýndan bir rastgele bonus alýrsýnýz.
+45173	 Cadý Hat+	Geniþ bir yuvarlak, cadýlar ve cadýlar için mükemmel bir keskin þapka. En azýndan rastgele bir bonus elde edersiniz.
+45174	Kardan Adam Maskesi	Bir karman maskesi tadýlý siyah matt oturma makinesi, ticaret için uygun olmayan bir.
 45175	Büyükbabanýn Maskesi Mroz	Bir karman'ýn maskesi, beyaz artýh'da, ticaret için uygun olmayan bir Noel þapkasýyla.
-45176	Pompa ile Cap.+ (beyaz)	Beyaz velvetli Noel þapkasý kýrmýzý pompom, beyaz artýh dikn, ticaret edilemez.
+45176	Pompa ile Cap.+ (beyaz)	Kýrmýzý pompom ile beyaz velvetli Noel þapkasý, beyaz artýh dikn, ticaret edilemez.
 45177	Pompadan kap. (Red.)	Beyaz pompom ile kýrmýzý velvetli Noel þapkasý, beyaz artýh ile beyaz-yaþýldý.
-45178	Karman maske+	Bir karman maskesi tadýlý siyah matt oturma makinesi ile, size bir dakika ekstra bonus verir. Ticari olarak uygun deðil.
-45179	Grandpa Frost Maske+	Bir Noel kýrmýzý velvet þapkasýyla bir karman maskesi, beyaz artýh'da kaplý. Size bir min. rastgele bonus veriyor.
+45178	Kardan Adam Maskesi +	Bir karman maskesi tadýlý siyah matt oturma makinesi ile, size bir dakika ekstra bonus verir. Ticari olarak uygun deðil.
+45179	 Grandpa Frost Maske+	Bir Noel kýrmýzý velvet þapkasýyla bir karman maskesi, beyaz artýh'da kaplý. Size bir min. rastgele bonus veriyor.
 45180	Pompa ile Cap.+ (beyaz)	Beyaz velvet ile kýrmýzý pompom ile Noel þapkasý, beyaz artýh ile beyaz-yaraladý. Size bir min. rastgele bonus verin.
 45181	Pompa ile Cap.+ (red)	Beyaz pompom ile kýrmýzý velvetli Noel þapkasý, beyaz artýh. Size bir min. rastgele bonus verin.
 45190	Harekât (grey)	Yumuþak, gri kürk tavþan kulaklarý ile bir þapka, ticaret için uygun deðil.
-45191	Harekât (kahve)	Yumuþak kahverengi kürk kulaklarý ile bir tavþan þapkasý, ticaret için uygun deðil.
-45192	Büyük bir dekorasyon (col.)	Þýk bir dövüþ için güzel parlak Paskalya süslemesi.
-45193	Büyük bir dekorasyon (mavi.)	Güzel, mavi Paskalya kafa moda bir dövüþ için süs.
+45191	Harekât (kahve)	Yumuþak kahverengi kürk kulaklarý ile tavþan þapka, ticaret için uygun deðil.
+45192	Büyük bir dekorasyon (col.)	 Þýk bir dövüþ için güzel parlak Paskalya süslemesi.
+45193	Büyük bir dekorasyon (mavi.)	 Güzel, mavi Paskalya kafa moda bir dövüþ için süs.
 45194	Hare + (grey)	Yumuþak gri kürk ile bir tavþanýn kulaklarý ile þapka. Size en az bir rastgele bonus verir. Bu öðe ticarileþtirilebilir.
 45195	Hare+ (brown)	Yumuþak kahverengi kürk kulaklarý ile bir tavþan þapkasý size en azýndan rastgele bir bonus verir. Bu öðe ticari olarak uygulanabilir.
 45196	Harika. Dekorasyon+ (col.)	Modalý bir dövüþ için güzel bir parlak Paskalya süslemesi size en azýndan rastgele bir bonus verir. Bu öðe ticari olarak uygulanabilir.
-45197	Büyük Dekorasyon+ (mavi)	Þýk bir dövüþ için güzel, mavi Paskalya dekorasyonu size en azýndan rastgele bir bonus veriyor. Bu öðe ticari olarak uygulanabilir.
-45198	Kahverengi Kavuk	Elegant, kahverengi turban dayanýklý malzemelerle - sadece savaþçýlar için zamanýnda.
-45199	Beyaz Kavuk	Þýk, beyaz turban dayanýklý malzemelerle - sadece savaþçýlar için zamanýnda.
+45197	Büyük Dekorasyon+ (mavi)	 Þýk bir dövüþ için güzel, mavi Paskalya dekorasyonu size en azýndan rastgele bir bonus veriyor. Bu öðe ticari olarak uygulanabilir.
+45198	Kahverengi Kavuk	 Elegant, kahverengi turban dayanýklý malzemelerle - sadece savaþçýlar için zamanýnda.
+45199	Beyaz Kavuk	 Þýk, beyaz turban dayanýklý malzemelerle - sadece savaþçýlar için zamanýnda.
 45200	Brown Chusta	Bir kahverengi kafalý ýþýk materyalinden yapýlmýþ - sadece savaþçýlar için zamanýnda.
 45201	Beyaz Hush	Beyaz kafakarf ýþýk materyalinden yapýlmýþ - sadece savaþçýlar için zamanýnda.
-45202	Kahverengi Kavuk+	Elegant, kahverengi turban dayanýklý malzemelerle - sadece savaþçýlar için doðru. Size bir min. rastgele bonus verin.
-45203	Beyaz Kavuk+	Renkli beyaz turban dayanýklý malzemelerle - sadece savaþçýlar için zamanýnda. Size bir min. rastgele bonus verin.
+45202	Kahverengi Kavuk+	 Elegant, kahverengi turban dayanýklý malzemelerle - sadece savaþçýlar için doðru. Size bir min. rastgele bonus verin.
+45203	Beyaz Kavuk+	 Renkli beyaz turban dayanýklý malzemelerle - sadece savaþçýlar için zamanýnda. Size bir min. rastgele bonus verin.
 45204	Brown Chusta+	Iþýk materyali ile kahverengi bir kafakarsý - sadece savaþçý için zamanýnda. Size bir min. rastgele bir bonus verin.
 45205	Beyaz Husha+	Beyaz kafakarf ýþýk materyalinden yapýlmýþ - sadece savaþçýlar için doðru. Size bir min. rastgele bonus verin.
 50001	Ýyi Þans Kitabý	Þans numarasýný içeren kitap. Yönetim tarafýndan düzenlenen piyango için.
@@ -1412,7 +1412,7 @@
 50082	Lusifer Sandýðý	Lusifer'e ait sandýk. Ýçinde bazý kýymetli eþyalar mevcut.
 50097	Skate. Giant. Trees	Dev aðaç ruhu bir kutu, deðerli bir þey içeride.
 50098	Chegal Box	Chegal, Goliath Shadow'un kutusu, deðerli bir þey içeride.
-50099	Yýlan Kutusu	Yýlan kutusu, deðerli bir þey içeride.
+50099	 Yýlan Kutusu	 Yýlan kutusu, deðerli bir þey içeride.
 50083	At Riding Bileti	Bunu istikrarlý bir muhafýza gösterseniz ücretsiz bir at sürebilirsiniz.
 50084	Kilit Açma Taþý	Bu taþýn, etrafýný saran enerji yüklü bir ýþýltýsý vardýr. Mühür büyülerine karþý etkilidir.
 50091	Altýn Sudak Balýðý Suþi	Altýn sudak balýðýndan yapýlýr | Özel bir yemek.
@@ -1433,7 +1433,7 @@
 50120	Demir Hazne	Sürgün Maðarasýndan gelen dayanýklý sandýk.
 50121	Demir Kutu	Sürgün Maðarasýndan gelen dayanýklý sandýk.
 50122	Demir Sandýk	Sürgün Maðarasýndan gelen dayanýklý sandýk.
-50123	dondurma	Bu dondurma kone eþsiz bir etkiye sahiptir ve çoðu enerji artýþý saðlar! Wonderful yaz.	Wydarzenie Wakacyjne
+50123	Dondurma	Bu dondurma kone eþsiz bir etkiye sahiptir ve çoðu enerji artýþý saðlar! Wonderful yaz.	Wydarzenie Wakacyjne
 50124	Eski Tahta Kutu	Sanki derinlerden hayvan sesleri geliyor.
 50125	Esrarengiz Sandýk	Hayret, sandýk çok hafif, içi boþmuþ gibi...
 50126	Esrarengiz Sandýk	Hayret, sandýk çok hafif, içi boþmuþ gibi...
@@ -1478,7 +1478,7 @@
 50180	Boþ Sepet	Ýçine paskalya yumurtasý koyabileceðin boþ bir sepet
 50181	Paskalya Yumurtalý Sepet	Paskalya yumurtalarýyla dolu bir sepet.
 50182	Bereket Sandýðý	Ýçinde ne olduðu bilinmeyen bereketli bir sandýk.
-50183	Tatlýlar	Bu tatlýlar eþsiz bir etkiye sahiptir: Hareket hýzý +% 100, Hasar +%5, deneyim +% 100. Etki 30 dakika sürmektedir.
+50183	Tatlýlar	 Bu tatlýlar eþsiz bir etkiye sahiptir: Hareket hýzý +% 100, Hasar +%5, deneyim +% 100. Etki 30 dakika sürmektedir.
 50184		
 50185		
 50186	Azrail'in Sandýðý	Þeytani güçler bu sandýðý kilitli tutuyor. Ýçinde deðerli hazineler olmalý.
@@ -1499,7 +1499,7 @@
 50212	Çýrak Sandýðý I	Karþýlama hediyen maceraya ideal bir baþlangýç yapmak için gereken temel donanýmý içeriyor.
 50213	Çýrak Sandýðý I	Karþýlama hediyesi maceraya ideal bir baþlangýç yapmak için gereken temel donanýmý içeriyor.
 50215	Cadýlar Bayramý Sandýðý	Kenarýnda balkabaðý suratý olan bir sandýk. Kapaðý, kýkýrdama sesine benzeyen bir gýcýrdamayla açýlýr ve içindekiler tezahür eder.
-50216	Punç	30 dakika boyunca aþaðýdaki bonuslarý verecek olan baharatlarla sýcak þarap: +10% shýz, +5% oVe +10% dAçýklamalar.
+50216	Punç	30 dakika boyunca aþaðýdaki bonuslarý verecek olan baharatlarla sýcak þarap: +10% s hýz, +5% oVe +10% d Açýklamalar.
 50249	Zafer Sandýðý	Bu sandýk, tüm olimpiyatçýlar için ödül olarak bir rastgele eþya içerir.
 50252	Cor Draconis	Kristal ejderha kalbi, içinde ruhu, ejderha taþýný barýndýrýr.
 50253		
@@ -1535,25 +1535,25 @@
 50403	Öfke Klavuzu	Öfke becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50404	Hava Kýlýcý Klavuzu	Hava kýlýcý becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50405	Hamle Klavuzu	Hamle becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
-50406	Instr. The Will of Life	Kitapý beceriye hakim olmak için kullanýn - yaþam iradesi. Kitap okumadan sonra kaybolur.
+50406	Instr. The Will of Life	 Kitapý beceriye hakim olmak için kullanýn - yaþam iradesi. Kitap okumadan sonra kaybolur.
 50416	Ruh Vuruþu Klavuzu	Ruh vuruþu becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50417	Þiddetli Vuruþ Klavuzu	Þiddetli vuruþ becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50418	Güçlü Vuruþ Klavuzu	Güçlü vuruþ becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50419	Güçlü Beden Klavuzu	Güçlü beden becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50420	Kýlýç Darbesi Klavuzu	Kýlýç darbesi becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
-50421	Instr. Circle of Swords	Kitapý beceriye hakim etmek için kullanýn - Kýlýç Çemberi. Kitap okumadan sonra kaybolur.
+50421	Instr. Circle of Swords	 Kitapý beceriye hakim etmek için kullanýn - Kýlýç Çemberi. Kitap okumadan sonra kaybolur.
 50431	Suikast Klavuzu	Suikast becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50432	Hýzlý Saldýrý Klavuzu	Hýzlý saldýrý becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50433	Býçak Çevirme Klavuzu	Býçak çevirme becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50434	Kamuflaj Klavuzu	Kamuflaj becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50435	Zehirli Bulut Klavuzu	Zehirli bulut becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
-50436	Instr. Free Department.Tru.	Kitabý yetenek sahibi olmak için kullanýn - Free-acting Zehir. Kitap okumadan sonra kaybolur.
+50436	Instr. Free Department.Tru.	 Kitapý beceriye hakim olmak için kullanýn - Free-acting Zehir. Kitap okumadan sonra kaybolur.
 50446	Tekrarlanan Atýþ Klavuzu	Tekrarlanan atýþ becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50447	Ok Yaðmuru Klavuzu	Ok yaðmuru becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50448	Ateþli Ok Klavuzu	Ateþli ok becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50449	Hafif Adým Klavuzu	Hafif adým becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50450	Zehirli Ok Klavuzu	Zehirli ok becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
-50451	Instr. Sparky Strike.	Kitabý yetenek sahibi olmak için kullanýn - Sparkly Strike. Kitap okuduktan sonra kaybolur.
+50451	Instr. Sparky Strike.	 Kitabý yetenek sahibi olmak için kullanýn - Sparkly Strike. Kitap okuduktan sonra kaybolur.
 50461	Parmak Darbesi Klavuzu	Parmak darbesi becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50462	Ejderha Dönüþü Klavuzu	Ejderha dönüþü becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50463	Büyülü Keskinlik Klavuzu	Büyülü keskinlik becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
@@ -1580,12 +1580,12 @@
 50511	Yüksek Saldýrý Klavuzu	Saldýrý becerisinde ustalaþmak için kullanýlýr. Kitap okunduktan sonra yok olur.
 50512	Gökkuþaðý Taþý	Bu taþ ruh gözlerini açar ve tüm becerileri ortaya çýkarýr.
 50513	Ruh Taþý	Grandmaster becerilerini artýran efsanevi taþ. Kullanýldýktan sonra yok olur.
-50530	Instr. Tears	Kitabý yetenek sahibi olmak için kullanýn - Tear it apart. kitap okuduktan sonra kaybolur.
-50531	Instr. Wolf Breath	Kitapý ustalýða sunmak için kullanýn - Wolf Breath. Kitap okumadan sonra kaybolur.
-50532	Instr. Wolf Jump	Kitapý ustalýða sunmak için kullanýn - Wolf Jump. Kitap okumadan sonra kaybolur.
-50533	Instr. Wolf Claw	Kitapý beceriye hakim olmak için kullanýn - Wolf Claw. Kitap okumadan sonra kaybolur.
-50534	Mor'nin Ruhu.	Kitapý yetenek sahibi olmak için kullanýn - Mor Wolf'un ruhu. Kitap okumadan sonra kaybolur.
-50535	Instr.The Soul of Wolf Indigo	Kitapý beceriye hakim olmak için kullanýn - Wolf Indigo'nun ruhu. Kitap okumadan sonra kaybolur.
+50530	Instr. Tears	 Kitabý yetenek sahibi olmak için kullanýn - Tear it apart. kitap okuduktan sonra kaybolur.
+50531	Instr. Wolf Breath	 Kitapý ustalýða sunmak için kullanýn - Wolf Breath. Kitap okumadan sonra kaybolur.
+50532	Instr. Wolf Jump	 Kitapý ustalýða sunmak için kullanýn - Wolf Jump. Kitap okumadan sonra kaybolur.
+50533	Instr. Wolf Claw	 Kitapý beceriye hakim olmak için kullanýn - Wolf Claw. Kitap okumadan sonra kaybolur.
+50534	Mor'nin Ruhu.	 Kitapý yetenek sahibi olmak için kullanýn - Mor Wolf'un ruhu. Kitap okumadan sonra kaybolur.
+50535	Instr.The Soul of Wolf Indigo	 Kitapý beceriye hakim olmak için kullanýn - Wolf Indigo'nun ruhu. Kitap okumadan sonra kaybolur.
 50600	Madencilik Rehberi	Madencilik seviyesinin yükseltilmesinde kullanýlýr.| Kitap okunduktan sonra yok olur.
 50601	Elmas Taþý	Gerild elmas fýrýnýný kullanarak bir elmasa rafine edilebilir.
 50602	Kehribar Taþý	Gerild amber fýrýnýný kullanarak bir ambere rafine edilebilir.
@@ -1605,7 +1605,7 @@
 50616	Grena Madeni	Lonca ocaðý kullanýlarak bu madenden bir grena üretilebilir.
 50617	Zümrüt Madeni	Lonca ocaðý kullanýlarak bu madenden bir zümrüt üretilebilir.
 50618	Safir Madeni	Lonca ocaðý kullanýlarak bu madenden bir safir üretilebilir.
-50619	Turmalin kýrmýzý	Bir guild fýrýn kullanarak, bu Rudy Turmalin'den üretebilirsiniz.
+50619	Turmalin kýrmýzý	 Bir guild fýrýn kullanarak, bu Rudy Turmalin'den üretebilirsiniz.
 50621	Elmas	Bu deðerli mücevher aksesuarlara eklenebilir.
 50622	Kehribar	Güzel bir kehribar| Aksesuarlara eklenebilir.
 50623	Fosil Aðaç Gövdesi	Aksesuarlara dayanýklýlýk kazandýran deðerli bir odun.
@@ -1650,9 +1650,9 @@
 50731	Hurma	Bu meyve lezzetlidir ve bir çok bölgede ana besin kaynaðýdýr.	Potion production
 50732	Sam-Zi Bitkisi	Bu nadir bitki doðru kullanýlýrsa güçlendirir.	Potion production
 50733	Amber Pavvy	Bitki sindirime yardýmcý olur ve ayný zamanda mide aðrýsýný rahatlatýr.	Wytwarzanie mikstur
-50734	Pearl Wire	Onlar cildi soothe the Skin. yanýklarý ve tahriþleri tedavi etmek için kullanýlýr	Wytwarzanie mikstur
-50735	Bark?	Bu dayanýklýlýk artýrýr. Kas güçlendirme özellikleri için bilinir.	Wytwarzanie mikstur
-50736	Cave Fungus	Etkisi tamamen bilinmemektedir, halüsinasyonlara neden olabilir.	Wytwarzanie mikstur
+50734	Pearl Wire	 Onlar cildi soothe the Skin. yanýklarý ve tahriþleri tedavi etmek için kullanýlýr	Wytwarzanie mikstur
+50735	Bark?	 Bu dayanýklýlýk artýrýr. Kas güçlendirme özellikleri için bilinir.	Wytwarzanie mikstur
+50736	 Cave Fungus	Etkisi tamamen bilinmemektedir, halüsinasyonlara neden olabilir.	Wytwarzanie mikstur
 50801	Þeftali Çiçeði Suyu	Bu þeftali çiçeklerinden yapýlan bir sudur. Fiziksel gücünü geliþtirir.
 50802	Çançiçeði Suyu	Çançiçeðinden yapýlan su gücünüzü 3 dakika için 5 puan arttýrýr.
 50803	Kaki Çiçeði Suyu	Kaki çiçeklerinden yapýlan bir sudur. Konsantrasyon seviyeni artýrýr.
@@ -1665,13 +1665,13 @@
 50810	Devedikeni Suyu	Devedikeninden yapýlan su, kemikleri güçlendirir.
 50811	Hurma Özü	Hurmadan yapýlan su, doyurucudur.
 50812	Sam-Zi Bitkisi Suyu	Sam-zi bitkisinden yapýlan su, güçlendirir.
-50813	Sim suyu	Mikstura sporz ? dzona z Soku Z Kwiatu Brzoskwini i Bzu. Zwi ? ksza szans ?  na zadanie Przeszywaj ? cego Ciosu o% 10 na 3 minuty.
-50814	Dok suyu	Mikstura sporz ? dzona z Soku Z Pokrzywy i Bzu. Zwi ? ksza szans ?  na zadanie krytycznego ciosu o 10% na 3 minuty.
+50813	Sim suyu	Mikstura sporz ?? dzona z Soku Z Kwiatu Brzoskwini i Bzu. Zwi ?? ksza szans ??  na zadanie Przeszywaj ?? cego Ciosu o% 10 na 3 minuty.
+50814	Dok suyu	Mikstura sporz ?? dzona z Soku Z Pokrzywy i Bzu. Zwi ?? ksza szans ??  na zadanie krytycznego ciosu o 10% na 3 minuty.
 50815	Bo Suyu	Bu iksir kaki çiçeði suyundan ve tue-mantarlarýndan yapýlmýþtýr. Beyninizi güçlendirir.
 50816	Yöng Suyu	Bu iksir gango köklerinden ve tue mantarlarýndan yapýlmýþtýr. Fiziksel ve zihinsel performansýnýzý artýrýr.
 50817	Zin Suyu	Bu iksir Sim-suyundan ve alp gülünden yapýlmýþtýr. Saldýrý deðerinizi 3 dakika için 50 puan arttýrýr.
 50818	Sambo Suyu	Bu iksir Dok-suyu ve Alp Gülünden yapýlmýþtýr. Savunmanýzý 3 dakika için 70 puan arttýrýr.
-50819	Mong Suyu	Mikstura sporz ? dzona z Wody Bo i Morwy. Zwi ? ksza twoj ?  Obron ?  Magiczn ?  o 10% na 3 minuty.
+50819	Mong Suyu	Mikstura sporz ?? dzona z Wody Bo i Morwy. Zwi ?? ksza twoj ??  Obron ??  Magiczn ??  o 10% na 3 minuty.
 50820	Hwal Suyu	Bu iksir yöng suyu ve dutlardan yapýlmýþtýr. Saldýrý hýzýnýzý 3 dakika için 3 puan arttýrýr.
 50901	Boþ Þiþe	Ýksirleri hazýrlamak için gerekli.
 50902	Acemiler Ýçin Reçete	Kolay edinilebilen, acemilerce yapýlmýþ reçete.
@@ -1830,12 +1830,12 @@
 52004	Genç Vahþi Boar (Seal)	Mühür, yavru yaban domuzunu çaðýrýr. Savaþ eðitimi aldýktan sonra binicisinin savunma deðerlerini 150 oranýna kadar artýrýr.
 52005	Genç Vahþi Boar (Seal)	Mühür, yavru yaban domuzunu çaðýrýr. Savaþ eðitimi aldýktan sonra binicisinin saldýrý deðerlerini 100 oranýna kadar artýrýr.
 52006	Vahþi Boar (Seal)	mühürler Vahþi Boar'ý çaðýrýr. Yolcularýný verir +3% sCanavarlara karþý sipert.
-52007	Vahþi Boar (Seal)	Bu mühür, yolcularýný getiren Vahþi Vahþi boar geri getiriyor +3% dAçýklamalar.
+52007	Vahþi Boar (Seal)	Bu mühür, yolcularýný getiren Vahþi Vahþi boar geri getiriyor +3% d Açýklamalar.
 52008	Vahþi Boar (Seal)	Mühür vahþi yaban domuzunu çaðýrýr. Binicisinin HP'sini 250 artýrýr.
 52009	Vahþi Boar (Seal)	Mühür, binicisinin savunma deðerini 50 artýran vahþi yaban domuzunu çaðýrýr.
 52010	Vahþi Boar (Seal)	Mühür, binicisinin saldýrý deðerini 30 artýran vahþi yaban domuzunu çaðýrýr.
 52011	Vali Wild Boar (Seal)	mühürler Valiant Wild Boar'ý çaðýrýr. O, yolcularýný +5 verir.% sCanavarlara karþý sipert.
-52012	Vali Wild Boar (Seal)	Bu mühür, yolcularýný getiren Cesur Wilder'ý çaðýrýr +5% dAçýklamalar.
+52012	Vali Wild Boar (Seal)	Bu mühür, yolcularýný getiren Cesur Wilder'ý çaðýrýr +5% d Açýklamalar.
 52013	Vali Wild Boar (Seal)	Mühür cesur vahþi yaban domuzunu çaðýrýr. Binicisinin HP'sini 500 artýrýr.
 52014	Vali Wild Boar (Seal)	Mühür, binicisinin savunma deðerini 150 kadar artýran cesur yaban domuzunu çaðýrýr.
 52015	Vali Wild Boar (Seal)	Mühür, binicisinin saldýrý deðerini 100 kadar artýran cesur yaban domuzunu çaðýrýr.
@@ -1845,12 +1845,12 @@
 52019	Genç Kurt (Seal)	Mühür, yavru kurdunu çaðýrýr. Savaþ eðitimi aldýktan sonra binicisinin savunma deðerini 150 oranýna kadar artýrýr.
 52020	Genç Kurt (Seal)	Mühür, yavru kurdunu çaðýrýr. Savaþ eðitimi aldýktan sonra binicisinin saldýrý deðerini 100 oranýna kadar artýrýr.
 52021	Vahþi Kurt (Seal)	mühürler Vahþi Kurt'unuzu çaðýrýr. O, yolcularýný +3 verir% sCanavarlara karþý sipert.
-52022	Vahþi Kurt (Seal)	Bu mühür, yolcularýný getiren Vahþi Kurt'u geri getiriyor +3% dAçýklamalar.
+52022	Vahþi Kurt (Seal)	Bu mühür, yolcularýný getiren Vahþi Kurt'u geri getiriyor +3% d Açýklamalar.
 52023	Vahþi Kurt (Seal)	Mühür, binicisinin HP'sini 250 artýran vahþi kurdunu çaðýrýr.
 52024	Vahþi Kurt (Seal)	Mühür, binicisinin savunma deðerini 50 artýran vahþi kurdunu çaðýrýr.
 52025	Vahþi Kurt (Seal)	Mühür, binicisinin saldýrý deðerini 30 artýran vahþi kurdunu çaðýrýr.
 52026	Valiant Wolf (Seal)	mühürler Valiant Wolf'u davet ediyor. O, yolcularýný +5 veriyor% sCanavarlara karþý sipert.
-52027	Valiant Wolf (Seal)	Bu mühür, yolcularýný getiren Cesur Wolf'u çaðýrýr +5% dAçýklamalar.
+52027	Valiant Wolf (Seal)	Bu mühür, yolcularýný getiren Cesur Wolf'u çaðýrýr +5% d Açýklamalar.
 52028	Valiant Wolf (Seal)	Mühür, binicisinin HP'sini 500 kadar artýran cesur kurdunu çaðýrýr.
 52029	Valiant Wolf (Seal)	Mühür, binicisinin savunma deðerini 150 artýran cesur kurdunu çaðýrýr.
 52030	Valiant Wolf (Seal)	Mühür, binicisinin saldýrý deðerini 100 artýran cesur kurdunu çaðýrýr.
@@ -1860,12 +1860,12 @@
 52034	Genç Aslan (Seal)	Mühür, yavru aslanýný çaðýrýr. Savaþ eðitimi aldýktan sonra binicisinin savunma deðerini 150 oranýna kadar artýrýr.
 52035	Genç Aslan (Seal)	Mühür, yavru aslanýný çaðýrýr. Savaþ eðitimi aldýktan sonra binicisinin saldýrý deðerini 100 oranýna kadar artýrýr.
 52036	Vahþi Aslan (Seal)	mühürler Vahþi Aslanýný çaðýrýr. O, yolcularýný +3 verir% sCanavarlara karþý sipert.
-52037	Vahþi Aslan (Seal)	Bu mühür, yolcularýný getiren Vahþi Aslan'ý geri getiriyor +3% dAçýklamalar.
+52037	Vahþi Aslan (Seal)	Bu mühür, yolcularýný getiren Vahþi Aslan'ý geri getiriyor +3% d Açýklamalar.
 52038	Vahþi Aslan (Seal)	Mühür, binicisinin HP'sini 250 artýran vahþi aslanýný çaðýrýr.
 52039	Vahþi Aslan (Seal)	Mühür, binicisinin savunma deðerini 50 artýran vahþi aslanýný çaðýrýr.
 52040	Vahþi Aslan (Seal)	Mühür, binicisinin saldýrý deðerini 30 artýran vahþi aslanýný çaðýrýr.
 52041	Vali Aslan (Seal)	mühürler Vali Aslan'ý çaðýrýr. O, yolcularýný +5 verir% sCanavarlara karþý sipert.
-52042	Vali Aslan (Seal)	Bu mühürler, yolcularýna getiren Cesur Aslan'ý çaðýrýr +5% dAçýklamalar.
+52042	Vali Aslan (Seal)	Bu mühürler, yolcularýna getiren Cesur Aslan'ý çaðýrýr +5% d Açýklamalar.
 52043	Vali Aslan (Seal)	Mühür, binicisinin HP'sini 500 artýran cesur aslanýný çaðýrýr.
 52044	Vali Aslan (Seal)	Mühür, binicisinin savunma deðerini 150 artýran cesur aslanýný çaðýrýr.
 52045	Vali Aslan (Seal)	Mühür, binicisinin saldýrý deðerini 100 artýran cesur aslanýný çaðýrýr.
@@ -1875,12 +1875,12 @@
 52049	Genç Tiger (Seal)	Mühür, yavru kaplanýný çaðýrýr. Savaþ eðitimi aldýktan sonra binicisinin savunma deðerini 150 oranýna kadar artýrýr.
 52050	Genç Tiger (Seal)	Mühür, yavru kaplanýný çaðýrýr. Savaþ eðimiti aldýktan sonra binicisinin saldýrý deðerini 100 oranýna kadar artýrýr.
 52051	Vahþi Kaplan (Seal)	mühürler Vahþi Kaplan'ý çaðýrýr. Yolcularýný +3 verir% sCanavarlara karþý sipert.
-52052	Vahþi Kaplan (Seal)	Bu mühür, yolcularýný getiren Vahþi Kaplan'ý geri getiriyor +3% dAçýklamalar.
+52052	Vahþi Kaplan (Seal)	Bu mühür, yolcularýný getiren Vahþi Kaplan'ý geri getiriyor +3% d Açýklamalar.
 52053	Vahþi Kaplan (Seal)	Mühür, binicisinin HP'sini 250 artýran vahþi kaplanýný çaðýrýr.
 52054	Vahþi Kaplan (Seal)	Mühür, binicisinin savunma deðerini 50 artýran vahþi kaplanýný çaðýrýr.
 52055	Vahþi Kaplan (Seal)	Mühür, binicisinin saldýrý deðerini 30 artýran vahþi kaplanýný çaðýrýr.
 52056	Valiant Tiger (Seal)	mühürler Valiant Tiger'ý çaðýrýr. O, yolcularýný +5 verir% sCanavarlara karþý sipert.
-52057	Valiant Tiger (Seal)	Bu mühür, yolcularýný getiren Cesur Kaplan'ý çaðýrýr +5% dAçýklamalar.
+52057	Valiant Tiger (Seal)	Bu mühür, yolcularýný getiren Cesur Kaplan'ý çaðýrýr +5% d Açýklamalar.
 52058	Valiant Tiger (Seal)	Mühür, binicisinin HP'sini 500 artýran cesur kaplanýný çaðýrýr.
 52059	Valiant Tiger (Seal)	Mühür, binicisinin savunma deðerini 150 artýran cesur kaplanýný çaðýrýr.
 52060	Valiant Tiger (Seal)	Mühür, binicisinin saldýrý deðerini 100 artýran cesur kaplanýný çaðýrýr.
@@ -1905,12 +1905,12 @@
 52079	Genç Reindeer (Seal)	Mühür, yavru ren geyiðini (k) çaðýrýr. Savaþ eðimiti aldýktan sonra binicisinin savunma deðerini 150 oranýna kadar artýrýr.
 52080	Genç Reindeer (Seal)	Mühür, yavru ren geyiðini (k) çaðýrýr. Savaþ eðimiti aldýktan sonra binicisinin saldýrý deðerini 100 oranýna kadar artýrýr.
 52081	Vahþi Reindeer (Seal)	Bu mühürler Vahþi Reindeer'i (f) çaðýrýr, onun sürücüsü +3 verir% sCanavarlara karþý sipert.
-52082	Vahþi Reindeer (Seal)	Bu mühür, yolcu +3'e getiren Vahþi Reindeer'i geri getiriyor% dAçýklamalar.
+52082	Vahþi Reindeer (Seal)	Bu mühür, yolcu +3'e getiren Vahþi Reindeer'i geri getiriyor% d Açýklamalar.
 52083	Vahþi Reindeer (Seal)	Mühür, binicisinin HP'sini 250 artýran yabani ren geyiðini (k) çaðýrýr.
 52084	Vahþi Reindeer (Seal)	Mühür, binicisinin savunma deðerini 50 artýran yabani ren geyiðini (k) çaðýrýr.
 52085	Vahþi Reindeer (Seal)	Mühür, binicisinin saldýrý deðerini 30 artýran yabani ren geyiðini (k) çaðýrýr.
 52086	Valici Reindeer (Seal)	Bu mühürler Valiant Reindeer'i (f) çaðýrýr, onun binici +5 verir% sCanavarlara karþý sipert.
-52087	Valici Reindeer (Seal)	Bu mühür, yolcularýný getiren Cesur Reindeer (z)'ý çaðýrýr +5% dAçýklamalar.
+52087	Valici Reindeer (Seal)	Bu mühür, yolcularýný getiren Cesur Reindeer (z)'ý çaðýrýr +5% d Açýklamalar.
 52088	Valici Reindeer (Seal)	Mühür, binicisinin HP'sini 500 artýran cesur ren geyiðini (k) çaðýrýr.
 52089	Valici Reindeer (Seal)	Mühür, binicisinin savunma deðerini 150 artýran cesur ren geyiðini (k) çaðýrýr.
 52090	Valici Reindeer (Seal)	Mühür, binicisinin saldýrý deðerini 100 artýran cesur ren geyiðini (k) çaðýrýr.
@@ -1929,7 +1929,7 @@
 52103	Cesur Dragor Seal	mühürler Cesur Dragor'unuzu çaðýrýr. O, binicinin HP'sini 500'e kadar artýrýr.
 52104	Cesur Dragor Seal	mühürler Cesur Dragor'unuzu çaðýrýr. Sürücünün savunmasýný 150'ye yükseltiyor.
 52105	Cesur Dragor Seal	mühürler Cesur Dragor'unuzu çaðýrýr. 100 bin yolcunun saldýrýsýný artýrýr.
-52106	Genç Moa (Seal)	Bu mühür, savaþ eðitimi aldýktan sonra genç Moa'yý geri getiriyor, binicisine max. +5 veriyor.% sSavaþacak kaç canavar.
+52106	Genç Moa (Seal)	Bu mühür, savaþ eðitimi aldýktan sonra genç Moa'yý geri getiriyor, binicisine max. +5 veriyor.% s Ne kadar canavar savaþmak için.
 52107	Genç Moa (Seal)	Mühür, Genç Moa'yý çaðýrmaný saðlar. Dövüþ eðitiminden sonra tecrübe toplamayý %5'e kadar artýrýr.
 52108	Genç Moa (Seal)	Mühür, Genç Moa'yý çaðýrmaný saðlar. Dövüþ eðitiminden sonra binicisinin HP'sini 500'e kadar artýrýr.
 52109	Genç Moa (Seal)	Mühür, Genç Moa'yý çaðýrmaný saðlar. Dövüþ eðitiminden sonra binicisinin savunma deðerini 150'ye kadar artýrýr.
@@ -1981,30 +1981,30 @@
 53219	Panter Yavrusu (120 gün)	Bu mühürler siyah panter Cub'unuzu çaðýrýr.
 53220	Leo Cub (30 Gün)	Bu mühürler sevimli Leopar Cub'unuzu çaðýrýr.
 53221	Leopar Yavrusu (120 gün)	Bu mühürler sevimli Leopar Cub'unuzu çaðýrýr.
-53222	The pul of the Riley Head	Bu mühürle, sen de senin degöl Baþkanýný çaðýrýn.
-53223	Küçük Myelka'nýn Müþriki	Bu mühürle, Küçük Broom'unuzu çaðýrýn.
-53224	Flaming Stamp	Bu mühürle, Karflakes'u, keyifli karmaný diyorsunuz.
-53225	Bellows Stamp	Bu mühürle, Bell'i, keyifli karman'ý çaðýrýn.
-53226	Cupido (seal)	Bu mühürle kiþisel mutluluk cazibesinizi geri getiriyorsunuz. size piercing yumruklarýnýn% 5 daha iyi bir þansý veriyor ve PZ'inizi 1500 puanla yükseltiyor.
-53227	Öfke Kalp (seal)	Bu mühürle, Angry Heart'ý davet edersiniz. Size kritik vuruþlarýn% 5 daha yüksek bir þansý verir ve PW'nizi 1.500 puana yükseltebilirsiniz.
-53228	Hastale (Stamp)	Bu mühürle, mavi hastanýzý çaðýrýn.
-53229	Hastale (Stamp)	Bu mühürle, kýrmýzý hastanýzý çaðýrýn.
-53232	Huashinek	General Huashin'in mini-vers size bir piercing patlamasýnýn% 5 daha yüksek bir þansý veriyor ve P.E.'nizi 1.500 oranýnda artýrýyor.
+53222	The pul of the Riley Head	 Bu mühürle, sen de senin degöl Baþkanýný çaðýrýn.
+53223	Küçük Myelka'nýn Müþriki	 Bu mühürle, Küçük Broom'unuzu çaðýrýn.
+53224	Flaming Stamp	 Bu mühürle, Karflakes'u, keyifli karmaný diyorsunuz.
+53225	Bellows Stamp	 Bu mühürle, Bell'i, keyifli karman'ý çaðýrýn.
+53226	Cupido (seal)	 Bu mühürle kiþisel mutluluk cazibesinizi geri getiriyorsunuz. size piercing yumruklarýnýn% 5 daha iyi bir þansý veriyor ve PZ'inizi 1500 puanla yükseltiyor.
+53227	Öfke Kalp (seal)	 Bu mühürle, Angry Heart'ý davet edersiniz. Size 5% hikritik vuruþ þansý ve PW'nizi 1.500 puan yükselt.
+53228	 Hastale (Stamp)	 Bu mühürle, mavi hastanýzý çaðýrýn.
+53229	 Hastale (Stamp)	 Bu mühürle, kýrmýzý hastanýzý çaðýrýn.
+53232	 Huashinek	General Huashin'in mini-vers size 5 veriyor% hiBir piercing patlamasý þansý ve P.E.'nizi 1.500 oranýnda artýrýn.
 53501		
 53502	Genç Reindeer Chest	Genç Reindeer, bunu býrakmanýz için bu göðsünde sabýrsýz bekliyor.
 53503	Buz Ankasý Kafesi	Buz Ankasý, onu bu kafesten çýkarmaný bekliyor.
 53504		
-53505	Azraelius Box	Bu kutu Azraelius'u, þeytanlarýn yöneticisini minyatür olarak yalanlar ve sadece onu serbest býrakmak için bekler.
+53505	 Azraelius Box	Bu kutu Azraelius'u, þeytanlarýn yöneticisini minyatür olarak yalanlar ve sadece onu serbest býrakmak için bekler.
 53506	Starch Azraelius (altýn)	Bu kutu Azraelus (golden) veya þeytanlarýn bir minyatürde yöneticisidir ve sadece onu serbest býrakmak için bekler.
-53507	Bambi Box	Bu crate içinde sizi bekleyen küçük bir Bambi var.
-53508	Knuud Box	Bu crate içinde sizi bekleyen tatlý bir kutup ayý var.
-53509	Sim	Bu kutuda küçük bir ayý var, Panda Bao.
-53510	Leonidas Box	Bu crate içinde sizi bekleyen küçük bir Leonidas aslan var.
-53511	Khan's Box	Bu crate içinde sizi bekleyen küçük bir kaplan Khan var.
-53512	Bochusia Box	Bu seni bekleyen küçük bir domuz var, Bochus.
-53513	Rufus Box	Bu crate içinde sizi bekleyen küçük bir kurt Rufus var.
-53514	Kat's Box	Bu kutunun içinde, sizin için bekleyen siyah zýrhta þiþman bir infazcý var.
-53515	Kat's Box (altýn)	Bu kutunun içinde, sizin için bekleyen altýn zýrhta þiþman bir infazcý var.
+53507	Bambi Box	 Bu crate içinde sizi bekleyen küçük bir Bambi var.
+53508	Knuud Box	 Bu crate içinde sizi bekleyen tatlý bir kutup ayý var.
+53509	Sim	 Bu kutuda küçük bir ayý var, Panda Bao.
+53510	Leonidas Box	 Bu crate içinde sizi bekleyen küçük bir Leonidas aslan var.
+53511	Khan's Box	 Bu crate içinde sizi bekleyen küçük bir kaplan Khan var.
+53512	 Bochusia Box	 Bu seni bekleyen küçük bir domuz var, Bochus.
+53513	 Rufus Box	 Bu crate içinde sizi bekleyen küçük bir kurt Rufus var.
+53514	Kat's Box	 Bu kutunun içinde, sizin için bekleyen siyah zýrhta þiþman bir infazcý var.
+53515	Kat's Box (altýn)	 Bu kutunun içinde, sizin için bekleyen altýn zýrhta þiþman bir infazcý var.
 53516	Kemik Sandýk	Bir rastgele eþya içerir. Þansýn varsa içinden iskelet köpek Boney çýkar.
 53517	Yeþim Kafesi	Bu kafeste nadir yeþim ankasý onu kurtarmaný bekliyor.
 53518	Kar Leonidas	Göbek Kar Leonidas mühür içerir.
@@ -2014,18 +2014,18 @@
 53522	Sheldon Yuvasý	Petin Sheldon bu yuvada saklý.
 53523	Tavþan Kafesi	Küçük tavþan Cooper bu kafeste saklý.
 53526		
-53527	Riley Head kafes	Bu kafesi, Pumpkin Head mühürünü almak için açýn.
-53528	brooms'ta hücre	Küçük Spittlefish'ýn mühürünü almak için açýn.
+53527	Balkabaðý Kafasý Kafesi	Bu kafesi, Pumpkin Head mühürünü almak için açýn.
+53528	 brooms'ta hücre	Küçük Spittlefish'ýn mühürünü almak için açýn.
 53529	Karflakes Box	Bu kutu Karflakes, küçük sadýk arkadaþýnýz, soðuk tercih etse de, kesinlikle kalbini ýsýtacaktýr.
 53530	Bell case	Bu kutu, Tinker Bell, küçük sadýk arkadaþýnýzý içeriyor ve bu soðuk saklanma ve neþeli eðilimlerinin tadýný çýkarmasýna izin veriyor.
-53531	Cupido Box	Bu þekilde açýklayýn ve bir Cupido olacak, küçük bir aþk tanrýsý, sizin tarafýnýzda.
+53531	Cupido Box	Bu þekilde açýn ve bir Cupido olacak, küçük bir aþk tanrýsý, sizin tarafýnýzda.
 53532	Öfke Kalp Kutusu	Bu kutuyu açýn ve kalbin içinde keþfedeceksiniz, ama dikkatli olun!
-53533	Hasta Kutu	Bu kutunun Blue Hastale'si var.
-53534	Hasta Kutu	Bu durumda bir Red Hastale var.
+53533	 Hasta Kutu	Bu kutunun Blue Hastale'si var.
+53534	 Hasta Kutu	 Bu durumda bir Red Hastale var.
 53535	Huashinka Box	Bu kutuda General Huashin'in minyatür bir versiyonudur.
 54041		
 54042		
-54043	Öðrenci kutusu I I I I I	Hoþgeldiniz hediyeniz maceralarýn baþlangýcý için temel ekipman içerir.
+54043	Öðrenci kutusu I	Hoþgeldiniz hediyeniz maceralarýn baþlangýcý için temel ekipman içerir.
 60001	Safra	Karaciðerden elde edilen bir vücut sývýsý.
 60002	Depo Bekçisinin Notu	Depo bekçisinin enerjik el yazýsýyla yazýlmýþ parþömen.
 60003	Kahramanlýk Sembolu	Ciddiyetsiz þekilde taþýnamayacak bir eþya.
@@ -2034,7 +2034,7 @@
 70004	Çalýþkanlýk Madalyasý	Çalýþtýðýn gün kazandýðýn ödül. Savaþýrken %20 tecrübe puaný daha kazandýrýyor.
 70005	Deneyim Ring	You collect 50% more experience points during a battle.
 70006	Lisan Yüzüðü	Eski devirlerin diplomasi yüzüðüdür. Kullanýldýðýnda baþka krallýklardan insanlarla konuþulabilir.
-70007	Undisclosement'in yüzüðü	Elinizdeyken, senin gölgelerde yolunu kaybedecek, dünyanýn meraklý gözlerinden seviyesini gizleyecek.
+70007	Undisclosement'in yüzüðü	 Elinizdeyken, senin gölgelerde yolunu kaybedecek, dünyanýn meraklý gözlerinden seviyesini gizleyecek.
 70008	Beyaz Bayrak	Beyaz bayrak teslim olmayý gösterir.
 70009	Define Sandýðý	Süslerle donatýlmýþ sandýk. Sadece özel bir anahtarla açýlabilir.
 70010	Depo Bileti	Deponuzu düzenlemenizi saðlayan kaðýt.
@@ -2050,10 +2050,10 @@
 70035	Büyülü Bakýr	Bu Büyülü Bakýr ve Kutsama Kaðýdý ile demircide Savaþ Kaðýdý üretilebilir.
 70037	Unutkanlýk kitabý	Öðrenilen bir yetenek hafýzasýný tamamen kaldýran efsanevi kitap. 1 beceri noktasý taþýyabilirsiniz.
 70038	Cesaret Pelerini	Gerçek savaþçýlar taþýdýklarý renkli pelerin ile tüm yaratýklarýn dikkatini kendi üzerlerine çeker ve böylelikle kahramanlýklarýný kanýtlarlar.
-70138	The Cape of Fortitude	Eski savaþçýlar, renkli kaplar giyerek cesaretlerini gösterdiler, bu da bölgedeki tüm canavarlarý çekmenin bir yoluydu.
+70138	The Cape of Fortitude	 Eski savaþçýlar, renkli kaplar giyerek cesaretlerini gösterdiler, bu da bölgedeki tüm canavarlarý çekmenin bir yoluydu.
 70039	Demircinin El Kitabý	Eski demircilerin ruhlarýný barýndýran kitap. Kullanýlýrsa, yükseltme baþarýsý oranýný arttýrýr.
 70040	Ork Ýnatçýlýðý	Dayanýklýlýk düþme oranýný yarý yarýya azaltýr.
-70042	Enchanted Glove	Ürünün bir saatte bir bonusla düþmesi þansý artýrýr.
+70042	Enchanted Glove	 Ürünün bir saatte bir bonusla düþmesi þansý artýrýr.
 70043	Hýrsýzýn Glove'ý	Çiftler yaðma malzemeleri olasýlýðýný.
 70047	Lisan Yüzüðü(Örnek)	Bu yüzük geçmiþ çaðlarda diplomat çevreleri için üretilmiþ. Baþka krallýklardan insanlarla konuþmak için kullanýlýr.
 70048	Fugitive's Cape	Bir fiyatsýz cape, size uygunsuz olmanýza yardýmcý olur ve bu birçok runaways tarafýndan kullanýlýr.
@@ -2066,9 +2066,9 @@
 70056	Nar Suyu+	HP'ni anýnda 1000 puana çýkaran bir içecek.
 70057	Cesaret Pelerini	Bir zamanlar savaþçýlarýn cesur olduklarýný gösteren renkli bir kape, çeþitli canavarlarýn dikkatini çektiði gibi. Bu öðe ticaret edilebilir.
 70058	Iþýnlama yüzüðü	Bu yüzük seni 50 kez, krallýðýnýn içinde istediðin bir yere ýþýnlar. Ticareti yok.
-70063	Kostümü Dönüþtürün	Kostümlerinden birinden bonuslarý çýkarýn ve yeni olanlarý ekliyorlar. Biraz þansla, bonus deðiþikliklerin miktarý ( max. 3).
-70064	Kostümü Enchant	Kostümlerinden birinden bonuslarý çýkarýn ve yeni olanlarý ekliyor.
-70065	Bonus Transfer Transfer	Bir kostümten diðerine bonuslar taþýr, bu kostümlerden biri yok edilir.
+70063	Kostümü dönüþtür	 Kostümlerinden birinden bonuslarý çýkarýn ve yeni olanlarý ekliyorlar. Biraz þansla, bonus deðiþikliklerin miktarý ( max. 3).
+70064	 Kostümü Enchant	 Kostümlerinden birinden bonuslarý çýkarýn ve yeni olanlarý ekliyor.
+70065	 Bonus Transfer Transfer	 Bir kostümten diðerine bonuslar taþýr, bu kostümlerden biri yok edilir.
 70102	Zen Fasulye	Kötü sýralamayý azaltýr|iyi sýralamayý arttýrýr.
 70104	Dönüþüm Küresi	Bu küreyle yaratýða dönüþebilirsin.
 70105	Dönüþüm Küresi	Bu küreyle yaratýða dönüþebilirsin.
@@ -2083,7 +2083,7 @@
 70301	Söz Yüzüðü	Sevenleri belli eden yüzük.
 70302	Nikah Yüzüðü	Evli çiftleri belirleyen yüzük.
 71001	Kötü Ruh Kovma Kaðýdý	Öðrenme baþarýsýz olursa, kötü ruh lanetinden korunmanýzý saðlar.
-71201	Exorcism'in Arkasý	Kötü ruhun lanetinden sizi özgürleþtirir.
+71201	Exorcism'in Arkasý	 Kötü ruhun lanetinden sizi özgürleþtirir.
 71002	Statü Sýfýrlama Kaðýdý	Statü puanlarýný sýfýrlayarak karakterinizi baþka yönde geliþtirmenizi saðlar.
 71003	Beceri Sýfýrlama Kaðýdý	Beceri puanlarýný sýfýrlar.
 71004	Ejderha Madalyasý	Bir sonraki canlandýrmada tecrübe puanlarýný kaybetmeni önler.
@@ -2096,7 +2096,7 @@
 71011	Duygu Maskesi	Bu maske sayesinde duygularýný ifade edebilirsin.
 71012	Liderin Kitabý	Grup lideri tarafýndan kullanýldýgýnda, grup lideri ve üyelerine %30 EXP yükler.
 71013	Havai Fiþekler	Havai fiþekler kutlamalar sýrasýnda gökyüzünü süsler.
-71014	Saldýrý iksiri +10	Zwi ? ksza twoj ?  Szybko ?  Ataku o% 10 na tamamres 30 minut.
+71014	Saldýrý iksiri +10	Zwi ?? ksza twoj ??  Szybko ??  Ataku o% 10 na tamamres 30 minut.
 71015	Tecrübe yüzüðü	You collect 50% more experience points while fighting.
 71016	Hýrsýzýn eldivenleri	Eþya elde etme þansýný iki katýna çýkarýr.
 71017	Þans madalyasý	Yang'ý %50'ye kadar yaðma olasýlýðý.
@@ -2109,14 +2109,14 @@
 71024	Güç Unutma Kitabý	Güç Puanýný temel deðere düþürür ve puanlarý yeniden daðýtmaný saðlar.
 71025	Demirci Taþý	Bu taþ ve kutsama kaðýdý ile demircide Demircinin elkitabýný hazýrlayabilirsiniz.
 71026	Büyülü Demir Maden	Ejderha parþömeni yapýmýnda ihtiyaç duyulur - Demirci'de kutsama kaðýdý ile birlikte kullanýlýr.
-71027	Ejderha tanrý hayatý	Zwi ? ksza ilo ?  Punktów  ? ycia o% 20 na tamamres 30 minut.
-71028	Ejderha tanrý saldýrýsý	Zwi ? ksza obra ? enie jakie zadajesz podczas yürüyüþe % 12-15 przez 30 dakika.
-71029	Ejderha tanrý zekasý	Zwi ? ksza ilo ?  Punktów Energii o% 20 przez 30 dakika.
-71030	Ejderha tanrý savunmasý	Zmniejsza obra ? enia jakie otrzymujesz podczas yürüyüþe % 12-15 przez 30 dakika.
+71027	Ejderha tanrý hayatý	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 20 na tamamres 30 minut.
+71028	Ejderha tanrý saldýrýsý	Zwi ?? ksza obra ?? enie jakie zadajesz podczas yürüyüþe % 12-15 przez 30 dakika.
+71029	Ejderha tanrý zekasý	Zwi ?? ksza ilo ??  Punktów Energii o% 20 przez 30 dakika.
+71030	Ejderha tanrý savunmasý	Zmniejsza obra ?? enia jakie otrzymujesz podczas yürüyüþe % 12-15 przez 30 dakika.
 71031	Ejderha Tanrý Desteði	Canlýlýk, güç, zeka ve çeviklik geçici olarak 5 katýna çýkar.
-71032	Ejderha Parþömeni	10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne yükseltme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr.
+71032	Ejderha Parþömeni	 10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu nesne yükseltme baþarýsýz olduðunda yok edilmez. Baþarýsýzlýk durumunda, nesnenin kalitesi 1 seviye tarafýndan azaltýlýr.
 71033	Duygu Maskesi	Bu maske sayesinde duygularýný ifade edebilirsin.
-71034	Saldýrý iksiri +15	Zwi ? ksza twoj ?  Szybko ?  Ataku o% 15 na tamamres 30 minut. Atari utrzymuje si ?  po  ? mierci.
+71034	Saldýrý iksiri +15	Zwi ?? ksza twoj ??  Szybko ??  Ataku o% 15 na tamamres 30 minut. Atari utrzymuje si ??  po  ?? mierci.
 71035	Araþtýrmacýnýn Özütü	Topladýðýnýz araþtýrma nesnelerinin kalitesini geliþtirir, böylece kabul edilme olasýlýðýný artýrýr.
 71036	Kaðýt-Ork Þefi	Kullanýldýðýnda Ork reisini karakterin yanýna getirir.
 71037	Kaðýt-Karanlýk Lider	Kullanýldýðýnda Karanlýk Lideri karakterin yanýna getirir.
@@ -2126,8 +2126,8 @@
 71041	Kaðýt-Dokuz Kuyruk	Kullanýldýðýnda dokuz kuyruðu karakterin yanýna getirir.
 71042	Kaðýt-Þeytan Kral	Bir kibirli Þeytan Kralý'ný karakterinin yanýna çaðýrýr. Dikkat, bu bir Patron'dur!
 71043	Sarý Kaplan H. Kaðýdý	Kullanýldýðýnda dev kaplaný karakterin yanýna getirir.
-71044	Kritik savaþ	Podnosi szans ?  na zadanie krytycznego uderzenia podczas yürüyüþe %20 przez 10 minut.
-71045	Delici savaþ	Podnosi szans ?  na zadanie przeszywaj ? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
+71044	Kritik savaþ	Podnosi szans ??  na zadanie krytycznego uderzenia podczas yürüyüþe %20 przez 10 minut.
+71045	Delici savaþ	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
 71047	Zihin Taþý Temizleyicisi	Nesnede ekli zihin taþýný siler.
 71048	Deðiþim Týlsýmý	Bu týlsým karakterinizin cinsiyetini deðiþtirebilir.
 71049	Ýpek Bohça	Bu bohça ile 10 gün boyunca ücretsiz özel dükkan açabilirsiniz.
@@ -2149,12 +2149,12 @@
 71066	Kuvars Damarý Taþý	Karakterin yanýna kuvars damarý çaðýrýr.
 71067	Kaðýt-Cennet Gyþ.Damarý	Karakterin yanýna cennetin göz yaþlarý cevheri damarý çaðýrýr.
 71068	Sevgililerin Kuþtüyü	Kullanýldýðýnda, bir çiftin sevgi puaný iki kat daha hýzlý artar.
-71069	Uyum Küpesi	Zwi ? kszaj ?  szans ?  ma ? e?stwa na zadanie Krytycznego i Przeszywaj ? cego Uderzenia maxymalnie o% 5 na 3 tanrýziny, gdy s ? tów. [-]
-71070	Sevgi Bileziði	Bu, evlilik deneyiminin 3 saat boyunca puan sayýsýný, ortaklardan biri tarafýndan giyildiðinde %20'ye yükseltmektedir. Konunun etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Aþk Noktalarý, maksimum etki yarý tarafýndan azaltýlýr.
-71071	Sevgi Küpesi	Evlilik þansý, ortaklardan biri tarafýndan giyildiðinde en fazla% 8 oranýnda eleþtirel olarak çarpýlmasý için artýrýr. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarý tarafýndan azaltýlýr.
-71072	Uyum Bileziði	Bu, evlilikte 3 saat boyunca, ortaklardan biri tarafýndan giyildiðinde en fazla% 10 oranýndaki büyü saldýrýsýnýn deðerini artýrýr. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarýya azaldý.
-71073	Sevgi Kolyesi	Bu, evlilik saldýrýnýn deðerini, ortaklardan biri tarafýndan giyildiði en fazla 30 saat boyunca artýrýyor. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarýya düþtü.
-71074	Uyum Kolyesi	Evlilik savunmasýný, ortaklardan biri tarafýndan giyildiðinde 30'a kadar artýrýn. Konunun etkisi Aþk Noktalarýnýn yüzdesine baðlýdýr. çift% 50 Love Points varsa, o zaman maksimum etki yarý tarafýndan azaltýlýr.
+71069	Uyum Küpesi	Zwi ?? kszaj ??  szans ??  ma ?? enstwa na zadanie Krytycznego i Przeszywaj ?? cego Uderzenia maxymalnie o% 5 na 3 tanrýziny, gdy s ?? tów. [-]
+71070	Sevgi Bileziði	 Bu, evlilik deneyiminin 3 saat boyunca puan sayýsýný, ortaklardan biri tarafýndan giyildiðinde %20'ye yükseltmektedir. Konunun etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Aþk Noktalarý, maksimum etki yarý tarafýndan azaltýlýr.
+71071	Sevgi Küpesi	 Evlilik þansý, ortaklardan biri tarafýndan giyildiðinde en fazla% 8 oranýnda eleþtirel olarak çarpýlmasý için artýrýr. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarý tarafýndan azaltýlýr.
+71072	Uyum Bileziði	 Bu, evlilikte 3 saat boyunca, ortaklardan biri tarafýndan giyildiðinde en fazla% 10 oranýndaki büyü saldýrýsýnýn deðerini artýrýr. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarýya azaldý.
+71073	Sevgi Kolyesi	 Bu, evlilik saldýrýnýn deðerini, ortaklardan biri tarafýndan giyildiði en fazla 30 saat boyunca artýrýyor. nesnenin etkisi aþk Noktalarýnýn yüzdesine baðlýdýr. Örneðin,% 50 Love Points, maksimum etki yarýya düþtü.
+71074	Uyum Kolyesi	 Evlilik savunmasýný, ortaklardan biri tarafýndan giyildiðinde 30'a kadar artýrýn. Konunun etkisi Aþk Noktalarýnýn yüzdesine baðlýdýr. çift% 50 Love Points varsa, o zaman maksimum etki yarý tarafýndan azaltýlýr.
 71075	Saç Boyasý(Beyaz)	Saçý beyaza boyar.
 71076	Saç Boyasý(Sarýþýn)	Saçý sarýya boyar.
 71077	Saç Boyasý(Kýrmýzý)	Saçý kýrmýzýya boyar.
@@ -2165,9 +2165,9 @@
 71082	Kaðýt - Metin Taþý(Y)	Karakterin yanýna yüksek kalitede metin taþý çaðýrýr.
 71083	Taþ Sanatý Kitabý	Kýrýk taþý eklentiden silerek, boþ ekleme alaný oluþturur.
 71084	Efsun Nesnesi	Eþyalarýnýzdan birinden bonuslarý çýkarýn ve yenileri ekliyor.
-71284	Konunun En Mekanikleri	Bir öðenizden tüm bonuslarý çýkarýn, sonra yeni rastgele bonuslar ekliyor. bonus miktarý deðiþmez.
+71284	Konunun En Mekanikleri	 Bir öðenizden tüm bonuslarý çýkarýn, sonra yeni rastgele bonuslar ekliyor. bonus miktarý deðiþmez.
 71085	Arttýrma Kaðýdý	Þans eseri, sana ait olan eþyalarýn birine yeni bir bonus eklenir. (maks.4 Bonus kadar)
-71285	Konuyu güçlendirmek	Küçük bir þansla, eþyalarýnýzýn birine yeni bir bonus ekliyor. (max. 4 bonus)
+71285	 Konuyu güçlendirmek	 Küçük bir þansla, eþyalarýnýzýn birine yeni bir bonus ekliyor. (max. 4 bonus)
 71088	Görev Kitabý(Kolay)	Acemi savaþçýlarýn çözebileceði seviyede kahverengi deri baðlý görev içerikli kitap.
 71089	Görev Kitabý(Normal)	Tecrübe kazanmýþ savaþçýlarýn çözebileceði seviyede kahverengi deri baðlý görev içerikli kitap.
 71090	Görev Kitabý(Zor)	Ustalaþmýþ savaþçýlarýn çözebileceði seviyede kahverengi deri baðlý görev içerikli kitap.
@@ -2175,7 +2175,7 @@
 71092	Dönüþüm Kitabý	Bu kitabý iyi öðrenenin dönüþüm yeteneði artar. Okunduktan sonra yok olur.
 71093	Dönüþüm Küresi	Bu küreyle bir yaratýða dönüþebilirsin.
 71094	Münzevi Tavsiyesi	Bir sonraki kitabý (ya da ruh taþýný) okurken yeteneðini geliþtirme þansýný iki buçuk katýna çýkarýr.
-71294	Hermit Kurulu	Bir sonraki kitaptaki baþarýlý öðrenme becerilerini çok basit 2,5 artýrmaktadýr.
+71294	Hermit Kurulu	 Bir sonraki kitaptaki baþarýlý öðrenme becerilerini çok basit 2,5 artýrmaktadýr.
 71095	Geçit Bileti	Bu bileti muhafýza verirseniz, Spider Dungeon'un yeni bir katýný da Red Dragon Fortress'a girmenize izin verilir.
 71096	Geçiþ Tahtasý	Bu madalyon geçiþlerden geçmenizi saðlar.
 71099	Yer Deðiþtirme Yüzüðü	Lonca liderinin yer deðiþimi ayarlamasýný saðlar.
@@ -2189,7 +2189,7 @@
 71107	Yaþam Meyvesi	Sýralama puanýný 2.000 arttýrýr (soðuma süresi: 8 saat).
 71108	Nar Suyu	HP'ni anýnda 800 puana çýkaran bir iksir. Bu eþyanýn ticareti var.
 71109	Düzeltme Kaðýdý	Bu kaydýrma, Ruh Stone'u bir öðeden baþarýyla çýkarmanýza izin verir.
-72109	Donmuþ Düzeltme	Bu kaydýrma, Ruh Stone'un nesneden çýkarýlmasýna izin verir. Ruh Stone +5 geri çekilmeye alýnýr.
+72109	 Donmuþ Düzeltme	Bu kaydýrma, Ruh Stone'un nesneden çýkarýlmasýna izin verir. Ruh Stone +5 geri çekilmeye alýnýr.
 71110	At þekeri	Bu þeker parçasý atýna ad vermeyi saðlar. Ayrýca defans seviyesini arttýrýr.
 71113	Ýçgörü Küresi	Baþka bir oyuncuya envanterinizdeki eþyalarý göstermenize yarayan küre. Ýþlem sýrasýnda küre kýrýlýr.
 71114	Vahþi Boar Seal (yellow)	Bu mühürün sihirli, sizi seçiminizin yerine hýzla taþýyacak güçlü bir hayvan ruhu üzerine çaðrýr.
@@ -2225,10 +2225,10 @@
 71128	Savaþ Aslan Seal	Kötü hayvan ruhlarýnýn çoðu büyülü bir beceri gerektirir. Ancak sonuç çok etkileyicidir.
 71129	Ejderha Pençesi	Bu ürkütücü pençeyi görünce anýlar canlanýyor...
 71130	Geçit Bileti	Bu bileti muhafýza verirseniz, Spider Dungeon'un yeni bir katýný da Red Dragon Fortress'ýn içine girebilirsiniz. Bu öðe ticarileþtirilebilir.
-71131	Kara At mühürlü	Noble Black Horse için mühür.
-71132	Kara At mühürlü	Noble Black Horse için mühür.
-71133	Kara At mühürlü	Noble Black Horse için mühür.
-71134	Kara At mühürlü	Noble Black Horse için mühür.
+71131	Kara At mühürlü	 Noble Black Horse için mühür.
+71132	Kara At mühürlü	 Noble Black Horse için mühür.
+71133	Kara At mühürlü	 Noble Black Horse için mühür.
+71134	Kara At mühürlü	 Noble Black Horse için mühür.
 71135	Hilal Yüzüðü	Bir  sanatsal olarak bitirilmiþ bir yüzük bir hilal ay tarzýnda.
 71136	Lolly	Savaþ için deneyim ve güç saðlayan gizli malzemelerden bir þekilde yapýlýr.
 71137	Royal Tiger Seal (mavi)	Diriliþin büyüsü, majestic Kraliyet Kaplaný (mavi)
@@ -2237,22 +2237,22 @@
 71140	Royal Tiger Seal (yeþil)	Diriliþin büyüsü, majestic Kraliyet Kaplaný (yeþil)
 71141	Royal Tiger Seal (grey)	Diriliþin büyüsü, majestic Kraliyet Kaplaný (grey) olarak adlandýrýlýr.
 71142	Royal Tiger Seal (beyaz)	Diriliþin büyüsü, majestic Kraliyet Kaplaný (beyaz)
-71143	Mutluluk Yüzüðü	The?precious?ring?adorned with jade and?turquoise?has the?following?bonuses: +50%?experience?points +20% sSaldýrý hýzý +20% sBöçücü hýz +30% sEn yüksek PE + %100
+71143	Mutluluk Yüzüðü	jade ile süslenmiþ deðerli yüzük ve turquoise aþaðýdaki bonuslara sahiptir: +50% experience +20% s Saldýrý hýzý +20% s Böçücü hýz +30% s En yüksek PE + %100
 71144	Noel Sandýðý	Bayrama özel bir sürpriz içeren sevgiyle paket edilmiþ bir noel hediyesi.
 71145	Ebedi Aþk Týlsýmý	Bir gümüþ kalp þeklinde bir kaçakçý, sihirli taþlarla dekore edilmiþtir.
 71146	Amorun Sandýðý (pembe)	Kalp þeklinde göðsün içinde 10 sürprizle þekillendirilebilir. Her 30 dakika açýlabilir.
 71147	Amorun Sandýðý (mavi)	Kalp þeklinde göðsün içinde 10 sürprizle þekillendirilebilir. Her 30 dakika açýlabilir.
-71148	Ýrade Gücü Yüzüðü	+30% PD, +20% sSavaþçýlara karþý mücadelede savunmalar, +20% sNinjalara karþý mücadelede savunma deðerlendirmeleri, +20% sLycans'a karþý mücadelede savunmalar, +30% sHayvanlarýn maksimum sayýsý:
-71149	Ölümcül Gücün Yüzüðü	+30% PD, +20% sSubami'ye karþý mücadelede savunma deðerlendirmeleri, +20% sÞamanlara karþý mücadelede savunma deðerlendirmeleri, +20% sLycans'a karþý mücadelede savunmalar, +30% sHayvanlarýn maksimum sayýsý:
+71148	Ýrade Gücü Yüzüðü	+30% PD, +20% s Savaþçýlara karþý mücadelede savunmalar, +20% s Ninjalara karþý mücadelede savunma deðerlendirmeleri, +20% s Lycans'a karþý mücadelede savunmalar, +30% sHayvanlarýn maksimum sayýsý:
+71149	Ölümcül Gücün Yüzüðü	+30% PD, +20% s Subami'ye karþý mücadelede savunma deðerlendirmeleri, +20% s Þamanlara karþý mücadelede savunma deðerlendirmeleri, +20% s Lycans'a karþý mücadelede savunmalar, +30% sHayvanlarýn maksimum sayýsý:
 71150	Büyülü Yumurta	Birden fazla paskalya sürprizi içeren ve onlarý teker teker açýða çýkaran ustaca iþlenmiþ oval bir sandýk.	Wydarzenie Wielkanocne.
 71151	Yeþil Efsun	Nesnelerinden birinin bonuslarýný siler ve yenilerini ekler. Yalnýzca 40. seviye ve altýndaki silahlara ve zýrhlara uygulanabilir. Ticareti yok.
 71152	Yeþil Güç	Biraz þansýn yardýmýyla nesnelerinden birine yeni bir bonus ekler (maks. 4 bonus). Yalnýzca 40. seviye ve altýndaki silahlara ve zýrhlara uygulanabilir. Ticareti yok.
 71153	Bilgelik Ýksiri	Bu iksirle bir saatlik oyun süresinde %100 daha fazla deneyim toplarsýn. Ticareti yok.
-71154	Sabahýn Mexture (h)	Bu mixer ile, 3 saat içinde% 80 daha fazla deneyime sahip olacaksýnýz.
-71155	Bilgeliðin Gizemi (3h)	Oyunun 3 saati içinde bu mixer ile% 100 daha fazla deneyim kazanacaksýnýz. Ticari olarak uygun deðil.
-71156	Ruh uzlaþtýrma (3h)	Bu mixer ile oyunun 3 saati içinde, ticari olarak uygulanabilir deðil% 150 daha fazla deneyim kazanacaksýnýz.
+71154	Sabahýn Mexture (h)	 Bu mixer ile, 3 saat içinde% 80 daha fazla deneyime sahip olacaksýnýz.
+71155	Bilgeliðin Gizemi (3h)	 Oyunun 3 saati içinde bu mixer ile% 100 daha fazla deneyim kazanacaksýnýz. Ticari olarak uygun deðil.
+71156	 Ruh uzlaþtýrma (3h)	 Bu mixer ile oyunun 3 saati içinde, ticari olarak uygulanabilir deðil% 150 daha fazla deneyim kazanacaksýnýz.
 71157	Kristal Kupasý	Kristal kupa, bir yaratýcý þekilde dondurma sunmanýza izin verecektir. Tatil Ring'i 1 gün daha uzatmanýza izin verir.	Wydarzenie Wakacyjne
-71158	Kahramanlýk Madalyasý	Vers +50% PD, +30 % oKarþýlaþtýrma, +20 % sSaldýrý hýzý, +20 % sBüyü hýzý, +10% PE ve +10% PE.
+71158	Kahramanlýk Madalyasý	 Vers +50% PD, +30 % o Karþýlaþtýrma, +20 % s Saldýrý hýzý, +20 % s Büyü hýzý, +10% PE ve +10% PE.
 71159	Milonun Sandýðý	Hakiki kahramanlara özel sandýk. Baþarýnýn karþýlýðýnda bir rastgele eþya içerir.
 71160	Athenanýn Sandýðý	Hakiki bayan kahramanlara özel sandýk. Baþarýnýn karþýlýðýnda bir rastgele eþya içerir.
 71161	Equus Purpur	Güzel ve son derece nadir mor atlardan biri için mühür.
@@ -2265,11 +2265,11 @@
 71175	Geçit Bileti	Bu geçit biletini ilgili bekçiye verirsen Kýrmýzý Ejderha Kalesi'ne giriþ yapabilirsin.
 71176	Siyah Panter	Bu mühürler gizemli Black Panther'i çaðýrýr.
 71177	Leo Seal	Bu mühürler, cesur Aslanlarýnýzý çaðýrýr.
-71178	Moon Encyclopedia (m)	Licans için yetenek talimatlarý ile 10 rastgele seçilmiþ kitap içeren paket.
-71179	Moon Encyclopedia (d)	Licans için yetenek talimatlarý ile 25 rastgele seçilmiþ kitap içeren bir paket.
-72001	Deneyim Ring	Zwi ? ksza otrzymywane Punkty Do ? wiadczenia o% 50 przez 1 tanrýzin ? .
-72002	Deneyim Ring	Deneyim Noktalarý 30 dakika baþýna% 50 oranýnda artýþ gösterir.
-72003	Deneyim Ring	Deneyim Noktalarý 2 saat baþýna% 50 oranýnda artýþ gösterir.
+71178	 Moon Encyclopedia (m)	 Licans için yetenek talimatlarý ile 10 rastgele seçilmiþ kitap içeren paket.
+71179	 Moon Encyclopedia (d)	Licans için yetenek talimatlarý ile 25 rastgele seçilmiþ kitap içeren bir paket.
+72001	Deneyim Ring	Zwi ?? ksza otrzymywane Punkty Do ?? wiadczenia o% 50 przez 1 tanrýzin ?? .
+72002	Deneyim Ring	 Deneyim Noktalarý 30 dakika baþýna% 50 oranýnda artýþ gösterir.
+72003	Deneyim Ring	 Deneyim Noktalarý 2 saat baþýna% 50 oranýnda artýþ gösterir.
 72004	Hýrsýzýn eldivenleri	10 saat boyunca yaðmalama eþyalarý þansýnýzý ikiye katlayýn.
 72005	Hýrsýzýn eldivenleri	Çiftleri 30 dakika boyunca yaðmalama eþyalarý þansýnýz.
 72006	Hýrsýzýn eldivenleri	3 saat boyunca yaðmalama eþyalarý þansýnýzý ikiye katlayýn.
@@ -2291,31 +2291,31 @@
 72022	Lucky Gold Coin	Yang düþürme þansýný 7 gün boyunca iki katýna çýkarýr.
 72023	Lucky Gold Coin	Yang düþürme þansýný 15 gün boyunca iki katýna çýkarýr.
 72024	Lucky Gold Coin	Yang elde etme þansýný 3 saat boyunca iki katýna çýkarýr.
-72025	Eleþtirel Grev	+1'in bir atýlýmý olasýlýðý% 0.0
-72026	Eleþtirel Grev	+1'in bir atýlýmý olasýlýðý% 0.0
-72027	Eleþtirel Grev	+1'in bir atýlýmý olasýlýðý% 0.0
+72025	Eleþtirel Grev	 +1'in bir atýlýmý olasýlýðý% 0.0
+72026	Eleþtirel Grev	 +1'in bir atýlýmý olasýlýðý% 0.0
+72027	Eleþtirel Grev	 +1'in bir atýlýmý olasýlýðý% 0.0
 72028	Duygu Maskesi	Duygularýný gösterebilirsin.
 72029	Duygu Maskesi	Duygularýný gösterebilirsin.
 72030	Duygu Maskesi	Duygularýný gösterebilirsin.
-72031	Ejderha Tanrý Saldýrý	Hasarý 12 artýrýn% d15.% gSaldýrýya uðrarsýnýz.
-72032	Ejderha Tanrý Saldýrý	Hasarý 12 artýrýn% d15.% gSaldýrýya uðrarsýnýz.
-72033	Ejderha Tanrý Saldýrý	Hasarý 12 artýrýn% d15.% gSaldýrýya uðrarsýnýz.
-72034	Ejderha Tanrý Savunma	Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
-72035	Ejderha Tanrý Savunma	Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
-72036	Ejderha Tanrý Savunma	Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
-72037	Ejderha Tanrý Yaþam	Zwi ? ksza ilo ?  Punktów  ? ycia o% 30 minut.
-72038	Ejderha Tanrý Yaþam	Zwi ? ksza ilo ?  Punktów  ? ycia o% 30 minut.
-72039	Ejderha Tanrý Yaþam	Zwi ? ksza ilo ?  Punktów  ? ycia o% 30 minut.
-72040	Ejderha Tanrý Zekasý	Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
-72041	Ejderha Tanrý Zekasý	Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
-72042	Ejderha Tanrý Zekasý	Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
+72031	Ejderha Tanrý Saldýrý	 Hasarý 12 artýrýn% d15.% gSaldýrýya uðrarsýnýz.
+72032	Ejderha Tanrý Saldýrý	 Hasarý 12 artýrýn% d15.% gSaldýrýya uðrarsýnýz.
+72033	Ejderha Tanrý Saldýrý	 Hasarý 12 artýrýn% d15.% gSaldýrýya uðrarsýnýz.
+72034	Ejderha Tanrý Savunma	 Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
+72035	Ejderha Tanrý Savunma	 Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
+72036	Ejderha Tanrý Savunma	 Yaralanmalarý% 12 azaltýn - 15% gKendinizi savunuyorsunuz.
+72037	Ejderha Tanrý Yaþam	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 30 minut.
+72038	Ejderha Tanrý Yaþam	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 30 minut.
+72039	Ejderha Tanrý Yaþam	Zwi ?? ksza ilo ??  Punktów  ?? ycia o% 30 minut.
+72040	Ejderha Tanrý Zekasý	 Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
+72041	Ejderha Tanrý Zekasý	 Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
+72042	Ejderha Tanrý Zekasý	 Enerji Noktalarýnýn sayýsýný %20 artýrýn. 30 dakika boyunca çalýþýr.
 72043	Liderin kitabý	Grup lideri bununla donatýlmýþ olduðunda, grup üyelerinin ve liderin deneyim puanlarýný %30 oranýnda artýrýr.
 72044	Liderin kitabý	Grup lideri bununla donatýlmýþ olduðunda, grup üyelerinin ve liderin deneyim puanlarýný %30 oranýnda artýrýr.
 72045	Liderin kitabý	Parti lideri bununla donatýlmýþ olduðunda, grup üyelerinin ve liderin deneyimini% 30 oranýnda artýrýr.
-72046	Eleþtirel Þans	Podnosi szans ?  na zadanie przeszywaj ? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
-72047	Criticial Chance	Podnosi szans ?  na zadanie przeszywaj ? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
-72048	Eleþtirel Þans	Podnosi szans ?  na zadanie przeszywaj ? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
-72301	Kutsama Kaðýdý	Yükseltme baþarýsýz olursa bir Bir Bir Ödevün yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana indirgenmesidir.
+72046	Eleþtirel Þans	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
+72047	Criticial Chance	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
+72048	Eleþtirel Þans	Podnosi szans ??  na zadanie przeszywaj ?? cego uderzenia podczas yürüyüþi o% 20 przez 10 minut.
+72301	Kutsama Kaðýdý	Yükseltme baþarýsýz olursa bir Ödevün yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana indirgenmesidir.
 72302		
 72303		
 72304		
@@ -2329,13 +2329,13 @@
 72312		
 72313		
 72314		
-72501	Deneyim Ring (iCafe)	Deneyim puanlarýný 20 artýrýn% dla iCafe üyeleri.
+72501	Deneyim Ring (iCafe)	 Deneyim puanlarýný 20 artýrýn% dla iCafe üyeleri.
 72502	Hýrsýzýn Glove (iCafe)	Üyelik iCafe'de 1.5 kez ürün þansý düþtü.
 72701	Rüzgarýn Ayakkabýlarý	Giydiðinizde hareket hýzýnýzý 30 artýrýr.(25 oyun saati içindir)
-72702	Rüzgar Ayakkabýlarý	Onlarý kullandýðýnýzda, karakterinizin hareketinin hýzý 30. Zaman giriþ yaptýðýnýzda bile geçer.
+72702	Rüzgar Ayakkabýlarý	 Onlarý kullandýðýnýzda, karakterinizin hareketinin hýzý 30. Zaman giriþ yaptýðýnýzda bile geçer.
 72703	Kaplan Kemiði Küpesi	Saldýrý deðerini 2 saatliðine 200 puan artýrýr (süresi ancak eþya kuþanýldýðýnda baþlar). Eþyanýn ticareti yok.
 72704	Ejder Kemiði Küpesi	Savunma deðerini 2 saatliðine 200 puan artýrýr (süresi ancak eþya kuþanýldýðýnda baþlar). Eþyanýn ticareti yok.
-72705	Kaplan Kemiði Bilelik	Obra ? enia twoich umiej ? tno ? ci wzrastaj ?  na 2 tanrýziny o% 15 (czas up?ywa, tylko gdy przedmiot jest za?o ? ony). Przedmiot on en iyi niezdatny
+72705	Kaplan Kemiði Bilelik	Obra ?? enia twoich umiej ?? tno ?? ci wzrastaj ??  na 2 tanrýziny o% 15 (czas uplywa, tylko gdy przedmiot jest zalo ?? ony). Przedmiot on en iyi niezdatny
 72706	Ejder Kemiði Bilezik	Becerilere karþý savunmanýz% 2 saat boyunca yükselir (yalnýzca nesne kurulduðunda). Bu nesne ticaret için uygun deðildir.
 72723	Güneþ Özütü (K)	HP'ni otomatik olarak yeniler. 1.000.000 HP içerir.
 72724	Güneþ Özütü (O)	HP'ni otomatik olarak yeniler. 3.000.000 HP içerir.
@@ -2453,45 +2453,45 @@
 74518	Sura Puþisi (e)	Erkek suralar için bir baþlýk. (süresi 7 gün)
 74519	Sura Kavuðu (e)	Erkek suralar için kýymetli kumaþtan yapýlma bir baþlýk. (süresi 7 gün)
 74520	Jack Pumpkin Sura (e)	Sura için balkabaðý þeklinde bir maske. Öznitelik ve süre rastgele belirlenir. Mevcut olan saç stillerinin yerini alýr.
-74521	Modaable Haircut (spiny)	Saç stili size farklý bir bakýþ
-74522	Göðüs	Saçlý bir saç stili ile yapýlan bir neat saç stili.
-74523	Uzun Saç (blond)	Güzel sarýþýn saç stili etkileyici hacimle.
+74521	Modaable Haircut (spiny)	 Saç stili size farklý bir bakýþ
+74522	 Göðüs	Saçlý bir saç stili ile yapýlan bir neat saç stili.
+74523	Uzun Saç (blond)	 Güzel sarýþýn saç stili etkileyici hacimle.
 74524	Modaable Haircut (altýn)	Gold-brown saçlar moda bir grupla baðlanýr.
-74525	(Siyah)	Bir grupla saç stili.
+74525	 (Siyah)	Bir grupla saç stili.
 74526	Uzun Saç (rubber)	Büyük ruby saç.
 74527	(kýrmýzý)	Uzun saç bir ponytail içinde baðlanýr.
-74528	Saç omuza (su)	mavi bir grupla ince bir saç stili.
-74529	Kýsa (kahve)	Tehlikeli bir görünüm veren pratik saç stili.
+74528	 Saç omuza (su)	mavi bir grupla ince bir saç stili.
+74529	 Kýsa (kahve)	 Tehlikeli bir görünüm veren pratik saç stili.
 74530	(kýrmýzý)	Kýrmýzý uzun saç ponytail'de baðlanýr - kadýnlar arasýnda popüler saç.
-74531	Saçlar Arm'a (kara)	Cesur ve biraz abartýlý.
-74532	Saç Kýsa (silver)	Bir sinister aura ile pratik kýsa saç stili.
-74533	Spor Saç stili (kara)	Kýsa askeri saç stili.
-74534	Charisma Saç (blond)	Saç stili bireysel stili vurgulamaktadýr.
+74531	 Saçlar Arm'a (kara)	Cesur ve biraz abartýlý.
+74532	 Saç Kýsa (silver)	 Bir sinister aura ile pratik kýsa saç stili.
+74533	 Spor Saç stili (kara)	 Kýsa askeri saç stili.
+74534	Karizma Saç Modeli(sarý)	 Saç stili bireysel stili vurgulamaktadýr.
 74535	Long Platinum (pink)	Eski tarzda bir pony, bir zamanlar bir refah sembolüydü.
 74536	Sporty Haircut (viol.)	Ekstravagant kýsa saç stili.
-74537	Charisma Saç (blond)	Charismatic saç stili uzun saçlarla.
+74537	Karizma Saç Modeli(sarý)	Charismatic saç stili uzun saçlarla.
 74538	Long Warkoch (king.)	Eski tarzda bir pony, bir zamanlar bir refah sembolüydü.
 74539	Þýk Saç kesimi.	Bir fýrçalanmýþ saçla bir fantezi saçý geri.
-74540	Saç Yarýsý (dark)	Bir fantezi shaman saç stili.
+74540	 Saç Yarýsý (dark)	Bir fantezi shaman saç stili.
 74541	Eski Saç kesimi (beyaz)	Uzun saç geleneksel tarzda kullanýlmaktadýr.
-74542	Saç Saçý (Czer.)	Bir kelebek þeklinde pin ile üstteki saç klipleri.
-74543	Saç Yarýsý (beyaz)	Düz saçlarla fantezi saç.
+74542	 Saç Saçý (Czer.)	 Bir kelebek þeklinde pin ile üstteki saç klipleri.
+74543	 Saç Yarýsý (beyaz)	Düz saçlarla fantezi saç.
 74544	Eski Saçkes (kara)	Uzun bir kýz saçý içeren saç saç saçý.
 74545	Plem Currups.	Kadýlýlar kabilenin üyeliðini sembolize eden kýrmýzý ahþap incilerle süslediler.
-74546	Keyifli (düþün)	Sarý ahþap incilerle süslenmiþ olan ve kabilenin üyeliðini sembolize eden.
+74546	 Keyifli (düþün)	Sarý ahþap incilerle süslenmiþ olan ve kabilenin üyeliðini sembolize eden.
 74547	Plem büyümektedir. (heaven.)	Karýn üyeliðini sembolize eden mavi ahþap incilerle süslenmiþ olan aileler.
 74548	Plem büyümektedir.	Karýn üyeliðini sembolize eden mor ahþap incilerle süslenmiþ olan aileler.
-74549	Keyifli. (yeþil)	Karýn üyeliðini sembolize eden yeþil ahþap incilerle süslenmiþ olan aileler.
-74550	Baþ (altýn)	Geleneksel saç süslemeleri ile baþ koruma
-74551	Front (kara)	Geleneksel saç süslemeleri ile baþ koruma
-74552	Ön (kýrmýzý)	Geleneksel saç süslemeleri ile baþ koruma
-74553	Ön (heaven)	Geleneksel saç süslemeleri ile baþ koruma
-74554	Ön (beyaz)	Geleneksel saç süslemeleri ile baþ koruma
-74555	Head (Gold)'de Muhafýz	Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
-74556	Baþa (kara) korumayý korumak	Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
-74557	The chronograf kafa üzerindedir (Red.)	Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
-74558	Baþdaki bekçi (heaven.)	Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
-74559	Baþa (yeþil) korumayý hak edin.	Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
+74549	 Keyifli. (yeþil)	Karýn üyeliðini sembolize eden yeþil ahþap incilerle süslenmiþ olan aileler.
+74550	 Baþ (altýn)	 Geleneksel saç süslemeleri ile baþ koruma
+74551	Front (kara)	 Geleneksel saç süslemeleri ile baþ koruma
+74552	Ön (kýrmýzý)	 Geleneksel saç süslemeleri ile baþ koruma
+74553	Ön (heaven)	 Geleneksel saç süslemeleri ile baþ koruma
+74554	Ön (beyaz)	 Geleneksel saç süslemeleri ile baþ koruma
+74555	 Head (Gold)'de Muhafýz	 Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
+74556	 Baþa (kara) korumayý korumak	 Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
+74557	The chronograf kafa üzerindedir (Red.)	 Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
+74558	Baþdaki bekçi (heaven.)	 Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
+74559	 Baþa (yeþil) korumayý hak edin.	 Katý tapýnak korumasý ve geleneksel saç süsü ile koruma
 74751	Zarif Saç Modeli (kahve)	Þýk, saç stili bir kelebek saçpinle kapýldý
 74752	Zarif Saç Modeli (siyah)	Þýk, saç stili bir kelebek saçpinle kapýldý
 74753	Zarif saç stili (mavi)	Þýk, saç stili bir kelebek saçpinle kapýldý
@@ -2516,14 +2516,14 @@
 73052	Modaable Hairstyle (eski)	Güzel bir kurdele ile moda parlak saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 73053	Modaable Haircut (heaven.)	Güzel bir kurdele ile moda mavi saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 73054	Modaable Hairstyle (brown)	Güzel bir kurdele ile moda kahverengi saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73055	Headbands (brown)	Bir kafa bandý ile ölçülen bir saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73055	 Headbands (brown)	Bir kafa bandý ile ölçülen bir saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 73056	Barbie	Bir kafa bandý ile ölçülen bir saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 73057	Bandage (heaven)	Bir kafa bandý ile ölçülen bir saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 73058	Bandage (yeþil)	Bir kafa bandý ile ölçülen bir saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73059	Saç (switch.)	Harika siyah saç. Sürekli olarak karakterin saçýný deðiþtirir.
-73060	Saç (Red.)	Harika kýrmýzý saç. Sürekli olarak karakterin saçýný deðiþtirir.
-73061	Saç (kahve)	Muhteþem kahverengi saç. Sürekli olarak karakterin saçýný deðiþtirir.
-73062	Saç (yeþil)	Harika yeþil saç. Sürekli olarak karakterin saçýný deðiþtirir.
+73059	 Saç (switch.)	 Harika siyah saç. Sürekli olarak karakterin saçýný deðiþtirir.
+73060	 Saç (Red.)	 Harika kýrmýzý saç. Sürekli olarak karakterin saçýný deðiþtirir.
+73061	 Saç (kahve)	 Muhteþem kahverengi saç. Sürekli olarak karakterin saçýný deðiþtirir.
+73062	 Saç (yeþil)	 Harika yeþil saç. Sürekli olarak karakterin saçýný deðiþtirir.
 75013	Savaþçý Afro (d)	Bayan savaþçýya %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süre 7 gün).
 75014	Savaþçý Afro (d)	Bayan savaþçýya %1'lik SP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
 75015	Savaþçý(d):Çiçekli Þapka	Bayan savaþçýya %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
@@ -2532,18 +2532,18 @@
 75018	Savaþçý (d): Çöl Puþisi	Bayan savaþçýlar için kaliteli kumaþtan yapýlma bir çöl puþisi. (süresi 7 gün)
 75019	Savaþçý Sarýðý (d)	Bayan savaþçýlar için kýymetli kumaþtan yapýlma bir baþlýk. (süresi 7 gün)
 75020	Jack Pumpkin Savaþçý (k)	Bayan savaþçý için balkabaðý þeklinde bir maske. Öznitelik ve süre rastgele belirlenir. Mevcut olan saç stillerinin yerini alýr.
-73301	Lucky (brown)	Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73302	Lucky (green)	Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73303	Lucky (heaven.)	Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73304	(Sol)	Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73301	Lucky (brown)	 Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73302	Lucky (green)	 Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73303	Lucky (heaven.)	 Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73304	(Sol)	 Uzun ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 73305	Chusta (Red.)	Beyaz bir saç bandý ile bir neat saç stili. Sürekli olarak saçýnýzý deðiþtirir.
-73306	Hush (brown)	Yeþil bir saç bandý ile bir neat saç stili. Sürekli olarak saçýnýzý deðiþtirir.
-73307	Hush (eski)	Parlak bir saç bandý ile bir neat saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73306	 Hush (brown)	Yeþil bir saç bandý ile bir neat saç stili. Sürekli olarak saçýnýzý deðiþtirir.
+73307	 Hush (eski)	Parlak bir saç bandý ile bir neat saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 73308	Chusta (fiol.)	Kýrmýzý saç bandý ile bir neat saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73309	Saç Saç Saç Saç Saç Saç Saç Saç Saç (Red.)	Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
-73310	Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç (heaven)	Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
-73311	Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç	Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
-73312	Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç Saç	Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
+73309	 Saç (Red.)	 Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
+73310	 Saç (heaven)	 Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
+73311	 Saç (þrink.)	 Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
+73312	 Saç (blond)	 Saç stili size karanlýk bir görünüm veriyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
 75213	Ninja Afro (Male)	Erkek ninjaya %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
 75214	Ninja Afro (Male)	Erkek ninjaya %1'lik SP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
 75215	Ninja(e):Samuray Miðferi	Erkek ninjaya %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
@@ -2553,17 +2553,17 @@
 75219	Ninja Kavuðu (e)	Erkek ninjalar için kýymetli kumaþtan yapýlma bir baþlýk. (süresi 7 gün)
 75220	Jack Pumpkin Ninja (e)	Ninja için balkabaðý þeklinde bir maske. Öznitelik ve süre rastgele belirlenir. Mevcut olan saç stillerinin yerini alýr.
 73601	Slit (eski)	Ekstravagant saç stili - kadýnlar için tipik sura. Sürekli olarak karakterinizin saçýný deðiþtirir.
-73602	Dar (brown)	Ekstravagant saç stili - kadýnlar için tipik sura. Sürekli olarak karakterinizin saçýný deðiþtirir.
+73602	 Dar (brown)	Ekstravagant saç stili - kadýnlar için tipik sura. Sürekli olarak karakterinizin saçýný deðiþtirir.
 73603	Slit (blond)	Ekstravagant saç stili - kadýnlar için tipik sura. Sürekli olarak karakterinizin saçýný deðiþtirir.
 73604	Slit (yeþil)	Ekstravagant saç stili - kadýnlar için tipik sura. Sürekli olarak karakterinizin saçýný deðiþtirir.
 73605	Uzun Saç (beyaz)	Uzun, ekstravagant tarzýnda beyaz saç. Sürekli olarak karakterin saçýný deðiþtirir.
 73606	Uzun Saç (Red.)	Uzun, ekstravagant tarzýnda kýrmýzý saç. Sürekli olarak karakterinizin saçýný deðiþtirir.
 73607	Uzun Saç (switch.)	Uzun, ekstravagant tarzýndaki ebony saçý. Sürekli olarak karakterin saçýný deðiþtirir.
 73608	Uzun Saç (fiol.)	Uzun, ekstravagant tarzýnda mor saç. Sürekli olarak karakterin saçýný deðiþtirir.
-73609	Long Platinum (beyaz)	ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73610	Long Platinum (heaven)	ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73611	Long Platinum (switch.)	ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
-73612	Long Platinum (brown)	ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73609	Long Platinum (beyaz)	 ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73610	Long Platinum (heaven)	 ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73611	Long Platinum (switch.)	 ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
+73612	Long Platinum (brown)	 ponytail ile saç stili. Sürekli olarak karakterin saç stilini deðiþtirir.
 75413	Sura Afro (Female)	Bayan suraya %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
 75414	Sura Afro (Female)	Bayan suraya %1'lik SP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
 75415	Sura (k): Çiçekli Þapka	Bayan suraya %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
@@ -2572,18 +2572,18 @@
 75418	Sura (k): Çöl Puþisi	Bayan þuralar için kaliteli kumaþtan yapýlma bir çöl puþisi. (süresi 7 gün)
 75419	Sura Sarýðý (k)	Bayan þuralar için kýymetli kumaþtan yapýlma bir baþlýk. (süresi 7 gün)
 75420	Jack Pumpkin Sura (k)	Bayan sura için balkabaðý þeklinde bir maske. Öznitelik ve süre rastgele belirlenir. Mevcut olan saç stillerinin yerini alýr.
-73801	Modaable Cut (brown)	Modayla saçlarý kesti, kasvetlerini kendi özelliklerini ifade etme yeteneðiyle saðlýyor. Sürekli olarak karakterinizin saç stilini deðiþtiriyor.
-73802	Modaable Cut (chart.)	Modayla saçlarý kesti, kasvetlerini kendi özelliklerini ifade etme yeteneðiyle saðlýyor. Sürekli olarak karakterinizin saç stilini deðiþtiriyor.
-73803	Modaable Cut (heaven)	Modayla saçlarý kesti, kasvetlerini kendi özelliklerini ifade etme yeteneðiyle saðlýyor. Sürekli olarak karakterinizin saç stilini deðiþtiriyor.
+73801	Modaable Cut (brown)	Modayla saçlarý kesti, kasvetlerini kendi özelliklerini ifade etme yeteneðiyle saðlýyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
+73802	Modaable Cut (chart.)	Modayla saçlarý kesti, kasvetlerini kendi özelliklerini ifade etme yeteneðiyle saðlýyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
+73803	Modaable Cut (heaven)	Modayla saçlarý kesti, kasvetlerini kendi özelliklerini ifade etme yeteneðiyle saðlýyor. Sürekli olarak karakterin saç stilini deðiþtiriyor.
 73804	Modaable Cut (eski)	Modayla kesilmiþ saç, görünüþlerini ifade etme fýrsatýyla gölgeler saðlar. Sürekli olarak karakterin saç stilini deðiþtirir.
 73805	Uzun Saç (kahve)	Uzun kahverengi saç, karakterinizin saçýný kalýcý olarak deðiþtirir.
 73806	Uzun Saç (kara)	Uzun siyah saç, karakterinizin saçýný kalýcý olarak deðiþtirir.
 73807	Uzun Saç (blond)	Uzun sarýþýn saç, karakterinizin saçýný kalýcý olarak deðiþtirir.
 73808	Uzun Saç (fiol.)	Uzun, mor saç. Sürekli olarak karakterin saçýný deðiþtirir.
-73809	Eski Saçkes (kahve)	Bu kahverengi kravat saç stili geleneksel bir savaþçý saç stili olduktan sonra, karakterin saç stilini kalýcý olarak deðiþtirir.
-73810	Eski Saç stili (eski)	Bu parlak baðlý saç stili geleneksel bir savaþçý saç stiliydi. Karakterinizin saçýný kalýcý olarak deðiþtirir.
-73811	Eski Saç kesimi (fiol.)	Bu mor saç stili geleneksel bir savaþçý saç stiliydi. Karakterinizin saçýný kalýcý olarak deðiþtirir.
-73812	Eski Saçkes (Red.)	Bu kýrmýzý baðlý saç stili geleneksel bir savaþçý saç stiliydi. Karakterinizin saçýný kalýcý olarak deðiþtirir.
+73809	Eski Saçkes (kahve)	 Bu kahverengi kravat saç stili geleneksel bir savaþçý saç stili olduktan sonra, karakterin saç stilini kalýcý olarak deðiþtirir.
+73810	Eski Saç stili (eski)	 Bu parlak baðlý saç stili geleneksel bir savaþçý saç stiliydi. Karakterinizin saçýný kalýcý olarak deðiþtirir.
+73811	Eski Saç kesimi (fiol.)	 Bu mor saç stili geleneksel bir savaþçý saç stiliydi. Karakterinizin saçýný kalýcý olarak deðiþtirir.
+73812	Eski Saçkes (Red.)	 Bu kýrmýzý baðlý saç stili geleneksel bir savaþçý saç stiliydi. Karakterinizin saçýný kalýcý olarak deðiþtirir.
 75613	Shaman Afro (M)	Erkek þamana %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
 75614	Shaman Afro (M)	Erkek þamana %1'lik SP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
 75615	Þaman(e):Samuray Miðferi	Erkek þamana %1'lik HP bonusu kazandýrýr. Mevcut saç stilinin yerini alýr (süresi 7 gün).
@@ -2601,23 +2601,23 @@
 76006	Metin Taþý Dedektörü	Pusula bir sonraki Metin taþýnýn yönünü ve uzaklýðýný gösterir. Ne kadar parlaksa, o kadar yakýnsýn demektir. 6 kez kullanýlabilir. Ticareti yok.
 76007	Cesaret Pelerini	Tüm yaratýklarýn kendine çeken renkli bir pelerin. Savaþçýlar bununla bir zamanlar cesaretlerini kanýtlardý. Ticareti yok.
 76008	Ejderha Madalyasý	Bir sonraki canlandýrmada seni tecrübe puaný kaybetmekten korur. Ticareti yok.
-76009	Ejderha Parþömeni	10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu durum, iyileþme baþarýsýz olduðunda nesne yok edilmez. Baþarýsýzlýk durumunda, öðenin kalitesi 1 seviye tarafýndan azaltýlýr. Ticari olarak uygun deðil.
+76009	Ejderha Parþömeni	 10. Bu konuyu 10'a yükseltebilme þansýna yükseltin% i Bu durum, iyileþme baþarýsýz olduðunda nesne yok edilmez. Baþarýsýzlýk durumunda, öðenin kalitesi 1 seviye tarafýndan azaltýlýr. Ticari olarak uygun deðil.
 76010	Kan Taþý	Bahar-Taraji'nin kanýndan yapýlan bu taþ, Sürgün Maðarasý'na girmeni saðlar. Ticareti yok.
 76011	Liderin Kitabý	Bir grubun lideri bu kitabý üzerinde taþýdýðý sürece tüm grup üyeleri %30 daha fazla tecrübe puaný toplar. Ticareti yok.
 76012	Hýz Ýksiri	30 dakika boyunca hareket hýzýný 60 puan artýrýr. Ticareti yok.
 76013	Arttýrma Kaðýdý (m)	Biraz þansýn yardýmýyla nesnelerinden birine yeni bir bonus ekler (maks 4 bonus). Seviye sandýðýndan bir eþyadýr, ticareti yok.
 76014	Nesneyi efsunla(m)	Bir nesnenin bonuslarýný siler ve yenilerini ekler. Seviye sandýðýndan bir eþyadýr, ticareti yok.
 76015	Kutsama Küresi	Efsanevi, kutsanmýþ bir küredir. Daha önce dört nitelikle donanmýþ olan nesnelere bir nitelik daha eklebilir. Ticareti yok.
-76016	Kutsama Parþömeni	Yükseltme baþarýsýz olursa bir Bir Bir Numarayý yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana göre azaltýldýðýdýr.
-76017	Saldýrýnýn Potion of Attack +10	Zwi ? ksza Twoj ?  Szybko ?  Ataku o% 10 na tamamres 30 minut. Niezdatna handlu.
-76018	Saldýrýnýn Potion of Attack +15	Zwi ? ksza Twoj ?  Szybko ?  Ataku o% 15 na tamamres 30 minut. Niezdatna do handlu.
+76016	Kutsama Parþömeni	Yükseltme baþarýsýz olursa bir Numarayý yok etme riskini azaltýr. Bu tasarruf maliyetinin 1 puana göre azaltýldýðýdýr.
+76017	Saldýrýnýn Potion of Attack +10	Zwi ?? ksza Twoj ??  Szybko ??  Ataku o% 10 na tamamres 30 minut. Niezdatna handlu.
+76018	Saldýrýnýn Potion of Attack +15	Zwi ?? ksza Twoj ??  Szybko ??  Ataku o% 15 na tamamres 30 minut. Niezdatna do handlu.
 76019	Geçiþ Bileti	Bu bileti gardiyana verirseniz, Spider Dungeon'un yeni bir katýný da Red Dragon Fortress'ýn ticarete elveriþli olmadýðý için izin verilir.
 76020	Araþtýrmacýnýn Özütü	Topladýðýnýz araþtýrma nesnelerinin kalitesini geliþtirir, böylece kabul edilme olasýlýðýný artýrýr.
 76021	Güneþ Özütü (K)	HP'ni otomatik olarak yeniler. 100.000 HP içerir. Ticareti yok.
 76022	Güneþ Özütü (O)	HP'ni otomatik olarak doldurur. 3.000.000 HP içerir. Ticareti yok.
 76023	Yeþil Efsun	Nesnelerinden birinin bonuslarýný siler ve yenilerini ekler. Yalnýzca 40. seviye ve altýndaki silahlara ve zýrhlara uygulanabilir. Seviye sandýðýndan bir eþyadýr, ticareti yok.
 76024	Yeþil Güç	Biraz þansýn yardýmýyla nesnelerinden birine yeni bir bonus ekler (maks. 4 bonus). Yalnýzca 40. seviye ve altýndaki silahlara ve zýrhlara uygulanabilir. Seviye sandýðýndan bir eþyadýr, ticareti yok.
-76025	Rüzgar Ayakkabýlarý	Onlarý kullandýðýnýzda, karakterinizin hareketinin hýzý 30 oranýnda arttý.
+76025	Rüzgarýn Ayakkabýlarý	 Onlarý kullandýðýnýzda, karakterinizin hareketinin hýzý 30 oranýnda arttý.
 79501	Kömür Kömürü	Bu quilt sizi 24 saat sonsuz atýþ ile tedarik edecek.
 79502	Kömür Kömürü	Bu quiver sizi yedi gün boyunca sonsuz miktarda çekimle tedarik edecek.
 79503	Kömür Kömürü	Bu quiver size sonsuz çekim verecektir ve hasar mesafeye çarptýðýnda bile azalmaz.
@@ -2629,9 +2629,9 @@
 80015	EP kuponu (500)	500 Ejderha Parasý deðerinde kupon. Bu eþyanýn ticareti var.
 80016	EP kuponu (1000)	1000 Ejderha Parasý deðerinde kupon. Bu eþyanýn ticareti var.
 80017	EP kuponu (50)	50 Ejderha Parasý deðerinde kupon. Bu eþyanýn ticareti var.
-80018	SM Alýcý (250)	250-Dragon Coin kuponu. Bu öðe ticari olarak uygulanabilir.
-80019	 ?  Delicate elbise  ? 	Bu malzemeden bir sash yapabilirsiniz.
-90000	Deðiþiklikler Sertifikasý	sash'tan bonuslarý kaldýrmak için deðiþim sertifikasý kullanýn.
+80018	 SM Alýcý (250)	250-Dragon Coin kuponu. Bu öðe ticari olarak uygulanabilir.
+80019	  ??  Delicate elbise  ?? 	Bu malzemeden bir sash yapabilirsiniz.
+90000	 Deðiþiklikler Sertifikasý	 sash'tan bonuslarý kaldýrmak için deðiþim sertifikasý kullanýn.
 90001	Boþ Su Þiþesi	Su taþýmak icin kullanýlan boþ kap.
 90002	Su Þiþesi	Su taþýmak için kullanýlan kap.
 90003	Kristal	Güneþ ýþýðýnda büyüleyici þekilde parlayan hoþ ve temiz kesimli deðerli bir taþ.
@@ -2654,140 +2654,140 @@
 72141	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
 72142	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
 72151	vip	Etkisi Premium Hesap bonuslarýna baðlanmaz. Bu bir eþya deðil, paketi satýn aldýktan sonra hesapa verilir.	Wymaga przelogowania po zakupie.	
-72161	Intuition Glass	Bu, eþyayý sohbet ekipmanýnýzdan göstermenize izin verir.
-51782	Genius Mix	Baþarýlý bir öðrenme þansý 1.75'in çok basit bir þekilde artýrýr.
-51783	Detterm Mix Mix	Bir sonraki kitabý düþünülemez öðrenme durumunda okumanýza izin verir.
-51784	Stating Mix	Deneyim kazandý. Bu, misyon ödülleri içeriyor. Etkisin süresi boyunca kazanýlan deneyim sonsuza dek kaybediliyor!
-51785	Hýzlý Analiz Mix	Biyologun analizine zarar veren bir öðe baðýþsanýz, beklemeden baþka bir tane verebilirsiniz.
-30341	Mushroom çorbasý çorba	Aromatik mantar çorbasý, yorgun gezginler için gücü geri yükleyin.
-30342	Güçlü Herbal Spill	Nadir otlardan gelen konsantre broth, enerjiyi ekliyor ve vücudu güçlendiriyor.
-30343	Þeytan Et	Donmuþ kara et olaðanüstü güç.
+72161	Intuition Glass	 Bu, eþyayý sohbet ekipmanýnýzdan göstermenize izin verir.
+51782	 Genius Mix	 Baþarýlý bir öðrenme þansý 1.75'in çok basit bir þekilde artýrýr.
+51783	 Detterm Mix Mix	 Bir sonraki kitabý düþünülemez öðrenme durumunda okumanýza izin verir.
+51784	Stating Mix	 Deneyim kazandý. Bu, misyon ödülleri içeriyor. Etkisin süresi boyunca kazanýlan deneyim sonsuza dek kaybediliyor!
+51785	Hýzlý Analiz Mix	 Biyologun analizine zarar veren bir öðe baðýþsanýz, beklemeden baþka bir tane verebilirsiniz.
+30341	 Mushroom çorbasý çorba	Aromatik mantar çorbasý, yorgun gezginler için gücü geri yükleyin.
+30342	 Güçlü Herbal Spill	 Nadir otlardan gelen konsantre broth, enerjiyi ekliyor ve vücudu güçlendiriyor.
+30343	Þeytan Et	 Donmuþ kara et olaðanüstü güç.
 30344	Saçlý Gözler	Bir canavarýn gözleri cadýlar ritüellerinde kullanýlýr.
-30345	Esoteric Wood	Sihirli enerji ile nadiren ahþap pullar.
-30346	Ayý Ayý Ayý Ayý	Ayý et, avcý köylerde popüler.
+30345	Esoteric Wood	 Sihirli enerji ile nadiren ahþap pullar.
+30346	 Ayý	 Ayý et, avcý köylerde popüler.
 30347	Gourou	Exotic et, tadý için bilinen.
-30348	Buzul Maze	 Donmuþ varlýklarýn mukaddes, dokunuþa serin.
+30348	 Buzul Maze	 Donmuþ varlýklarýn mukaddes, dokunuþa serin.
 30349	Canlý Aðaç	Hala hayatla dövülen bir þube, enerji ile.
-30350	Monkey claws	Sharp claws, ritüellerde ve büyülerde kullanýlýr.
-30351	Monkey kuyruðu	Bir yetenek sembolü, hýrsýzlarla popüler.
-30352	Ya dak Nükleer Nükleer Nükleer	Bir ritüel bileþeni, güç ve cesaret sembolü.
-30353	Pork	Ortak et, tadý için deðerli.
-30354	Kýrmýzý Tohum	keþfedilmemiþ özelliklerin tohumlarý.
-30355	Rotten Et	Et çürümeden kaçýn, temastan kaçýnýn.
+30350	 Monkey claws	 Sharp claws, ritüellerde ve büyülerde kullanýlýr.
+30351	 Monkey kuyruðu	Bir yetenek sembolü, hýrsýzlarla popüler.
+30352	Ya dak Nükleer	Bir ritüel bileþeni, güç ve cesaret sembolü.
+30353	Pork	 Ortak et, tadý için deðerli.
+30354	Kýrmýzý Tohum	 keþfedilmemiþ özelliklerin tohumlarý.
+30355	 Rotten Et	 Et çürümeden kaçýn, temastan kaçýnýn.
 30356	Przyjaw'nýn Valorous Soul.	Bir savaþçýnýn ruhu, güçle son verdi.
-30357	Savaþçý Amulet	Giysinin cesaretini güçlendirmek için bir cazibesi.
+30357	 Savaþçý Amulet	Giysinin cesaretini güçlendirmek için bir cazibesi.
 30358	Bir Savaþçýnýn Kalbi	düþmüþ bir kahramanýn kalbi, bir güç sembolü.
 30359	Çölü	Altýn kum, büyü ve gizemle dolu.
-51780	Intransigentness karýþýmý	Yaþam, Magic ve Dragon'un kutsamalarý ile yükleme zamaný paylaþýyor.
-51781	Im touchability	Yaþam, Magic ve Dragon'un kutsamalarý ile yükleme zamaný paylaþýyor.
+51780	Intransigentness karýþýmý	 Yaþam, Magic ve Dragon'un kutsamalarý ile yükleme zamaný paylaþýyor.
+51781	Im touchability	 Yaþam, Magic ve Dragon'un kutsamalarý ile yükleme zamaný paylaþýyor.
 30360	Magic Dust	Ruh'un ezilmiþ taþlarý yeni uygulamalar bulabilir.
 50909	Zin Suyu Reçetesi	Þeftali Çiçeði Suyu, Alp Gülü ve Leylak karýþýmýný anlatan reçete.
-50911	Mor Mixture Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50912	Green Mixtura Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50913	Orange tarifi.	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50914	Sarý Perylene Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50915	Cyan Hazýrlýk Hazýrlýðý	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50916	Blue Ease Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50917	Green Ease Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50918	Platinum Hazýrlýk Hazýr	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50919	Pink Propyder Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50920	Red Ease Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50921	Mor Propylene Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50922	Red Red Red Ease Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50923	Grey Flavor Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50924	The Spell Mix Mix	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50925	Durability Mix	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50926	Regen Mixture Recipe.	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50927	Regen Mixture Recipe. PE	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50928	Slayer'ýn Mix Kavramý	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50929	The Formula of the Runner	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50930	Formula Mix. Insensitivity	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50931	Immunity Mix Kavramý	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50932	Genius Kavramý	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50933	Det Lay Mixure	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50934	The Concept of the Stating Mix	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50935	Formula Mix. Quick Analysis	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50936	The Concept of the Power Mix	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50937	Dragon Scavengers' Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50938	Red Mixture (S) Recipe	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50939	Blue Mixture (S)	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50940	Elixir Sólca'nýn tarifi	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50941	Prens'in Elixir'inin tarifi	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50942	Braz formülü	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50943	Beige için formül	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50944	Sóo?ca (?)	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50945	Prens'in Elixir'in tarifi (? )	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50946	Recipe Elixir Sólca (D)	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
-50947	Prens Elixir'in tarifi (D)	Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50911	 Mor Mixture Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50912	Green Mixtura Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50913	Orange tarifi.	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50914	 Sarý Perylene Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50915	Cyan Hazýrlýk Hazýrlýðý	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50916	Blue Ease Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50917	Green Ease Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50918	 Platinum Hazýrlýk Hazýr	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50919	Pink Propyder Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50920	Red Ease Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50921	 Mor Propylene Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50922	Red Ease Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50923	 Grey Flavor Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50924	 The Spell Mix Mix	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50925	 Durability Mix	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50926	Regen Mixture Recipe.	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50927	Regen Mixture Recipe. PE	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50928	Slayer'ýn Mix Kavramý	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50929	The Formula of the Runner	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50930	 Formula Mix. Insensitivity	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50931	Immunity Mix Kavramý	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50932	Genius Kavramý	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50933	 Det Lay Mixure	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50934	The Concept of the Stating Mix	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50935	 Formula Mix. Quick Analysis	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50936	The Concept of the Power Mix	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50937	Dragon Scavengers' Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50938	Red Mixture (S) Recipe	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50939	Blue Mixture (S)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50940	Elixir Sólca'nýn tarifi	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50941	Prens'in Elixir'inin tarifi	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50942	Braz formülü	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50943	Beige için formül	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50944	 Sóocca (?)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50945	Prens'in Elixir'in tarifi (? )	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50946	 Recipe Elixir Sólca (D)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
+50947	Prens Elixir'in tarifi (D)	 Bu konuyla, belirli bir karýþýmýn hazýrlanmasý için tarifin bilgisini eðitebilirsiniz.
 30361	Doðanýn Essence	flora ve orman faunasýný yeniden canlandýrmak için mistik bir madde.
-30362	Sularýn Essence	En derin kaynaklarýn kalbinden Saf özü.
+30362	Sularýn Essence	 En derin kaynaklarýn kalbinden Saf özü.
 30363	Susuzluktan Kaçýnma	Bu, sularýn saflýðýný geri getiren bir sihirdir.
 50908	Yöng Suyu Reçetesi	Gango Kökü Suyu ve Tue Mantarý karýþýmýný anlatan reçete.
-30364	Enchanted Jewel	Büyüyüp, büyüye sürüklenmeye baþladý.
-30365	Emerald Mermer	Yeryüzünün kalbinden bir taþ.
+30364	 Enchanted Jewel	Büyüyüp, büyüye sürüklenmeye baþladý.
+30365	 Emerald Mermer	Yeryüzünün kalbinden bir taþ.
 30366	Pergamine	Unutulmuþ bilgi dolu parchment, olaðanüstü kalýcý bir þekilde dayanýklýydý.
 30367	Dragon ölçekleri	Ateþ muhafýzýnýn vazgeçilmez zýrhý.
-30368	Güçlere izin verin. Konu	Resmi belge, konunun donduruþunun yaratýlmasýný yazar.
-30369	Güçlere izin verin. Konu	Konunun donatmasýný üretmek için resmi belge. Konu ticari deðer.
-30370	Zachard'a izin verin.	Resmi belge, konu hakkýnda enchantment oluþturmak için ilgilidir.
+30368	 Güçlere izin verin. Konu	 Resmi belge, konunun donduruþunun yaratýlmasýný yazar.
+30369	 Güçlere izin verin. Konu	Konunun donatmasýný üretmek için resmi belge. Konu ticari deðer.
+30370	 Zachard'a izin verin.	 Resmi belge, konu hakkýnda enchantment oluþturmak için ilgilidir.
 72731	Sabahýn Maskesi	Esoteric'in maskesi, ruhlarýn dünyasý ile olan baðý ve mistik güçlerin anlayýþýyla ortaya çýkan mistik bir sanattýr.
 72735	Sabahýn Maskesi	Esoteric'in maskesi, ruhlarýn dünyasý ile olan baðý ve mistik güçlerin anlayýþýyla ortaya çýkan mistik bir sanattýr.
 30371	Þeytanýn Boys	Siyah büyüyü güçlendiren bir sanat, cehennem çukurlarýndan elde edilmiþtir.
-30372	Black Steel	Nadir metal, büyü enerjisini absorbe etmek, güçlü silahlar ve zýrh için ideal.
-8101	Þarap Grot	Hýzlý ve kesin çekimler için bambudan yapýlmýþ ýþýk ve esnek grotto, mobilite ve hýza deðer veren okçular tarafýndan kullanýlýr.
-8102	Stone Cave	Sert taþtan yapýlmýþ aðýr grotto daha yavaþ olsa da, güçlü etkiler saðlar ve sert zýrh için idealdir.
-8103	Iron Grotto	Katý bir demir maðarasý, iyi aðýrlýklarý dayanýklýlýk ile birleþtirir.Kaynaklar için genel bir seçim hýz ve etki arasýndaki dengeyi arýyor.
+30372	Black Steel	 Nadir metal, büyü enerjisini absorbe etmek, güçlü silahlar ve zýrh için ideal.
+8101	 Þarap Grot	Hýzlý ve kesin çekimler için bambudan yapýlmýþ ýþýk ve esnek grotto, mobilite ve hýza deðer veren okçular tarafýndan kullanýlýr.
+8102	Stone Cave	 Sert taþtan yapýlmýþ aðýr grotto daha yavaþ olsa da, güçlü etkiler saðlar ve sert zýrh için idealdir.
+8103	 Iron Grotto	Katý bir demir maðarasý, iyi aðýrlýklarý dayanýklýlýk ile birleþtirir.Kaynaklar için genel bir seçim hýz ve etki arasýndaki dengeyi arýyor.
 8104	Steel Grotto	Olaðanüstü olarak dayanýklý çelik maðara mükemmel bir penetrasyon saðlar ve maksimum etkinliði gerektiren savaþlarda güvenilirdir.
 8105	Silver Grotto	Saf gümüþ maðarasý, sihirli varlýklara karþý etkinliðini biliyordu. Archers onu en güçlü rakiplerle yüzleþmek için kullanýyor.
-71282	Bilinçli Türlü	Tam olarak kýrýk taþtan çýkar, geri kalanýný saðlam býrakýr.
+71282	Bilinçli Türlü	 Tam olarak kýrýk taþtan çýkar, geri kalanýný saðlam býrakýr.
 72199	Triumfu Pass	ihtiþam ve güce kapýyý açýn. 30 gün boyunca tüm Premium Hesap faydalarýný verir?
-35003	Tiger Stone	Kaplan gücü ile bir taþ, ritüeller ve koruma anahtarý.
+35003	 Tiger Stone	Kaplan gücü ile bir taþ, ritüeller ve koruma anahtarý.
 35004	BOLO	Bir öldürme emri ile eski bir parchment, kullanýmdan sonra görevleri etkinleþtirir.
 30373	Erudite Kitabý	Eski bir kitap, okuma önemli ölçüde bilgi ve becerileri artýrýr.
 30374	Sage'ýn Peni	Analiz hýzlayan güçlü bir kalem, akýl geliþtirir ve hýzlý öðrenmeyi destekler.
 30375	Büyülü	Güçlü alchemic nesnelerin yaratýlmasý için nadir bir enerji minerali.
-30376	Anahtar Anahtar Anahtar Anahtar Anahtar Anahtar Anahtar Anahtar Anahtar Anahtar Anahtar Anahtarlý Ahþap Ahþap Ahþap Ahþap	Kiþisel maðazanýzda 5 kilit yer keþfetmek için kullanýn.
+30376	 Anahtar Anahtarlý Ahþap	 Kiþisel maðazanýzda 5 kilit yer keþfetmek için kullanýn.
 30377	Þeytan Keyif	Þeytanýn çalýþmasý ile anahtar, günlük giriþ limitine ulaþtýktan sonra Þeytan Kulesi'ne girmenize izin verir. Satýn aldýktan sonra 48 saat kaybolur.
-90991	BETA: Buff M1	M1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Tylko BETA
-90992	Buff G1	G1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Tylko BETA
-90993	Buff P	P Shaman Dragon seviyesi üzerinde 10 dakika boyunca 90 istihbarat ile yayýnlar.	Tylko BETA
-72732	Attail	At gücünün kaybý, kesintiler olmadan uzun yolculuklar için ideal.
-30162	Örümcek'in Gözleri	Görev için gerekli olan konu.
+90991	BETA: Buff M1	 M1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Tylko BETA
+90992	Buff G1	 G1 seviyesinde Shaman Dragon'u 10 dakika boyunca 90 istihbaratla yayýnlar.	Tylko BETA
+90993	Buff P	 P Shaman Dragon seviyesi üzerinde 10 dakika boyunca 90 istihbarat ile yayýnlar.	Tylko BETA
+72732	 Attail	 At gücünün kaybý, kesintiler olmadan uzun yolculuklar için ideal.
+30162	Örümcek'in Gözleri	 Görev için gerekli olan konu.
 35005	Sanatçýlarýn Þarkýlarý	Þeytan Kulesi 6. katýndan Platnerz'tan gizemli bir kitap, zanaatkarlýklarýn unutulmuþ sýrlarýyla dolu.
-35006	Kýrmýzý Orman Kökeri	Kýzýl Ormanýn derinliklerinden Antik Kök.
-35007	Condemed'in Alevi	Cehennem ateþin bir parçasýydýlar, mahkumlarýn alevleri kapanýyor.
-72733	Rüzgarý	Bu sihirli glove, kullanýcýnýn dexterity'sini artýrýr, 500'den fazla yerden objeleri zeminden kaldýrmanýza izin verir.% sAcele et.
-72734	Su için zehir	Dev Kaplumbaðanýn zor kabuðunu 10 dakika boyunca zayýflatan gizemli bir madde, her silahla saldýrmaya savunmasýz hale getirir.
-50217	Sands Box	Küçük çöl kumuyla dolu eski bir toz kutusu her hareket ettiðiniz her zaman.
-50218	Askeri Araç	Seungryong Valley'de hizmet eden cesur savaþçýlar için ödüller içerir.
-30378	Malzemeler Malzemeler	Raw malzemeleri olaðanüstü nesneleri oluþturmak ve geliþtirmek için gerekliydi.
+35006	Kýrmýzý Orman Kökeri	 Kýzýl Ormanýn derinliklerinden Antik Kök.
+35007	 Condemed'in Alevi	 Cehennem ateþin bir parçasýydýlar, mahkumlarýn alevleri kapanýyor.
+72733	Rüzgarý	Bu sihirli glove, kullanýcýnýn dexterity'sini artýrýr, 500'den fazla yerden objeleri zeminden kaldýrmanýza izin verir.% s Acele et.
+72734	 Su için zehir	Dev Kaplumbaðanýn zor kabuðunu 10 dakika boyunca zayýflatan gizemli bir madde, her silahla saldýrmaya savunmasýz hale getirir.
+50217	 Sands Box	Küçük çöl kumuyla dolu eski bir toz kutusu her hareket ettiðiniz her zaman.
+50218	 Askeri Araç	 Seungryong Valley'de hizmet eden cesur savaþçýlar için ödüller içerir.
+30378	 Malzemeler Malzemeler	 Raw malzemeleri olaðanüstü nesneleri oluþturmak ve geliþtirmek için gerekliydi.
 30379	Büyülü büyü	Melted mineral gücü, gizemli alchemik enerjiyi kapadý.
-30380	Cihaz bu Yönetmeliðin uygulanmasý için kullanýlabilir.	Hatta en zor kilitleri ýþýkla açar.
-71180	Paskalya Ring	Vücudunu Paskalya’nýn büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybýyla sonuçlanmaz.	Wydarzenie Wielkanocne.
-71181	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71182	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71183	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71184	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71185	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71186	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71187	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71188	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71189	Paskalya Ring	Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
-71190	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, nesnenin kaybýyla sonuçlanmaz.	Wydarzenie Wakacyjne
-71191	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71192	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71193	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71194	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71195	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71196	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71197	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71198	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-71199	Tatil Ring	Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
-30381	x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x	Saf büyü þekli - yer edilemeyen enerjiyi azaltýr.
-30382	x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x	Üç ruhun gücünün alt kýsmýný kanýtlayýn – Ruh'un Elite Stones'un gücünü uyandýrmak için gerekli.
-30383	x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x	Woel'in gücünün akýþýný saðlayan eski kaydýrma - yeni kutsamalarýnýzý çekmenize izin verir.
-30384	x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x	Taþ tüm hatalarýn temizlenmiþtir - Ruh'un Taþýný iþlemenin önemli.
-30206	x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x	Eski bir akýþla bir taþ iþareti, bilinmeyen enerjiyi ortaya çýkarýr.
+30380	Cihaz bu Yönetmeliðin uygulanmasý için kullanýlabilir.	 Hatta en zor kilitleri ýþýkla açar.
+71180	 Paskalya Ring	 Vücudunu Paskalya’nýn büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybýyla sonuçlanmaz.	Wydarzenie Wielkanocne.
+71181	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71182	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71183	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71184	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71185	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71186	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71187	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71188	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71189	 Paskalya Ring	 Vücudunu Paskalya büyüsü ile nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i geliþtirmek için baþarýsýz olur, nesnenin kaybýna neden olmaz.	Wydarzenie Wielkanocne.
+71190	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, nesnenin kaybýyla sonuçlanmaz.	Wydarzenie Wakacyjne
+71191	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71192	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71193	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71194	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71195	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71196	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71197	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71198	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+71199	Tatil Ring	 Tatilin büyüsü ile vücuduna nüfuz eder, sahibi olaðanüstü gücünü verir. Blacksmith'teki Ring'i iyileþtirmeye baþarýsýz olur, itirazýn kaybedilmesine neden olmaz. Max. 60 gün süre.	Wydarzenie Wakacyjne
+30381	x	Saf büyü þekli - yer edilemeyen enerjiyi azaltýr.
+30382	x	 Üç ruhun gücünün alt kýsmýný kanýtlayýn – Ruh'un Elite Stones'un gücünü uyandýrmak için gerekli.
+30383	x	Woel'in gücünün akýþýný saðlayan eski kaydýrma - yeni kutsamalarýnýzý çekmenize izin verir.
+30384	x	Taþ tüm hatalarýn temizlenmiþtir - Ruh'un Taþýný iþlemenin önemli.
+30206	x	Eski bir akýþla bir taþ iþareti, bilinmeyen enerjiyi ortaya çýkarýr.
 50904	Uzman Reçetesi	Doðru olarak yapýlmasý sadece uzmanlar tarafýndan mümkün olan reçete.
 50905	Sim Suyu Reçetesi	Þeftali Çiçeði Suyu ve Leylak karýþýmýný anlatan reçete.
 50906	Dok Suyu Reçetesi	Çançiçeði suyu ve leylak karýþýmýný anlatan reçete.

@@ -64,7 +64,7 @@ CHAT_NOTICE	Sunucu
 CHAT_PARTY	Grup	
 CHAT_SEND_CHAT	Sohbet yolla	
 CHAT_SEND_MEMO	Fýsýltý gönder[Shift+Enter]	
-CHAT_TRADE	Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret Ticaret
+CHAT_TRADE	Ticaret
 CHAT_TRADE_LIMIT	Ticari sohbet önceki mesajdan beri 30 saniyelik bir sýnýra sahiptir.
 CHAT_SHOUT	Baðýrmak	
 CHAT_SHOUT_LIMIT	15 saniyede bir baðýrabilirsiniz.	
@@ -155,10 +155,10 @@ EXCHANGE_CANT_EDIT_MONEY	Toplamý þu anda deðiþtiremezsin.
 EXCHANGE_FAILURE_EQUIP_ITEM	Giyilen eþyayý takas edemezsin.
 EXCHANGE_MONEY	Toplam	
 EXCHANGE_TITLE	Ticaretle Ticaretle Ticaret %s
-EXCHANGE_TITLE_LEVEL	Ticaretle Ticaretle Ticaret %s (%d)
+EXCHANGE_TITLE_LEVEL	 Ticaretle Ticaretle Ticaret %s (%d)
 FISHING_FAILURE	Yemi kaybettin.	
 FISHING_WRONG_PLACE	Burada balýk tutamazsýn.	
-ITEM_ROD_BAIT	Bait: %s
+ITEM_ROD_BAIT	 Bait: %s
 FOR_FEMALE	kadýn için	
 FOR_MALE	erkek için	
 GAME_CANNOT_MINING	At üstündeyken madencilik yapamazsýn.	
@@ -172,7 +172,7 @@ GAME_INIT_ERROR_ITEM_PROTO	Nesne bilgileri yok.\nOyunu tekrar yükleyiniz.
 GAME_INIT_ERROR_MAIN_WINDOW	Anayapý oluþturulamýyor.	
 GAME_INIT_ERROR_MOB_PROTO	Canavar bilgileri yok.\nOyunu tekrar yükleyiniz.	
 GAME_INIT_ERROR_NETWORK	Baðlantý kurulamýyor.\ninternet baðlantýnýzý kontrol ediniz.	
-GAME_PICK_MONEY	%s Yang aldýn.
+GAME_PICK_MONEY	%s kazandýn.
 GUILDMARK_UPLOADER_ERROR_128_HEIGHT	Yükseklik 128 Pixel deðil	
 GUILDMARK_UPLOADER_ERROR_12_HEIGHT	Yükseklik 12 Pixel deðil
 GUILDMARK_UPLOADER_ERROR_16_WIDTH	Genislik 16 Pixel deðil	
@@ -245,12 +245,12 @@ HOUR	sa.
 HOUR_SHORT	g.
 HOW_MANY_ITEM_DO_YOU_DROP1	%s atmak istiyor musun?	
 HOW_MANY_ITEM_DO_YOU_DROP2	%s %d atmak istiyor musun?	
-WHAT_ACTION_WITH_ITEM1	Ne yapmak istediðinizle birlikte yapmak %s?
-WHAT_ACTION_WITH_ITEM2	Ne yapmak istediðinizle birlikte yapmak %dx x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x %s?
-CONFIRM_DELETE_ITEM_QUESTION	silmek istiyor musunuz %dx x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x %s?
+WHAT_ACTION_WITH_ITEM1	 Ne yapmak istediðinizle birlikte yapmak %s?
+WHAT_ACTION_WITH_ITEM2	 Ne yapmak istediðinizle birlikte yapmak %dx x %s?
+CONFIRM_DELETE_ITEM_QUESTION	silmek istiyor musunuz %dx x %s?
 CONFIRM_DELETE_ITEM_QUESTION2	Süreç geri dönüþümlü!
-ITEM_ACTION_DROP	Onu atlayýn
-ITEM_ACTON_DELETE	Delete
+ITEM_ACTION_DROP	 Onu atlayýn
+ITEM_ACTON_DELETE	Sil
 INPUT_MATRIX_CARD_NUMBER	Matrix Kart Numaraný gir.	
 INPUT_MATRIX_CARD_TITLE	Matrix Kart	
 INPUT_PRIVATE_CODE_DIALOG_DESCRIPTION	Hesap ayarlarýnýzdaki silme-kodunu buraya giriniz.	
@@ -274,7 +274,7 @@ JOB_WARRIOR0	Yok
 JOB_WARRIOR1	Bedensel Savaþçý	
 JOB_WARRIOR2	Zihinsel Savaþçý	
 LEFT_TIME	Kalan Süre	
-LEFT_USE_TIME	Diðer Kullaným Zamaný
+LEFT_USE_TIME	 Diðer Kullaným Zamaný
 LOGIN_CONNECT_FAILURE	Sunucuya baðlanýrken hata	
 LOGIN_CONNECT_SUCCESS	Sunucuya baðlanýlýyor…
 LOGIN_CONNETING	Lütfen bekle. Sunucuya baðlanýyorsun.
@@ -294,16 +294,16 @@ LOGIN_FAILURE_WEB_BLOCK	Web sitesine eriþiminiz engellendi. Lütfen E-Postanýzý k
 LOGIN_FAILURE_WRONG_MATRIX_CARD_NUMBER	Yanlýþ numara girdiniz.	
 LOGIN_FAILURE_WRONG_MATRIX_CARD_NUMBER_TRIPLE	3 kere yanlýþ numara girdiniz. Baðlantýnýz kesildi.	
 LOGIN_FAILURE_WRONG_PASSWORD	Kullanýcý adý veya þifre hatalý.
-LOGIN_FAILURE_NEW_PASSWORD	Web sitesine yeni bir þifre ayarlayýn.
-LOGIN_FAILURE_NOT_ACTIVE	Hesap aktif deðildir. e-postanýzý kontrol edin.
+LOGIN_FAILURE_NEW_PASSWORD	 Web sitesine yeni bir þifre ayarlayýn.
+LOGIN_FAILURE_NOT_ACTIVE	 Hesap aktif deðildir. e-postanýzý kontrol edin.
 LOGIN_FAILURE_NO_PREMIUM	Seçilen kanal sadece Premium hesaplar için mevcuttur.
 LOGIN_FAILURE_DISPUTE	Hesap, anlaþmazlýðý çözmek için geçici olarak engellenir.
-LOGIN_FAILURE_UPDATE	Oyun müþterisini Patcher tarafýndan gerekli güncelleme.
-LOGIN_FAILURE_MAINTENANCE	Þimdi teknik bir mola var.
-LOGIN_FAILURE_ERROR	Kanala baðlandýðýnda bir hata vardý.
+LOGIN_FAILURE_UPDATE	 Oyun müþterisini Patcher tarafýndan gerekli güncelleme.
+LOGIN_FAILURE_MAINTENANCE	 Þimdi teknik bir mola var.
+LOGIN_FAILURE_ERROR	 Kanala baðlandýðýnda bir hata vardý.
 LOGIN_INPUT_ID	ID nizi yazýn.	
 LOGIN_INPUT_PASSWORD	Þifreyi gir.	
-LOGIN_INPUT_PIN	PIN'inizi girin.
+LOGIN_INPUT_PIN	 PIN'inizi girin.
 LOGIN_PROCESSING	Giriþ yapýlýyor…
 MALL_CANNOT_INSERT	Nesne için yeriniz yok.	
 MALL_PASSWORD_TITLE	Þifre	
@@ -424,7 +424,7 @@ MESSENGER_DO_YOU_DELETE	Sil?
 MESSENGER_DO_YOU_DELETE_PHONE_NUMBER	Cep telefonu numaranýzý silmek istiyor musunuz?	
 MESSENGER_DO_YOU_MOVE	Devam etmek istiyor musun?	
 MESSENGER_EMPTY_LIST	Boþ	
-MESSENGER_BLOCKED	Bloked
+MESSENGER_BLOCKED	 Bloked
 MESSENGER_FAMILY	Aile	
 MESSENGER_FRIEND	Arkadaþlar	
 MESSENGER_GUILD	Lonca	
@@ -482,9 +482,9 @@ PARTY_MEMBER_OFFLINE	[Çevrimdýþý]
 PARTY_RECALL_MEMBER	Grup üyesini çaðýr.	
 PARTY_REGEN_BONUS	HP- + SP yenilenme için Bonus: + +%d%%	SA
 PARTY_REQUEST_DENIED	Baþvurun reddedildi.
-PARTY_ROLE_ATTACKER	Rol Saldýrýsý:
+PARTY_ROLE_ATTACKER	 Rol Saldýrýsý:
 PARTY_ROLE_BERSERK	Berserker'in rolü:
-PARTY_ROLE_BUFFER	Rol:
+PARTY_ROLE_BUFFER	 Rol:
 PARTY_ROLE_SKILL_MASTER	Master Um'un rolü:
 PARTY_ROLE_TANKER	Convent'da Mücadelenin Rolü:
 PARTY_ROLE_DEFENDER	Defenderýn Rolü:
@@ -507,13 +507,13 @@ PARTY_SKILL_TANKER	Max. HP Yakýn Dövüþ Saldýrý Gücü +%.0f
 PARTY_SKILL_WARP	Grup üyelerini çaðýrmak mümkün.	
 PASSWORD_TITLE	Depo Þifresi
 PICK_ITEM_TITLE	Eþya No	
-PICK_MONEY_TITLE	Toplam	
+PICK_MONEY_TITLE	Miktar	
 PRIVATE_SHOP_CANNOT_SELL_ITEM	Bu eþyayý özel depoda satamazsýn.
 PRIVATE_SHOP_CLOSE_QUESTION	Özel depoyu kapatmak istiyor musun?
 PRIVATE_SHOP_INPUT_NAME_DIALOG_TITLE	Özel deponun ismi
 PRIVATE_SHOP_INPUT_PRICE_DIALOG_TITLE	Fiyat
-PRIVATE_SHOP_INPUT_EDIT_PRICE_DIALOG_TITLE	Edit Price
-PRIVATE_SHOP_INPUT_EDIT_ALL_PRICE_DIALOG_TITLE	Edit Mass Price
+PRIVATE_SHOP_INPUT_EDIT_PRICE_DIALOG_TITLE	 Edit Price
+PRIVATE_SHOP_INPUT_EDIT_ALL_PRICE_DIALOG_TITLE	 Edit Mass Price
 PVP_LEVEL0	Kahraman	
 PVP_LEVEL1	Soylu	
 PVP_LEVEL2	Ýyi	
@@ -562,14 +562,14 @@ REFINE_WARNING2	Bu geliþtirmeye devam etmek istiyor musun?
 SAFEBOX_ERROR	Yanlýþ þifre girdin.	
 SAFEBOX_SELL_DISABLE_SAFEITEM	Korumalý nesneleri satamazsýnýz.	
 SAFEBOX_WRONG_PASSWORD	Þifre ayný olmalý.	
-SCREENSHOT_SAVE1	Ekran görüntüsü ‘In%s'.	
+SCREENSHOT_SAVE1	 Ekran görüntüsü ‘In%s'.	
 SCREENSHOT_SAVE2	Dosyasý Kaydedildi	
 SCREENSHOT_SAVE_FAILURE	Ekran görüntüsü kaydý yapýlamadý.	
 SECOND	sn	
 SELECT_CAN_NOT_DELETE	Karakteri silemezsin.	
-SELECT_CANNOT_DELETE_WRONG_SOCIAL_ID	Invalid karakteri deletion code.
+SELECT_CANNOT_DELETE_WRONG_SOCIAL_ID	 Invalid karakteri deletion code.
 SELECT_CANNOT_DELETE_LEVEL_LIMIT	Karakterin çok fazla seviyesi var.
-SELECT_CANNOT_DELETE_USING_OFFLINESHOP	Dükkan depozitolarýndan öðeleri alýn.
+SELECT_CANNOT_DELETE_USING_OFFLINESHOP	 Dükkan depozitolarýndan öðeleri alýn.
 SELECT_CHANGED_NAME	Karakterin adýný deðiþtirdin	
 SELECT_CHANGE_FAILURE_ALREADY_EXIST_NAME	Bu karakter adý kullanýlýyor	
 SELECT_CHANGE_FAILURE_SAME_AS_LOGIN	Karakter adý hesap adý ile aynýdýr.
@@ -599,83 +599,83 @@ SKILL_BOHO	Yansýtma
 SKILL_BUDONG	Artýk kullanýlmamýþtýr	
 SKILL_CANNOT_LEVEL_UP_ANYMORE_BY_BOOK	Bu beceriyi öðrenmek için EXP e ihtiyacýn var.	
 SKILL_CANNOT_LEVEL_UP_ANYMORE_BY_STAT	Bu beceriyi ögrenmek için bir kitaba ihtiyacýn var.	
-SKILL_FLYING_TALISMAN	Uçan Talisman
+SKILL_FLYING_TALISMAN	 Uçan Talisman
 SKILL_FLYING_TALISMAN_DESC	Uzun mesafe saldýrýsý, bir sonraki kapýdan gelen rakiplere yayýlabilir, yavaþlayacak bir þans.
 SKILL_SHOOTING_DRAGON	Firefighter Dragon
 SKILL_SHOOTING_DRAGON_DESC	Bir mesafe-bölgesel saldýrý, hedefe ateþ açma þansýna sahiptir. 
 SKILL_DRAGON_ROAR	Dragon Skid
-SKILL_DRAGON_ROAR_DESC	Alan saldýrýsý, Dragon Anger'i etkinleþtirir.
-SKILL_BLESSING	Selam olsun
-SKILL_BLESSING_DESC	Fiziksel saldýrýlara karþý direniþi arttýrýr. Baþka bir oyuncuyu gömme olasýlýðý. Bonus kendinizde kullanýr.
-SKILL_REFLECT	Yansý
-SKILL_REFLECT_DESC	Fiziksel saldýrýlarý yansýtýr, baþka bir oyuncuyu yok etme olasýlýðý.
-SKILL_DRAGON_HELP	Dragon Yardým Yardým Yardým
-SKILL_DRAGON_HELP_DESC	Eleþtirel etki þansý artýrmak. Baþka bir oyuncuyu gömmek için yeteneði. Bonus kendinizde kullanýn.
-SKILL_LIGHTNING_THROW	Lightning throw Lightning
+SKILL_DRAGON_ROAR_DESC	 Alan saldýrýsý, Dragon Anger'i etkinleþtirir.
+SKILL_BLESSING	 Selam olsun
+SKILL_BLESSING_DESC	 Fiziksel saldýrýlara karþý direniþi arttýrýr. Baþka bir oyuncuyu gömme olasýlýðý. Bonus kendinizde kullanýr.
+SKILL_REFLECT	 Yansý
+SKILL_REFLECT_DESC	 Fiziksel saldýrýlarý yansýtýr, baþka bir oyuncuyu yok etme olasýlýðý.
+SKILL_DRAGON_HELP	Dragon Yardým
+SKILL_DRAGON_HELP_DESC	 Eleþtirel etki þansý artýrmak. Baþka bir oyuncuyu gömmek için yeteneði. Bonus kendinizde kullanýn.
+SKILL_LIGHTNING_THROW	 Lightning throw Lightning
 SKILL_LIGHTNING_THROW_DESC	Yüksek menzilli bir saldýrý bir rakibine veya bir baþkasýna bir sonraki birkaç kiþi.
-SKILL_SUMMON_LIGHTNING	Lightning call
-SKILL_SUMMON_LIGHTNING_DESC	Alan saldýrýsý, rakibini zayýflatmak için bir þansý var.
+SKILL_SUMMON_LIGHTNING	 Lightning call
+SKILL_SUMMON_LIGHTNING_DESC	 Alan saldýrýsý, rakibini zayýflatmak için bir þansý var.
 SKILL_LIGHTNING_CLAW	Thunder Claw
-SKILL_LIGHTNING_CLAW_DESC	Bir zincir reaksiyonu tetikliyor, birden fazla hedefe saldýrýyor.
-SKILL_CURE	Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi Tedavi
-SKILL_CURE_DESC	Hemen hayat Noktalarý yeniden üretilir. Olumsuz etkileri ortadan kaldýrmak için þans. canavarlardan yaralarýn bir baþka oyuncuda olasý kullanýmý.
-SKILL_SWIFTNESS	Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz Hýz
-SKILL_SWIFTNESS_DESC	Hareket hýzýný artýrmak ve yetenekleri yenileme oranýný hýzlandýrýr. Baþka bir oyuncuya çarpma imkaný. Bonus kendi baþýna kullanýr.
-SKILL_ATTACK_UP	Saldýrý +
-SKILL_ATTACK_UP_DESC	Verdiðiniz fiziksel ve büyülü hasarlarý artýrýn. Baþka bir oyuncuyu da izleyebilirsiniz. Bonus kendinizde kullanabilirsiniz.
-SKILL_DARK_STRIKE	Karanlýk Grev
+SKILL_LIGHTNING_CLAW_DESC	 Bir zincir reaksiyonu tetikliyor, birden fazla hedefe saldýrýyor.
+SKILL_CURE	 Tedavi
+SKILL_CURE_DESC	 Hemen hayat Noktalarý yeniden üretilir. Olumsuz etkileri ortadan kaldýrmak için þans. canavarlardan yaralarýn bir baþka oyuncuda olasý kullanýmý.
+SKILL_SWIFTNESS	Hýz
+SKILL_SWIFTNESS_DESC	 Hareket hýzýný artýrmak ve yetenekleri yenileme oranýný hýzlandýrýr. Baþka bir oyuncuya çarpma imkaný. Bonus kendi baþýna kullanýr.
+SKILL_ATTACK_UP	 Saldýrý +
+SKILL_ATTACK_UP_DESC	 Verdiðiniz fiziksel ve büyülü hasarlarý artýrýn. Baþka bir oyuncuyu da izleyebilirsiniz. Bonus kendinizde kullanabilirsiniz.
+SKILL_DARK_STRIKE	 Karanlýk Grev
 SKILL_DARK_STRIKE_DESC	Uzun mesafe saldýrýsý, birden fazla hedefe saldýrmak.
 SKILL_FLAME_STRIKE	Ateþ Grevi
-SKILL_FLAME_STRIKE_DESC	Alan, karakterin etrafýndaki tüm rakiplere saldýrý. 
+SKILL_FLAME_STRIKE_DESC	 Alan karakterin etrafýndaki tüm rakiplere saldýrý. 
 SKILL_FLAME_SPIRIT	Flame Spirit Ruhu
-SKILL_FLAME_SPIRIT_DESC	Þöfkedeki itfaiyecilere saldýrmak, yaralanmalar bir sonrakilerine duran canavarlara yayýlabilir.
-SKILL_MANASHIELD	Karanlýk Koruma
+SKILL_FLAME_SPIRIT_DESC	 Þöfkedeki itfaiyecilere saldýrmak, yaralanmalar bir sonrakilerine duran canavarlara yayýlabilir.
+SKILL_MANASHIELD	 Karanlýk Koruma
 SKILL_MANASHIELD_DESC	PE'den PE'ye yaralanmalarý yeniden kontrol edin.
-SKILL_SPIRIT_ORB	Ruhsal Zehir
+SKILL_SPIRIT_ORB	 Ruhsal Zehir
 SKILL_SPIRIT_ORB_DESC	Uzun mesafe saldýrýsý, birden fazla hedefe saldýrmak, rakibi yavaþlatmak için bir þansa sahiptir.
 SKILL_DARK_ORB	Karanlýk Sphere
 SKILL_DARK_ORB_DESC	Düþmana uzun mesafe saldýrýsý.
-SKILL_FINGER_STRIKE	Parmak Etkisi
+SKILL_FINGER_STRIKE	 Parmak Etkisi
 SKILL_FINGER_STRIKE_DESC	Düþmanýn savunmasýný atlatmak için bir saldýrý.
 SKILL_DRAGON_SWIRL	Dragon Whirlpool
 SKILL_DRAGON_SWIRL_DESC	O, etrafýndaki tüm muhalifleri saldýrýyor.
 SKILL_ENCHANTED_BLADE	Sihirli Býçak
-SKILL_ENCHANTED_BLADE_DESC	Fiziksel hasarlarý artýrmak ve P.I.'yi rakipten çalýyor. 
-SKILL_TERROR	Korku Korku Korku Korku Korku Korku Korku Korku Korku Korku
-SKILL_TERROR_DESC	Rakiplere fiziksel zararlarý azaltýr.
+SKILL_ENCHANTED_BLADE_DESC	 Fiziksel hasarlarý artýrmak ve P.I.'yi rakipten çalýyor. 
+SKILL_TERROR	 Korku
+SKILL_TERROR_DESC	 Rakiplere fiziksel zararlarý azaltýr.
 SKILL_ENCHANTED_ARMOR	Sihirli Zýrh
-SKILL_ENCHANTED_ARMOR_DESC	Savunmayý arttýrýr ve fiziksel bir darbeyi yansýtacak bir þansa sahiptir.
+SKILL_ENCHANTED_ARMOR_DESC	 Savunmayý arttýrýr ve fiziksel bir darbeyi yansýtacak bir þansa sahiptir.
 SKILL_DISPEL	Büyüyü
-SKILL_DISPEL_DESC	Rakipleri desteklemek için tüm yetenekleri ortadan kaldýrýr.
+SKILL_DISPEL_DESC	 Rakipleri desteklemek için tüm yetenekleri ortadan kaldýrýr.
 SKILL_AMBUSH	Ambition
-SKILL_AMBUSH_DESC	Alan saldýrýsý, saldýrý gücü saklanabilme yeteneði tarafýndan artýrýlabilir.
+SKILL_AMBUSH_DESC	 Alan saldýrýsý, saldýrý gücü saklanabilme yeteneði tarafýndan artýrýlabilir.
 SKILL_FAST_ATTACK	Hýzlý Saldýrý Hýzlý Saldýrý
 SKILL_FAST_ATTACK_DESC	Hýzlý alan ve teleporting saldýrýsý. 
 SKILL_ROLLING_DAGGER	Turvy Dagger
 SKILL_ROLLING_DAGGER_DESC	Üç atýþlý bir saldýrý ve düþmaný zehirleme þansý. 
-SKILL_STEALTH	Kapak yapýn.
-SKILL_STEALTH_DESC	Karakterin gizlenmesine neden olur, Zasadzki’nin saldýrýsý.
-SKILL_POISON_CLOUD	Zehir Bulut
+SKILL_STEALTH	 Kapak yapýn.
+SKILL_STEALTH_DESC	 Karakterin gizlenmesine neden olur, Zasadzki’nin saldýrýsý.
+SKILL_POISON_CLOUD	 Zehir Bulut
 SKILL_POISON_CLOUD_DESC	rakibini zehirleme þansý var.
-SKILL_REPETITIVE_SHOT	Tekrar tekrarlanan Shot
-SKILL_REPETITIVE_SHOT_DESC	Bir satýrda birkaç atýþ, bir piercing atýþ þansý.
+SKILL_REPETITIVE_SHOT	 Tekrar tekrarlanan Shot
+SKILL_REPETITIVE_SHOT_DESC	 Bir satýrda birkaç atýþ, bir piercing atýþ þansý.
 SKILL_ARROW_SHOWER	Rain Shoot
-SKILL_ARROW_SHOWER_DESC	Birkaç atýþý birkaç düþmana atlayýn.
+SKILL_ARROW_SHOWER_DESC	 Birkaç atýþý birkaç düþmana atlayýn.
 SKILL_FIRE_ARROW	Ateþ Ok
-SKILL_FIRE_ARROW_DESC	Alan saldýrýsý, arson riski.
+SKILL_FIRE_ARROW_DESC	 Alan saldýrýsý, arson riski.
 SKILL_FEATHER_WALK	Silent Walk
-SKILL_FEATHER_WALK_DESC	Hareket hýzýný artýrýr, savaþta takimin yenilenmesini artýrýr.
-SKILL_POISON_ARROW	Zehir Ok
+SKILL_FEATHER_WALK_DESC	 Hareket hýzýný artýrýr, savaþta takimin yenilenmesini artýrýr.
+SKILL_POISON_ARROW	 Zehir Ok
 SKILL_POISON_ARROW_DESC	rakibini zehirleme þansýna sahiptir ve bayýlmayý içerir.
-SKILL_STRONG_BODY	Güçlü Vücut Güçlü Vücut Güçlü
-SKILL_STRONG_BODY_DESC	Savunmayý artýrmak, hareket hýzýný azaltýr. Seviye G'den karakter düþer ve Transating Strike'a karþý direniþi arttýrýr.
-SKILL_SPIRIT_STRIKE	Ruhsal grev
-SKILL_SPIRIT_STRIKE_DESC	Güçlü cephe alaný etkisi.
-SKILL_BASH	Zehirlenme
+SKILL_STRONG_BODY	 Güçlü Vücut Güçlü Vücut Güçlü
+SKILL_STRONG_BODY_DESC	 Savunmayý artýrmak, hareket hýzýný azaltýr. Seviye G'den karakter düþer ve Transating Strike'a karþý direniþi arttýrýr.
+SKILL_SPIRIT_STRIKE	 Ruhsal grev
+SKILL_SPIRIT_STRIKE_DESC	 Güçlü cephe alaný etkisi.
+SKILL_BASH	 Zehirlenme
 SKILL_BASH_DESC	Bir dikdörtgen bölgeye þiddetli bir cephe etkisi.
 SKILL_STUMP	Tound
 SKILL_STUMP_DESC	Onun etrafýnda rakipleri saldýrýyor, rakibini baymak için bir þans var.
-SKILL_SWORD_STRIKE	Kýlýç Grevi
+SKILL_SWORD_STRIKE	 Kýlýç Grevi
 SKILL_SWORD_STRIKE_DESC	Uzun mesafe saldýrýsý, düþmaný zayýflatýr.
 SKILL_CRITICAL	Kritik Vuruþ
 SKILL_ENCHANT_POISON	Zehir Uygulama	
@@ -683,21 +683,21 @@ SKILL_FAINT	Sersemletme
 SKILL_FIND_TRAP	Tuzak Kurma	
 SKILL_FIRE	Sürekli Ateþ	
 SKILL_FISHMIND	Balýkçýlýk Küresi etkin
-SKILL_SPRINT_AFFECT	Trafik hýzý çok daha yüksek.
+SKILL_SPRINT_AFFECT	 Trafik hýzý çok daha yüksek.
 AFFECT_HEAVEN_PROTECTION	Celestial Shield
 AFFECT_DEBUFF_HEAVEN_PROTECTION	Sky Shield yayýnlanamaz.
 AFFECT_FIRE_RAGE	Dragon Anger
-AFFECT_BLOODTHIRST	Kan Thirst
+AFFECT_BLOODTHIRST	 Kan Thirst
 SKILL_GAMJI	Yakalama	
 SKILL_SWORD_AURA	Aura Kýlýcý
-SKILL_SWORD_AURA_DESC	Saldýrýnýn gücünü artýrýyor.
-SKILL_WHIRLWIND	Kýlýcýnýn vortex
+SKILL_SWORD_AURA_DESC	 Saldýrýnýn gücünü artýrýyor.
+SKILL_WHIRLWIND	 Kýlýcýnýn vortex
 SKILL_WHIRLWIND_DESC	O, etrafýndaki tüm muhalifleri saldýrýyor.
 SKILL_BERSERK	Berserk
-SKILL_BERSERK_DESC	Saldýrý ve hareket oranlarý artýrmak ve rakiplere zarar verir.
+SKILL_BERSERK_DESC	 Saldýrý ve hareket oranlarý artýrmak ve rakiplere zarar verir.
 SKILL_THREEWAY_CUT	Tripartite Cut
-SKILL_THREEWAY_CUT_DESC	Bir satýrda üç yumruk.
-SKILL_CHARGE	Þarj
+SKILL_THREEWAY_CUT_DESC	 Bir satýrda üç yumruk.
+SKILL_CHARGE	 Þarj
 SKILL_CHARGE_DESC	Çýkýþ þansý olan hýzlý bir saldýrý.
 SKILL_GEONGON	SKILL_GEONGON artýk kullanýlmadý	
 SKILL_GIGONG	Chi Dönüþü	
@@ -740,8 +740,8 @@ SKILL_SINCHAK	SKILL_SINCHAK artýk kullanýlmadý
 SKILL_SLEEP	Uyku	
 SKILL_SLOW	Yavaþ	
 SKILL_STUN	Sersemletme	
-SKILL_ROOT	Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground Ground
-SKILL_HEAL_ON_ATTACK	Iþýk Dokunuþu
+SKILL_ROOT	 Ground
+SKILL_HEAL_ON_ATTACK	 Iþýk Dokunuþu
 SKILL_SUHO	Koruma	
 SKILL_SUMMON_DESCRIPTION	Evokasyon Þansý: %d%%	
 SKILL_TOOLTIP_INT	Zeka	
@@ -760,13 +760,13 @@ STAT_TOOLTIP_DEX	Saldýrý ve Savuþturma'yý arttýryor
 STAT_TOOLTIP_INT	SP, Büyülü Saldýrý ve Savunma'yý artýrýyor
 STAT_TOOLTIP_STR	Saldýrý Deðeri'ni ve Hasarý arttýrýyor
 SYMBOLLIST_TITLE	Lonca Bayraðý kaydedildi.	
-SYSTEM_OPTION_CPU_TILING_1	CPU Tiling Mode, daha zayýf bir PC hýzýný yükseltebilir.	
-SYSTEM_OPTION_CPU_TILING_2	Grafikler ile sorun varsa, Systemoption' veya ,CONFIG.exe'nin	
-SYSTEM_OPTION_CPU_TILING_3	ve GPU Tiling Mode'ye deðiþim.	
-SYSTEM_OPTION_GPU_TILING_1	GPU Tiling Mode daha zayýf bir PC'de yavaþlayabilir.
-SYSTEM_OPTION_GPU_TILING_2	Grafikler ile ilgili sorunlar varsa 'Sistem Seçenekleri' veya 'CONFIG.exe'
-SYSTEM_OPTION_GPU_TILING_3	ve GPU Tiling Mode'ye deðiþim.
-SYSTEM_OPTION_TILING_EXIT	Tiling modunda deðiþtirmek için, oyun yeniden baþlatýlmalýdýr.
+SYSTEM_OPTION_CPU_TILING_1	CPU iþleme bazý bilgisayarlarda performansý iyileþtirebilir.	
+SYSTEM_OPTION_CPU_TILING_2	Görüntü sorunlarý yaþarsan Sistem Seçenekleri'ni aç.	
+SYSTEM_OPTION_CPU_TILING_3	Diðer modu denemek için GPU iþleme seçeneðini seç.	
+SYSTEM_OPTION_GPU_TILING_1	GPU iþleme performansý ekran kartýna baðlýdýr.
+SYSTEM_OPTION_GPU_TILING_2	Görüntü sorunlarý yaþarsan Sistem Seçenekleri'ni aç.
+SYSTEM_OPTION_GPU_TILING_3	Diðer modu denemek için CPU iþleme seçeneðini seç.
+SYSTEM_OPTION_TILING_EXIT	Arazi iþleme modunu deðiþtirmek için oyunu yeniden baþlat.
 TARGET_BUTTON_ACCEPT_FIGHT	Anlaþma	
 TARGET_BUTTON_AVENGE	Ýntikam	
 TARGET_BUTTON_BUILDING_DESTROY	Yýkmak	
@@ -803,7 +803,7 @@ THING_COUNT	hepsi
 TOOLTIP_ANTI_CRITICAL_PCT	Kritik vuruþlara karþý Direniþ +%d%%	SA
 TOOLTIP_ANTI_PENETRATE_PCT	Piercing'e karþý Direniþ +%d%%	SA
 TOOLTIP_ANTI_SELL	Depoda satýlamaz
-TOOLTIP_APPLY_ACCEDRAIN_RATE	Aborpsiyon oraný: %d%%	SA
+TOOLTIP_APPLY_ACCEDRAIN_RATE	 Aborpsiyon oraný: %d%%	SA
 TOOLTIP_APPLY_ATTBONUS_ANIMAL	Hayvanlara karþý Güçlü%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_ASSASSIN	Ninjas +'a karþý güçlü%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_DEVIL	Þeytanlara karþý Güçlü%d%%	SA
@@ -816,24 +816,24 @@ TOOLTIP_APPLY_ATTBONUS_SURA	Sura +'a karþý güçlü%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_UNDEAD	Undead +'a karþý güçlü%d%%	SA
 TOOLTIP_APPLY_ATTBONUS_WARRIOR	Savaþçýya karþý Güçlü%d%%	SA
 TOOLTIP_APPLY_BLEEDING_PCT	Haemorrhagic saldýrý + %d%%	SA
-TOOLTIP_APPLY_BLEEDING_REDUCE	Saldýrýya Karþý Direniþ + %d%%	SA
+TOOLTIP_APPLY_BLEEDING_REDUCE	 Saldýrýya Karþý Direniþ + %d%%	SA
 TOOLTIP_APPLY_BLOCK	Yakýn bir çatýþma saldýrýsýný engellemek için þans %d%% 	SA
 TOOLTIP_APPLY_COMBAT_SP_RECOVER	Savaþta her 5 saniyede SP yenile %d	SA
 TOOLTIP_APPLY_CRITICAL_PCT	kritik hit +%d%% 	SA
 TOOLTIP_APPLY_DAMAGE_SP_RECOVER	%d%% Ne zaman vurulduðunda SP'yi geri almak için þans	SA
-TOOLTIP_APPLY_SKILL_DURATION	Becerilerin Süresi +%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_ORC_VALLEY	Seungryong Valley + Hasar%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_STONE	Metinos +'a karþý yaralanan%d%%	SA
-TOOLTIP_APPLY_ATTBONUS_BOSS	Bossom +'a karþý yaralanan%d%%	SA
+TOOLTIP_APPLY_SKILL_DURATION	 Becerilerin Süresi +%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_ORC_VALLEY	 Seungryong Valley + Hasar%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_STONE	 Metinos +'a karþý yaralanan%d%%	SA
+TOOLTIP_APPLY_ATTBONUS_BOSS	 Bossom +'a karþý yaralanan%d%%	SA
 TOOLTIP_APPLY_MAGIC_ATT	Büyülü yaralanma +%d%%	SA
 TOOLTIP_APPLY_MAGIC_ATT_MONSTER	canavarlara karþý sihirli yaralanmalar +%d%%	SA
 TOOLTIP_APPLY_MAGIC_ATT_GRADE_MONSTER	+%d Canavara karþý sihirli yaralanmalar	SA
-TOOLTIP_APPLY_BREAK_RESIST_SWORD	Kýlýçlara Karþý Direniþi%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_SWORD	 Kýlýçlara Karþý Direniþi%d%%	SA
 TOOLTIP_APPLY_POINT_BREAK_RESIST_TWOHAND	Ýki el silahlarýný iki elinize karþý koruyucu Direniþ +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_DAGGER	Stiltte'ye Direniþin Yoku +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_BELL	Bells'e Direniþin Yoku +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_DAGGER	 Stiltte'ye Direniþin Yoku +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_BELL	 Bells'e Direniþin Yoku +%d%%	SA
 TOOLTIP_APPLY_BREAK_RESIST_FAN	Fan +%d%%	SA
-TOOLTIP_APPLY_BREAK_RESIST_BOW	Ok Direniþi'nin Yoku +%d%%	SA
+TOOLTIP_APPLY_BREAK_RESIST_BOW	 Ok Direniþi'nin Yoku +%d%%	SA
 TOOLTIP_APPLY_DODGE	Oklardan kaçýnmak için þans %d%%	SA
 TOOLTIP_APPLY_EXP_DOUBLE_BONUS	%d%% GENÇ ÝÇÝN Þans	SA
 TOOLTIP_APPLY_GOLD_DOUBLE_BONUS	%d%% Çift Yang'ý býrakma þansý	SA
@@ -848,7 +848,7 @@ TOOLTIP_APPLY_HIT_HP_RECOVERY	Life Thief +%d%%	SA
 TOOLTIP_APPLY_MAX_HP_PCT	Max. HP +%d%%	SA
 TOOLTIP_APPLY_MAX_SP_PCT	Max. SP +%d%% 	SA
 TOOLTIP_APPLY_TERROR	Düþmanýn saldýrýsýnýn gücü -%d%% 	SA
-TOOLTIP_APPLY_RESIST_NORMAL_DAMAGE	Fiziksel saldýrýlara karþý Direniþ %d%% 	SA
+TOOLTIP_APPLY_RESIST_NORMAL_DAMAGE	 Fiziksel saldýrýlara karþý Direniþ %d%% 	SA
 TOOLTIP_APPLY_NOAFFECT	Efekt yok.	
 TOOLTIP_APPLY_NO_DEATH_PENALTY	Karakter ölüp burada baþla dediðinde deneyim kaybetmeyecek.	SNA
 TOOLTIP_APPLY_PENETRATE_PCT	%d%% Piercing Hits için þans	SA
@@ -873,19 +873,19 @@ TOOLTIP_APPLY_SLOW_PCT	Yavaþlama þansý %d%%	SA
 TOOLTIP_APPLY_STEAL_HP	%d%% Hasar HP tarafýndan absorbe edilecek	SA
 TOOLTIP_APPLY_STEAL_SP	%d%% Hasar SP tarafýndan absorbe edilecek	SA
 TOOLTIP_APPLY_STUN_PCT	Blackout þansý %d%%	SA
-TOOLTIP_APPLY_IMMUNE_STUN_BREAK_PCT	Zayýflamanýn Insensitivitesini yenme þansý +%d%%	SA
-TOOLTIP_APPLY_ABSORB_DAMAGE	Absiyon %d yaralanma yaralanma yaralanma yaralanma yaralanma yaralanma yaralanma yaralanma yaralanma	SA
-TOOLTIP_APPLY_ABSORB_DAMAGE_MONSTER	Absiyon %d Canavar Yaralanmalarý	SA
-TOOLTIP_APPLY_RESIST_HUMAN	Ýnsanlara Direniþ +%d%%	SA
-TOOLTIP_APPLY_FIRE_PCT	arson +%d%%	SA
+TOOLTIP_APPLY_IMMUNE_STUN_BREAK_PCT	 Zayýflamanýn Insensitivitesini yenme þansý +%d%%	SA
+TOOLTIP_APPLY_ABSORB_DAMAGE	 Absiyon %d  yaralanma	SA
+TOOLTIP_APPLY_ABSORB_DAMAGE_MONSTER	 Absiyon %d  Canavar Yaralanmalarý	SA
+TOOLTIP_APPLY_RESIST_HUMAN	 Ýnsanlara Direniþ +%d%%	SA
+TOOLTIP_APPLY_FIRE_PCT	 arson +%d%%	SA
 TOOLTIP_APPLY_CONVERT_DAMAGE_TO_SP	+%d%% Yaralanmalar EP'den alýnacaktýr	SA
-TOOLTIP_APPLY_DROP_RARE	Bir bonus eþyasý +%d%%	SA
+TOOLTIP_APPLY_DROP_RARE	 Bir bonus eþyasý +%d%%	SA
 TOOLTIP_ARMOR	Zýrh	
 TOOLTIP_ARROW	Ok	
 TOOLTIP_ASSASSIN	Ninja	
 TOOLTIP_ATT_GRADE	Saldýrý Deðeri +%d	SA
-TOOLTIP_ATT_GRADE_MONSTER	Canavarlarda Saldýrý Deðeri +%d	SA
-TOOLTIP_RESIST_MONSTER_1000PCT	Canavar direniþ +%.1f%%
+TOOLTIP_ATT_GRADE_MONSTER	 Canavarlarda Saldýrý Deðeri +%d	SA
+TOOLTIP_RESIST_MONSTER_1000PCT	 Canavar direniþ +%.1f%%
 TOOLTIP_ATT_SPEED	Saldýrý Hýz +%d%%	SA
 TOOLTIP_AUTO_POTION_HP	Güneþ Özütü
 TOOLTIP_AUTO_POTION_REST	Kalan miktar: %.2f%%
@@ -893,14 +893,14 @@ TOOLTIP_AUTO_POTION_SP	Ay Özütü
 TOOLTIP_AUTO_POTION_USING	Etkin
 TOOLTIP_BOW_DISTANCE	Menzil +%dm	SA
 TOOLTIP_BUYPRICE	Fiyatý: %s	
-TOOLTIP_BUYPRICE_REPUTATION	Fiyat: %s Karþýlaþtýr
-TOOLTIP_BUYPRICE_CURRENCY	Fiyat: %s %s
-TOOLTIP_BUYPRICE_STACK	1 ad için fiyat: %s
+TOOLTIP_BUYPRICE_REPUTATION	 Fiyat: %s  Karþýlaþtýr
+TOOLTIP_BUYPRICE_CURRENCY	 Fiyat: %s %s
+TOOLTIP_BUYPRICE_STACK	 1 ad için fiyat: %s
 TOOLTIP_CAST_SPEED	Döküm Hýz +%d%%	SA
 TOOLTIP_REAL_CAST_SPEED	(Bu, umursundan) sorumlu olanýn azaltýlmasý. %d%% 
 TOOLTIP_MAGIC_DAMAGE_BONUS	Canavarlara Sihirli Hasar +%d%% 
-TOOLTIP_MAGIC_DAMAGE_BONUS_PC	Bonus Magical Hasar +%d%% 
-TOOLTIP_MAGIC_BONUS_SP	Bonus EP: %d 
+TOOLTIP_MAGIC_DAMAGE_BONUS_PC	 Bonus Magical Hasar +%d%% 
+TOOLTIP_MAGIC_BONUS_SP	 Bonus EP: %d 
 TOOLTIP_CON	Canlýlýk +%d	SA
 TOOLTIP_COSTUME_ATTR_BONUS	Kostüm bonus %d%% 	SA
 TOOLTIP_DEF_GRADE	Savunma +%d	SA
@@ -976,7 +976,7 @@ TOOLTIP_NEED_ALL_SP	Gereken SP: Max.
 TOOLTIP_NEED_GSP	Gereken Ejderha Hayaleti: %d
 TOOLTIP_NEED_HP	Gereken HP: %d	
 TOOLTIP_NEED_HP_PER_SEC	HP/Sn.: %d
-TOOLTIP_NEED_STAMINA	Gerekli ST: %d
+TOOLTIP_NEED_STAMINA	 Gerekli ST: %d
 TOOLTIP_NEED_STAMINA_PER_SEC	Stamina / gizliliði.: %d
 TOOLTIP_NEED_SKILL_POINT	Gereken Beceri Puaný:	
 TOOLTIP_NEED_SP	Gereken SP: %d	
@@ -995,7 +995,7 @@ TOOLTIP_PARTY_INFO_RECALL_20_LEVEL	Ayný serverda olduðunuz zaman grup üyeleriniz
 TOOLTIP_PARTY_INFO_SET_ATTACKER	Saldýrý Seviyesi +(Grup üye sayisi./2) %d Saldýrý birimi seçilebilir.	
 TOOLTIP_PARTY_INFO_SET_TANKER	Savunma Seviyesi +(Grup üye sayisi)  1 Yakýn Dövüs Savasçýsý seçilebilir.	
 TOOLTIP_PARTY_SKILL_LEVEL	Mevcut Seviye: %d	
-TOOLTIP_PARTY_NEXT_SKILL_LEVEL	Sonraki Seviye Seviye Seviye
+TOOLTIP_PARTY_NEXT_SKILL_LEVEL	 Sonraki Seviye
 TOOLTIP_PARTY_TITLE_GRADE_UP	[Saldýrý/Savunma yükseltildi]	
 TOOLTIP_PARTY_TITLE_HEAL	[Yükleme]	
 TOOLTIP_PARTY_TITLE_INFO_BONUS_EXP	Daha fazlanýz olduðunda %d Grup üyeleri aldýðýnýz %d%% Bonus EXP .	
@@ -1008,7 +1008,7 @@ TOOLTIP_PICK_LEVEL	Seviye: %d
 TOOLTIP_PICK_UPGRADE1	Onu oduncuya ver;
 TOOLTIP_PICK_UPGRADE2	daha iyi
 TOOLTIP_PICK_UPGRADE3	bir kazma alabilmek için.
-TOOLTIP_HERB_KNIFE_UPGRADE1	Bunu Yu-Hwan'a verin
+TOOLTIP_HERB_KNIFE_UPGRADE1	 Bunu Yu-Hwan'a verin
 TOOLTIP_HERB_KNIFE_UPGRADE2	almak için almak
 TOOLTIP_HERB_KNIFE_UPGRADE3	Geliþtirilen Býçak.
 TOOLTIP_POTION_CURE	Olumsuz sonuçlarý geri al.	
@@ -1022,9 +1022,9 @@ TOOLTIP_POTION_PLUS_SP_POINT	SP: +%d
 TOOLTIP_POTION_SEC	Sn.	
 TOOLTIP_POTION_TIME	Süre:	
 TOOLTIP_POTION_GROUP	Grup: %s
-TOOLTIP_POTION_GROUP_GENERAL_USE	Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel Genel
-TOOLTIP_POTION_GROUP_BOOST	Dondurma (max. 5)
-TOOLTIP_POTION_GROUP_OFFENSIVE	Offensive (max. 3)
+TOOLTIP_POTION_GROUP_GENERAL_USE	Genel
+TOOLTIP_POTION_GROUP_BOOST	 Dondurma (max. 5)
+TOOLTIP_POTION_GROUP_OFFENSIVE	 Offensive (max. 3)
 TOOLTIP_POTION_GROUP_DEFENSIVE	Defensive (max. 2)
 TOOLTIP_POTION_GROUP_FOOD	Gýda (max. 2)
 TOOLTIP_POTION_COOLDOWN	Re-use %s
@@ -1069,9 +1069,9 @@ TOOLTIP_SKILL_LEVEL_WITH_MAX	Güncel Seviye: %d (Max. %d)
 TOOLTIP_SOCKET_EMPTY	Boþ	
 TOOLTIP_SOCKET_REFINABLE_ITEM	[Slotlu Nesne]	
 TOOLTIP_SP_REGEN	SP Rejenerasyon +%d%%	SA
-TOOLTIP_BREAK_TEMPLE_CURSE	Tapýnaðýn Curse +%d%%	SA
+TOOLTIP_BREAK_TEMPLE_CURSE	 Tapýnaðýn Curse +%d%%	SA
 TOOLTIP_POINT_CURSE_PCT	Injuries + aldý%d%%	SA
-TOOLTIP_DEF_BONUS	Savunma Güçlendirmesi +%d%%	SA
+TOOLTIP_DEF_BONUS	 Savunma Güçlendirmesi +%d%%	SA
 TOOLTIP_STR	Güç +%d	SA
 TOOLTIP_SURA	Sura	
 TOOLTIP_TIME_CHARGER_FIX	Süre Yükleme %d sn.	SA
@@ -1109,112 +1109,112 @@ MOVE_CHANNEL_NOT_MOVE	Kanalýný deðiþtiremezsin.
 MOVE_CHANNEL_SELECT	Tamam
 MOVE_CHANNEL_TITLE	Kanal seçimi
 SHOP_TAX_INFO1	Dükkanýn toplam deðeri vergi tarafýndan azaltýlýr. Þu anda krallýktaki vergi:
-SHOP_TAX_INFO2	Maðazadaki tüm eþyalarý satmak için ödeme yapacaksýnýz %s Vergi.
-SHOP_ERROR_EMPTY_SIGN	Dükkaný isimlendirin.
+SHOP_TAX_INFO2	Maðazadaki tüm eþyalarý satmak için ödeme yapacaksýnýz %s  Vergi.
+SHOP_ERROR_EMPTY_SIGN	 Dükkaný isimlendirin.
 SHOP_ERROR_EMPTY_STOCK	Dükkana öðeleri ekleyin.
-SHOP_ERROR_SELECT_TIME	Ne tür bir maðazayý açmak istediðinizi seçin.
+SHOP_ERROR_SELECT_TIME	 Ne tür bir maðazayý açmak istediðinizi seçin.
 SHOP_ERROR_TOO_MUCH_GOLD	Dükkanýn toplam kazançlarý 2.000.000 Yang'ý aþamayabilir.
-MYSHOP_BUY	Birisi satýn aldý |cffd9ca75%dx x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x %s|r alýþveriþiniz için alýþveriþiniz için |cffd9ca75%s|r.
+MYSHOP_BUY	 Birisi satýn aldý |cffd9ca75%dx x %s|r alýþveriþiniz için alýþveriþiniz için |cffd9ca75%s|r.
 MYSHOP_MANAGE_OPEN_ERROR	Açýk bir maðazanýz yok ve maðazanýn depozitosu boþ.
-SHOP_REMOVE_ITEM_QUESTION	silmek istiyor musunuz %dx x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x %s Maðazadan mý?
+SHOP_REMOVE_ITEM_QUESTION	silmek istiyor musunuz %dx x %s  Maðazadan mý?
 SHOP_NAME_TITLE	Dükkan - Dükkan - %s
 SHOP_PLACE_ITEM_ON_LOCKED_SLOT	Maðazada bu yerde bir eþya koyamazsýnýz.
 SHOP_NO_PREMIUM	Premium bir maðazaya sahip deðilsiniz.
-DURATION1	Çok kýsa
-DURATION2	Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa Kýsa
-DURATION3	Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta Orta
-DURATION4	Long Long Long Long
-DURATION5	Çok uzun uzun uzun uzun
-SHOP_DURATION_TOOLTIP_TEXT	From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From From %d ed ed ed ed ed %d Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat
-SHOP_DURATION_TOOLTIP_TEXT2	Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over Over %d Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat
-SHOP_DURATION_TOOLTIP_TEXT3	Aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda aþaðýda %d Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat Saat
+DURATION1	 Çok kýsa
+DURATION2	 Kýsa
+DURATION3	Orta
+DURATION4	Long
+DURATION5	 Çok uzun
+SHOP_DURATION_TOOLTIP_TEXT	 From %d ed %d  Saat
+SHOP_DURATION_TOOLTIP_TEXT2	 Over %d  Saat
+SHOP_DURATION_TOOLTIP_TEXT3	 Aþaðýda %d  Saat
 SHOP_LOAD_CONFIG_QUESTION1_1	Maðaza konfigürasyonlarý tespit edildi, hangi açýldý.
 SHOP_LOAD_CONFIG_QUESTION1_2	Maðazanýn son ayarýný geri yüklemek ister misiniz?
-SHOP_LOAD_CONFIG_QUESTION2_1	Not: Ekipmanta eþyalar deðiþtirilirse,
+SHOP_LOAD_CONFIG_QUESTION2_1	 Not: Ekipmanta eþyalar deðiþtirilirse,
 SHOP_LOAD_CONFIG_QUESTION2_2	Maðaza yanlýþ eþyalarý olabilir. devam et?
 MALL_HP_BONUS_NAME	Ejderha Tanrýsýnýn Hayatý
-MALL_ATT_BONUS_NAME	Dragon God
+MALL_ATT_BONUS_NAME	 Dragon God
 MALL_IQ_BONUS_NAME	Ejderha Tanrýsý'nýn Zekasý
 MALL_DEF_BONUS_NAME	Ejderha Tanrýsýnýn Savunmasý
 MALL_CRIT_BONUS_NAME	Criticism’in Eli
 MALL_PENET_BONUS_NAME	Kalp Elleri
 MALL_EXP_BONUS_NAME	Bilgeliðin Gizemi
-TOOLTIP_POLYMORPH	Polymorphia
+TOOLTIP_POLYMORPH	 Polymorphia
 TOOLTIP_DELETE_AFFECT	 ? E 6:cut /mright? e - etki ortadan kaldýrmak?
-TOOLTIP_POINT_POLYMORPH	Dönüþüme Dönüþüm %s
-TOOLTIP_POINT_ATT_BONUS	Saldýrý +%d%%
+TOOLTIP_POINT_POLYMORPH	 Dönüþüme Dönüþüm %s
+TOOLTIP_POINT_ATT_BONUS	 Saldýrý +%d%%
 AFFECT_INFINITE	Etkisi asla bitmiyor.
 AFFECT_NEAR_END	< 10 gizliliði
 MASS_SELL_QUESTION	Bir kitle satýþý yapmak ister misiniz?
 MASS_SELL_WARNING_REFINE_LEVEL	Yüksek düzeyde tespit edilen, devam ediyor mu?
-MASS_SELL_WARNING_HIGH_PRICE	Potansiyel olarak deðerli nesne tespit edildi, devam ediyor?
+MASS_SELL_WARNING_HIGH_PRICE	 Potansiyel olarak deðerli nesne tespit edildi, devam ediyor?
 MASS_SELL_WARNING_ATTRIBUTE	Tanýmlanan bir bonus öðe devam ediyor mu?
-FISHING_GAME_TUTORIAL_QUESTION1	Tebrikler! Bir rehber göstermek istiyor musunuz
+FISHING_GAME_TUTORIAL_QUESTION1	 Tebrikler! Bir rehber göstermek istiyor musunuz
 FISHING_GAME_TUTORIAL_QUESTION2	Tekrar yakalamaya çalýþacak mýsýn?
-TOOLTIP_ABSORB	Absiyon %d Geri dönüþ.
+TOOLTIP_ABSORB	 Absiyon %d  Geri dönüþ.
 ITEMSHOP_NO_DESCRIPTION	Mouse'ý açýklamayý görmek için nesneye sürükleyin.
 ITEMSHOP_SEARCH_PLACEHOLDER	Dükkan boyunca öðeleri arayýn
-ITEMSHOP_CATEGORY_ADD_COINS	SM'yi þarj edin!
+ITEMSHOP_CATEGORY_ADD_COINS	 SM'yi þarj edin!
 ITEMSHOP_CATEGORY_SUBSCRIPTION	Premium Hesap
 ITEMSHOP_CATEGORY_TIMED	Flash teklifleri
-ITEMSHOP_CATEGORY_FEATURED	Önerilen önerilen önerilen önerilen önerilen önerilen önerilen önerilen önerilen
-ITEMSHOP_CATEGORY_HAIR	Saçmak
-ITEMSHOP_CATEGORY_BOOSTERS	Mixtures
-ITEMSHOP_CATEGORY_SCROLLS_AND_BOOKS	Sayfalar ve kitaplar
-ITEMSHOP_CATEGORY_EQUIPMENT	Ekipman Ekipman
-ITEMSHOP_CATEGORY_MARRIAGE	Evlilik Evlilik
+ITEMSHOP_CATEGORY_FEATURED	 Önerilen
+ITEMSHOP_CATEGORY_HAIR	 Saçmak
+ITEMSHOP_CATEGORY_BOOSTERS	 Mixtures
+ITEMSHOP_CATEGORY_SCROLLS_AND_BOOKS	 Sayfalar ve kitaplar
+ITEMSHOP_CATEGORY_EQUIPMENT	 Ekipman Ekipman
+ITEMSHOP_CATEGORY_MARRIAGE	 Evlilik Evlilik
 ITEMSHOP_CATEGORY_VIP	VIPs VIP
 ITEMSHOP_CATEGORY_DRAGON_MARK	Dragon Belirtileri
-ITEMSHOP_CATEGORY_REFINE	Ýþleme Ýþleme Ýþleme
-ITEMSHOP_CATEGORY_DRAGON_VOUCHERS	SM Alýcýlarý
+ITEMSHOP_CATEGORY_REFINE	 Ýþleme
+ITEMSHOP_CATEGORY_DRAGON_VOUCHERS	 SM Alýcýlarý
 ITEMSHOP_EVENT_HAPPYHOUR	Mutlu Saatler Mutlu Saatler
-ITEMSHOP_CHECK	Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check Check
-ITEMSHOP_SUBSCRIPTION_ITEM_DESCRIPTION	Teklifi kontrol edin |cffffb62ePremium hesaplar|r,[ENTER]Çoðu oyuncu için en iyi seçimdir.
-ITEMSHOP_TIME_EVENT_ITEM_DESCRIPTION	Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use |cff2b80ffanýnda teklifler|r![ENTER]Açýklanmalar daha sonra hiç bitmeyecek |cff2b80ff%s|r[ENTER]Ya da malzemeler tükeninceye kadar.
-ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION	Þimdi oluyor. |cffe093f5Mutlu Saatler Mutlu Saatler|rEtkinliðin bir parçasý olarak[ENTER]Yükümlüyü þarj ettiðinizde |cffe093f5+%d%%|r Daha fazla SM![ENTER]Olay devam ediyor |cffe093f5%s|r.
-ITEMSHOP_SEARCH_DRAGON_VOUCHER_DESC	Hýzlý bir þekilde tüm arama yapabilirsiniz[ENTER]SM kuponlarý oyuncu pazarýnda.[ENTER]Bir kupon satýn alabileceðinizi görün.
-ITEMSHOP_SEARCH_DRAGON_VOUCHER_TITLE	SM Kuponlarý bulun!
+ITEMSHOP_CHECK	 Check
+ITEMSHOP_SUBSCRIPTION_ITEM_DESCRIPTION	 Teklifi kontrol edin |cffffb62ePremium hesaplar|r,[ENTER] Çoðu oyuncu için en iyi seçimdir.
+ITEMSHOP_TIME_EVENT_ITEM_DESCRIPTION	 Use |cff2b80ff anýnda teklifler|r![ENTER]Açýklanmalar daha sonra hiç bitmeyecek |cff2b80ff%s|r[ENTER]Ya da malzemeler tükeninceye kadar.
+ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION	 Þimdi oluyor. |cffe093f5Mutlu Saatler Mutlu Saatler|rEtkinliðin bir parçasý olarak[ENTER]Yükümlüyü þarj ettiðinizde |cffe093f5+%d%%|r Daha fazla SM![ENTER] Olay devam ediyor |cffe093f5%s|r.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_DESC	Hýzlý bir þekilde tüm arama yapabilirsiniz[ENTER] SM kuponlarý oyuncu pazarýnda.[ENTER] Bir kupon satýn alabileceðinizi görün.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_TITLE	 SM Kuponlarý bulun!
 ITEMSHOP_TIME_ITEM_EVENT_END	Auction tamamlandý
-ITEMSHOP_TIME_ACCOUNT_LIMIT	|cff0084ffLimit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit Limit %d Hesapda alýþveriþ yapýn.|r
-ITEMSHOP_TIME_PROGRESS_TOOLTIP	Kalanlar %d%% depozito.
+ITEMSHOP_TIME_ACCOUNT_LIMIT	|cff0084ffLimit Limit %d  Hesapda alýþveriþ yapýn.|r
+ITEMSHOP_TIME_PROGRESS_TOOLTIP	 Kalanlar %d%%  depozito.
 OPEN_URL_INFO	Web sitesine bir baðlantý açýn.
-SUBSCRIPTION_PRES_TITLE1	Premium Hesabý Nedir?
-SUBSCRIPTION_PRES_TITLE2	Ne faydalarý alýyorum?
+SUBSCRIPTION_PRES_TITLE1	 Premium Hesabý Nedir?
+SUBSCRIPTION_PRES_TITLE2	 Ne faydalarý alýyorum?
 SUBSCRIPTION_PRES_DESC1	Bu, projeyi düzenli olarak desteklemenin bir yoludur, ayný zamanda oyuncu için en iyi paket olarak,[ENTER]Alacaðýnýz deðere en iyi fiyatla, premium oyunculara katýldýðýnýzda.
 SUBSCRIPTION_PRES_DESC2	En önemli bonuslar þunlardýr:
-SUBSCRIPTION_PRES_DESC3	Ayrýca, alacaksýnýz %d Diðer faydalar.[ENTER](Invade the icon with your fare to see the Description)
+SUBSCRIPTION_PRES_DESC3	Ayrýca, alacaksýnýz %d  Diðer faydalar.[ENTER](Invade the icon with your fare to see the Description)
 SUBSCRIPTION_PRES_DESC4	Bütün bunlar ayda 50 PLN için!
-SUBSCRIPTION_BENEFIT_EXP	50%?more?experience
+SUBSCRIPTION_BENEFIT_EXP	50% more experience
 SUBSCRIPTION_BENEFIT_DROP	Malzemelerin düþmesine Çift þans
 SUBSCRIPTION_BENEFIT_GOLD	Yang'ýn düþmesi için çift þans.
-SUBSCRIPTION_BENEFIT_CHANNEL	Premium Channel'a eriþim[ENTER]Eþinizi Premium kanalýna yönlendirmek mümkündür.
+SUBSCRIPTION_BENEFIT_CHANNEL	Premium Channel'a eriþim[ENTER] Eþinizi Premium kanalýna yönlendirmek mümkündür.
 SUBSCRIPTION_BENEFIT_PASSAGE	V2 Örümceklerin dungeon'a ücretsiz eriþim.
 SUBSCRIPTION_BENEFIT_DEPOSIT	Depoda ek 45 yuva.
-SUBSCRIPTION_BENEFIT_PICKUP	Yang'ýn otomatik asansörü.
+SUBSCRIPTION_BENEFIT_PICKUP	Yang otomatik toplanýr.
 SUBSCRIPTION_BENEFIT_FISH	Baþarýlý balýklarý baþarýlý bir þekilde geçirmek için ek bir þans.
 SUBSCRIPTION_BENEFIT_LOVE	Aþk puanlarýnýn çift yenilenmesi.
 SUBSCRIPTION_BENEFIT_EMOTION	Duygusallik mümkün
-SUBSCRIPTION_BENEFIT_SHOP	Maðazada ek 20 yuva[ENTER]Dükkaný 48h'e kadar yayýnlama olasýlýðý[ENTER]Açýk maðaza adýný analiz etmek[ENTER]Kanalda ücretsiz kullaným maðaza limitini eksik.
+SUBSCRIPTION_BENEFIT_SHOP	 Maðazada ek 20 yuva[ENTER]Dükkaný 48h'e kadar yayýnlama olasýlýðý[ENTER] Açýk maðaza adýný analiz etmek[ENTER]Kanalda ücretsiz kullaným maðaza limitini eksik.
 SUBSCRIPTION_BENEFIT_ITEM_VIEW	Kullanýcýya ait eþyalarýn önizlemelerini gönderme yeteneði.
-SUBSCRIPTION_BENEFIT_ONLY_SUB	Sadece Premium için kullanýlabilir
-SUBSCRIPTION_BUTTON	Satýn alýn!
-ITEMSHOP_TASKBAR_TOOLTIP	1.
-ITEMSHOP_NO_AUCTIONS	Þu anda hiçbir anlýk teklif yoktur.
-ITEMSHOP_BUY_BUTTON	Satýn Al Satýn Al Satýn Al Satýn Al %d (%s)
-ITEMSHOP_CONFIM_BUY	Satýn almak istiyor musunuz %s (Bölüm. %d) %s?
+SUBSCRIPTION_BENEFIT_ONLY_SUB	 Sadece Premium için kullanýlabilir
+SUBSCRIPTION_BUTTON	 Satýn alýn!
+ITEMSHOP_TASKBAR_TOOLTIP	 1.
+ITEMSHOP_NO_AUCTIONS	 Þu anda hiçbir anlýk teklif yoktur.
+ITEMSHOP_BUY_BUTTON	 Satýn Al %d (%s)
+ITEMSHOP_CONFIM_BUY	Satýn almak istiyor musunuz %s (Bölüm. %d ) %s?
 TOOLTIP_ANTIFLAG_MYSHOP	Bir maðazada ticaret yapmak için kullanýlabilir.
 TOOLTIP_ANTIFLAG_GIVE	Diðer oyunculara geçmek için güvenilmez.
 TOOLTIP_ANTIFLAG_NO_TRADE	Oyuncularla ticaret yapmak için kullanýlamaz.
-ITEMSHOP_TIME_AUCTION_START	Arkaya baþlýyor %s
+ITEMSHOP_TIME_AUCTION_START	 Arkaya baþlýyor %s
 ITEMSHOP_TIME_AUCTION_END	Hikayenin sonu. %s
-ITEMSHOP_MIN_LEVEL	Satýn almak için gerekli seviye: %d
-SAVED_POSITION_TOOLTIP_INFO	Kurtarýlan yerin iliði:
-SAVED_POSITION_MAP_PREVIEW_UNAVAILABLE	Mevcut deðil,
-TOOLTIP_REFINE_BONUS_ITEM_TYPE	Konu türü: %s
-REFINE_BONUS_ITEM_ALL	Her her her her her her her her her her her her her her her her her her her her her her her her her her her her her her her her her her
+ITEMSHOP_MIN_LEVEL	 Satýn almak için gerekli seviye: %d
+SAVED_POSITION_TOOLTIP_INFO	 Kurtarýlan yerin iliði:
+SAVED_POSITION_MAP_PREVIEW_UNAVAILABLE	 Mevcut deðil,
+TOOLTIP_REFINE_BONUS_ITEM_TYPE	 Konu türü: %s
+REFINE_BONUS_ITEM_ALL	 Her
 REFINE_BONUS_ITEM_ARMOR	Armour, Shield, Helmet
-REFINE_BONUS_ITEM_WEAPON	Silahlar Silahlar
-REFINE_BONUS_ITEM_JEWELRY	Maddeler
+REFINE_BONUS_ITEM_WEAPON	 Silahlar Silahlar
+REFINE_BONUS_ITEM_JEWELRY	 Maddeler
 REFINE_BONUS_USE_LEVEL	Max. konu seviyesi: %d
 REFINE_BONUS_REFINE_LEVEL	Max. + ile yükseltme%d ed +%d.
 REFINE_BONUS_NO_GOLD	Hiçbir maliyet yok Yang.
@@ -1223,52 +1223,52 @@ REFINE_BONUS_100_CHANCE	100% sBir geliþme riski.
 FAST_STAT_ADD_TITLE	Ýstatistiksel elleme
 TOOLTIP_FAST_STAT_ADD	 ? E shortcut/ctrl? e +? Ekýcut/mleft?
 CHANNEL_SWITCH_PREMIUM_ERROR	Belirtilen kanal sadece Premium hesaplar için mevcuttur.
-TOOLTIP_ARROW_DAMAGE_BONUS	Saldýrý deðeri: %d
+TOOLTIP_ARROW_DAMAGE_BONUS	 Saldýrý deðeri: %d
 TOOLTIP_ARROW_DAMAGE_REDUCTION	Max. hasar azaltma: %d%% (monsters) %d%%)
-TOOLTIP_ARROW_MIN_RADIUS	Optimal atýþ mesafe: toklamak %.1fm m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m
-TOOLTIP_ARROW_MAX_RADIUS	Zavallý atýþ kalitesi: From from poor shot quality: from from from from %.1fm m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m m
-CRAFTING_FILTER_ALL	Her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey her þey
-CRAFTING_FILTER_AVAILABLE	Mevcut kullanýlabilir kullanýlabilir kullanýlabilir
-CRAFTING_FILTER_NOT_AVAILABLE	Mevcut deðil
-CRAFTING_SELECT_ITEM	Bir eþya seçin.
-CRAFTING_REQUIRE_LEVEL	Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli %d Karakterin seviyesi.
-CRAFTING_REQUIRE_RECIPE	tarifin gerekli bilgisi (Ýngilizce).%d/%d)
-CRAFTING_ITEM_NOT_AVAILABLE	Konu mevcut deðildir.
+TOOLTIP_ARROW_MIN_RADIUS	Optimal atýþ mesafe: toklamak %.1fm m
+TOOLTIP_ARROW_MAX_RADIUS	 Zavallý atýþ kalitesi: From from poor shot quality: from %.1fm m
+CRAFTING_FILTER_ALL	 Her þey
+CRAFTING_FILTER_AVAILABLE	Mevcut kullanýlabilir
+CRAFTING_FILTER_NOT_AVAILABLE	 Mevcut deðil
+CRAFTING_SELECT_ITEM	 Bir eþya seçin.
+CRAFTING_REQUIRE_LEVEL	 Gerekli %d Karakterin seviyesi.
+CRAFTING_REQUIRE_RECIPE	 tarifin gerekli bilgisi (Ýngilizce).%d/%d)
+CRAFTING_ITEM_NOT_AVAILABLE	 Konu mevcut deðildir.
 TOOLTIP_AFFECT_TEMPLE	Tapýnaðýn laneti; zihniniz ne tarafýndan sýkýcý; savaþ yeteneklerini büyük ölçüde kaybediyorsunuz.
-TOOLTIP_AFFECT_DEVILTOWER_DAMAGE	Yanan Karanlýk; Deri karanlýk enerjinin etkisi altýnda yanýlýr ve kýrýlýr; sizi daha büyük yaralanmaya maruz býrakýr.
+TOOLTIP_AFFECT_DEVILTOWER_DAMAGE	 Yanan Karanlýk; Deri karanlýk enerjinin etkisi altýnda yanýlýr ve kýrýlýr; sizi daha büyük yaralanmaya maruz býrakýr.
 WHISPER_ANOTHER_EMPIRE_WARNING	Oyuncu baþka bir krallýktan, iletiþim kurmayacaksýnýz diðer dilden bilgi olmadan.
 HERB_CRAFT_CATEGORY_BOOST	Intensifiers
-HERB_CRAFT_CATEGORY_OFFENSIVE	Offensive
+HERB_CRAFT_CATEGORY_OFFENSIVE	 Offensive
 HERB_CRAFT_CATEGORY_DEFENSIVE	Defensive
-TOOLTIP_POTION_ST	Güçlü Mixure
+TOOLTIP_POTION_ST	 Güçlü Mixure
 TOOLTIP_POTION_HT	Vityals Mix
 TOOLTIP_POTION_DX	Bir Beceri Mix of Skills
-TOOLTIP_POTION_IQ	Zeka Mix
+TOOLTIP_POTION_IQ	 Zeka Mix
 TOOLTIP_POTION_CRIT	Eleþtirel bir Blow Mix
 TOOLTIP_POTION_PENET	Scissor Scisor Mix
 TOOLTIP_POTION_RESIST_MAGIC	Magic Defense Mix
 TOOLTIP_POTION_MAX_HP	The Life Mix
 TOOLTIP_POTION_MAGIC_ATT_MOB	Büyülü Güç Mix
-TOOLTIP_POTION_ATT_GRADE	Saldýrý Mix
-TOOLTIP_POTION_DEF_GRADE	Savunma potion
+TOOLTIP_POTION_ATT_GRADE	 Saldýrý Mix
+TOOLTIP_POTION_DEF_GRADE	 Savunma potion
 TOOLTIP_POTION_CAST_SPEED	The Speed of the Spell
 TOOLTIP_POTION_SKILL_DURATION	Durability Mix
 TOOLTIP_POTION_HP_REGEN	The Life Rejenerasyon Mix
-TOOLTIP_POTION_SP_REGEN	Enerji Yeniden Üretim Mix
+TOOLTIP_POTION_SP_REGEN	 Enerji Yeniden Üretim Mix
 TOOLTIP_POTION_ST_REGEN	Stamin Rejenerasyon Mix
 TOOLTIP_POTION_ATTBONUS_HUMAN	Slayer'ýn Mixture
 TOOLTIP_POTION_SKILL_DAMAGE_BONUS	Güç Mix
 TOOLTIP_POTION_RESIST_HUMAN	Dragon Slice Mix
 TOOLTIP_POTION_SKILL_DEFEND	Hassas Çözüm
 TOOLTIP_POTION_NORMAL_HIT_DEFEND	Immunity Mix
-TOOLTIP_POTION_RESIST_NORMAL_DAMAGE	Fiziksel Direniþ Mix
-TOOLTIP_POTION_LEARN	Genius Mix
+TOOLTIP_POTION_RESIST_NORMAL_DAMAGE	 Fiziksel Direniþ Mix
+TOOLTIP_POTION_LEARN	 Genius Mix
 TOOLTIP_POTION_NO_FAIL_TIME	Baþarýsýz bir bilim durumunda dinlenmeye gerek yok.
 TOOLTIP_POTION_NO_EXP	Deneyim almayamazsýn.
 TOOLTIP_POTION_COLLECT_NO_FAIL_TIME	Bir biyolog, fakir kalitede örneklerini analiz etmek için zamana ihtiyaç duymaz.
 TOOLTIP_POINT_LEARN_CHANCE	Bir faktörle baþarýlý bir öðrenme þansý %.2f.	SA
-MINING_SKILL_BONUS	Ekstraklama veya +%d%%
-GATHER_SKILL_BONUS	Bir çiçek +%d%%
+MINING_SKILL_BONUS	 Ekstraklama veya +%d%%
+GATHER_SKILL_BONUS	 Bir çiçek +%d%%
 TOOLTIP_AFFECT_HERBALIST_BONUS	Bazý ekstra çiçekler almak için bir þans.
 ITEM_EXCHANGE_WRONG_ITEM_SOULSTONE	Bu nesneyi adlandýramazsýnýz (yalnýzca Soulstones).
 ITEM_EXCHANGE_WRONG_ITEM_SKILLBOOK	Bu konuyu (yalnýzca Beceri Kitabý) söyleyemezsiniz.
@@ -1282,58 +1282,58 @@ ITEM_EXCHANGE_NO_ITEM_SOUL_STONE	Soul Stone'u deðiþtirmek için ekleyin.
 ITEM_EXCHANGE_NO_ITEM_SKILLBOOK	Deðiþim için Beceri Kitabý ekleyin.
 ITEM_EXCHANGE_NO_ITEM_REFINEITEM	Deðiþime bir yükseltme ekleyin.
 ITEM_EXCHANGE_MAX_ITEM_COUNT	Daha fazla eþya ekleyemezsin.
-TOOLTIP_ITEM_QUALITY	Kalite +%d%%
-TOOLTIP_AFFECT_MONKEY_CURSE_EASY	Maymunlarýn lanetinden korunma; Kolay zindanda.
-TOOLTIP_AFFECT_MONKEY_CURSE_NORMAL	Maymunlarýn lanetinden korunma; Normal dungeon'da.
-TOOLTIP_AFFECT_MONKEY_CURSE_HARD	Maymunlarýn lanetinden korunma; Zor zindanda.
-CONFIG_NEED_RESTART	Bazý deðiþiklikler oyunu yeniden baþlatmalý, devam ediyor mu?
-CONFIG_SCALE_MODE_WARNING	* NOT * Deneysel seçenek![ENTER]Interface Scale Mode azaltýlabilir[ENTER]arayüz kalitesi (grafik elemanlar, font).[ENTER]Renk Renk Renk |cff8ab98eyeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil yeþil|r Bu ölçekleme en optimal olabilir anlamýna gelir.[ENTER]Renk Renk Renk |cffe57976kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý kýrmýzý|r Bu ölçeklemenin yol açabileceði anlamýna gelir[ENTER]Oyun cevabýnýn eksikliðine.
-CONFIG_FONT_OPTION1	Varsayýlan olarak sýralayýcý
-CONFIG_FONT_OPTION2	Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük Büyük
-CONFIG_FONT_OPTION3	Arial Arial
+TOOLTIP_ITEM_QUALITY	 Kalite +%d%%
+TOOLTIP_AFFECT_MONKEY_CURSE_EASY	 Maymunlarýn lanetinden korunma; Kolay zindanda.
+TOOLTIP_AFFECT_MONKEY_CURSE_NORMAL	 Maymunlarýn lanetinden korunma; Normal dungeon'da.
+TOOLTIP_AFFECT_MONKEY_CURSE_HARD	 Maymunlarýn lanetinden korunma; Zor zindanda.
+CONFIG_NEED_RESTART	Bazý deðiþiklikler oyunun yeniden baþlatýlmasýný gerektiriyor. Devam edilsin mi?
+CONFIG_SCALE_MODE_WARNING	* NOT * Deneysel seçenek![ENTER] Interface Scale Mode azaltýlabilir[ENTER] arayüz kalitesi (grafik elemanlar, font).[ENTER] Renk |cff8ab98e yeþil|r  Bu ölçekleme en optimal olabilir anlamýna gelir.[ENTER] Renk |cffe57976kýrmýzý kýrmýzý|r  Bu ölçeklemenin yol açabileceði anlamýna gelir[ENTER]Oyun cevabýnýn eksikliðine.
+CONFIG_FONT_OPTION1	Küçük
+CONFIG_FONT_OPTION2	Orta
+CONFIG_FONT_OPTION3	Büyük
 PARAGRAPH	§
-CREDENTIALS_FILL	Onlarý kurtarmak için giriþ ve þifre girin.
+CREDENTIALS_FILL	 Onlarý kurtarmak için giriþ ve þifre girin.
 NAME_PROFANE_WORDS	Adý yasak kelimeler içeriyor.
-SKILL_ASSASSIN_BLOODTHIRST	Kan Thirst
-SKILL_ASSASSIN_BLOODTHIRST_DESC	Saldýrýdan bir canavara kadar saldýrýdan sonra, saldýrýnýn kuvvetini canavarlara yükselterek güçlendiriyor.
+SKILL_ASSASSIN_BLOODTHIRST	 Kan Thirst
+SKILL_ASSASSIN_BLOODTHIRST_DESC	 Saldýrýdan bir canavara kadar saldýrýdan sonra, saldýrýnýn kuvvetini canavarlara yükselterek güçlendiriyor.
 SKILL_SHAMAN_HEAVEN_PROTECTION	Celestial Shield
-SKILL_SHAMAN_HEAVEN_PROTECTION_DESC	Activates with the use of um. Treatment. Absorbs hurt from Monster.
+SKILL_SHAMAN_HEAVEN_PROTECTION_DESC	 Activates with the use of um. Treatment. Absorbs hurt from Monster.
 SKILL_SHAMAN_FIRE_RAGE	Dragon Anger
-SKILL_SHAMAN_FIRE_RAGE_DESC	Activates, um. Dragon Skirt kullanýmý ile birlikte hareket eder. Fiziksel saldýrýnýn gücünü arttýrýr.
-INTRO_CREATE_ACTIVE_SKILLS_TITLE	Aktif Beceriler
-INTRO_CREATE_OTHER	Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer
+SKILL_SHAMAN_FIRE_RAGE_DESC	 Activates, um. Dragon Skirt kullanýmý ile birlikte hareket eder. Fiziksel saldýrýnýn gücünü arttýrýr.
+INTRO_CREATE_ACTIVE_SKILLS_TITLE	 Aktif Beceriler
+INTRO_CREATE_OTHER	 Diðer
 ASSASSIN_ARCHER_DESCRIPTION	Bir zamanlar birkaç hedefle vurabilir.
-SHAMAN_DESCRIPTION	Premium um. kendinize buffing.
-PLAYER_STATS_MONSTER	Canavarlar öldürüldü
+SHAMAN_DESCRIPTION	 Premium um. kendinize buffing.
+PLAYER_STATS_MONSTER	 Canavarlar öldürüldü
 PLAYER_STATS_BOSS	Defeat Bosses
 PLAYER_STATS_MINIBOSS	Defeat minibosses
-PLAYER_STATS_DUNGEON	Tamamlanmýþ sows
+PLAYER_STATS_DUNGEON	Tamamlanan zindanlar
 PLAYER_STATS_EMPIRE	Defeat oyuncularý (opposite kralý).
-PLAYER_STATS_DUEL	Eþler Wins
+PLAYER_STATS_DUEL	 Eþler Wins
 PLAYER_STATS_STONE	Metinlerin Yok Edilmesi
 PLAYER_STATS_MINING	Ya da ve onlarýn kökleri
-PLAYER_STATS_FISHING	Balýk yakaladý
-PLAYER_STATS_HERBALISM	Toplanan çiçekleri toplamak
+PLAYER_STATS_FISHING	 Balýk yakaladý
+PLAYER_STATS_HERBALISM	 Toplanan çiçekleri toplamak
 PLAYER_STATS_CHEST	Open Box
-PLAYER_STATS_DEATH	Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm Ölüm
-PLAYER_STATS_DEATH_PLAYER	Oyuncularýn sayýsý ölüyor
-PLAYER_STATS_DEATH_MOB	Canavarlar'ýn Ölüm Numarasý
+PLAYER_STATS_DEATH	 Ölüm
+PLAYER_STATS_DEATH_PLAYER	 Oyuncularýn sayýsý ölüyor
+PLAYER_STATS_DEATH_MOB	 Canavarlar'ýn Ölüm Numarasý
 PLAYER_STATS_DAMAGE	Büyük yaralanmalar (normal)
 PLAYER_STATS_DAMAGE_HORSE	En yüksek yaralanmalar (horse)
 PLAYER_STATS_DAMAGE_SKILL	En yüksek hasar (kal)
 PLAYER_STATS_GOLD	Conquered Yang
-PLAYER_STATS_GOLD_SELL_SHOP	NPC satýþlarýndan toplam Yang
-PLAYER_STATS_REFINE_SUCCESS	Baþarýlý geliþmeler
-PLAYER_STATS_REFINE_FAIL_SMITH	Blacksmith'in eþyalarýna yant.
+PLAYER_STATS_GOLD_SELL_SHOP	 NPC satýþlarýndan toplam Yang
+PLAYER_STATS_REFINE_SUCCESS	 Baþarýlý geliþmeler
+PLAYER_STATS_REFINE_FAIL_SMITH	 Blacksmith'in eþyalarýna yant.
 PLAYER_STATS_QUESTBOOK	Tamamlanan görev kitaplarý
 FLOATING_TEXT_END_AFFECT	Etkisi geçti: %s
-MINIMAP_STRECH	Zoom
-MINIMAP_SHRINK	Decrease
+MINIMAP_STRECH	 Zoom
+MINIMAP_SHRINK	 Decrease
 CHANNEL_STATUS_OFFLINE	Bilinmeyen
 CHANNEL_STATUS_RECOMMENDED	Tavsiye edilen
 CHANNEL_STATUS_BUSY	Kalabalýk
 CHANNEL_STATUS_FULL	Dolu
-STATUS_PLUS_LABEL	|cffbc893a(Mevcut)|r%d|cffbc893a]|r
+STATUS_PLUS_LABEL	|cffbc893a (Mevcut)|r%d|cffbc893a]|r
 MYSHOP_REOPEN_TITLE	Yeniden açýlmýþtýr
 MYSHOP_REOPEN_INPUT_PLACEHOLDER	Store name name
 SHOP_EXPIRE_NOTIFY_GUEST	Maðaza kapalý veya süresizdi.
@@ -1347,177 +1347,177 @@ QUICK_BUY_SHOP	 ? E 6:cut/mleft? e veya? E 6:cut/mright?? e - öðe satýn alýn.
 QUICK_BUY_ALL_SIMILAR	 ? E 6:cut/ctrl? e +? E 6:cut/mleft? e - tüm benzerleri satýn alýn.
 OFFLINE_SHOP_ESTIMATED_REVENUE	Net beklenen kazanç:
 TOO_HIGH_SHOP_VALUE	Dükkanýn deðeri 2 milyar Yang'ý aþýyor.
-FIRST_SHOUT_TIP	WO ? AJ sadece krallýðýnýzdan oyuncularý görür.[ENTER]Global chat ticari sohbet (Yazar) |cffffd000@|rMesaj)[ENTER] [ENTER]Dikkat![ENTER]Ticari sohbet sadece ticari teklifler içindir.[ENTER]Diðer mesajlar geçici bir sohbet ablukasý ile cezalandýrýlabilir.
-TOOLTIP_TIPS_SPLIT_ITEM	{} + {} Ayrý nesneler.
-CHEQUE_SYSTEM_UNIT_CHEQUE	Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out
+FIRST_SHOUT_TIP	WO ?? AJ sadece krallýðýnýzdan oyuncularý görür.[ENTER]Global chat ticari sohbet (Yazar |cffffd000@|r Mesaj)[ENTER] [ENTER] Dikkat![ENTER]Ticari sohbet sadece ticari teklifler içindir.[ENTER] Diðer mesajlar geçici bir sohbet ablukasý ile cezalandýrýlabilir.
+TOOLTIP_TIPS_SPLIT_ITEM	{} + {}  Ayrý nesneler.
+CHEQUE_SYSTEM_UNIT_CHEQUE	 Out
 CHEQUE_SYSTEM_UNIT_YANG	Yang
-CHEQUE_SYSTEM_CHEQUE	%s Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out Out
+CHEQUE_SYSTEM_CHEQUE	%s  Out
 CHEQUE_SYSTEM_UNIT_WON	Won
-TOOLTIP_FAST_PICKUP	?Picking up?items from the?ground?faster by 500%.
-HIDE_INTERFACE_TIP	CTRL+TAB - Geri dönüþüm arayüzü.
-ATTRIBUTE_LIST_OFFENSIVE	Offensive
-ATTRIBUTE_LIST_OFFENSIVE_PLAYER	Offensive (oyunculara karþý)
-ATTRIBUTE_LIST_OFFENSIVE_MONSTER	Offensive (against Monsters)
+TOOLTIP_FAST_PICKUP	Yerdeki eþyalarý %500 daha hýzlý topla.
+HIDE_INTERFACE_TIP	 CTRL+TAB - Geri dönüþüm arayüzü.
+ATTRIBUTE_LIST_OFFENSIVE	 Offensive
+ATTRIBUTE_LIST_OFFENSIVE_PLAYER	 Offensive (oyunculara karþý)
+ATTRIBUTE_LIST_OFFENSIVE_MONSTER	 Offensive (against Monsters)
 ATTRIBUTE_LIST_DEFENSIVE	Defensive
 ATTRIBUTE_LIST_DEFENSIVE_PLAYER	Defensive (oyunculara karþý)
 ATTRIBUTE_LIST_DEFENSIVE_MONSTER	Defensive (against Monsters)
-ATTRIBUTE_LIST_OTHER	Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer
-TOOLTIP_DEF_GRADE_CHARACTER_WINDOW	Base Defense: %d (+%d%% Güçlendirme)
+ATTRIBUTE_LIST_OTHER	 Diðer
+TOOLTIP_DEF_GRADE_CHARACTER_WINDOW	 Base Defense: %d (+%d%%  Güçlendirme)
 CANNOT_SELL_ITEM_HERE	Satýcý bu konuyla ilgilenmiyor.
-SPECIAL_SHOP_LIMIT_LEVEL	Satýn almak için gerekli seviye: %d
+SPECIAL_SHOP_LIMIT_LEVEL	 Satýn almak için gerekli seviye: %d
 SPECIAL_SHOP_LIMIT_REPUTATION	Tartýþma gerekli: %s
-SPECIAL_SHOP_REQ_ITEMS	Gerekli öðeler:
+SPECIAL_SHOP_REQ_ITEMS	 Gerekli öðeler:
 REPUTATION_DESERT	Çölün Sonlarý
 REPUTATION_ORC_VALLEY	Kraliyet Muhafýzlarý
 REPUTATION_SNAKE	Yeþil Fangs
-REPUTATION_RANK0	Neutral
-REPUTATION_RANK1	Dostu Dostu Dostu Dostu Dostu Dostu Dostu Dostu Dostu Dostu Dostu Dostu
-REPUTATION_RANK2	Saygýdeðer saygýdeðer
-REPUTATION_RANK3	Müttefik Müttefik Müttefik Müttefik Müttefik Müttefik Müttefik
+REPUTATION_RANK0	 Neutral
+REPUTATION_RANK1	 Dostu
+REPUTATION_RANK2	 Saygýdeðer saygýdeðer
+REPUTATION_RANK3	Müttefik
 SPECIAL_SHOP_ACCOUNT_LIMIT	Hesap için satýn alma sýnýrý: %d
-SPECIAL_SHOP_LIMIT_TIME	Bir kez satýn alýn %s
+SPECIAL_SHOP_LIMIT_TIME	 Bir kez satýn alýn %s
 TOOLTIP_RARE_PCT	%d%% rastgele bir bonus için.	SA
-AFFECT_REMOVE_ALL_RESIST	Immune kýrýk
+AFFECT_REMOVE_ALL_RESIST	 Immune kýrýk
 POTION_RECHARGE_WRONG_ITEM	Bu öðeyi ekleyemiyorsunuz.
 POTION_RECHARGE_FIRST_AUTOPOTION	Ýlk önce potion ekleyin.
 POTION_RECHARGE_NO_SLOTS	Tüm potlar alýndý.
 POTION_RECHARGE_TOOLTIP	Mumya boþ, Alchemist'e gidin.
-SAVE_ACCOUNT_LOAD_SHORTCUT_TOOLTIP	|cfff0b324F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F%d|r - hýzlý giriþ.
+SAVE_ACCOUNT_LOAD_SHORTCUT_TOOLTIP	|cfff0b324F F%d|r - hýzlý giriþ.
 SPECIAL_SHOP_UPDATE_POPUP	Maðazanýn teklifi deðiþti.
 OFFLINE_SHOP_CANNOT_PLACE_ITEM_ON_ITEM	Konuyu baþka bir konu üzerine koyamazsýnýz.
-FISHING_POOL_BONUS	Fishing havuzu bonus + +%d
-FISHING_CHANCE_BONUS	Baþarýlý balýkçý +%d%%
+FISHING_POOL_BONUS	 Fishing havuzu bonus + +%d
+FISHING_CHANCE_BONUS	 Baþarýlý balýkçý +%d%%
 MAINTENANCE_DIALOG_START_TIME	Baþlangýç Zamaný: |cffffaa21%s|r
-MAINTENANCE_DIALOG_DURATION	Süre öngörülebilir: |cffffaa21%s|r
-MAINTENANCE_WHISPER	Bir saat içinde bir servis kesintisinin saðlanmasý %sSüre Süre Süre Süre Süre Süre Süre %s.
+MAINTENANCE_DIALOG_DURATION	 Süre öngörülebilir: |cffffaa21%s|r
+MAINTENANCE_WHISPER	Bir saat içinde bir servis kesintisinin saðlanmasý %s Süre %s.
 CAPTCHA_LEFT_LABEL	Kalan denemeler þunlardý: %d
-CAPTCHA_TIME_LABEL	Kalanlar: %s saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye saniye
-WHISPER_BAN	Lock Lock Lock
+CAPTCHA_TIME_LABEL	Kalanlar: %s  saniye
+WHISPER_BAN	 Lock
 WHISPER_UNBAN	Unlock
 TOOLTIP_OPEN_SHOP_REQ_LEVEL	15. seviye gerekli.
 TOOLTIP_OPEN_SHOP_REQ_MONSTER	Öldürülecek 800 canavar gereklidir.
-TOOLTIP_ESCAPE_OPTION	Dokularda kilitliyken kullanýn.
+TOOLTIP_ESCAPE_OPTION	 Dokularda kilitliyken kullanýn.
 TOOLTIP_SPRINT	 ? E 6:cut / deðiþim? e - aktive
 CHANNEL_99	Özel kanal
 EXIT_GUILD_WAR_ASK	Haild savaþý býrakmak ister misiniz?
-SHOP_SEARCH_CATEGORY_BOOKS	Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar Kitaplar
-SHOP_SEARCH_CATEGORY_REFINE	Ýyileþtirmeler
-SHOP_SEARCH_CATEGORY_DRAGON_VOCHER	SM/Premium kuponlar
-SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_BODY	Vücut Savaþçýsý
+SHOP_SEARCH_CATEGORY_BOOKS	 Kitaplar
+SHOP_SEARCH_CATEGORY_REFINE	 Ýyileþtirmeler
+SHOP_SEARCH_CATEGORY_DRAGON_VOCHER	 SM/Premium kuponlar
+SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_BODY	 Vücut Savaþçýsý
 SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_MENTAL	Zihin Savaþçýsý
-SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER	Ninja Blade
-SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER	Ninja Arc
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER	 Ninja Blade
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER	 Ninja Arc
 SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_WP	Sura Master of Arms
 SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_BM	Sura Black Magic
 SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_DRAGON	Shaman Dragon
 SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_HEALER	Shaman Tedavisi
 SHOP_SEARCH_CATEGORY_PASSIVE_SKILLS	Um Kitabý
-SHOP_SEARCH_CATEGORY_SOUL_STONE	Soulstones
+SHOP_SEARCH_CATEGORY_SOUL_STONE	 Soulstones
 SHOP_SEARCH_CATEGORY_REFINE_M1	M1
-SHOP_SEARCH_CATEGORY_REFINE_OATH	Yemin ederim
+SHOP_SEARCH_CATEGORY_REFINE_OATH	 Yemin ederim
 SHOP_SEARCH_CATEGORY_REFINE_M2	M2
 SHOP_SEARCH_CATEGORY_REFINE_ORC	Valley
-SHOP_SEARCH_CATEGORY_REFINE_DESERT1	Çöl I
-SHOP_SEARCH_CATEGORY_REFINE_DESERT2	Desert II
+SHOP_SEARCH_CATEGORY_REFINE_DESERT1	 Çöl I
+SHOP_SEARCH_CATEGORY_REFINE_DESERT2	 Desert II
 SHOP_SEARCH_CATEGORY_REFINE_MOUNTAIN	Sohan
 SHOP_SEARCH_CATEGORY_REFINE_HWANG	Hwang
 SHOP_SEARCH_CATEGORY_REFINE_END	Yüksek Seviye
-SHOP_SEARCH_CATEGORY_REFINE_SPECIAL	Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel Özel
+SHOP_SEARCH_CATEGORY_REFINE_SPECIAL	Özel
 SHOP_SEARCH_CATEGORY_REFINE_PEARL	Pearls
-SHOP_SEARCH_CATEGORY_HERBALISM	Herbal
-SHOP_SEARCH_SUB_CATEGORY_HERBS_PRIMARY	Temel Herbs
+SHOP_SEARCH_CATEGORY_HERBALISM	 Herbal
+SHOP_SEARCH_SUB_CATEGORY_HERBS_PRIMARY	 Temel Herbs
 SHOP_SEARCH_SUB_CATEGORY_HERBS_SPECIAL	Özel Herbs
-SHOP_SEARCH_SUB_CATEGORY_POTION_NORMAL	Basit Mix
-SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE1	Offensive Waters
-SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE2	Offensive sular
-SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3	Offensive Rosy
+SHOP_SEARCH_SUB_CATEGORY_POTION_NORMAL	 Basit Mix
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE1	 Offensive Waters
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE2	 Offensive sular
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3	 Offensive Rosy
 SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE1	Defensive Waters
-SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE2	Savunma sularý
+SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE2	 Savunma sularý
 SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE3	Defensive Rosy
 SHOP_SEARCH_SUB_CATEGORY_POTION_POWER1	Intensifier Waters
 SHOP_SEARCH_SUB_CATEGORY_POTION_POWER2	Amplification sularý
 SHOP_SEARCH_SUB_CATEGORY_POTION_POWER3	Intensification Rosy
-SHOP_SEARCH_SUB_CATEGORY_POTION_OTHER	Diðer Mixes
+SHOP_SEARCH_SUB_CATEGORY_POTION_OTHER	 Diðer Mixes
 SHOP_SEARCH_SUB_CATEGORY_AUTOPOTION	Autopots
-SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OFFENSIVE	Offensive tarifler
+SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OFFENSIVE	 Offensive tarifler
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_DEFENSIVE	Defensive tarifler
 SHOP_SEARCH_SUB_CATEOGRY_RECIPE_POWER	Amplating tarifler
-SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OTHER	Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer
-SHOP_SEARCH_CATEGORY_ATTR_ITEM	Bonus ile ilgili konular
-SHOP_SEARCH_CATEGORY_FISHING	Balýkçýlýk
-SHOP_SEARCH_SUB_CATEGORY_FISH	Raw balýk balýk
-SHOP_SEARCH_SUB_CATEGORY_FISH_COOK	Roasted Fish
-SHOP_SEARCH_SUB_CATEGORY_FISH_OTHER	Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer
-SHOP_SEARCH_CATEGORY_HORSE	Atlar
-SHOP_SEARCH_SUB_CATEGORY_HORSE_LEARN	Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim Eðitim
-SHOP_SEARCH_SUB_CATEGORY_HORSE_OTHER	Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer
-SHOP_SEARCH_CATEGORY_MINING	Madencilik Madeni
-SHOP_SEARCH_SUB_CATEGORY_MINING_ORE	Rudy
+SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OTHER	 Diðer
+SHOP_SEARCH_CATEGORY_ATTR_ITEM	 Bonus ile ilgili konular
+SHOP_SEARCH_CATEGORY_FISHING	 Balýkçýlýk
+SHOP_SEARCH_SUB_CATEGORY_FISH	 Raw balýk
+SHOP_SEARCH_SUB_CATEGORY_FISH_COOK	 Roasted Fish
+SHOP_SEARCH_SUB_CATEGORY_FISH_OTHER	 Diðer
+SHOP_SEARCH_CATEGORY_HORSE	 Atlar
+SHOP_SEARCH_SUB_CATEGORY_HORSE_LEARN	 Eðitim
+SHOP_SEARCH_SUB_CATEGORY_HORSE_OTHER	 Diðer
+SHOP_SEARCH_CATEGORY_MINING	 Madencilik Madeni
+SHOP_SEARCH_SUB_CATEGORY_MINING_ORE	 Rudy
 SHOP_SEARCH_SUB_CATEGORY_MINING_SMELT	Melts
 SHOP_SEARCH_CATEGORY_POLYMARBLE	Polymorphia Mermerleri
 SHOP_SEARCH_CATEGORY_SPECIAL_ITEMS	Özel öðeler
-SHOP_SEARCH_SUB_CATEGORY_SPECIAL_REFINE	Ýþleme Ýþleme Ýþleme
-SHOP_SEARCH_SUB_CATEGORY_SPECIAL_TOITEM	Konuyu güçlendirmek
-SHOP_SEARCH_SUB_CATEGORY_SPECIAL_CHAR	Karakter Karakter Karakter Karakter
-SHOP_SEARCH_SUB_CATEGORY_SPECIAL_BATTLE	Savaþ Savaþ Savaþ Savaþ
-SHOP_SEARCH_SUB_CATEGORY_SPECIAL_OTHER	Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer Diðer
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_REFINE	 Ýþleme
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_TOITEM	 Konuyu güçlendirmek
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_CHAR	 Karakter
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_BATTLE	 Savaþ
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_OTHER	 Diðer
 SHOP_SEARCH_SUB_CATEGORY_SPECIAL_VOUCHER	Kuponlar
-SHOP_SEARCH_SUB_CATEGORY_SPECIAL_QUEST	Misyonlar Misyonlar
-SHOP_SEARCH_SUB_CATEGORY_SPECIAL_LOOTBOX	Kutular ve Anahtarlar
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_QUEST	 Misyonlar Misyonlar
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_LOOTBOX	 Kutular ve Anahtarlar
 SHOP_SEARCH_SUB_CATEGORY_ARMOR1	Armoured
-SHOP_SEARCH_SUB_CATEGORY_ARMOR2	Shields
-SHOP_SEARCH_SUB_CATEGORY_ARMOR3	Helmets
+SHOP_SEARCH_SUB_CATEGORY_ARMOR2	 Shields
+SHOP_SEARCH_SUB_CATEGORY_ARMOR3	 Helmets
 SHOP_SEARCH_SUB_CATEGORY_WEAPON1	Bir el
 SHOP_SEARCH_SUB_CATEGORY_WEAPON2	Ýki el
 SHOP_SEARCH_SUB_CATEGORY_WEAPON3	Shafts
-SHOP_SEARCH_SUB_CATEGORY_WEAPON4	Bows
+SHOP_SEARCH_SUB_CATEGORY_WEAPON4	 Bows
 SHOP_SEARCH_SUB_CATEGORY_WEAPON5	Bells
 SHOP_SEARCH_SUB_CATEGORY_WEAPON6	Rüzgar hayranlarý
-SHOP_SEARCH_SUB_CATEGORY_JEWELRY1	Kulaklarý
-SHOP_SEARCH_SUB_CATEGORY_JEWELRY2	Ayakkabýlar
-SHOP_SEARCH_SUB_CATEGORY_JEWELRY3	Elbiseler
-SHOP_SEARCH_SUB_CATEGORY_JEWELRY4	Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý Ayakkabý
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY1	 Kulaklarý
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY2	 Ayakkabýlar
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY3	 Elbiseler
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY4	 Ayakkabý
 SHOP_SEARCH_ATTR_ITEM_INFO	Dakika ile eþyalarý arayýn. 1 bonus.
-SHOP_SEARCH_NO_CATEGORY	Bir kategori seçin.
+SHOP_SEARCH_NO_CATEGORY	 Bir kategori seçin.
 SHOP_SEARCH_CLEAR_INFO	Tüm çevrimdýþý maðazalarýn etiketleri temizlendi.
-SHOP_SEARCH_CATEGORY_ARMOR	Silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý silahlý
+SHOP_SEARCH_CATEGORY_ARMOR	 Silahlý
 SHOP_SEARCH_CATEGORY_ARMOR_INFO	Zýrh / kalkan / Gecikme için arayýn.
-SHOP_SEARCH_CATEGORY_WEAPON	Silahlar Silahlar
+SHOP_SEARCH_CATEGORY_WEAPON	 Silahlar Silahlar
 SHOP_SEARCH_CATEGORY_WEAPON_INFO	Silahlar için arama.
-SHOP_SEARCH_CATEGORY_JEWELRY	Maddeler
+SHOP_SEARCH_CATEGORY_JEWELRY	 Maddeler
 SHOP_SEARCH_CATEGORY_JEWELRY_INFO	mücevher ve ayakkabýlar için arayýn.
-SHOP_SEARCH_CATEGORY_QUEST	Misyonlar Misyonlar
+SHOP_SEARCH_CATEGORY_QUEST	 Misyonlar Misyonlar
 SHOP_SERACH_SUB_QUEST_BIOLOGIST	Biyolojik Araþtýrmalar
-HORSE_INVENTORY_UNLOCK_INFO	Ek alanlarý kilidini açmak için gereklilikleri tanýþýn.
-HORSE_INVENTORY_UNLOCK_LEVEL_REQ	Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli Gerekli %d At sürüþ seviyesi
-HORSE_INVENTORY_LOCKED	1. binme seviyesine ulaþmak[ENTER]Ve Stable ile konuþun.
+HORSE_INVENTORY_UNLOCK_INFO	 Ek alanlarý kilidini açmak için gereklilikleri tanýþýn.
+HORSE_INVENTORY_UNLOCK_LEVEL_REQ	 Gerekli %d  At sürüþ seviyesi
+HORSE_INVENTORY_LOCKED	 1. binme seviyesine ulaþmak[ENTER]Ve Stable ile konuþun.
 AUTOSTACK_INVENTORY	Ekipmandaki tüm olasý nesneler birbirine baðlýdýr.
-CRAFTING_ATTR_CHANGER_INFO	Bak![ENTER]Deðiþiklikler yapma fiyatý deðiþkendir.[ENTER]Onun fiyatý, ekonominin mevcut durumuna baðlýdýr[ENTER]Ve sürekli olarak yönetim tarafýndan izleniyor.
-ITEMSHOP_USE_VOUCHER_PLACEHOLDER	Kod girin...
-ITEMSHOP_CATEGORY_USE_VOUCHER	Kullanýmý
-ITEMSHOP_USE_VOUCHER	Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use Use
+CRAFTING_ATTR_CHANGER_INFO	 Bak![ENTER]Deðiþiklikler yapma fiyatý deðiþkendir.[ENTER] Onun fiyatý, ekonominin mevcut durumuna baðlýdýr[ENTER]Ve sürekli olarak yönetim tarafýndan izleniyor.
+ITEMSHOP_USE_VOUCHER_PLACEHOLDER	 Kod girin...
+ITEMSHOP_CATEGORY_USE_VOUCHER	 Kullanýmý
+ITEMSHOP_USE_VOUCHER	 Use
 USE_VOUCHER_SUCCESS	kupon baþarýyla kullanýldý!
-USE_VOUCHER_NO_CODE	Invalid kodu.
+USE_VOUCHER_NO_CODE	 Invalid kodu.
 USE_VOUCHER_ALREADY_USED	Kod zaten kullanýlýyor.
-USE_VOUCHER_TRY_AGAIN_LATER	Daha sonra deneyin.
+USE_VOUCHER_TRY_AGAIN_LATER	 Daha sonra deneyin.
 SHOP_EDIT_MODE_ON	Maðaza düzenleme modu etkinleþtirdi.
 SHOP_EDIT_MODE_OFF	Maðaza düzenleme modu devreleri devre dýþý býrakýldý.
-REPORT_PLAYER_REASON_HACK	Diðer hackler /
-REPORT_PLAYER_REASON_BOT	Bot Bot Bot
-REPORT_PLAYER_REASON_FISHBOT	Fishbot
+REPORT_PLAYER_REASON_HACK	 Diðer hackler /
+REPORT_PLAYER_REASON_BOT	 Bot
+REPORT_PLAYER_REASON_FISHBOT	 Fishbot
 REPORT_PLAYER_REASON_INSULT	Meydanlar
-REPORT_PLAYER_SELECT_REASON	Uygulamanýn nedeni seçin.
-REPORT_DONE	Çaðrýnýz için teþekkür ederiz!
+REPORT_PLAYER_SELECT_REASON	 Uygulamanýn nedeni seçin.
+REPORT_DONE	 Çaðrýnýz için teþekkür ederiz!
 AFFECT_DEATH_PENALTY	Olumsuz bir rütbede ölüm durumunda; nesneyi kaybetme riskinizsiniz.; Etkisi koruma durumunda kaybolur; nesnenin potansiyel kaybý.
-TOOLTIP_POINT_ATT_SPECIAL	Patron /MiniBossom /Metinom +%d%%
-TOOLTIP_POINT_DEATH_PENALTY	Yükler: %d
+TOOLTIP_POINT_ATT_SPECIAL	 Patron /MiniBossom /Metinom +%d%%
+TOOLTIP_POINT_DEATH_PENALTY	 Yükler: %d
 CHANGE_PLAYER_NAME	Karakteri yeniden adlandýrmak
 CHANGE_PLAYER_NAME_ERROR	Adý Karakter geçersizdir.
 TOOLTIP_AFFECT_NO_FRIENDLY_KILL_PENALTY	Arkadaþ bir oyuncuyu öldürürseniz rütbeyi kaybetmeyeceksiniz.
 PKMODE_FREE_WARNING	Bir nesneyi kaybetme riskiniz!
 ITEM_UNEQUIP_DESTROY_WARNING	Bu nesnenin bir fotoðrafý onu kaldýracaktýr.
 SOCKET_EXTRACT_QUESTION	Bu Taþý konu dýþýnda almak ister misiniz?
-SUMMER_RING_LEFT	Diðer olasý uzantýlar: %d
+SUMMER_RING_LEFT	 Diðer olasý uzantýlar: %d
 FISHING_NOTIFY1	%s oltaya takýlmýþ gibi görünüyor.	
 FISHING_NOTIFY2	Oltaya %s takýlmýþ gibi görünüyor.	
 FISHING_SUCCESS1	%s !	
@@ -1542,3 +1542,6 @@ TOOLTIP_APPLY_REFLECT_CURSE	Curse'yi yansýtacak þans: %d%%	SA
 UI_DEF_FONT	Tahoma:12
 UI_DEF_FONT_LARGE	Tahoma:14
 UI_DEF_FONT_SMALL	Tahoma:9
+AERVYRON_TOOLTIP_VNUM	Eþya kodu: %d
+AERVYRON_TOOLTIP_TYPE	Tür: %d / %d
+AERVYRON_TOOLTIP_SOCKET	Yuvalar: %s

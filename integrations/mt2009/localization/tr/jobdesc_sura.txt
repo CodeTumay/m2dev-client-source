@@ -1,4 +1,4 @@
-[DELAY deðeri;0]
+[DELAY value;0]
 Sura, savaþçýdýr[ENTER]
 Güçlü bir büyüye layýk görüldüler[ENTER]
 Güçler, kabul ettikleri zaman,[ENTER]

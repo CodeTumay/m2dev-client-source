@@ -5,7 +5,7 @@
 100200	Tongs of Time	Sucks the time duration from the Dragon Stone.
 100300	Green Dragon Bean	The magical bean increases your Dragon Stone's level. The strengthening process may fail.
 100400	Blue Dragon Bean	The magical bean increases the chance of a successful improvement of the Dragon Stone by one level.
-100500	Pink Dragon Bean	The?chance of a?successful?improvement of the Dragon Stone by one?level?increases by 10%.
+100500	Pink Dragon Bean	The chance of a successful improvement of the Dragon Stone by one level increases by 10%.
 11901	Tuxedo	A black suit for a man to wear at a wedding.
 11902	Tuxedo	A black suit for a man to wear at a wedding.
 11903	Wedding Dress	A special dress for a woman to wear at her wedding.
@@ -135,31 +135,31 @@
 21992		
 21993		
 22000	Town Scroll	The scroll allows you to teleport back to the town.
-22001	The?Scroll of?Return to the City	A?scroll that?allows you to?teleport to the?city of your?first?kingdom. You can?use?every 15?minutes.
+22001	The Scroll of Return to the City	A scroll that allows you to teleport to the city of your first kingdom. You can use every 15 minutes.
 22010	Scroll of the Location	The scroll enables your return to the location you last marked.
-22011	?Return?Scroll	The?scroll?allows you to?save the current?position to?then?return to the current?location. You can?use?every 15?minutes.
+22011	 Return Scroll	The scroll allows you to save the current position to then return to the current location. You can use every 15 minutes.
 25040	Blessing Scroll	Reduces the risk of destroying an Item if the upgrade fails. The cost of this save is that the quality is reduced by 1 point.
 25041	Magic Stone	A chunk of the legendary metal can increase your chances when upgrading an item. The upgraded item can then neither be destroyed nor downgraded.
-25042	Magic Stone	A?piece of?legendary metal that?delivers the best?results?when?improving?objects.?Thus, the?improved?object?cannot be?destroyed or?worsened.
-25043	The Blacksmith's?Handbook	The?book?contains the?soul of an?old?blacksmith.?If you?use?it,?it?will?increase the?chance of a?successful?improvement of 15%. The?object?is not?destroyed?when the?improvement?fails. In?case of?failure, the?quality of the?object?is?reduced by 1?level.	
-25044	The?Scroll of War	The?scroll for?improvement?blessed by God of War.?It?guarantees a?successful?improvement of the?subject (from +0 to +3).	
-25045	The?Scroll of the Dragon God	?Increases the?chance to?improve the?subject by 10% i the?object?is not?destroyed?when the?upgrade?fails. In?case of?failure, the?quality of the?object?is?reduced by 1?level.	
-25051	?Craft?Guarantee	The?craftsmanship?guarantee that the Blacksmith of?every?village?respects.?Use on the?object to?improve.
-25052	?Craft?Guarantee	The?craftsmanship?guarantee that the Blacksmith of?every?village?respects.?Use on the?object to?improve. The?object can be?destroyed.
-25053	?Craft?Guarantee	The?craftsmanship?guarantee that the Blacksmith of?every?village?respects.?Use on the?object to?improve. The?object can be?destroyed.
-25054	?Craft?Guarantee	The?craft?guarantee that the Blacksmith of?every?village?respects.?Use on the?object to?improve.?It?does not work on?weapons 30?level. The?object?may be?destroyed.
+25042	Magic Stone	A piece of legendary metal that delivers the best results when improving objects. Thus, the improved object cannot be destroyed or worsened.
+25043	The Blacksmith's Handbook	The book contains the soul of an old blacksmith. If you use it, it will increase the chance of a successful improvement of 15%. The object is not destroyed when the improvement fails. In case of failure, the quality of the object is reduced by 1 level.	
+25044	The Scroll of War	The scroll for improvement blessed by God of War. It guarantees a successful improvement of the subject (from +0 to +3).	
+25045	The Scroll of the Dragon God	 Increases the chance to improve the subject by 10% i the object is not destroyed when the upgrade fails. In case of failure, the quality of the object is reduced by 1 level.	
+25051	 Craft Guarantee	The craftsmanship guarantee that the Blacksmith of every village respects. Use on the object to improve.
+25052	 Craft Guarantee	The craftsmanship guarantee that the Blacksmith of every village respects. Use on the object to improve. The object can be destroyed.
+25053	 Craft Guarantee	The craftsmanship guarantee that the Blacksmith of every village respects. Use on the object to improve. The object can be destroyed.
+25054	 Craft Guarantee	The craft guarantee that the Blacksmith of every village respects. Use on the object to improve. It does not work on weapons 30 level. The object may be destroyed.
 25100	Spirit Stone Scroll	The scroll allows you to extract the Spirit Stone from a weapon or armour. It leaves a mark of extraction.
 27051	Red Potion (S)	Fills up 300 hit points. Not tradeable.
 27052	Blue Potion (S)	Fills up 100 spell points. Not tradeable.
 27053	Green Potion (S)	Increases attack speed by +10 for 10 minutes. Not tradeable.
 27054	Purple Potion (S)	Increases movement speed by +10 for 10 minutes. Not tradeable.
-27122	Red Mixtura (M)	?It?complements 300 Life?Points,?unfit for?trade.
-27123	Green Mixtura (M)	?Increases your?Attack?speed by +10 for 10?minutes.?Not?commercially?viable.
-27124	Cloth	?It?stops the?bleeding?immediately.
+27122	Red Mixtura (M)	 It complements 300 Life Points, unfit for trade.
+27123	Green Mixtura (M)	 Increases your Attack speed by +10 for 10 minutes. Not commercially viable.
+27124	Cloth	 It stops the bleeding immediately.
 27600	Bonfire	Wood that has been chopped for a bonfire.
 27610	Fishing Marble	This magic marble reveals what kind of fish is on the hook.
 27620	Fishing Book	A book that provides information about fish.
-27798	The?fossil?shrimp	Power?source for the rod.?Its?touch?improves the?tool,?opening the?way to the?hunt from the?deepest?waters.
+27798	The fossil shrimp	Power source for the rod. Its touch improves the tool, opening the way to the hunt from the deepest waters.
 27799	Fishbones	The bones of a fish
 27800	Paste	A lightweight and cheap bait
 27801	Worm	Popular bait that attracts fish.
@@ -273,7 +273,7 @@
 30015	Demon's Keepsake	A grim keepsake of a Demon that exudes cold air.
 30016	Demon's Gem	A gem that is known for holding the souls of the dead.
 30017	Ornamental Hairpin	A decorated hairpin for a woman.
-30271	?Decorative?Hairpin	The?female?hair?clip, the?subject?comes from a?mission.
+30271	 Decorative Hairpin	The female hair clip, the subject comes from a mission.
 30018	Red Hairband	A fancy ribbon to tie up a woman's hair.
 30019	Flaming Mane	A flaming mane thread that is used to make winter clothes.
 30020	Peach Seed	Used to get healthy skin.
@@ -374,7 +374,7 @@
 30147	Temple Doctrine	A book containing detailed information about the Temple of Darkness.
 30148	Temple Scarf	A Scarf, that is used for praying.
 30149	Ice Cream with Syrup	A dish containing a portion of ice cream and syrup. Wonderful in summer.	Wydarzenie Wakacyjne
-30120	?Ice?cream with Syrup	A drink?containing a?piece of?ice and?syrup.
+30120	 Ice cream with Syrup	A drink containing a piece of ice and syrup.
 30150	Diary Page	A page from a diary written by the old dynasty.
 30151	Wolf Pelt	Is often used as a duster.
 30152	Medicine	Apparently it can cure strange diseases. But nobody knows what's in it.
@@ -434,10 +434,10 @@
 30270	Dragon Stone Shard	Fragment of a scarce Dragon Stone
 30311	Soul Crystal Key	The delicate detailed key with a Blue Soul Crystal opens the gate to the 2nd floor of the Devil's Catacomb.
 30312	Grimace Totem	This wooden sign with the grimace carved into it serves as a key to the 6th floor of the Devil's Catacomb.
-30315	?Bread	?Bread to?break the post.
-30316	The Charity?Plate	A?richly?decorated?plate.
-30317	?Bread?donation	The?bread?donation to stop?fasting.
-30318	The?Fruit of?Blessing	?Collect?enough and you'll?receive a?prize.
+30315	 Bread	 Bread to break the post.
+30316	The Charity Plate	A richly decorated plate.
+30317	 Bread donation	The bread donation to stop fasting.
+30318	The Fruit of Blessing	 Collect enough and you'll receive a prize.
 30319	Shrunken Head	This demon's Shrunken Head opens the seal to the 3rd floor of the Devil's Catacomb. This item is tradeable.
 30320	Shrunken Head	This demon's Shrunken Head opens the seal to the 3rd floor of the Devil's Catacomb.
 30321	Halloween Pumpkin	The pumpkin refills HP or SP. If you tap it with a Magic Wand, it transforms into the Halloween Chest.
@@ -478,8 +478,8 @@
 30523	Jewellery Element	Made of pure gold, it can be processed with a gem into valuable jewellery.
 30524	Flame Stone	
 30525	Ice Flame Stone	
-30526	The Memoir of?Brother Mirine	A?uniform that?once?belonged to the?dead?brother Mirine.
-30527	?Mirane’s?Decorative?Sword	The?adorned,?gold-plated?sword that?once?belonged to Mirine, not?suitable for?combat, but?it?looks?very?valuable.
+30526	The Memoir of Brother Mirine	A uniform that once belonged to the dead brother Mirine.
+30527	 Mirane’s Decorative Sword	The adorned, gold-plated sword that once belonged to Mirine, not suitable for combat, but it looks very valuable.
 30528		
 30529		
 30530		
@@ -589,7 +589,7 @@
 31048		
 31049		
 31050		
-31051	?Iron	
+31051	 Iron	
 31052		
 31053		
 31054		
@@ -631,8 +631,8 @@
 31090		
 31091	Flame King Blood	The blood flows through the veins of the demon as hot as lava.
 31092		
-31093	?Unknown Stone	You?don't know?what?kind of?stone this?is, but?it?radiates with?cold and?dark.
-31094	Shard	A?piece of demon meteorite
+31093	 Unknown Stone	You don't know what kind of stone this is, but it radiates with cold and dark.
+31094	Shard	A piece of demon meteorite
 31095		
 31096		
 31097		
@@ -644,7 +644,7 @@
 31103		
 35000	Medicinal Herbs+	A collection of dried healing herbs. Unfortunately they're a little dusty.
 35001	Tiger Liver+	The reddish brown hand-sized liver of a fully grown wildcat.
-35002	?Unknown?Medicine	The?cure for the Demon Dawn.
+35002	 Unknown Medicine	The cure for the Demon Dawn.
 38010	Yang Package	Redeem the package to fill your war chest with Yang. Cannot be traded.
 38011	Yang Package	Redeem the package to fill your war chest with Yang. Cannot be traded.
 38050	Power Chest	This chest is extremely light, as if it were empty...
@@ -661,7 +661,7 @@
 38200	Rufus Seal	You can use this seal to summon your wolf whelp, Rufus.
 38201	Rufus Seal	You can use this seal to summon your wolf whelp, Rufus.
 39001	Magic Stone	This stone guarantees the greatest success chance in item improvement. On top of this, the item will neither be destroyed nor downgraded. This item is tradeable.
-39002	Experience Ring	?Increases the?Experience?Points by 50% per 60?minutes. This?subject?is?commercially?viable.
+39002	Experience Ring	 Increases the Experience Points by 50% per 60 minutes. This subject is commercially viable.
 39003	Peach Flower Wine	Beverage that will immediately regenerate your HP by 500 points. This item is tradeable.
 39004	Blessing Marble	This legendary marble adds a fifth attribute to items that already have four attributes. The addition can also fail though. This item is tradeable.
 39005	Magic Copper Ore	When you combine this ore with a Blessing Scroll at the blacksmith's, you can create a Scroll of War. This item is tradeable.
@@ -669,22 +669,22 @@
 39007	Blacksmith Handbook	The book is bound with the soul of an old blacksmith. It increases the chance of item improvement. This item is tradeable.
 39008	Exorcism Scroll	Will lift the curse of the evil spirit, if learning is not successful. With the help of this scroll you can read another document on the same day. This item is tradeable.
 39009	Skill Reset Document	This item allows you to redistribute the points in one of your skills. This item is tradeable.
-39010	Potion of Attack+10	Zwi?ksza twoj? Szybko?? Ataku o 10% na okres 30 minut. Przedmiot ten jest zdatny do handlu.
+39010	Potion of Attack+10	Zwieksza twoja Szybkosc Ataku o 10% na okres 30 minut. Przedmiot ten jest zdatny do handlu.
 39011	Blessing of Life	A blessing with which your HP are immediately recovered to 100%. This item is tradeable.
 39012	Blessing of Magic	A blessing that regenerates all your SP immediately. This item is tradeable.
 39013	Blessing of the Dragon	A blessing with which your HP and SP are immediately recovered to 100%. This item is tradeable.
 39014	Scroll of War	Improvement of items will succeed (100%). Only works on items +0 to +3. This item is tradeable.
 39015	Stone of the Blacksmith	At the blacksmith's you can create a blacksmith handbook with the help of this stone and a blessing scroll. This item is tradeable.
 39016	Magic Iron Ore	This ore, when combined with a blessing scroll, enables the crafting of a dragon scroll at the blacksmiths. This item is tradeable.
-39017	Dragon God Life	Zwi?ksza ilo?? Punktów ?ycia o 20% na okres 30 minut. Przedmiot ten jest zdatny do handlu.
-39018	Dragon God Attack	Zwi?ksza obra?enie jakie zadajesz podczas walki o 12-15% przez 30 min. Przedmiot ten jest zdatny do handlu.
-39019	Dragon God Intelligence	Zwi?ksza ilo?? Punktów Energii o 20% przez 30 min. Przedmiot ten jest zdatny do handlu.
-39020	Dragon God Defence	Zmniejsza obra?enia jakie otrzymujesz podczas walki o 12-15% przez 30 min. Przedmiot ten jest zdatny do handlu.
+39017	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na okres 30 minut. Przedmiot ten jest zdatny do handlu.
+39018	Dragon God Attack	Zwieksza obrazenie jakie zadajesz podczas walki o 12-15% przez 30 min. Przedmiot ten jest zdatny do handlu.
+39019	Dragon God Intelligence	Zwieksza ilosc Punktów Energii o 20% przez 30 min. Przedmiot ten jest zdatny do handlu.
+39020	Dragon God Defence	Zmniejsza obrazenia jakie otrzymujesz podczas walki o 12-15% przez 30 min. Przedmiot ten jest zdatny do handlu.
 39021	Dragon God Support	The vitality, strength, intelligence and dexterity of your character will temporarily quintuple. This item is tradeable.
-39022	Dragon Scroll	?Increases the?chance to?improve the?subject by 10% i the?object?is not?destroyed?when the?improvement?fails. In?case of?failure, the?quality of the?object?is?reduced by 1?level. This?object?is?commercially?viable.
+39022	Dragon Scroll	 Increases the chance to improve the subject by 10% i the object is not destroyed when the improvement fails. In case of failure, the quality of the object is reduced by 1 level. This object is commercially viable.
 39023	Researcher's Elixir	This elixir improves the quality of the research objects which you have collected, thereby increasing the likelihood that they will be accepted. This item is tradeable.
-39024	Critical Strike	Podnosi szans? na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut. Przedmiot ten jest zdatny do handlu.
-39025	Piercing Strike	Podnosi szans? na zadanie przeszywaj?cego uderzenia podczas walki o 20% przez 10 minut. Przedmiot ten jest zdatny do handlu.
+39024	Critical Strike	Podnosi szanse na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut. Przedmiot ten jest zdatny do handlu.
+39025	Piercing Strike	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut. Przedmiot ten jest zdatny do handlu.
 39026	Potion of Speed	Boosts your motion speed by 60 for 30 minutes. This item is tradeable.
 39027	Stone Handbook	Removes all broken stones from an item. With that you will get another chance to improve your weapon or armour. This item is tradeable.
 39028	Enchant Item	Removes the bonuses from one of your items and adds new ones. This item is tradeable.
@@ -703,9 +703,9 @@
 39041	Moon Elixir (M)	Automatically refills your SP. Contains 300,000 SP. This item is tradeable.
 39042	Moon Elixir (L)	Automatically refills your SP. Contains 700,000 SP. This item is tradeable.
 39043	Scroll of the Location	The scroll enables your return to the location you last marked. This item is tradeable.
-39044	Lican?case (m)	A?package of?equipment with?useful?items for the Licans.
-39045	Lican?case (d)	A?large?package of?equipment with?useful?items for the Licans.
-39046	?Certificate of?Amendment+	?Use the?change?certificate to?remove?bonuses from the sash.
+39044	Lican case (m)	A package of equipment with useful items for the Licans.
+39045	Lican case (d)	A large package of equipment with useful items for the Licans.
+39046	 Certificate of Amendment+	 Use the change certificate to remove bonuses from the sash.
 41001	Rabbit Costume (brown)	Rabbit costume for men made from brown plush
 41002	Bunny Costume (brown)	Bunny costume for women made from brown plush
 41003	Desert Warrior (M)	Battle dress for men, to assist survival in the inhumane desert conditions.
@@ -1144,38 +1144,38 @@
 41453	URU W. Cup Kit (F/Bonus)	World Cup football kit in the Uruguayan national colours. Provides you with at least one random bonus.
 41454	USA W. Cup Kit (M/Bonus)	World Cup football kit in the US national colours. Provides you with at least one random bonus.
 41455	USA W. Cup Kit (F/Bonus)	World Cup football kit in the US national colours. Provides you with at least one random bonus.
-41472	Zombie?Suit	?Bloodied?clothes,?rotting?skin, and?whitening?bones?give you the?look of zombies.
-41473	Zombie Dress	?Bloodied?clothes,?rotting?skin, and?whitening?bones?give you the?look of a zombie?bride.
-41474	Zombie?Suit+	?Bloodied?clothes,?rotting?skin and?whitening?bones?give you the?look of zombies, you get at?least one?random bonus.
-41475	Zombie+ Dress	?Bloodied?clothes,?rotting?skin and?whitening?bones?give you the?look of a zombie?bride, you get at?least one?random bonus.
-41476	The?Wizard's Dress	Black,?mysterious?outfit,?just in?time for the?wizard.
-41477	?Witch Dress	Black,?mysterious?dress - a?dress?just?right for a?witch.
-41478	?Wizard's?Suit+	Black,?mysterious?outfit,?just in?time for the?wizard, you get at?least one?random bonus.
-41479	?Witch Dress+	Black,?mysterious?dress - a?dress?just?right for a?witch. You get at?least one?random bonus.
-41480	?Grandpa?Frost?costume	A?snowman?costume,?consisting of a red?velvety?dresser,?Grandpa Mroz,?unfit for?trade.
-41481	Snowman?costume	White?velvet?snowman?costume,?unfit for?trade.
-41482	Dress of God. (white)	White mini?dress with?stockings and?accessories.?Not?suitable for?trade.
-41483	Dress of God.	Red mini?dress with?stockings and?accessories.?Not?tradeable.
-41484	?Grandpa?Frosty?costume+	A?snowman?costume,?consisting of a red?velvet?dress,?Grandpa Mroz.?It?gives you a min. one?random bonus.?Not a?tradeable one.
-41485	Snowman?costume+	White?velvet?snowman?costume,?giving you a one-for-one?random bonus,?unfit for?trade.
-41486	God's Dress.	White mini?dress with?stockings and?accessories.?Gives you a min. one?random bonus.?Not?suitable for?trade.
-41487	The?dress of God.	Red mini?dress with?stockings and?accessories.?Gives you a min. one?random bonus.?Not?tradeable.
-41496	?Desert Prince (brown)	The?warrior's?robes of?brown material -?as he?has for the?leaders!
-41497	?Desert Prince (white)	The?warrior's?robes of?white material -?as he?has?healed for the?leaders!
-41498	P.?Princess (brown)	The?warrior's?robes?made of?brown material -?as he?has for?leaders!
-41499	P.?Princess (white)	The?warrior's?robes of?white material -?as he?has for?leaders!
-41500	P. Prince+ (brown)	The?warrior's?robes with?brown material -?as he?has?healed for?leaders!?Gives you a min. one?random bonus.
-41501	P. Prince+ (white)	The?warrior's?robes of?white material -?as he?has?healed for?leaders!?Gives you a min. one?random bonus.
-41502	P.?Princess+ (brown)	The?warrior's?robes with?brown material -?as he?has for?leaders!?Gives you a min. one?random bonus.
-41503	P.?Princess+ (white)	The?warrior's?robes?made of?white material -?as he?has for?leaders!?Gives you a min. one?random bonus.
-41504	?Horse?costume (grey)	A?costume?made of?cozy and?soft?gray fur. Model:?rabbit.?Not?tradeable.
-41505	?Rabbit?costume (brown)	A?costume?made of?cozy and?soft?brown fur. Model:?rabbit.?Not?tradeable.
-41506	Greaten?dress. (col.)	A?colorful?dress with?Easter?patterns,?unfit for?trade.
-41507	Greaten?dress.	Blue?dress with?beautiful?Easter?patterns.
-41508	?Rabbit?costume+ (grey)	A?costume?made of?cozy and?soft?grey fur. Model:?rabbit.?Gives you at?least one?random bonus. This?item?is?commercially?viable.
-41509	?Rabbit?costume+ (brown)	A?costume?made of?cozy and?soft?brown fur. Model:?rabbit.?Gives you at?least one?random bonus. This?item?is?commercially?viable.
-41510	Greaten?dress.	Colorful?Easter?dress with at?least one?random bonus. This?item?is?commercially?viable.
-41511	Greaten?dress.	Blue?dress in?beautiful?Easter?patterns.?It?gives you at?least one?random bonus. This?item?is?commercially?viable.
+41472	Zombie Suit	 Bloodied clothes, rotting skin, and whitening bones give you the look of zombies.
+41473	Zombie Dress	 Bloodied clothes, rotting skin, and whitening bones give you the look of a zombie bride.
+41474	Zombie Suit+	 Bloodied clothes, rotting skin and whitening bones give you the look of zombies, you get at least one random bonus.
+41475	Zombie+ Dress	 Bloodied clothes, rotting skin and whitening bones give you the look of a zombie bride, you get at least one random bonus.
+41476	The Wizard's Dress	Black, mysterious outfit, just in time for the wizard.
+41477	 Witch Dress	Black, mysterious dress - a dress just right for a witch.
+41478	 Wizard's Suit+	Black, mysterious outfit, just in time for the wizard, you get at least one random bonus.
+41479	 Witch Dress+	Black, mysterious dress - a dress just right for a witch. You get at least one random bonus.
+41480	 Grandpa Frost costume	A snowman costume, consisting of a red velvety dresser, Grandpa Mroz, unfit for trade.
+41481	Snowman costume	White velvet snowman costume, unfit for trade.
+41482	Dress of God. (white)	White mini dress with stockings and accessories. Not suitable for trade.
+41483	Dress of God.	Red mini dress with stockings and accessories. Not tradeable.
+41484	 Grandpa Frosty costume+	A snowman costume, consisting of a red velvet dress, Grandpa Mroz. It gives you a min. one random bonus. Not a tradeable one.
+41485	Snowman costume+	White velvet snowman costume, giving you a one-for-one random bonus, unfit for trade.
+41486	God's Dress.	White mini dress with stockings and accessories. Gives you a min. one random bonus. Not suitable for trade.
+41487	The dress of God.	Red mini dress with stockings and accessories. Gives you a min. one random bonus. Not tradeable.
+41496	 Desert Prince (brown)	The warrior's robes of brown material - as he has for the leaders!
+41497	 Desert Prince (white)	The warrior's robes of white material - as he has healed for the leaders!
+41498	P. Princess (brown)	The warrior's robes made of brown material - as he has for leaders!
+41499	P. Princess (white)	The warrior's robes of white material - as he has for leaders!
+41500	P. Prince+ (brown)	The warrior's robes with brown material - as he has healed for leaders! Gives you a min. one random bonus.
+41501	P. Prince+ (white)	The warrior's robes of white material - as he has healed for leaders! Gives you a min. one random bonus.
+41502	P. Princess+ (brown)	The warrior's robes with brown material - as he has for leaders! Gives you a min. one random bonus.
+41503	P. Princess+ (white)	The warrior's robes made of white material - as he has for leaders! Gives you a min. one random bonus.
+41504	 Horse costume (grey)	A costume made of cozy and soft gray fur. Model: rabbit. Not tradeable.
+41505	 Rabbit costume (brown)	A costume made of cozy and soft brown fur. Model: rabbit. Not tradeable.
+41506	Greaten dress. (col.)	A colorful dress with Easter patterns, unfit for trade.
+41507	Greaten dress.	Blue dress with beautiful Easter patterns.
+41508	 Rabbit costume+ (grey)	A costume made of cozy and soft grey fur. Model: rabbit. Gives you at least one random bonus. This item is commercially viable.
+41509	 Rabbit costume+ (brown)	A costume made of cozy and soft brown fur. Model: rabbit. Gives you at least one random bonus. This item is commercially viable.
+41510	Greaten dress.	Colorful Easter dress with at least one random bonus. This item is commercially viable.
+41511	Greaten dress.	Blue dress in beautiful Easter patterns. It gives you at least one random bonus. This item is commercially viable.
 45001	Bunny Ears (brown)	Brown Bunny Ears for women
 45002	Rabbit Ears (brown)	Brown hat with rabbit ears for men
 45003	Headdress (M)	A headdress for men made from the finest materials.
@@ -1324,34 +1324,34 @@
 45167	Snow Rabbit Hat+	Headdress in the form of a snow rabbit. Provides you with at least one random bonus.
 45168	Polar Bear Hat+	Headdress in the form of a polar bear. Provides you with at least one random bonus.
 45169	Snow Leopard Hat+	Headdress in the form of a snow leopard. Provides you with at least one random bonus.
-45170	?Pumpkin Zombie?Mask	A?monster?pumpkin?mask?as a Halloween?costume.
-45171	?Witch?Hat	A?sharp?hat with a?wide?roundabout,?perfect for?witches and?witches.
-45172	?Pumpkin Zombie?Mask+	A?monster?pumpkin?mask?as a Halloween?costume, you get at?least one?random bonus.
-45173	?Witch?Hat+	A?sharp?hat with a?wide?roundabout,?perfect for?witches and?witches. You get at?least one?random bonus.
-45174	Snowman?Mask	A?snowman?mask with a?tasteful?black matt?satin?cylinder,?unfit for?trade.
-45175	The?Mask of?Grandpa Mroz	A?snowman's?mask with a Christmas?hat of red?velvet,?covered in?white plush,?unfit for?trade.
-45176	Cap with?pump.+ (white)	Christmas?hat with?white?velvet with red pompom,?white plush?sewn, not?tradeable.
-45177	The cap from the?pump. (Red.)	Christmas?hat with red?velvet with?white pompom,?white-striped with?white plush.?Not?tradeable.
-45178	Snowman?mask+	A?snowman?mask with a?tasteful?black matt?satin?cylinder,?gives you a min. one?extra bonus.?Not?commercially?viable.
-45179	?Grandpa?Frost?Mask+	A?snowman?mask with a Christmas?hat of red?velvet,?covered in?white plush.?It?gives you a min. one?random bonus.?Not a?tradeable one.
-45180	Cap with?pump.+ (white)	Christmas?hat with?white?velvet with red pompom,?white-striped with?white plush.?Gives you a min. one?random bonus.?Not?tradeable.
-45181	Cap with?pump.+ (red)	Christmas?hat with red?velvet with?white pompom,?white plush.?Gives you a min. one?random bonus.?Not?tradeable.
-45190	Hare?ears (grey)	A?hat with a?soft,?gray fur?rabbit?ears,?unfit for?trade.
-45191	Hare?ears (brown)	A?rabbit?hat with?soft?brown fur?ears,?unfit for?trade.
-45192	Great.?Decoration (col.)	?Beautifully?shiny?Easter?ornament for a?fashionable?fighter.
-45193	Great.?Decoration (blue.)	?Beautiful, blue?Easter?head?ornament for a?fashionable?fighter.
-45194	Hare + (grey)	The?hat with the?ears of a?rabbit with?soft?grey fur.?It?gives you at?least one?random bonus. This?item?is?tradeable.
-45195	Hare+ (brown)	A?rabbit?hat with?soft?brown fur?ears.?It?gives you at?least one?random bonus. This?item?is?commercially?viable.
-45196	Great.?Decoration+ (col.)	A?beautiful?shiny?Easter?ornament for a?fashionable?fighter.?It?gives you at?least one?random bonus. This?item?is?commercially?viable.
-45197	Great.?Decoration+ (blue)	?Beautiful, blue?Easter?decoration for a?fashionable?fighter.?It?gives you at?least one?random bonus. This?item?is?commercially?viable.
-45198	Brown Turban	?Elegant,?brown turban with?durable material -?just in?time for?warriors.
-45199	White Turban	?Elegant,?white turban with?durable material -?just in?time for?warriors.
-45200	Brown Chusta	A?brown?head?scarf?made of?light material -?just in?time for?warriors.
-45201	White?Hush	White?headcarf?made of?light material -?just in?time for?warriors.
-45202	Brown Turban+	?Elegant,?brown turban with?durable material -?just?right for?warriors.?Gives you a min. one?random bonus.
-45203	White Turban+	?Elegant?white turban with?durable material -?just in?time for?warriors.?Gives you a min. one?random bonus.
-45204	Brown Chusta+	A?brown?headcarf with?light material -?just in?time for the?warrior.?Gives you a min. one?random bonus.
-45205	White?Husha+	White?headcarf?made of?light material -?just?right for?warriors.?Gives you a min. one?random bonus.
+45170	 Pumpkin Zombie Mask	A monster pumpkin mask as a Halloween costume.
+45171	 Witch Hat	A sharp hat with a wide roundabout, perfect for witches and witches.
+45172	 Pumpkin Zombie Mask+	A monster pumpkin mask as a Halloween costume, you get at least one random bonus.
+45173	 Witch Hat+	A sharp hat with a wide roundabout, perfect for witches and witches. You get at least one random bonus.
+45174	Snowman Mask	A snowman mask with a tasteful black matt satin cylinder, unfit for trade.
+45175	The Mask of Grandpa Mroz	A snowman's mask with a Christmas hat of red velvet, covered in white plush, unfit for trade.
+45176	Cap with pump.+ (white)	Christmas hat with white velvet with red pompom, white plush sewn, not tradeable.
+45177	The cap from the pump. (Red.)	Christmas hat with red velvet with white pompom, white-striped with white plush. Not tradeable.
+45178	Snowman mask+	A snowman mask with a tasteful black matt satin cylinder, gives you a min. one extra bonus. Not commercially viable.
+45179	 Grandpa Frost Mask+	A snowman mask with a Christmas hat of red velvet, covered in white plush. It gives you a min. one random bonus. Not a tradeable one.
+45180	Cap with pump.+ (white)	Christmas hat with white velvet with red pompom, white-striped with white plush. Gives you a min. one random bonus. Not tradeable.
+45181	Cap with pump.+ (red)	Christmas hat with red velvet with white pompom, white plush. Gives you a min. one random bonus. Not tradeable.
+45190	Hare ears (grey)	A hat with a soft, gray fur rabbit ears, unfit for trade.
+45191	Hare ears (brown)	A rabbit hat with soft brown fur ears, unfit for trade.
+45192	Great. Decoration (col.)	 Beautifully shiny Easter ornament for a fashionable fighter.
+45193	Great. Decoration (blue.)	 Beautiful, blue Easter head ornament for a fashionable fighter.
+45194	Hare + (grey)	The hat with the ears of a rabbit with soft grey fur. It gives you at least one random bonus. This item is tradeable.
+45195	Hare+ (brown)	A rabbit hat with soft brown fur ears. It gives you at least one random bonus. This item is commercially viable.
+45196	Great. Decoration+ (col.)	A beautiful shiny Easter ornament for a fashionable fighter. It gives you at least one random bonus. This item is commercially viable.
+45197	Great. Decoration+ (blue)	 Beautiful, blue Easter decoration for a fashionable fighter. It gives you at least one random bonus. This item is commercially viable.
+45198	Brown Turban	 Elegant, brown turban with durable material - just in time for warriors.
+45199	White Turban	 Elegant, white turban with durable material - just in time for warriors.
+45200	Brown Chusta	A brown head scarf made of light material - just in time for warriors.
+45201	White Hush	White headcarf made of light material - just in time for warriors.
+45202	Brown Turban+	 Elegant, brown turban with durable material - just right for warriors. Gives you a min. one random bonus.
+45203	White Turban+	 Elegant white turban with durable material - just in time for warriors. Gives you a min. one random bonus.
+45204	Brown Chusta+	A brown headcarf with light material - just in time for the warrior. Gives you a min. one random bonus.
+45205	White Husha+	White headcarf made of light material - just right for warriors. Gives you a min. one random bonus.
 50001	Lucky Book	A book with lucky numbers. The lottery is run by the government.
 50002	Gold Ring	A simple gold ring, that can be sold in shops for high prices.
 50003	Skill Reset Document	Allows you to reset your skills in order to learn new ones.
@@ -1394,7 +1394,7 @@
 50058	Herb of Normal Monkeys	A legendary herb which intermediate riders can use to revive their battle horses. To get to the plant, you have to get past the monkeys in the normal dungeon.
 50059	Herb of Hard Monkeys	A legendary herb which advanced riders can use to revive their military horses. To get to the plant, you have to get past the monkeys in the expert dungeon.
 50060	Horse Riding Manual	Successfully reading this book allows you an increase of your riding skills. It disappears after you have read it.
-50062	Instr. Konno?Fights	You?will?receive 1st?Horsesmanship?skill?point?when you?read?it.?It?disappears?after?reading?it.	100% szans na przeczytanie
+50062	Instr. Konno Fights	You will receive 1st Horsesmanship skill point when you read it. It disappears after reading it.	100% szans na przeczytanie
 50067	Scroll of Evolution	Powerful, ancient scroll made of parchment. Allows the improvement of a young mount into a wild mount.
 50068	Scroll of Mutation	Powerful, ancient scroll made of parchment. Allows the improvement of a wild mount into a valiant mount.
 50070	Chief Orc's Box	The chest of the Orc Lord. Apparently something valuable is in the box.
@@ -1410,9 +1410,9 @@
 50080	Red Dragon's Chest	The chest of the Red Dragon. Apparently something valuable is in the box.
 50081	Demon King's Chest	The chest of the Demon Lord. Apparently something valuable is in the box.
 50082	Grim Reaper's Chest	The chest of the Grim Reaper. Apparently something valuable is in the box.
-50097	Skate.?Giant.?Trees	A?box of?giant?tree?spirit,?something?valuable?is?inside.
-50098	The Chegal?Box	The?box of Chegal,?Goliath?Shadow,?something?valuable?is?inside.
-50099	?Snake?Box	?Snake?Box,?something?valuable?is?inside.
+50097	Skate. Giant. Trees	A box of giant tree spirit, something valuable is inside.
+50098	The Chegal Box	The box of Chegal, Goliath Shadow, something valuable is inside.
+50099	 Snake Box	 Snake Box, something valuable is inside.
 50083	Horse Riding Ticket	You can ride a horse for free if you show it to the stable guard.
 50084	Key Stone	An energy-laden aura surrounds this stone. It works against seal magic.
 50091	Goldfish Sushi	A popular dish made from goldfish and cold rice.
@@ -1433,7 +1433,7 @@
 50120	Iron Casket	The stable container is from the Grotto of Exile.
 50121	Iron Box	The stable container is from the Grotto of Exile.
 50122	Iron Chest	The stable container is from the Grotto of Exile.
-50123	?Ice?cream	This?ice?cream?cone?has a?unique?effect, and most of all?gives an?energy?boost!?Wonderful?summer.	Wydarzenie Wakacyjne
+50123	 Ice cream	This ice cream cone has a unique effect, and most of all gives an energy boost! Wonderful summer.	Wydarzenie Wakacyjne
 50124	Rotten Wooden Box	Soft animal sounds seem to be coming out from within.
 50125	Mysterious Chest	This chest is incredibly light - it almost feels empty...
 50126	Mysterious Chest	This chest is incredibly light - it almost feels empty...
@@ -1478,7 +1478,7 @@
 50180	Empty Basket	An empty basket that you can put Easter Eggs into
 50181	Basket with Easter Eggs	A basket filled with Easter Eggs.
 50182	Blessing Chest	A blessed chest with unknown contents.
-50183	Sweets	?These?sweets?have a?unique?effect:?Motion?speed +100%,?Damage +5%,?Experience +100%. The?effect?lasts for 30?minutes.
+50183	Sweets	 These sweets have a unique effect: Motion speed +100%, Damage +5%, Experience +100%. The effect lasts for 30 minutes.
 50184		
 50185		
 50186	Azrael's Chest	Demonic powers are keeping this chest locked. Valuable treasure must be within it.
@@ -1499,7 +1499,7 @@
 50212	Apprentice Chest I	Your greeting gift contains a base equipment set for the optimal start to your adventure.
 50213	Apprentice Chest I	Your greeting gift contains a base equipment set for the optimal start to your adventure.
 50215	Halloween Chest	A chest with a spooky pumpkin face on the side. With a squeak that sounds like a snigger, the lid opens and reveals what's inside.
-50216	Mulled Wine	Hot?wine with?spices that?will?give you the?following?bonuses for 30?minutes: +10% s?speed, +5% oand +10% d?statements.
+50216	Mulled Wine	Hot wine with spices that will give you the following bonuses for 30 minutes: +10% s speed, +5% oand +10% d statements.
 50249	Chest of Triumph	The chest contains a random item as a reward for all Olympians.
 50252	Cor Draconis	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50253		
@@ -1510,8 +1510,8 @@
 50258	Cor Draconis (Antique)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50259	Cor Draconis (Legendary)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
 50260	Cor Draconis (Rough)	The crystalline dragon heart holds the soul, the Dragon Stone, within.
-50263	Pergamin?Ties	This?agreement?attaches the?object of your?choice to the?soul of your?character.?These?bonds?prevent?selling,?trading,?dropping and?spelling the?object.
-50264	Pergamin Interruptions	Cut the?bond of the?object to your?soul.
+50263	Pergamin Ties	This agreement attaches the object of your choice to the soul of your character. These bonds prevent selling, trading, dropping and spelling the object.
+50264	Pergamin Interruptions	Cut the bond of the object to your soul.
 50265	Golden Football	The ball is round and golden.
 50300	Skill Book	Increases Master Skill Level
 50301	Sun Zi Art of War	One of the three books of war strategy - it increases its owner's leadership skills. The book disappears after being read.
@@ -1535,25 +1535,25 @@
 50403	Berserk Manual	Use this book to master the Berserk skill. The book disappears after reading.
 50404	Aura of the Sword Manual	Use this book to master the Aura of the Sword skill. The book disappears after reading.
 50405	Dash Manual	Use this book to master the Dash skill. The book disappears after reading.
-50406	Instr. The Will of Life	?Use the?book to?master the?skill - the?will of?life. The?book?disappears?after?reading.
+50406	Instr. The Will of Life	 Use the book to master the skill - the will of life. The book disappears after reading.
 50416	Strike Manual	Use this book to master the Strike skill. The book disappears after reading.
 50417	Bash Manual	Use this book to master the Bash skill. The book disappears after reading.
 50418	Pounding Manual	Use this book to master the Pounding skill. The book disappears after reading.
 50419	Strong Body Manual	Use this book to master the Strong Body skill. The book disappears after reading.
 50420	Sword Strike Manual	Use this book to master the Sword Strike skill. The book disappears after reading.
-50421	Instr.?Circle of?Swords	?Use the?book to?master the?skill - the?Circle of?Swords. The?book?disappears?after?reading.
+50421	Instr. Circle of Swords	 Use the book to master the skill - the Circle of Swords. The book disappears after reading.
 50431	Ambush Manual	Use this book to master the Ambush skill. The book disappears after reading.
 50432	Fast Attack Manual	Use this book to master the Fast Attack skill. The book disappears after reading.
 50433	Rolling Dagger Manual	Use this book to master the Rolling Dagger skill. The book disappears after reading.
 50434	Disguise Manual	Use this book to master the Disguise skill. The book disappears after reading.
 50435	Poisonous Cloud Manual	Use this book to master the Poisonous Cloud skill. The book disappears after reading.
-50436	Instr. Free?Department.Tru.	?Use the?book to?master the?skill - Free-acting?Poison. The?book?disappears?after?reading.
+50436	Instr. Free Department.Tru.	 Use the book to master the skill - Free-acting Poison. The book disappears after reading.
 50446	Repetitive Shot Manual	Use this book to master the Repetitive Shot skill. The book disappears after reading.
 50447	Arrow Shower Manual	Use this book to master the Arrow Shower skill. The book disappears after reading.
 50448	Fire Arrow Manual	Use this book to master the Fire Arrow skill. The book disappears after reading.
 50449	Feather Walk Manual	Use this book to master the Feather Walk skill. The book disappears after reading.
 50450	Poison Arrow Manual	Use this book to master the Poison Arrow skill. The book disappears after reading.
-50451	Instr.?Sparky?Strike.	?Use the?book to?master the?skill -?Sparkly?Strike. The?book?disappears?after?reading.
+50451	Instr. Sparky Strike.	 Use the book to master the skill - Sparkly Strike. The book disappears after reading.
 50461	Finger Strike Manual	Use this book to master the Finger Strike skill. The book disappears after reading.
 50462	Dragon Swirl Manual	Use this book to master the Dragon Swirl skill. The book disappears after reading.
 50463	Enchanted Blade Manual	Use this book to master the Enchanted Blade skill. The book disappears after reading.
@@ -1580,12 +1580,12 @@
 50511	Attack Manual	Use this book to master the Attack Up skill. The book disappears after reading.
 50512	Rainbow Stone	The stone that opens spiritual eyes and reveals all skills.
 50513	Soul Stone	The legendary stone used to increase your grand master skills. It disappears after use.
-50530	Instr.?Tears	?Use the?book to?master the?skill -?Tear?it?apart. The?book?disappears?after?reading?it.
-50531	Instr. Wolf?Breath	?Use the?book to?master the?skill - Wolf?Breath. The?book?disappears?after?reading.
-50532	Instr. Wolf?Jump	?Use the?book to?master the?skill - Wolf?Jump. The?book?disappears?after?reading.
-50533	Instr. Wolf Claw	?Use the?book to?master the?skill - Wolf Claw. The?book?disappears?after?reading.
-50534	Instr.?Soul of the?Purple.	?Use the?book to?master the?skill - the?soul of the?Purple Wolf. The?book?disappears?after?reading.
-50535	Instr.The?Soul of Wolf Indigo	?Use the?book to?master the?skill - Wolf Indigo's?soul. The?book?disappears?after?reading.
+50530	Instr. Tears	 Use the book to master the skill - Tear it apart. The book disappears after reading it.
+50531	Instr. Wolf Breath	 Use the book to master the skill - Wolf Breath. The book disappears after reading.
+50532	Instr. Wolf Jump	 Use the book to master the skill - Wolf Jump. The book disappears after reading.
+50533	Instr. Wolf Claw	 Use the book to master the skill - Wolf Claw. The book disappears after reading.
+50534	Instr. Soul of the Purple.	 Use the book to master the skill - the soul of the Purple Wolf. The book disappears after reading.
+50535	Instr.The Soul of Wolf Indigo	 Use the book to master the skill - Wolf Indigo's soul. The book disappears after reading.
 50600	Mining Guide	It is used to increase mining level. The book disappears after reading.
 50601	Diamond Stone	It can be refined to a diamond using the guild diamond furnace.
 50602	Amber Stone	It can be refined to a amber using the guild amber furnace.
@@ -1605,7 +1605,7 @@
 50616	Garnet Ore	Using the Guild Smelter, you can produce a Garnet out of this ore.
 50617	Emerald Ore	Using the Guild Smelter, you can produce an Emerald out of this ore.
 50618	Sapphire Ore	Using the Guild Smelter, you can produce a Sapphire out of this ore.
-50619	Turmalin red	?Using a guild?oven, you can?produce from this?Rudy Turmalin.
+50619	Turmalin red	 Using a guild oven, you can produce from this Rudy Turmalin.
 50621	Diamond	The strongest and most well-known gem that can be worked into accessories and jewellery.
 50622	Amber	A clear gem made from fossilised resin, that shines in honey or golden tones.
 50623	Fossil Wood	A valuable wood that can provide stability to jewellery items.
@@ -1624,7 +1624,7 @@
 50636	Garnet	Orange gemstone with a unique finish. Can be processed into a valuable piece of jewellery.
 50637	Emerald	Green gemstone with a unique finish. Can be processed into a valuable piece of jewellery.
 50638	Sapphire	Blue gemstone with a unique finish. Can be processed into a valuable piece of jewellery.
-50639	Turmalin	This?beautiful?gemstone?shines all the?colors of the?rainbow.?It can be?used to?make?ornaments.
+50639	Turmalin	This beautiful gemstone shines all the colors of the rainbow. It can be used to make ornaments.
 50701	Peach Blossom	In the past peach flowers were used to make special skin creams.	Badania
 50702	Bellflower	This flower is widespread and really helps against a cold and cough.	Badania
 50703	Kaki Blossom	Legend has that a woman who wears this blossom around her neck will bear a son.	Badania
@@ -1649,10 +1649,10 @@
 50730	Thistle	A plant that strengthens bones.	Potion production
 50731	Date	The aromatic fruits of the date tree are one of the main sources of food in a lot of areas.	Potion production
 50732	Sam-Zi Plant	This very rare plant works as a restorer if it is prepared correctly.	Potion production
-50733	Amber Pavvy	The?plant?helps?digestion, and?it?also?helps?relieve?stomach?pain.	Wytwarzanie mikstur
-50734	Pearl Wire	?They?soothe the?skin.?Used to?treat?burns and?irritations	Wytwarzanie mikstur
-50735	The?bark?	?It?increases?endurance.?It?is?known for?its?muscle?strengthening?properties.	Wytwarzanie mikstur
-50736	?Cave Fungus	The?effect?is not?entirely?known,?it can?cause?hallucinations.	Wytwarzanie mikstur
+50733	Amber Pavvy	The plant helps digestion, and it also helps relieve stomach pain.	Wytwarzanie mikstur
+50734	Pearl Wire	 They soothe the skin. Used to treat burns and irritations	Wytwarzanie mikstur
+50735	The bark?	 It increases endurance. It is known for its muscle strengthening properties.	Wytwarzanie mikstur
+50736	 Cave Fungus	The effect is not entirely known, it can cause hallucinations.	Wytwarzanie mikstur
 50801	Peach Blossom Juice	This is a juice made out of Peach blossoms. It improves your physical strength.
 50802	Bellflower Juice	This potion made from Bellflowers increases your strength by 5 points for 3 minutes.
 50803	Kaki Blossom Juice	This is a juice made from the Kaki blossom. Strengthens your concentration level.
@@ -1665,13 +1665,13 @@
 50810	Thistle Juice	A juice made from Dates that strengthens bones.
 50811	Date Extract	This is juice made from dates is nutritious and satiable.
 50812	Juice of Sam-Zi Plant	This is a juice made from the Sam-Zi plant and has a strengthening effect.
-50813	Sim Water	Mikstura sporz?dzona z Soku Z Kwiatu Brzoskwini i Bzu. Zwi?ksza szans? na zadanie Przeszywaj?cego Ciosu o 10% na 3 minuty.
-50814	Dok Water	Mikstura sporz?dzona z Soku Z Pokrzywy i Bzu. Zwi?ksza szans? na zadanie krytycznego ciosu o 10% na 3 minuty.
+50813	Sim Water	Mikstura sporzadzona z Soku Z Kwiatu Brzoskwini i Bzu. Zwieksza szanse na zadanie Przeszywajacego Ciosu o 10% na 3 minuty.
+50814	Dok Water	Mikstura sporzadzona z Soku Z Pokrzywy i Bzu. Zwieksza szanse na zadanie krytycznego ciosu o 10% na 3 minuty.
 50815	Bo Water	This potion is made of kaki blossom juice and tue fungi. It strengthens your brain.
 50816	Young Water	This potion is made from Gango root juice and tue fungi. It strengthens your physical and mental performance.
 50817	Zin Water	A potion made from Sim Water and Alpine Roses, which increases your attack value by 50 points for 3 minutes.
 50818	SamBo Water	A potion made from Dok Water and Alpine Roses, which increases your defence by 70 points for 3 minutes.
-50819	Mong Water	Mikstura sporz?dzona z Wody Bo i Morwy. Zwi?ksza twoj? Obron? Magiczn? o 10% na 3 minuty.
+50819	Mong Water	Mikstura sporzadzona z Wody Bo i Morwy. Zwieksza twoja Obrone Magiczna o 10% na 3 minuty.
 50820	Hwal Water	A potion made from Young Water and Mulberries, which increases your attack speed by 3 points for 3 minutes.
 50901	Empty Bottle	Used to manufacture potions
 50902	Recipe for Beginners	An easy to get recipe which can also be done by greenhorns.
@@ -1825,67 +1825,67 @@
 51645	N. Dragon Cht+(Coloured)	The azure blue chest contains a powerful Cor Draconis in every colour of the "noble" rank as well as a Green Dragon Bean.
 51646	N. Dragon Cht (Coloured)	The azure blue chest contains a noble Cor Draconis in every colour as well as a Green Dragon Bean.
 52001	Young Wild Boar (Seal)	The seal summons your Young Wild Boar. After battle training, he gives his rider up to 5% strength against monsters.
-52002	Young Wild Boar (Seal)	This?seal?brings?back the Young Wilder,?who,?after?undergoing?combat?training,?brings to?his?rider a?maximum of 5% dDD-related.
+52002	Young Wild Boar (Seal)	This seal brings back the Young Wilder, who, after undergoing combat training, brings to his rider a maximum of 5% dDD-related.
 52003	Young Wild Boar (Seal)	The seal summons your Young Wild Boar. After battle training, he increases his rider's HP by up to 500.
 52004	Young Wild Boar (Seal)	The seal summons your Young Wild Boar. After battle training, he increases his rider's defence value by up to 150.
 52005	Young Wild Boar (Seal)	The seal summons your Young Wild Boar. After battle training, he increases his rider's attack value by up to 100.
 52006	Wild Boar (Seal)	The seal summons your Wild Boar. He gives his rider +3% strength against monsters.
-52007	Wild Boar (Seal)	This?seal?brings?back the Wild Wild?boar?who?brings?his?rider +3% d?statements.
+52007	Wild Boar (Seal)	This seal brings back the Wild Wild boar who brings his rider +3% d statements.
 52008	Wild Boar (Seal)	The seal summons your Wild Boar. He increases his rider's HP by 250.
 52009	Wild Boar (Seal)	The seal summons your Wild Boar. He increases his rider's defence value by 50.
 52010	Wild Boar (Seal)	The seal summons your Wild Boar. He increases his rider's attack value by 30.
 52011	Valiant Wild Boar (Seal)	The seal summons your Valiant Wild Boar. He gives his rider +5% strength against monsters.
-52012	Valiant Wild Boar (Seal)	This?seal?summons the Brave Wilder?who?brings?his?rider +5% d?statements.
+52012	Valiant Wild Boar (Seal)	This seal summons the Brave Wilder who brings his rider +5% d statements.
 52013	Valiant Wild Boar (Seal)	The seal summons your Valiant Wild Boar. He increases his rider's HP by 500.
 52014	Valiant Wild Boar (Seal)	The seal summons your Valiant Wild Boar. He increases his rider's defence value by 150.
 52015	Valiant Wild Boar (Seal)	The seal summons your Valiant Wild Boar. He increases his rider's attack value by 100.
 52016	Young Wolf (Seal)	The seal summons your Young Wolf. After battle training, he gives his rider up to 5% strength against monsters.
-52017	Young Wolf (Seal)	This?seal?summons the Young Wolf,?who,?after?undergoing?combat?training,?brings to?his?rider a?maximum of 5% dDD-related.
+52017	Young Wolf (Seal)	This seal summons the Young Wolf, who, after undergoing combat training, brings to his rider a maximum of 5% dDD-related.
 52018	Young Wolf (Seal)	The seal summons your Young Wolf. After battle training, he increases his rider's HP by up to 500.
 52019	Young Wolf (Seal)	The seal summons your Young Wolf. After battle training, he increases his rider's defence value by up to 150.
 52020	Young Wolf (Seal)	The seal summons your Young Wolf. After battle training, he increases his rider's attack value by up to 100.
 52021	Wild Wolf (Seal)	The seal summons your Wild Wolf. He gives his rider +3% strength against monsters.
-52022	Wild Wolf (Seal)	This?seal?brings?back the Wild Wolf?who?brings?his?rider +3% d?statements.
+52022	Wild Wolf (Seal)	This seal brings back the Wild Wolf who brings his rider +3% d statements.
 52023	Wild Wolf (Seal)	The seal summons your Wild Wolf. He increases his rider's HP by 250.
 52024	Wild Wolf (Seal)	The seal summons your Wild Wolf. He increases his rider's defence value by 50.
 52025	Wild Wolf (Seal)	The seal summons your Wild Wolf. He increases his rider's attack value by 30.
 52026	Valiant Wolf (Seal)	The seal summons your Valiant Wolf. He gives his rider +5% strength against monsters.
-52027	Valiant Wolf (Seal)	This?seal?summons the Brave Wolf,?who?brings?his?rider +5% d?statements.
+52027	Valiant Wolf (Seal)	This seal summons the Brave Wolf, who brings his rider +5% d statements.
 52028	Valiant Wolf (Seal)	The seal summons your Valiant Wolf. He increases his rider's HP by 500.
 52029	Valiant Wolf (Seal)	The seal summons your Valiant Wolf. He increases his rider's defence value by 150.
 52030	Valiant Wolf (Seal)	The seal summons your Valiant Wolf. He increases his rider's attack value by 100.
 52031	Young Lion (Seal)	The seal summons your Young Lion. After battle training, he gives his rider up to 5% strength against monsters.
-52032	Young Lion (Seal)	This?seal?evokes the Young?Lion,?who,?after?undergoing?combat?training,?brings to?his?rider a?maximum of 5% dDD-related.
+52032	Young Lion (Seal)	This seal evokes the Young Lion, who, after undergoing combat training, brings to his rider a maximum of 5% dDD-related.
 52033	Young Lion (Seal)	The seal summons your Young Lion. After battle training, he increases his rider's HP by up to 500.
 52034	Young Lion (Seal)	The seal summons your Young Lion. After battle training, he increases his rider's defence value by up to 150.
 52035	Young Lion (Seal)	The seal summons your Young Lion. After battle training, he increases his rider's attack value by up to 100.
 52036	Wild Lion (Seal)	The seal summons your Wild Lion. He gives his rider +3% strength against monsters.
-52037	Wild Lion (Seal)	This?seal?brings?back the Wild?Lion?who?brings?his?rider +3% d?statements.
+52037	Wild Lion (Seal)	This seal brings back the Wild Lion who brings his rider +3% d statements.
 52038	Wild Lion (Seal)	The seal summons your Wild Lion. He increases his rider's HP by 250.
 52039	Wild Lion (Seal)	The seal summons your Wild Lion. He increases his rider's defence value by 50.
 52040	Wild Lion (Seal)	The seal summons your Wild Lion. He increases his rider's attack value by 30.
 52041	Valiant Lion (Seal)	The seal summons your Valiant Lion. He gives his rider +5% strength against monsters.
-52042	Valiant Lion (Seal)	This?seal?summons the Brave?Lion,?which?brings to?his?rider +5% d?statements.
+52042	Valiant Lion (Seal)	This seal summons the Brave Lion, which brings to his rider +5% d statements.
 52043	Valiant Lion (Seal)	The seal summons your Valiant Lion. He increases his rider's HP by 500.
 52044	Valiant Lion (Seal)	The seal summons your Valiant Lion. He increases his rider's defence value by 150.
 52045	Valiant Lion (Seal)	The seal summons your Valiant Lion. He increases his rider's attack value by 100.
 52046	Young Tiger (Seal)	The seal summons your Young Tiger. After battle training, he gives his rider up to 5% strength against monsters.
-52047	Young Tiger (Seal)	This?seal?summons the Young?Tiger,?who,?after?undergoing?combat?training,?brings to?his?rider a?maximum of 5% dDD-related.
+52047	Young Tiger (Seal)	This seal summons the Young Tiger, who, after undergoing combat training, brings to his rider a maximum of 5% dDD-related.
 52048	Young Tiger (Seal)	The seal summons your Young Tiger. After battle training, he increases his rider's HP by up to 500.
 52049	Young Tiger (Seal)	The seal summons your Young Tiger. After battle training, he increases his rider's defence value by up to 150.
 52050	Young Tiger (Seal)	The seal summons your Young Tiger. After battle training, he increases his rider's attack value by up to 100.
 52051	Wild Tiger (Seal)	The seal summons your Wild Tiger. He gives his rider +3% strength against monsters.
-52052	Wild Tiger (Seal)	This?seal?brings?back the Wild?Tiger,?who?brings?his?rider +3% d?statements.
+52052	Wild Tiger (Seal)	This seal brings back the Wild Tiger, who brings his rider +3% d statements.
 52053	Wild Tiger (Seal)	The seal summons your Wild Tiger. He increases his rider's HP by 250.
 52054	Wild Tiger (Seal)	The seal summons your Wild Tiger. He increases his rider's defence value by 50.
 52055	Wild Tiger (Seal)	The seal summons your Wild Tiger. He increases his rider's attack value by 30.
 52056	Valiant Tiger (Seal)	The seal summons your Valiant Tiger. He gives his rider +5% strength against monsters.
-52057	Valiant Tiger (Seal)	This?seal?summons the Brave?Tiger,?who?brings?his?rider +5% d?statements.
+52057	Valiant Tiger (Seal)	This seal summons the Brave Tiger, who brings his rider +5% d statements.
 52058	Valiant Tiger (Seal)	The seal summons your Valiant Tiger. He increases his rider's HP by 500.
 52059	Valiant Tiger (Seal)	The seal summons your Valiant Tiger. He increases his rider's defence value by 150.
 52060	Valiant Tiger (Seal)	The seal summons your Valiant Tiger. He increases his rider's attack value by 100.
 52061	Young Reindeer (Seal)	This seal summons your Young Reindeer (m). After battle training, he gives his rider up to 5% strength against monsters.
-52062	Young Reindeer (Seal)	This?seal?evokes the Young?Reindeer (m)?who,?after?undergoing?combat?training,?brings to?his?rider a?maximum of 5% dDD-related.
+52062	Young Reindeer (Seal)	This seal evokes the Young Reindeer (m) who, after undergoing combat training, brings to his rider a maximum of 5% dDD-related.
 52063	Young Reindeer (Seal)	The seal summons your Young Reindeer (m). After battle training, he increases his rider's HP by up to 500.
 52064	Young Reindeer (Seal)	The seal summons your Young Reindeer (m). After battle training, he increases his rider's defence value by up to 150.
 52065	Young Reindeer (Seal)	The seal summons your Young Reindeer (m). After battle training, he increases his rider's attack value by up to 100.
@@ -1900,17 +1900,17 @@
 52074	Valiant Reindeer (Seal)	The seal summons your Valiant Reindeer (m). He increases his rider's defence value by 150.
 52075	Valiant Reindeer (Seal)	The seal summons your Valiant Reindeer (m). He increases his rider's attack value by 100.
 52076	Young Reindeer (Seal)	This seal summons your Young Reindeer (f). After battle training, she gives her rider up to 5% strength against monsters.
-52077	Young Reindeer (Seal)	This?seal?evokes the Young?Reindeer (z),?which,?after?undergoing?combat?training,?brings to?his?rider a?maximum of 5% dDD-related.
+52077	Young Reindeer (Seal)	This seal evokes the Young Reindeer (z), which, after undergoing combat training, brings to his rider a maximum of 5% dDD-related.
 52078	Young Reindeer (Seal)	The seal summons your Young Reindeer (f). After battle training, she increases her rider's HP by up to 500.
 52079	Young Reindeer (Seal)	The seal summons your Young Reindeer (f). After battle training, she increases her rider's defence value by up to 150.
 52080	Young Reindeer (Seal)	The seal summons your Young Reindeer (f). After battle training, she increases her rider's attack value by up to 100.
 52081	Wild Reindeer (Seal)	This seal summons your Wild Reindeer (f). She gives her rider +3% strength against monsters.
-52082	Wild Reindeer (Seal)	This?seal?brings?back the Wild?Reindeer (z)?which?brings to?his?rider +3% d?statements.
+52082	Wild Reindeer (Seal)	This seal brings back the Wild Reindeer (z) which brings to his rider +3% d statements.
 52083	Wild Reindeer (Seal)	The seal summons your Wild Reindeer (f). She increases her rider's HP by 250.
 52084	Wild Reindeer (Seal)	The seal summons your Wild Reindeer (f). She increases her rider's defence value by 50.
 52085	Wild Reindeer (Seal)	The seal summons your Wild Reindeer (f). She increases her rider's attack value by 30.
 52086	Valiant Reindeer (Seal)	This seal summons your Valiant Reindeer (f). She gives her rider +5% strength against monsters.
-52087	Valiant Reindeer (Seal)	This?seal?summons the Brave?Reindeer (z)?who?brings?his?rider +5% d?statements.
+52087	Valiant Reindeer (Seal)	This seal summons the Brave Reindeer (z) who brings his rider +5% d statements.
 52088	Valiant Reindeer (Seal)	The seal summons your Valiant Reindeer (f). She increases her rider's HP by 500.
 52089	Valiant Reindeer (Seal)	The seal summons your Valiant Reindeer (f). She increases her rider's defence value by 150.
 52090	Valiant Reindeer (Seal)	The seal summons your Valiant Reindeer (f). She increases her rider's attack value by 100.
@@ -1919,17 +1919,17 @@
 52093	Young Dragor Seal	The seal summons your Young Dragor. According to his battle training, he increases his rider's HP by up to 500.
 52094	Young Dragor Seal	The seal summons your Young Dragor. According to his battle training, he increases his rider's defence by up to 150.
 52095	Young Dragor Seal	The seal summons your Young Dragor. According to his battle training, he increases his rider's attack by up to 100.
-52096	Wild Dragor Seal	This?seal?brings?back Wild?Dragor. He?adds to?his?owner +3% dPower?against?monsters.
-52097	Wild Dragor Seal	This?seal?brings?back Wild?Dragor. He?adds to?his?owner +3% dabout the?experience?gained.
+52096	Wild Dragor Seal	This seal brings back Wild Dragor. He adds to his owner +3% dPower against monsters.
+52097	Wild Dragor Seal	This seal brings back Wild Dragor. He adds to his owner +3% dabout the experience gained.
 52098	Wild Dragor Seal	The seal summons your Wild Dragor. He increases his rider's HP by 250.
 52099	Wild Dragor Seal	The seal summons your Wild Dragor. He increases his rider's defence by 50.
 52100	Wild Dragor Seal	The seal summons your Wild Dragor. He increases his rider's attack by 30.
-52101	Brave Dragor Seal	This?seal?brings?back the?Bold?Dragor. He?adds to?his?owner +5% dPower?against?monsters.
-52102	Brave Dragor Seal	This?seal?brings?back the?Bold?Dragor. He?adds to?his?owner +5% dabout the?experience?gained.
+52101	Brave Dragor Seal	This seal brings back the Bold Dragor. He adds to his owner +5% dPower against monsters.
+52102	Brave Dragor Seal	This seal brings back the Bold Dragor. He adds to his owner +5% dabout the experience gained.
 52103	Brave Dragor Seal	The seal summons your Brave Dragor. He increases his rider's HP by 500.
 52104	Brave Dragor Seal	The seal summons your Brave Dragor. He increases his rider's defence by 150.
 52105	Brave Dragor Seal	The seal summons your Brave Dragor. He increases his rider's attack by 100.
-52106	Young Moa (Seal)	This?seal?brings?back the Young Moa,?who,?after?undergoing?combat?training,?gives?his?rider a?max. +5% s?How?many?monsters to?fight.
+52106	Young Moa (Seal)	This seal brings back the Young Moa, who, after undergoing combat training, gives his rider a max. +5% s How many monsters to fight.
 52107	Young Moa (Seal)	The seal summons your Young Moa. After battle training, he increases the collection of experience points by up to 5%.
 52108	Young Moa (Seal)	The seal summons your Young Moa. After battle training, he increases his rider's HP by up to 500.
 52109	Young Moa (Seal)	The seal summons your Young Moa. After battle training, he increases his rider's defence value by up to 150.
@@ -1981,30 +1981,30 @@
 53219	Panther Cub (120 Days)	This seal summons your black Panther Cub.
 53220	Leopard Cub (30 Days)	This seal summons your cute Leopard Cub.
 53221	Leopard Cub (120 Days)	This seal summons your cute Leopard Cub.
-53222	The?stamp of the?Pumpkin?Head	?With this?seal, you?call your?Pumpkin?Head.
-53223	The?Seal of the Little Myelka	?With this?seal, you?call your Little Broom.
-53224	Flaming?Stamp	?With this?seal, you?call the Snowflakes, the?delightful?snowman.
-53225	Bellows?Stamp	?With this?seal, you?call the Bell, the?delightful?snowman.
-53226	Cupido (seal)	?With this?seal you?bring?back your?personal?charm of?happiness.?It?gives you a 5%?better?chance of?piercing?punches and?raises your PZ by 1500?points.
-53227	Anger?Heart (seal)	?With this?seal, you?summon the?Angry?Heart.?It?gives you a 5%?higher?chance of?critical?hits and?raises your PW by?1,500?points.
-53228	?Sickle (Stamp)	?With this?seal, you?summon your blue?sickle.
-53229	?Sickle (Stamp)	?With this?seal, you?call your red?sickle.
-53232	?Huashinek	General Huashin's mini-version?gives you a 5%?higher?chance of a?piercing?blow and?increases your P.E. by?1,500.
+53222	The stamp of the Pumpkin Head	 With this seal, you call your Pumpkin Head.
+53223	The Seal of the Little Myelka	 With this seal, you call your Little Broom.
+53224	Flaming Stamp	 With this seal, you call the Snowflakes, the delightful snowman.
+53225	Bellows Stamp	 With this seal, you call the Bell, the delightful snowman.
+53226	Cupido (seal)	 With this seal you bring back your personal charm of happiness. It gives you a 5% better chance of piercing punches and raises your PZ by 1500 points.
+53227	Anger Heart (seal)	 With this seal, you summon the Angry Heart. It gives you a 5% higher chance of critical hits and raises your PW by 1,500 points.
+53228	 Sickle (Stamp)	 With this seal, you summon your blue sickle.
+53229	 Sickle (Stamp)	 With this seal, you call your red sickle.
+53232	 Huashinek	General Huashin's mini-version gives you a 5% higher chance of a piercing blow and increases your P.E. by 1,500.
 53501		
 53502	Young Reindeer Chest	The Young Reindeer is waiting impatiently in this chest for you to let it out.
 53503	Ice Phoenix Cage	The Ice Phoenix waits in this cage for you to let it out.
 53504		
-53505	?Azraelius?Box	In this?box?lies?Azraelius, the?ruler of?demons in a?miniature, and?waits?only to?release?him.
-53506	Starch?Azraelius (gold)	In this?box?lies?Azraelus (golden), or?ruler of?demons in a?miniature, and?waits?only to?release?him.
-53507	Bambi?Box	?There's a?little Bambi?reindeer?waiting for you?inside this?crate.
-53508	Knuud?Box	?There's a?sweet?polar?bear?waiting for you?inside this?crate.
-53509	Bao Bao?Box	?There's a?little?bear in that?box,?Panda Bao Bao.
-53510	Leonidas?Box	?There's a?little Leonidas?lion?waiting for you?inside this?crate.
-53511	Khan's?Box	?There's a?little?tiger Khan?waiting for you?inside this?crate.
-53512	?Box of Bochusia	?There's a?little?pig in that?crate?waiting for you, Bochus.
-53513	?Rufus?Box	?There's a?little?wolf?Rufus?waiting for you?inside this?crate.
-53514	Kat's?Box	?Inside this?box,?there's a?fat?executioner in?black?armor?waiting for you.
-53515	Kat's?Box (gold)	?Inside this?box,?there's a?fat?executioner in?gold?armor?waiting for you.
+53505	 Azraelius Box	In this box lies Azraelius, the ruler of demons in a miniature, and waits only to release him.
+53506	Starch Azraelius (gold)	In this box lies Azraelus (golden), or ruler of demons in a miniature, and waits only to release him.
+53507	Bambi Box	 There's a little Bambi reindeer waiting for you inside this crate.
+53508	Knuud Box	 There's a sweet polar bear waiting for you inside this crate.
+53509	Bao Bao Box	 There's a little bear in that box, Panda Bao Bao.
+53510	Leonidas Box	 There's a little Leonidas lion waiting for you inside this crate.
+53511	Khan's Box	 There's a little tiger Khan waiting for you inside this crate.
+53512	 Box of Bochusia	 There's a little pig in that crate waiting for you, Bochus.
+53513	 Rufus Box	 There's a little wolf Rufus waiting for you inside this crate.
+53514	Kat's Box	 Inside this box, there's a fat executioner in black armor waiting for you.
+53515	Kat's Box (gold)	 Inside this box, there's a fat executioner in gold armor waiting for you.
 53516	Bone Chest	Contains a random item. With a little luck, you might find the skeletal dog, Boney, inside.
 53517	Jade Cage	The rare Jade Phoenix waits in this cage for you to free it.
 53518	Snow Leonidas	The chest contains the Snow Leonidas seal.
@@ -2014,18 +2014,18 @@
 53522	Sheldon's Nest	Your pet Sheldon has hidden himself in this nest.
 53523	Rabbit Cage	The little rabbit Cooper is hiding in this cage.
 53526		
-53527	?Pumpkin?Head?cage	Open this?cage to?receive the?Pumpkin?Head?seal.
-53528	?Cell on the?brooms	Open?it to?receive the?seal of Little?Spittlefish.
-53529	Snowflakes?Box	In this?box?is Snowflakes, your?little?faithful?companion,?although he?prefers?cold, he?will?surely?warm your?heart.
-53530	Bell?case	This?box?contains Tinker Bell, your?little?faithful?companion, and?let?him?leave this?cold?hideout and?enjoy?his?cheerful?disposition.
-53531	Cupido?Box	Open this?crate, and?there?will be a Cupido, a?little?love?god, at your?side.
-53532	Anger?Heart?Box	Open this?box and you?will?discover the?heart in?it, but be?careful!
-53533	?Sickle?Box	This?box?has a Blue?Sickle.
-53534	?Sickle?Box	?There's a Red?Sickle in this?crate.
-53535	Huashinka?Box	In this?box?is a?miniature version of General Huashin.
+53527	 Pumpkin Head cage	Open this cage to receive the Pumpkin Head seal.
+53528	 Cell on the brooms	Open it to receive the seal of Little Spittlefish.
+53529	Snowflakes Box	In this box is Snowflakes, your little faithful companion, although he prefers cold, he will surely warm your heart.
+53530	Bell case	This box contains Tinker Bell, your little faithful companion, and let him leave this cold hideout and enjoy his cheerful disposition.
+53531	Cupido Box	Open this crate, and there will be a Cupido, a little love god, at your side.
+53532	Anger Heart Box	Open this box and you will discover the heart in it, but be careful!
+53533	 Sickle Box	This box has a Blue Sickle.
+53534	 Sickle Box	 There's a Red Sickle in this crate.
+53535	Huashinka Box	In this box is a miniature version of General Huashin.
 54041		
 54042		
-54043	Student?Box I	Your?welcome?gift?includes?basic?equipment for the start of?adventures.
+54043	Student Box I	Your welcome gift includes basic equipment for the start of adventures.
 60001	Gall	A dogged body fluid which is won from the liver.
 60002	Note from Storage Guard	The parchment bears the energetic handwriting of the storage guard.
 60003	Heroic Symbol	An item which is not passed on with levity.
@@ -2034,7 +2034,7 @@
 70004	Medal of Diligence	Reward for your hard work. Gives you 20% more experience points during combat.
 70005	Experience Ring	You collect 50% more experience points during a battle.
 70006	Language Ring	This ring was crafted for diplomacy in the ancient era. Use it to talk to people from other kingdoms.
-70007	The?Ring of Undisclosement	?Once?it's on your?hand, your?being?will?lose?its?way in the?shadows,?hiding?its?level from the?curious?eyes of the?world.
+70007	The Ring of Undisclosement	 Once it's on your hand, your being will lose its way in the shadows, hiding its level from the curious eyes of the world.
 70008	White Flag	A white flag that indicates surrender.
 70009	Treasure Chest	A chest which is decorated with a lot of ornaments. Can only be opened with a special key.
 70010	Storage Ticket	A document which helps to organise the storage rooms.
@@ -2044,16 +2044,16 @@
 70015	Cheap Brush	A ordinary, robust brush with a solid wooden handle.
 70020	Peach Flower Wine	Beverage that will immediately regenerate your Hit Points (HP) by 500 points.
 70024	Blessing Marble	Legendary blessed marble. When an item has four attributes, it adds another attribute.
-70124	Marble of?Blessings	Legendary,?blessed?marble.?If the?object?has 4?attributes,?adds?another?attribute.
+70124	Marble of Blessings	Legendary, blessed marble. If the object has 4 attributes, adds another attribute.
 70027	Blacksmith's Memo	A memo from the blacksmith which shows you how to upgrade your weapons.
 70031	Fencing Pamphlet	This pamphlet concerns, amongst other things, the potential and weaknesses of the human anatomy.
 70035	Magic Copper Ore	When you combine this ore with a Blessing Scroll at the blacksmith's, you can create a Scroll of War.
 70037	Book of Forgetfulness	The legendary book that removes the memory of a learned skill completely. You can move 1 skill point.
 70038	Bravery Cape	Ancient Warriors showed off their bravery by wearing a colourful cape with which they attracted the attention of monsters.
-70138	The?Cape of Fortitude	?Ancient?warriors?showed?their?courage by?wearing?colored?capes,?which was a?way to?lure all the?monsters from the?area.
+70138	The Cape of Fortitude	 Ancient warriors showed their courage by wearing colored capes, which was a way to lure all the monsters from the area.
 70039	Blacksmith Handbook	This book contains the soul of an old blacksmith. If it is used, it raises the chance of successfully ameliorating an item.
 70040	Orc Stubbornness	Reduces stamina use by half.
-70042	The?Enchanted?Glove	?Increases the?chance of?falling?out of the?item with a bonus per?hour.
+70042	The Enchanted Glove	 Increases the chance of falling out of the item with a bonus per hour.
 70043	Thief's Glove	Doubles the probability of looting items.
 70047	Language Ring(Sample)	In previous times, this ring was produced for the circle of diplomats. It allows the user to speak the languages of other kingdoms.
 70048	Fugitive's Cape	A priceless cape that helps you to become inconspicuous and that is used by lots of runaways.
@@ -2066,9 +2066,9 @@
 70056	Pomegranate Juice+	A potion that instantly regenerates your HP by 1000 points.
 70057	Bravery Cape	A colourful cape with which warriors once proved their bravery, as it attracted the attention of various monsters. This item is tradeable.
 70058	Teleportation Ring	This ring will teleport you to a desired location within your kingdom 50 times. Not tradeable.
-70063	?Transform?Costume	?Removes the bonus from one of your?costumes and?adds new?ones.?With a?little?luck, the?amount of?bonuses?changes (up to?max.?3).
-70064	?Enchant the?costume	?Removes the bonus from one of your?costumes and?adds new?ones.
-70065	?Bonus Transfer	?It?moves?bonuses from one?costume to?another, one of?these?costumes?is?destroyed.
+70063	 Transform Costume	 Removes the bonus from one of your costumes and adds new ones. With a little luck, the amount of bonuses changes (up to max. 3).
+70064	 Enchant the costume	 Removes the bonus from one of your costumes and adds new ones.
+70065	 Bonus Transfer	 It moves bonuses from one costume to another, one of these costumes is destroyed.
 70102	Zen Bean	Reduces the evil and raises the good in a character's disposition.
 70104	Polymorph Marble	You can use this marble to transform into a monster.
 70105	Polymorph Marble	You can use this marble to transform into a monster.
@@ -2083,7 +2083,7 @@
 70301	Engagement Ring	A ring that is worn by lovers.
 70302	Wedding Ring	A ring that is worn by a married couple.
 71001	Exorcism Scroll	Will lift the curse of the evil spirit, if learning is not successful. With the help of this scroll you can read another document on the same day.
-71201	The?Scroll of Exorcism	?It frees you from the?curse of?evil?spirit.
+71201	The Scroll of Exorcism	 It frees you from the curse of evil spirit.
 71002	Status Reset Document	Resets status points so that you can change the development of your character.
 71003	Skill Reset Document	Resets skill points.
 71004	Medal of the Dragon	Protects you from a loss of experience points at your next revival.
@@ -2096,7 +2096,7 @@
 71011	Emotion Mask	You can let you feelings run free with this mask.
 71012	Book of the Leader	While the leader of a group is equipped with this book, all members will gain 30% more Experience points.
 71013	Firework	Rocket that lights up the sky for all players.
-71014	Potion of Attack+10	Zwi?ksza twoj? Szybko?? Ataku o 10% na okres 30 minut.
+71014	Potion of Attack+10	Zwieksza twoja Szybkosc Ataku o 10% na okres 30 minut.
 71015	Experience Ring	You collect 50% more experience points while fighting.
 71016	Thief's Gloves	Doubles the probability of looting items.
 71017	Lucky Medal	Doubles the probability of looting Yang by 50%.
@@ -2109,14 +2109,14 @@
 71024	Return of Strength	Resets your Strength points back to basic level, so you can redistribute them.
 71025	Stone of the Blacksmith	At the blacksmith's you can create a blacksmith handbook with the help of this stone and a blessing scroll.
 71026	Magic Iron Ore	This ore, when combined with a blessing scroll, enables the crafting of a dragon scroll at the blacksmiths.
-71027	Dragon God Life	Zwi?ksza ilo?? Punktów ?ycia o 20% na okres 30 minut.
-71028	Dragon God Attack	Zwi?ksza obra?enie jakie zadajesz podczas walki o 12-15% przez 30 min.
-71029	Dragon God Intelligence	Zwi?ksza ilo?? Punktów Energii o 20% przez 30 min.
-71030	Dragon God Defence	Zmniejsza obra?enia jakie otrzymujesz podczas walki o 12-15% przez 30 min.
+71027	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na okres 30 minut.
+71028	Dragon God Attack	Zwieksza obrazenie jakie zadajesz podczas walki o 12-15% przez 30 min.
+71029	Dragon God Intelligence	Zwieksza ilosc Punktów Energii o 20% przez 30 min.
+71030	Dragon God Defence	Zmniejsza obrazenia jakie otrzymujesz podczas walki o 12-15% przez 30 min.
 71031	Dragon God Support	The vitality, strength, intelligence and dexterity of your character will temporarily quintuple.
-71032	Dragon Scroll	?Increases the?chance to?improve the?subject by 10% i the?object?is not?destroyed?when the?upgrade?fails. In?case of?failure, the?quality of the?object?is?reduced by 1?level.
+71032	Dragon Scroll	 Increases the chance to improve the subject by 10% i the object is not destroyed when the upgrade fails. In case of failure, the quality of the object is reduced by 1 level.
 71033	Emotion Mask	You can let you feelings run free with this mask.
-71034	Potion of Attack +15	Zwi?ksza twoj? Szybko?? Ataku o 15% na okres 30 minut. Efekt utrzymuje si? po ?mierci.
+71034	Potion of Attack +15	Zwieksza twoja Szybkosc Ataku o 15% na okres 30 minut. Efekt utrzymuje sie po smierci.
 71035	Researcher's Elixir	Improves the quality of the research objects which you have collected, thereby increasing the likelihood that they will be accepted.
 71036	Scroll - Chief Orc	Will summon an Orc Chieftain next to your Character. Beware! It is a Boss Monster!
 71037	Scroll - Leader	Will summon a Dark Leader next to your character. Beware! It is a Boss Monster!
@@ -2126,8 +2126,8 @@
 71041	Scroll - Nine Tails	Will summon a Nine tail next to your Character. Beware! It is a Boss Monster!
 71042	Scroll - Demon King	Will summon a Proud Demon King next to your character. Beware! It is a Boss Monster!
 71043	Scroll - Tiger Ghost	Makes a yellow tiger ghost appear next to your character. Be careful, it's a boss!
-71044	Critical Strike	Podnosi szans? na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.
-71045	Piercing Strike	Podnosi szans? na zadanie przeszywaj?cego uderzenia podczas walki o 20% przez 10 minut.
+71044	Critical Strike	Podnosi szanse na zadanie krytycznego uderzenia podczas walki o 20% przez 10 minut.
+71045	Piercing Strike	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
 71047	Spirit Stone Tincture	Removes a Spirit Stone from one of your items.
 71048	Modification Charm	This charm can change the gender of your character.
 71049	Silk Bundle	With this bundle you can open a private shop for 10 days free of charge.
@@ -2149,12 +2149,12 @@
 71066	Stone of Amethyst Lode	Creates quartz crystal lode next to your character.
 71067	Stone of Heaven's Ode	Creates a tears of heaven lode next to your character.
 71068	Feather of Lovers	When it is equipped, a couple's love points will increase twice as fast.
-71069	Earrings of Harmony	Zwi?kszaj? szans? ma??e?stwa na zadanie Krytycznego i Przeszywaj?cego Uderzenia maksymalnie o 5% na 3 godziny, gdy s? noszone przez jednego z partnerów. Efekt przedmiotu zale?y od procentu Punktów Mi?o?ci. Je?li para posiada np. 50% Punktów Mi?o?ci, to maksymalny efekt zmniejsza si? o po?ow?.
-71070	Love Bracelet	?It?increases the?number of?points of the?Marriage?Experience for 3?hours up to 20%?when?worn by one of the?partners. The?effect of the?subject?depends on the?percentage of Love?Points.?If the?couple?has, for?example, 50% Love?Points, the?maximum?effect?is?reduced by?half.
-71071	Earrings of Love	?It?increases the?chance of?marriage to be hit?critically for 3?hours by a?maximum of 8%?when?worn by one of the?partners. The?effect of the?object?depends on the?percentage of Love?Points.?If the?couple?has, for?example, 50% Love?Points, the?maximum?effect?is?reduced by?half.
-71072	Harmony Bracelet	?It?increases the?value of the?magic?attack on?marriage for 3?hours by a?maximum of 10%?when?worn by one of the?partners. The?effect of the?object?depends on the?percentage of Love?Points.?If the?couple?has, for?example, 50% Love?Points, the?maximum?effect?is halved.
-71073	Necklace of Love	?It?increases the?value of the?attack of?marriage for 3?hours by a?maximum of 30?when?worn by one of the?partners. The?effect of the?object?depends on the?percentage of Love?Points.?If the?couple?has, for?example, 50% Love?Points, the?maximum?effect?is halved.
-71074	Necklace of Harmony	?Increases the?defense of?marriage for 3?hours up to 30?when?worn by one of the?partners. The?effect of the?subject?depends on the?percentage of Love?Points.?If the?couple?has 50% Love?Points,?then the?maximum?effect?is?reduced by?half.
+71069	Earrings of Harmony	Zwiekszaja szanse malzenstwa na zadanie Krytycznego i Przeszywajacego Uderzenia maksymalnie o 5% na 3 godziny, gdy sa noszone przez jednego z partnerów. Efekt przedmiotu zalezy od procentu Punktów Milosci. Jesli para posiada np. 50% Punktów Milosci, to maksymalny efekt zmniejsza sie o polowe.
+71070	Love Bracelet	 It increases the number of points of the Marriage Experience for 3 hours up to 20% when worn by one of the partners. The effect of the subject depends on the percentage of Love Points. If the couple has, for example, 50% Love Points, the maximum effect is reduced by half.
+71071	Earrings of Love	 It increases the chance of marriage to be hit critically for 3 hours by a maximum of 8% when worn by one of the partners. The effect of the object depends on the percentage of Love Points. If the couple has, for example, 50% Love Points, the maximum effect is reduced by half.
+71072	Harmony Bracelet	 It increases the value of the magic attack on marriage for 3 hours by a maximum of 10% when worn by one of the partners. The effect of the object depends on the percentage of Love Points. If the couple has, for example, 50% Love Points, the maximum effect is halved.
+71073	Necklace of Love	 It increases the value of the attack of marriage for 3 hours by a maximum of 30 when worn by one of the partners. The effect of the object depends on the percentage of Love Points. If the couple has, for example, 50% Love Points, the maximum effect is halved.
+71074	Necklace of Harmony	 Increases the defense of marriage for 3 hours up to 30 when worn by one of the partners. The effect of the subject depends on the percentage of Love Points. If the couple has 50% Love Points, then the maximum effect is reduced by half.
 71075	Hair Dye (White)	Dyes hair white.
 71076	Hair Dye (Blonde)	Dyes hair blonde.
 71077	Hari Dye (Red)	Dyes hair red.
@@ -2165,9 +2165,9 @@
 71082	Metin Stone(H)	A large Metin stone will be dropped near your character.
 71083	Stone Handbook	Removes all broken stones from an item. With that you will get another chance to improve your weapon or armour.
 71084	Enchant Item	Removes the bonuses from one of your items and adds new ones.
-71284	The?Enchantment of?Subject	?Removes all?bonuses from your one?item,?then?adds new?random?bonuses. The?amount of?bonuses?does not?change.
+71284	The Enchantment of Subject	 Removes all bonuses from your one item, then adds new random bonuses. The amount of bonuses does not change.
 71085	Reinforce Item	If you're lucky it will add a new bonus onto one of your items. (up to a max. of 4 bonuses)
-71285	?Strengthening the?subject?matter	?With a?little?luck, he?adds a new bonus to one of your?items. (max. 4?bonuses)
+71285	 Strengthening the subject matter	 With a little luck, he adds a new bonus to one of your items. (max. 4 bonuses)
 71088	Mission Book (Easy)	The book which is bound in brown leather contains a mission which can also be solved by greenhorn fighters.
 71089	Mission Book (Normal)	The book which is bound in brown leather contains a mission which can only be solved by those who are already experienced in fighting.
 71090	Mission Book (Hard)	The book which is bound in brown leather contains a mission which can only be solved by really experienced fighters.
@@ -2175,7 +2175,7 @@
 71092	Polymorph Book	Successfully studying this book increases your transformation skills. It disappears after you have read it.
 71093	Polymorph Marble	You can use this marble to transform into a monster.
 71094	Concentrated Reading	Increases the chance of improving your talent when reading the next book (or Soul Stone) by 2.5 times.
-71294	The?Board of the Hermit	?It?increases the?chance of?successful?learning?skills in the?next?book by?multiplier 2.5.
+71294	The Board of the Hermit	 It increases the chance of successful learning skills in the next book by multiplier 2.5.
 71095	Passage Ticket	If you give this ticket to the guard, you will be allowed to enter a new floor of the Spider Dungeon as well as the Red Dragon Fortress.
 71096	Passage Tablet	This medal allows you to pass through a gate.
 71099	Ring of Successor	Allows the leader of a guild to set up a successor.
@@ -2189,7 +2189,7 @@
 71107	Fruit of Life	Increases rank points by 2000 (cooldown time: 8 hours).
 71108	Pomegranate Juice	A potion that instantly regenerates your HP by 800 points. This item is tradeable.
 71109	Scroll of Correction	This scroll allows you to remove the last successfully added Spirit Stone from an item.
-72109	?Reinforced?Correction?Scroll	This?scroll?allows the?indicated?Soul Stone to be?removed from the?object. The?Soul Stone +5?is?removed on?extraction.
+72109	 Reinforced Correction Scroll	This scroll allows the indicated Soul Stone to be removed from the object. The Soul Stone +5 is removed on extraction.
 71110	Horse Sugar	This piece of sugar allows you to give your mount a name. It also increases is defence value by 20.
 71113	Glass of Insight	Allows you to show another player items from your inventory. The glass breaks in the process.
 71114	Wild Boar Seal (yellow)	This seal's magic calls upon a mighty animal spirit that will quickly carry you to the place of your choice.
@@ -2225,10 +2225,10 @@
 71128	Battle Lion Seal	Taming evil animal spirits takes a lot of magical skill. However, the result is very impressive.
 71129	Dragon Claw	The look of this terrifying claw brings back memories...
 71130	Passage Ticket	If you give this ticket to the guard, you will be allowed to enter a new floor of the Spider Dungeon as well as the Red Dragon Fortress. This item is tradeable.
-71131	The Black?Horse?seal	?Seal for the?Noble Black?Horse.
-71132	The Black?Horse?seal	?Seal for the?Noble Black?Horse.
-71133	The Black?Horse?seal	?Seal for the?Noble Black?Horse.
-71134	The Black?Horse?seal	?Seal for the?Noble Black?Horse.
+71131	The Black Horse seal	 Seal for the Noble Black Horse.
+71132	The Black Horse seal	 Seal for the Noble Black Horse.
+71133	The Black Horse seal	 Seal for the Noble Black Horse.
+71134	The Black Horse seal	 Seal for the Noble Black Horse.
 71135	Crescent Moon Ring	A ring with an artistically finished engraving in the style of a crescent moon.
 71136	Lolly	A lolly made of secret ingredients which provides experience and strength for battle.
 71137	Royal Tiger Seal (blue)	The magic of the seal summons your mount, the majestic Royal Tiger (blue).
@@ -2237,22 +2237,22 @@
 71140	Royal Tiger Seal (green)	The magic of the seal summons your mount, the majestic Royal Tiger (green).
 71141	Royal Tiger Seal (grey)	The magic of the seal summons your mount, the majestic Royal Tiger (grey).
 71142	Royal Tiger Seal (white)	The magic of the seal summons your mount, the majestic Royal Tiger (white).
-71143	Ring of Joy	The?precious?ring?adorned with jade and?turquoise?has the?following?bonuses: +50%?experience?points +20% s?attack?speed +20% s?spell?speed +30% s?maximum PE + 100%
+71143	Ring of Joy	The precious ring adorned with jade and turquoise has the following bonuses: +50% experience points +20% s attack speed +20% s spell speed +30% s maximum PE + 100%
 71144	Christmas Chest	A lovingly packed Christmas gift that contains a festive surprise.
 71145	Amulet of Eternal Love	A silver heart-shaped amulet, decorated with magic gemstones.
 71146	Cupid's Chest (pink)	Heart-shaped chest with 10 surprises inside. Can be opened every 30 mins.
 71147	Cupid's Chest (blue)	Heart-shaped chest with 10 surprises inside. Can be opened every 30 mins.
-71148	Ring of Will Power	You get +30%?PD, +20% s?defenses in the?fight?against?warriors, +20% s?Defence?assessments in the?fight?against?ninjas, +20% s?defenses in the?fight?against the?Lycans, +30% sThe?maximum?number of?animals?is:
-71149	Ring of Deadly Power	You get +30%?PD, +20% s?Defence?assessments in the?fight?against?surami, +20% s?Defense?assessments in the?fight?against?shamans, +20% s?defenses in the?fight?against the?Lycans, +30% sThe?maximum?number of?animals?is:
+71148	Ring of Will Power	You get +30% PD, +20% s defenses in the fight against warriors, +20% s Defence assessments in the fight against ninjas, +20% s defenses in the fight against the Lycans, +30% sThe maximum number of animals is:
+71149	Ring of Deadly Power	You get +30% PD, +20% s Defence assessments in the fight against surami, +20% s Defense assessments in the fight against shamans, +20% s defenses in the fight against the Lycans, +30% sThe maximum number of animals is:
 71150	Magic Egg	The artfully decorated oval chest contains more than just an Easter surprise, it reveals its treasures little by little.	Wydarzenie Wielkanocne.
 71151	Green Magic	Removes the bonuses from one of your items and adds new ones. Can only be used on weapons and armour up to level 40. Item from the level chest, not tradeable.
 71152	Green Strength	With a little luck, this will add a new bonus to one of your items (max. 4 bonuses). Can only be used on weapons and armour up to level 40. Item from the level chest, not tradeable.
 71153	Potion of Wisdom	This potion allows you to gather 100% more experience in one hour of game time. Not tradeable.
-71154	The Mexture of the Dawn (3h)	?With this?mixer, you?will?have 80%?more?experience in 3?hours.
-71155	The?Mystery of?Wisdom (3h)	?With this?mixer?within 3?hours of the?game you?will?gain 100%?more?experience.?Not?commercially?viable.
-71156	?Spirit?potion (3h)	?With this?mixer,?within 3?hours of the?game, you?will?gain 150%?more?experience.?Not?commercially?viable.
-71157	Crystal Cup	The?crystal?cup?will?allow you to?present?ice?cream in a?creative?way.?It?allows you to?extend the Holiday?Ring for an?additional 1?day.	Wydarzenie Wakacyjne
-71158	Hero's Medal	?Gives +50%?PD, +30 % o?Compare, +20 % s?attack?speed, +20 % s?spells?speed, +10 % PE and +10 % PE.
+71154	The Mexture of the Dawn (3h)	 With this mixer, you will have 80% more experience in 3 hours.
+71155	The Mystery of Wisdom (3h)	 With this mixer within 3 hours of the game you will gain 100% more experience. Not commercially viable.
+71156	 Spirit potion (3h)	 With this mixer, within 3 hours of the game, you will gain 150% more experience. Not commercially viable.
+71157	Crystal Cup	The crystal cup will allow you to present ice cream in a creative way. It allows you to extend the Holiday Ring for an additional 1 day.	Wydarzenie Wakacyjne
+71158	Hero's Medal	 Gives +50% PD, +30 % o Compare, +20 % s attack speed, +20 % s spells speed, +10 % PE and +10 % PE.
 71159	Milon's Chest	A chest for true heroes. Contains a random item as pay for your triumph.
 71160	Athena's Chest	A chest for true heroines. Contains a random item as pay for your triumph.
 71161	Equus Porphyreus	Seal for one of the beautiful and extremely rare purple horses.
@@ -2265,11 +2265,11 @@
 71175	Passage Ticket	You may enter the Red Dragon Fortress when you present this Passage Ticket to the responsible guard.
 71176	Black Panther	This seal summons your mysterious Black Panther.
 71177	Leopard Seal	This seal summons your valiant Leopard.
-71178	?Moon?Encyclopedia(m)	?Package?containing 10?randomly?selected?books with?skill?instructions for the Licans.
-71179	?Moon?Encyclopedia(d)	A?package?containing 25?randomly?selected?books with?skill?instructions for the Licans.
-72001	Experience Ring	Zwi?ksza otrzymywane Punkty Do?wiadczenia o 50% przez 1 godzin?.
-72002	Experience Ring	?Increases the?Experience?Points?received by 50% per 30?minutes.
-72003	Experience Ring	?Increases the?Experience?Points?received by 50% per 2?hours.
+71178	 Moon Encyclopedia(m)	 Package containing 10 randomly selected books with skill instructions for the Licans.
+71179	 Moon Encyclopedia(d)	A package containing 25 randomly selected books with skill instructions for the Licans.
+72001	Experience Ring	Zwieksza otrzymywane Punkty Doswiadczenia o 50% przez 1 godzine.
+72002	Experience Ring	 Increases the Experience Points received by 50% per 30 minutes.
+72003	Experience Ring	 Increases the Experience Points received by 50% per 2 hours.
 72004	Thief's Gloves	Doubles your chance of looting items for 10 hours.
 72005	Thief's Gloves	Doubles your chance of looting items for 30 minutes.
 72006	Thief's Gloves	Doubles your chance of looting items for 3 hours.
@@ -2291,30 +2291,30 @@
 72022	Lucky Gold Coin	Doubles your chance of capturing Yang for 10 hours.
 72023	Lucky Gold Coin	Doubles your chance of capturing Yang for 30 minutes.
 72024	Lucky Gold Coin	Doubles your chance of capturing Yang for 3 hours.
-72025	Critical Strike	?Chance of a?breakthrough of +10%
-72026	Critical Strike	?Chance of a?breakthrough of +10%
-72027	Critical Strike	?Chance of a?breakthrough of +10%
+72025	Critical Strike	 Chance of a breakthrough of +10%
+72026	Critical Strike	 Chance of a breakthrough of +10%
+72027	Critical Strike	 Chance of a breakthrough of +10%
 72028	Emotion Mask	You can let your emotions run free for 7 days.
 72029	Emotion Mask	You can let your emotions run free for 15 days.
 72030	Emotion Mask	You can let your emotions run free for 30 days.
-72031	Dragon God Attack	?Increases the?damage by 12% dat 15% gYou're?attacking.
-72032	Dragon God Attack	?Increases the?damage by 12% dat 15% gYou're?attacking.
-72033	Dragon God Attack	?Increases the?damage by 12% dat 15% gYou're?attacking.
-72034	Dragon God Defence	?Reduces?injuries by?12% ~ 15% gYou're?defending?yourself.
-72035	Dragon God Defence	?Reduces?injuries by?12% ~ 15% gYou're?defending?yourself.
-72036	Dragon God Defence	?Reduces?injuries by?12% ~ 15% gYou're?defending?yourself.
-72037	Dragon God Life	Zwi?ksza ilo?? Punktów ?ycia o 20% na 30 minut.
-72038	Dragon God Life	Zwi?ksza ilo?? Punktów ?ycia o 20% na 30 minut.
-72039	Dragon God Life	Zwi?ksza ilo?? Punktów ?ycia o 20% na 30 minut.
-72040	Dragon God Intelligence	?Increases the?number of?Energy?Points by 20%.?It?works for 30?minutes.
-72041	Dragon God Intelligence	?Increases the?number of?Energy?Points by 20%.?It?works for 30?minutes.
-72042	Dragon God Intelligence	?Increases the?number of?Energy?Points by 20%.?It?works for 30?minutes.
+72031	Dragon God Attack	 Increases the damage by 12% dat 15% gYou're attacking.
+72032	Dragon God Attack	 Increases the damage by 12% dat 15% gYou're attacking.
+72033	Dragon God Attack	 Increases the damage by 12% dat 15% gYou're attacking.
+72034	Dragon God Defence	 Reduces injuries by 12% ~ 15% gYou're defending yourself.
+72035	Dragon God Defence	 Reduces injuries by 12% ~ 15% gYou're defending yourself.
+72036	Dragon God Defence	 Reduces injuries by 12% ~ 15% gYou're defending yourself.
+72037	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na 30 minut.
+72038	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na 30 minut.
+72039	Dragon God Life	Zwieksza ilosc Punktów Zycia o 20% na 30 minut.
+72040	Dragon God Intelligence	 Increases the number of Energy Points by 20%. It works for 30 minutes.
+72041	Dragon God Intelligence	 Increases the number of Energy Points by 20%. It works for 30 minutes.
+72042	Dragon God Intelligence	 Increases the number of Energy Points by 20%. It works for 30 minutes.
 72043	Book of the Leader	When the group leader is equipped with it, it increases the experience points of group members and the leader by 30%.
 72044	Book of the Leader	When the group leader is equipped with it, it increases the experience points of group members and the leader by 30%.
 72045	Book of the Leader	When the party leader is equipped with it, it increases the experience point of group members and the leader by 30%.
-72046	Critical Chance	Podnosi szans? na zadanie przeszywaj?cego uderzenia podczas walki o 20% przez 10 minut.
-72047	Criticial Chance	Podnosi szans? na zadanie przeszywaj?cego uderzenia podczas walki o 20% przez 10 minut.
-72048	Critical Chance	Podnosi szans? na zadanie przeszywaj?cego uderzenia podczas walki o 20% przez 10 minut.
+72046	Critical Chance	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
+72047	Criticial Chance	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
+72048	Critical Chance	Podnosi szanse na zadanie przeszywajacego uderzenia podczas walki o 20% przez 10 minut.
 72301	Blessing Scroll	Reduces the risk of destroying an Item if the upgrade fails. The cost of this save is that the quality is reduced by 1 point.
 72302		
 72303		
@@ -2329,14 +2329,14 @@
 72312		
 72313		
 72314		
-72501	Experience Ring (iCafe)	?Increases the?Experience?points by 20% dla iCafe?members.
+72501	Experience Ring (iCafe)	 Increases the Experience points by 20% dla iCafe members.
 72502	Thief's Glove (iCafe)	Chance of items being dropped increases by 1.5 times in Membership iCafe.
 72701	Wind Shoes	Increases your movement speed by 30 when equipped.
-72702	Wind?Shoes	?When you?use?them, the?speed of your?character's?movement?is?increased by 30. Time?passes?even?when you're?logged?out.
+72702	Wind Shoes	 When you use them, the speed of your character's movement is increased by 30. Time passes even when you're logged out.
 72703	Tiger Bone Earring	Your attack value will be increased by 200 points for 2 hours (time only counts down while the item is being worn). The item is not tradeable.
 72704	Dragon Bone Earring	Your defence value will be increased by 200 points for 2 hours (time only counts down while the item is being worn). The item is not tradeable.
-72705	Tiger Bone Bracelet	Obra?enia twoich umiej?tno?ci wzrastaj? na 2 godziny o 15% (czas up?ywa, tylko gdy przedmiot jest za?o?ony). Przedmiot ten jest niezdatny do handlu.
-72706	Dragon Bone Bracelet	Your?defense?against?skills?increases for 2?hours by 15% (time?expires?only?when the?object?is?established). This?object?is?unfit for?trade.
+72705	Tiger Bone Bracelet	Obrazenia twoich umiejetnosci wzrastaja na 2 godziny o 15% (czas uplywa, tylko gdy przedmiot jest zalozony). Przedmiot ten jest niezdatny do handlu.
+72706	Dragon Bone Bracelet	Your defense against skills increases for 2 hours by 15% (time expires only when the object is established). This object is unfit for trade.
 72723	Sun Elixir (S)	Automatically refills your HP. Contains 1,000,000 HP.
 72724	Sun Elixir (M)	Automatically refills your HP. Contains 3,000,000 HP.
 72725	Sun Elixir (L)	Automatically refills your HP. Contains 7,000,000 HP.
@@ -2444,7 +2444,7 @@
 74509	Long Plait (White)	A plaited old fashioned hairstyle that was symbolic of the rich
 74510	Long Plait (Blue)	A plaited old fashioned hairstyle that was symbolic of the rich
 74511	Long Plait (Black)	A plaited old fashioned hairstyle that was symbolic of the rich
-74512	Long Plait (Brown)	Old-fashioned?hairstyle with?characteristic?braid (up to +20% oThe?clashes?against Shamans).
+74512	Long Plait (Brown)	Old-fashioned hairstyle with characteristic braid (up to +20% oThe clashes against Shamans).
 74513	Sura Afro (Male)	Gives a male Sura an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 74514	Sura Afro (Male)	Gives a male Sura an SP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 74515	Sura Samurai Helmet (M)	Gives a male Sura an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
@@ -2453,45 +2453,45 @@
 74518	Sura Keffiyeh (M)	A headdress for male Suras (duration: 7 days).
 74519	Sura Turban (M)	A headdress made from the best quality material for male Suras (duration: 7 days).
 74520	Jack O' Sura (m)	A mask for the Sura in the shape of a pumpkin. Attributes and duration are set at random. It replaces any existing hairstyles.
-74521	Fashionable?Haircut (spiny)	?Hairstyle to?give you a?distinctive?look
-74522	?Chest	A?neat?hairstyle?made with a?hair?scarf.
-74523	Long?Hair (blond)	?Beautiful?blonde?hairstyle with?impressive?volume.
-74524	Fashionable?Haircut (gold)	Gold-brown?hair?tied with a?fashionable band.
-74525	?Chest (black)	A?hairstyle with a band on?it.
-74526	Long?Hair (rubber)	Great?ruby?hair.
-74527	Pony (red)	Long?hair?tied in a?ponytail.
-74528	?Hair to the?shoulder (water)	A?subtle?hairstyle with a blue band.
-74529	?Short (brown)?hair	?Practical?hairstyle that?gives a?dangerous?look.
-74530	Pony (red)	Red?long?hair?tied in?ponytail - popular?hairstyle?among?women.
-74531	?Hair to the Arm (black)	Brave and a?little?extravagant.
-74532	?Hair?Short (silver)	?Practical?short?hairstyle?emanating with a?sinister aura.
-74533	?Sports?Hairstyle (black)	?Short?military?hairstyle.
-74534	Charisma?Hair (blond)	?Hairstyle?highlighting?individual?style.
-74535	Long Pony (pink)	A?pony in the?old?style,?which?once was a symbol of?prosperity.
-74536	Sporty?Haircut (viol.)	Extravagant?short?hairstyle.
-74537	Charisma?Hair (blond)	Charismatic?hairstyle with?long?hair.
-74538	Long Warkoch (king.)	A?pony in the?old?style,?which?once was a symbol of?prosperity.
-74539	The?elegant?Haircut.	A?fancy?hairstyle with a?brushed?hair?back.
-74540	?Hair?Half Long (dark)	A?fancy?shaman?hairstyle.
-74541	Old?Haircut (white)	Long?hair?combed in?traditional?style.
-74542	?Elegant?Haircut (Czer.)	?Hair?clips at the?top with a?butterfly-shaped?pin.
-74543	?Hair?Half Long (white)	A?fancy?hairstyle with?straight?hair.
-74544	Old?Haircut (black)	A?woman's?hairstyle with?long?shading?hair.
-74545	The?Plem?Currups.	The lanyards?adorned with red?wooden?pearls that?symbolize the?tribe's?membership.
-74546	?Plem?Curly. (yellow)	The?braids?adorned with?yellow?wooden?pearls,?which?symbolize the?tribe's?membership.
-74547	The?Plem?growls. (heaven.)	The?braids?adorned with blue?wooden?pearls that?symbolize the?tribe's?membership.
-74548	The?Plem?growls.	The?braids?adorned with?purple?wooden?pearls that?symbolize the?tribe's?membership.
-74549	?Plem?Curly. (green)	The?braids?adorned with?green?wooden?pearls that?symbolize the?tribe's?membership.
-74550	?Head (gold)	?Head?protection with?traditional?hair?ornaments
-74551	Front (black)	?Head?protection with?traditional?hair?ornaments
-74552	The front (red.)	?Head?protection with?traditional?hair?ornaments
-74553	The front (heaven)	?Head?protection with?traditional?hair?ornaments
-74554	The front (white)	?Head?protection with?traditional?hair?ornaments
-74555	?Guard on?Head (Gold)	?Head?protection with?solid?temple?protection and?traditional?hair?ornament
-74556	?Protected to?head (black)	?Head?protection with?solid?temple?protection and?traditional?hair?ornament
-74557	The chronograph?is on the?head (Red.)	?Head?protection with?solid?temple?protection and?traditional?hair?ornament
-74558	The?guard on the?head (heaven.)	?Head?protection with?solid?temple?protection and?traditional?hair?ornament
-74559	?Protected to the?Head (green).	?Head?protection with?solid?temple?protection and?traditional?hair?ornament
+74521	Fashionable Haircut (spiny)	 Hairstyle to give you a distinctive look
+74522	 Chest	A neat hairstyle made with a hair scarf.
+74523	Long Hair (blond)	 Beautiful blonde hairstyle with impressive volume.
+74524	Fashionable Haircut (gold)	Gold-brown hair tied with a fashionable band.
+74525	 Chest (black)	A hairstyle with a band on it.
+74526	Long Hair (rubber)	Great ruby hair.
+74527	Pony (red)	Long hair tied in a ponytail.
+74528	 Hair to the shoulder (water)	A subtle hairstyle with a blue band.
+74529	 Short (brown) hair	 Practical hairstyle that gives a dangerous look.
+74530	Pony (red)	Red long hair tied in ponytail - popular hairstyle among women.
+74531	 Hair to the Arm (black)	Brave and a little extravagant.
+74532	 Hair Short (silver)	 Practical short hairstyle emanating with a sinister aura.
+74533	 Sports Hairstyle (black)	 Short military hairstyle.
+74534	Charisma Hair (blond)	 Hairstyle highlighting individual style.
+74535	Long Pony (pink)	A pony in the old style, which once was a symbol of prosperity.
+74536	Sporty Haircut (viol.)	Extravagant short hairstyle.
+74537	Charisma Hair (blond)	Charismatic hairstyle with long hair.
+74538	Long Warkoch (king.)	A pony in the old style, which once was a symbol of prosperity.
+74539	The elegant Haircut.	A fancy hairstyle with a brushed hair back.
+74540	 Hair Half Long (dark)	A fancy shaman hairstyle.
+74541	Old Haircut (white)	Long hair combed in traditional style.
+74542	 Elegant Haircut (Czer.)	 Hair clips at the top with a butterfly-shaped pin.
+74543	 Hair Half Long (white)	A fancy hairstyle with straight hair.
+74544	Old Haircut (black)	A woman's hairstyle with long shading hair.
+74545	The Plem Currups.	The lanyards adorned with red wooden pearls that symbolize the tribe's membership.
+74546	 Plem Curly. (yellow)	The braids adorned with yellow wooden pearls, which symbolize the tribe's membership.
+74547	The Plem growls. (heaven.)	The braids adorned with blue wooden pearls that symbolize the tribe's membership.
+74548	The Plem growls.	The braids adorned with purple wooden pearls that symbolize the tribe's membership.
+74549	 Plem Curly. (green)	The braids adorned with green wooden pearls that symbolize the tribe's membership.
+74550	 Head (gold)	 Head protection with traditional hair ornaments
+74551	Front (black)	 Head protection with traditional hair ornaments
+74552	The front (red.)	 Head protection with traditional hair ornaments
+74553	The front (heaven)	 Head protection with traditional hair ornaments
+74554	The front (white)	 Head protection with traditional hair ornaments
+74555	 Guard on Head (Gold)	 Head protection with solid temple protection and traditional hair ornament
+74556	 Protected to head (black)	 Head protection with solid temple protection and traditional hair ornament
+74557	The chronograph is on the head (Red.)	 Head protection with solid temple protection and traditional hair ornament
+74558	The guard on the head (heaven.)	 Head protection with solid temple protection and traditional hair ornament
+74559	 Protected to the Head (green).	 Head protection with solid temple protection and traditional hair ornament
 74751	Elegant Hairstyle(Brown)	An elegant, hairstyle pinned up with a butterfly hairpin
 74752	Elegant Hairstyle(Black)	An elegant, hairstyle pinned up with a butterfly hairpin
 74753	Elegant Hairstyle (Blue)	An elegant, hairstyle pinned up with a butterfly hairpin
@@ -2512,18 +2512,18 @@
 74768	Shaman Desert Scarf (F)	A desert scarf for female Shamans made from a precious material (duration: 7 days).
 74769	Shaman Turban (F)	A turban made from a very valuable material for female Shamans (duration: 7 days).
 74770	Jack O' Shaman (f)	A mask for female shamans in the shape of a pumpkin. Attributes and duration are set at random. It replaces any existing hairstyles.
-73051	Fashionable?Haircut (red)	Fashionable red?hairstyle with a?beautiful?ribbon.?Permanently?changes your?character’s?hairstyle.
-73052	Fashionable?Hairstyle (clear)	Fashionable?bright?hairstyle with a?beautiful?ribbon.?Permanently?changes your?character’s?hairstyle.
-73053	Fashionable?Haircut (heaven.)	Fashionable blue?hairstyle with a?beautiful?ribbon.?Permanently?changes your?character’s?hairstyle.
-73054	Fashionable?Hairstyle (brown)	Fashionable?brown?hairstyle with a?beautiful?ribbon.?Permanently?changes your?character’s?hairstyle.
-73055	?Headbands (brown)	A?measured?hairstyle with a?headband.?Permanently?changes your?character’s?hairstyle.
-73056	Blond	A?measured?hairstyle with a?headband.?Permanently?changes your?character’s?hairstyle.
-73057	Bandage (heaven)	A?measured?hairstyle with a?headband.?Permanently?changes your?character’s?hairstyle.
-73058	Bandage (green)	A?measured?hairstyle with a?headband.?Permanently?changes your?character’s?hairstyle.
-73059	?Hair (switch.)	?Wonderful?black?hair.?Permanently?changes your?character’s?hairstyle.
-73060	?Hair (Red.)	?Wonderful red?hair.?Permanently?changes your?character’s?hairstyle.
-73061	?Hair (brown)	?Wonderful?brown?hair.?Permanently?changes your?character’s?hairstyle.
-73062	?Hair (green)	?Wonderful?green?hair.?Permanently?changes your?character’s?hairstyle.
+73051	Fashionable Haircut (red)	Fashionable red hairstyle with a beautiful ribbon. Permanently changes your character’s hairstyle.
+73052	Fashionable Hairstyle (clear)	Fashionable bright hairstyle with a beautiful ribbon. Permanently changes your character’s hairstyle.
+73053	Fashionable Haircut (heaven.)	Fashionable blue hairstyle with a beautiful ribbon. Permanently changes your character’s hairstyle.
+73054	Fashionable Hairstyle (brown)	Fashionable brown hairstyle with a beautiful ribbon. Permanently changes your character’s hairstyle.
+73055	 Headbands (brown)	A measured hairstyle with a headband. Permanently changes your character’s hairstyle.
+73056	Blond	A measured hairstyle with a headband. Permanently changes your character’s hairstyle.
+73057	Bandage (heaven)	A measured hairstyle with a headband. Permanently changes your character’s hairstyle.
+73058	Bandage (green)	A measured hairstyle with a headband. Permanently changes your character’s hairstyle.
+73059	 Hair (switch.)	 Wonderful black hair. Permanently changes your character’s hairstyle.
+73060	 Hair (Red.)	 Wonderful red hair. Permanently changes your character’s hairstyle.
+73061	 Hair (brown)	 Wonderful brown hair. Permanently changes your character’s hairstyle.
+73062	 Hair (green)	 Wonderful green hair. Permanently changes your character’s hairstyle.
 75013	Warrior Afro (Female)	Gives a female Warrior an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75014	Warrior Afro (Female)	Gives a female Warrior an SP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75015	Warrior Flower Hat (F)	Gives a female Warrior an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
@@ -2532,18 +2532,18 @@
 75018	Warrior Desert Scarf (F)	A desert scarf for female warriors from a precious material (duration: 7 days).
 75019	Warrior Turban (F)	A headdress made from the best quality material for female Warriors (duration: 7 days).
 75020	Jack O' Warrior (f)	A mask for female warriors in the shape of a pumpkin. Attributes and duration are set at random. It replaces any existing hairstyles.
-73301	Pony (brown)	?Hairstyle with?long?ponytail.?Permanently?changes your?character’s?hairstyle.
-73302	Pony (green)	?Hairstyle with?long?ponytail.?Permanently?changes your?character’s?hairstyle.
-73303	Pony (heaven.)	?Hairstyle with?long?ponytail.?Permanently?changes your?character’s?hairstyle.
-73304	Pony (clear)	?Hairstyle with?long?ponytail.?Permanently?changes your?character’s?hairstyle.
-73305	Chusta (Red.)	A?neat?hairstyle with a?white?hairband.?Permanently?changes your?hairstyle.
-73306	?Hush (brown)	A?neat?hairstyle with a?green?hairband.?Permanently?changes your?hairstyle.
-73307	?Hush (clear)	A?neat?hairstyle with a?bright?hairband.?Permanently?changes your?character’s?hairstyle.
-73308	Chusta (fiol.)	A?neat?hairstyle with a red?hairband.?Permanently?changes your?character’s?hairstyle.
-73309	?Hair?Hair?Hair?Hair (Red.)	?Hairstyle?giving you a?dark?look.?Permanently?changes your?character’s?hairstyle.
-73310	?Hair?Hair?Hair?Hair (heaven)	?Hairstyle?giving you a?dark?look.?Permanently?changes your?character’s?hairstyle.
-73311	?Hair?Hair?Hair?Hair?Hair (shrink.)	?Hairstyle?giving you a?dark?look.?Permanently?changes your?character’s?hairstyle.
-73312	?Hair?Hair?Hair?Hair?Hair (blond)	?Hairstyle?giving you a?dark?look.?Permanently?changes your?character’s?hairstyle.
+73301	Pony (brown)	 Hairstyle with long ponytail. Permanently changes your character’s hairstyle.
+73302	Pony (green)	 Hairstyle with long ponytail. Permanently changes your character’s hairstyle.
+73303	Pony (heaven.)	 Hairstyle with long ponytail. Permanently changes your character’s hairstyle.
+73304	Pony (clear)	 Hairstyle with long ponytail. Permanently changes your character’s hairstyle.
+73305	Chusta (Red.)	A neat hairstyle with a white hairband. Permanently changes your hairstyle.
+73306	 Hush (brown)	A neat hairstyle with a green hairband. Permanently changes your hairstyle.
+73307	 Hush (clear)	A neat hairstyle with a bright hairband. Permanently changes your character’s hairstyle.
+73308	Chusta (fiol.)	A neat hairstyle with a red hairband. Permanently changes your character’s hairstyle.
+73309	 Hair (Red.)	 Hairstyle giving you a dark look. Permanently changes your character’s hairstyle.
+73310	 Hair (heaven)	 Hairstyle giving you a dark look. Permanently changes your character’s hairstyle.
+73311	 Hair (shrink.)	 Hairstyle giving you a dark look. Permanently changes your character’s hairstyle.
+73312	 Hair (blond)	 Hairstyle giving you a dark look. Permanently changes your character’s hairstyle.
 75213	Ninja Afro (Male)	Gives a male Ninja an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75214	Ninja Afro (Male)	Gives a male Ninja an SP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75215	Ninja Samurai Helmet (M)	Gives a male Ninja an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
@@ -2552,18 +2552,18 @@
 75218	Ninja Keffiyeh (M)	A headdress for male Ninjas. Protects against desert storms (duration: 7 days).
 75219	Ninja Turban (M)	A headdress made from the best quality material for male Ninjas (duration: 7 days).
 75220	Jack O' Ninja (m)	A mask for ninjas in the shape of a pumpkin. Attributes and duration are set at random. It replaces any existing hairstyles.
-73601	Slit (clear)	Extravagant?hairstyle -?typical for?women?sura.?Permanently?changes your?character's?hairstyle.
-73602	?Tight (brown)	Extravagant?hairstyle -?typical for?women?sura.?Permanently?changes your?character's?hairstyle.
-73603	Slit (blond)	Extravagant?hairstyle -?typical for?women?sura.?Permanently?changes your?character's?hairstyle.
-73604	Slit (green)	Extravagant?hairstyle -?typical for?women?sura.?Permanently?changes your?character's?hairstyle.
-73605	Long?Hair (white)	Long,?pristine?white?hair in?extravagant?style.?Permanently?changes your?character’s?hairstyle.
-73606	Long?Hair (Red.)	Long, red?hair in?extravagant?style.?Permanently?changes your?character's?hairstyle.
-73607	Long?Hair (switch.)	Long,?ebony?hair in?extravagant?style.?Permanently?changes your?character's?hairstyle.
-73608	Long?Hair (fiol.)	Long,?purple?hair in?extravagant?style.?Permanently?changes your?character’s?hairstyle.
-73609	Long Pony (white)	?Hairstyle with?ponytail.?Permanently?changes your?character's?hairstyle.
-73610	Long Pony (heaven)	?Hairstyle with?ponytail.?Permanently?changes your?character's?hairstyle.
-73611	Long Pony (switch.)	?Hairstyle with?ponytail.?Permanently?changes your?character's?hairstyle.
-73612	Long Pony (brown)	?Hairstyle with?ponytail.?Permanently?changes your?character's?hairstyle.
+73601	Slit (clear)	Extravagant hairstyle - typical for women sura. Permanently changes your character's hairstyle.
+73602	 Tight (brown)	Extravagant hairstyle - typical for women sura. Permanently changes your character's hairstyle.
+73603	Slit (blond)	Extravagant hairstyle - typical for women sura. Permanently changes your character's hairstyle.
+73604	Slit (green)	Extravagant hairstyle - typical for women sura. Permanently changes your character's hairstyle.
+73605	Long Hair (white)	Long, pristine white hair in extravagant style. Permanently changes your character’s hairstyle.
+73606	Long Hair (Red.)	Long, red hair in extravagant style. Permanently changes your character's hairstyle.
+73607	Long Hair (switch.)	Long, ebony hair in extravagant style. Permanently changes your character's hairstyle.
+73608	Long Hair (fiol.)	Long, purple hair in extravagant style. Permanently changes your character’s hairstyle.
+73609	Long Pony (white)	 Hairstyle with ponytail. Permanently changes your character's hairstyle.
+73610	Long Pony (heaven)	 Hairstyle with ponytail. Permanently changes your character's hairstyle.
+73611	Long Pony (switch.)	 Hairstyle with ponytail. Permanently changes your character's hairstyle.
+73612	Long Pony (brown)	 Hairstyle with ponytail. Permanently changes your character's hairstyle.
 75413	Sura Afro (Female)	Gives a female Sura an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75414	Sura Afro (Female)	Gives a female Sura an SP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75415	Sura Flower Hat (F)	Gives a female Sura an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
@@ -2572,18 +2572,18 @@
 75418	Sura Desert Scarf (F)	A desert scarf for female Suras made from a precious material (duration: 7 days).
 75419	Sura Turban (F)	A headdress made from the best quality material for female Suras (duration: 7 days).
 75420	Jack O' Sura (f)	A mask for female Sura in the shape of a pumpkin. Attributes and duration are set at random. It replaces any existing hairstyles.
-73801	Fashionable Cut (brown)	Fashionably?cut?hair,?providing?shamans with the?ability to?express?their?disposition.?Permanently?changes your?character's?hairstyle.
-73802	Fashionable Cut (chart.)	Fashionably?cut?hair,?providing?shamans with the?ability to?express?their?disposition.?Permanently?changes your?character's?hairstyle.
-73803	Fashionable Cut (heaven)	Fashionably?cut?hair,?providing?shamans with the?ability to?express?their?disposition.?Permanently?changes your?character's?hairstyle.
-73804	Fashionable Cut (clear)	Fashionably?cut?hair?provides?shamans with the?opportunity to?express?their?disposition.?Permanently?changes your?character's?hairstyle.
-73805	Long?Hair (brown)	Long?brown?hair,?permanently?changing your?character's?hairstyle.
-73806	Long?Hair (black)	Long?black?hair,?permanently?changing your?character's?hairstyle.
-73807	Long?Hair (blond)	Long blond?hair,?permanently?changing your?character's?hairstyle.
-73808	Long?Hair (fiol.)	Long,?purple?hair.?Permanently?changes your?character’s?hairstyle.
-73809	Old?Haircut (brown)	?Once this?brown?tie?hairstyle was a?traditional?warrior?hairstyle.?It?permanently?changes your?character's?hairstyle.
-73810	Old?Hairstyle (clear)	?Once this?bright?tied?hairstyle was a?traditional?warrior?hairstyle.?It?permanently?changes your?character's?hairstyle.
-73811	Old?Haircut (fiol.)	?Once this?purple?tied?hairstyle was a?traditional?warrior?hairstyle.?It?permanently?changes your?character's?hairstyle.
-73812	Old?Haircut (Red.)	?Once this red?tied?hairstyle was a?traditional?warrior?hairstyle.?It?permanently?changes your?character's?hairstyle.
+73801	Fashionable Cut (brown)	Fashionably cut hair, providing shamans with the ability to express their disposition. Permanently changes your character's hairstyle.
+73802	Fashionable Cut (chart.)	Fashionably cut hair, providing shamans with the ability to express their disposition. Permanently changes your character's hairstyle.
+73803	Fashionable Cut (heaven)	Fashionably cut hair, providing shamans with the ability to express their disposition. Permanently changes your character's hairstyle.
+73804	Fashionable Cut (clear)	Fashionably cut hair provides shamans with the opportunity to express their disposition. Permanently changes your character's hairstyle.
+73805	Long Hair (brown)	Long brown hair, permanently changing your character's hairstyle.
+73806	Long Hair (black)	Long black hair, permanently changing your character's hairstyle.
+73807	Long Hair (blond)	Long blond hair, permanently changing your character's hairstyle.
+73808	Long Hair (fiol.)	Long, purple hair. Permanently changes your character’s hairstyle.
+73809	Old Haircut (brown)	 Once this brown tie hairstyle was a traditional warrior hairstyle. It permanently changes your character's hairstyle.
+73810	Old Hairstyle (clear)	 Once this bright tied hairstyle was a traditional warrior hairstyle. It permanently changes your character's hairstyle.
+73811	Old Haircut (fiol.)	 Once this purple tied hairstyle was a traditional warrior hairstyle. It permanently changes your character's hairstyle.
+73812	Old Haircut (Red.)	 Once this red tied hairstyle was a traditional warrior hairstyle. It permanently changes your character's hairstyle.
 75613	Shaman Afro (M)	Gives a male Shaman an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75614	Shaman Afro (M)	Gives a male Shaman an SP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
 75615	Shaman Samurai Helm (M)	Gives a male Shaman an HP bonus of 1%. Replaces existing hairstyle (duration: 7 days).
@@ -2601,7 +2601,7 @@
 76006	Compass for Metin Stones	The compass shows you the position and distance to the next Metin Stone. The brighter it glows, the closer you are. It can be activated 6 times. Not tradeable.
 76007	Bravery Cape	Ancient Warriors showed off their bravery by wearing a colourful cape with which they attracted the attention of monsters. Not tradeable.
 76008	Medal of the Dragon	Protects you from a loss of experience points at your next revival. Not tradeable.
-76009	Dragon Scroll	?Increases the?chance to?improve the?subject by 10% i the?object?is not?destroyed?when the?improvement?fails. In?case of?failure, the?quality of the?item?is?reduced by 1?level.?Not?commercially?viable.
+76009	Dragon Scroll	 Increases the chance to improve the subject by 10% i the object is not destroyed when the improvement fails. In case of failure, the quality of the item is reduced by 1 level. Not commercially viable.
 76010	Blood Stone	This stone is made from the blood of Bahar-Taraji and grants you entrance into the Grotto of Exile. Not tradeable.
 76011	Book of the Leader	Provided the leader of a group has this book on them, all their group members will receive 30% more experience points. Not tradeable.
 76012	Potion of Speed	Boosts your motion speed by 60 for 30 minutes. Not tradeable.
@@ -2609,19 +2609,19 @@
 76014	Enchant Item (b)	Removes the bonuses from one of your items and adds new ones. Item from the level chest, not tradeable.
 76015	Blessing Marble	Legendary blessed marble. When an item has four attributes, it adds another attribute. Not tradeable.
 76016	Blessing Scroll	Reduces the risk of destroying an Item if the upgrade fails. The cost of this save is that the quality is reduced by 1 point. Not tradeable.
-76017	Potion of Attack +10	Zwi?ksza Twoj? Szybko?? Ataku o 10% na okres 30 minut. Niezdatna do handlu.
-76018	Potion of Attack +15	Zwi?ksza Twoj? Szybko?? Ataku o 15% na okres 30 minut. Niezdatna do handlu.
+76017	Potion of Attack +10	Zwieksza Twoja Szybkosc Ataku o 10% na okres 30 minut. Niezdatna do handlu.
+76018	Potion of Attack +15	Zwieksza Twoja Szybkosc Ataku o 15% na okres 30 minut. Niezdatna do handlu.
 76019	Passage Ticket	If you give this ticket to the guard, you will be allowed to enter a new floor of the Spider Dungeon as well as the Red Dragon Fortress. Not tradeable.
 76020	Researcher's Elixir	Improves the quality of the research objects which you have collected, thereby increasing the likelihood that they will be accepted. Not tradeable.
 76021	Sun Elixir (S)	Automatically refills your HP. Contains 100,000 HP. Not tradeable.
 76022	Sun Elixir (M)	Automatically refills your HP. Contains 3,000,000 HP. Not tradeable.
 76023	Green Magic	Removes the bonuses from one of your items and adds new ones. Can only be used on weapons and armour up to level 40. Item from the level chest, not tradeable.
 76024	Green Strength	With a little luck, this will add a new bonus to one of your items (max. 4 bonuses). Can only be used on weapons and armour up to level 40. Item from the level chest, not tradeable.
-76025	Wind?Shoes	?When you?use?them, the?speed of your?character's?movement?is?increased by 30.
-79501	Coal	This quilt?will?supply you with 24?hours of?infinite?shooting.
-79502	Coal	This quiver?will?supply you with an?infinite?amount of?shots for?seven?days.
-79503	Coal	This quiver?will?give you?infinite?shots, and the?damage?doesn't?even?decrease?when you hit from a?distance.
-79504	Coal	This quiver?will?give you?infinite?shots, and the?damage?doesn't?even?decrease?when you hit from a?distance.
+76025	Wind Shoes	 When you use them, the speed of your character's movement is increased by 30.
+79501	Coal	This quilt will supply you with 24 hours of infinite shooting.
+79502	Coal	This quiver will supply you with an infinite amount of shots for seven days.
+79503	Coal	This quiver will give you infinite shots, and the damage doesn't even decrease when you hit from a distance.
+79504	Coal	This quiver will give you infinite shots, and the damage doesn't even decrease when you hit from a distance.
 80001	Money Pouch	A dark and already worn out pouch sewed from leather.
 80002	Blank Paper	An unused parchment of good quality.
 80008	Lump of Gold	A lump of gold that has never been crafted. It is being sold in a shop for a high price.
@@ -2629,9 +2629,9 @@
 80015	DR Voucher (500)	Voucher to the value of 500 Dragon Coins. Item is tradeable.
 80016	DR Voucher (1000)	Voucher to the value of 1000 Dragon Coins. Item is tradeable.
 80017	DR Voucher (50)	Voucher to the value of 50 Dragon Coins. Item is tradeable.
-80018	?SM?Buyer (250)	A 250-Dragon?Coin?coupon. This?item?is?commercially?viable.
-80019	?? Delicate?dress??	You can?make a sash?out of this material.
-90000	?Certificate of?Amendment	?Use the?change?certificate to?remove?bonuses from the sash.
+80018	 SM Buyer (250)	A 250-Dragon Coin coupon. This item is commercially viable.
+80019	  Delicate dress 	You can make a sash out of this material.
+90000	 Certificate of Amendment	 Use the change certificate to remove bonuses from the sash.
 90001	Empty Water Bottle	A stable travel case to transport water - sadly it is empty right now.
 90002	Water Bottle	A stable travel case to transport water.
 90003	Crystal	An especially nice and clear gemstone which shines fascinatingly in the sunlight.
@@ -2643,151 +2643,151 @@
 90011	Trunk	Building Material for the Guild Building
 90012	Plywood	Building Material for the Guild Building
 90013		
-72101	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.
-72102	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72111	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72112	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72121	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72122	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72131	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72132	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72141	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72142	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72151	vip	The?effect?does not?connect to Premium?Account?bonuses. This?is not an?item,?after?purchase the?package?is?assigned to the?account.	Wymaga przelogowania po zakupie.	
-72161	Intuition?Glass	?It?allows you to show the?item from your chat?equipment.
-51782	?Genius Mix	?It?increases the?chances of?successful?learning by a?multiplier of?1.75.
-51783	?Determination Mix	?It?allows you to?read the?next?book in?case of?unthinkable?learning.
-51784	Staging Mix	?It?blocks the?experience?gained. This?includes?mission?awards. The?experience?gained?during the?duration of the?effect?is?lost?forever!
-51785	Quick Analysis Mix	?If you?donate a?damaged?item to the?biologist's?analysis, you can?give?another one?without?waiting.
-30341	?Mushroom?soup	Aromatic?mushroom?soup,?restores?strength to?tired?travelers.
-30342	?Strong?Herbal?Spill	?Concentrated broth from?rare?herbs,?it?adds?energy and?strengthens the?body.
-30343	Demon?Meat	?Frozen?black?meat of?extraordinary?power.
-30344	Dried?Eyes	The?eyes of a?monster,?used in?witchcraft?rituals.
-30345	Esoteric Wood	?Rare?wood pulsating with?magic?energy.
-30346	?Bear	?Bear?meat, popular in?hunting?villages.
-30347	Gourou	Exotic?meat,?known for?its?taste.
-30348	?Iced?Maze	 The mucus of?frozen?beings,?cool to the?touch.
-30349	Live?Tree	A?branch that?is?still?beating with?life, with?energy.
-30350	?Monkey?claws	?Sharp?claws,?used in?rituals and?spells.
-30351	?Monkey?tail	A symbol of?skill, popular with?thieves.
-30352	Orc?Nuclear	A?ritual?component, a symbol of?strength and?courage.
-30353	Pork	?Common?meat,?valued for?its?taste.
-30354	Red?Seed	?Seeds of?unexplored?properties.
-30355	?Rotten?Meat	?Meat in?decay,?avoid?contact.
-30356	The Valorous?Soul of the Przyjaw.	A?warrior's?soul,?endowed with?power.
-30357	?Warrior Amulet	A?charm to?strengthen the?courage of the?wearer.
-30358	The?Heart of a?Warrior	The?heart of a?fallen?hero, a symbol of?strength.
-30359	Sand of the?Desert	Golden?sand,?filled with?magic and?mystery.
-51780	The?mixture of Intransigentness	?It?shares the?loading?time with the?blessings of Life, Magic and Dragon.
-51781	The?potion of Imtouchability	?It?shares the?loading?time with the?blessings of Life, Magic and Dragon.
-30360	Magic?Dust	The?crushed Stones of the?Soul can?find new?applications.
+72101	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.
+72102	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72111	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72112	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72121	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72122	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72131	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72132	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72141	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72142	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72151	vip	The effect does not connect to Premium Account bonuses. This is not an item, after purchase the package is assigned to the account.	Wymaga przelogowania po zakupie.	
+72161	Intuition Glass	 It allows you to show the item from your chat equipment.
+51782	 Genius Mix	 It increases the chances of successful learning by a multiplier of 1.75.
+51783	 Determination Mix	 It allows you to read the next book in case of unthinkable learning.
+51784	Staging Mix	 It blocks the experience gained. This includes mission awards. The experience gained during the duration of the effect is lost forever!
+51785	Quick Analysis Mix	 If you donate a damaged item to the biologist's analysis, you can give another one without waiting.
+30341	 Mushroom soup	Aromatic mushroom soup, restores strength to tired travelers.
+30342	 Strong Herbal Spill	 Concentrated broth from rare herbs, it adds energy and strengthens the body.
+30343	Demon Meat	 Frozen black meat of extraordinary power.
+30344	Dried Eyes	The eyes of a monster, used in witchcraft rituals.
+30345	Esoteric Wood	 Rare wood pulsating with magic energy.
+30346	 Bear	 Bear meat, popular in hunting villages.
+30347	Gourou	Exotic meat, known for its taste.
+30348	 Iced Maze	 The mucus of frozen beings, cool to the touch.
+30349	Live Tree	A branch that is still beating with life, with energy.
+30350	 Monkey claws	 Sharp claws, used in rituals and spells.
+30351	 Monkey tail	A symbol of skill, popular with thieves.
+30352	Orc Nuclear	A ritual component, a symbol of strength and courage.
+30353	Pork	 Common meat, valued for its taste.
+30354	Red Seed	 Seeds of unexplored properties.
+30355	 Rotten Meat	 Meat in decay, avoid contact.
+30356	The Valorous Soul of the Przyjaw.	A warrior's soul, endowed with power.
+30357	 Warrior Amulet	A charm to strengthen the courage of the wearer.
+30358	The Heart of a Warrior	The heart of a fallen hero, a symbol of strength.
+30359	Sand of the Desert	Golden sand, filled with magic and mystery.
+51780	The mixture of Intransigentness	 It shares the loading time with the blessings of Life, Magic and Dragon.
+51781	The potion of Imtouchability	 It shares the loading time with the blessings of Life, Magic and Dragon.
+30360	Magic Dust	The crushed Stones of the Soul can find new applications.
 50909	Recipe for Zin Water	It describes the exact manufacture of the water made from Peach Blossom Juice, Lilac and Alpine Roses.
-50911	?Purple Mixture?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50912	Green Mixtura?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50913	Orange?recipe.	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50914	?Yellow?Propylene?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50915	Cyan?Preparation	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50916	Blue Ease?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50917	Green Ease?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50918	?Platinum?Preparation	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50919	Pink?Propyder?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50920	Red Ease?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50921	?Purple?Propylene?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50922	Red Red Red Ease?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50923	?Grey Flavor?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50924	?Recipe of the?Spell Mix	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50925	?Concepture of the Durability Mix	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50926	Regen Mixture?Recipe.	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50927	Regen Mixture?Recipe. PE	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50928	The?Concept of the Slayer's Mix	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50929	The?Formula of the?Runner	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50930	?Formula Mix. Insensitivity	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50931	The?Concept of Immunity Mix	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50932	The?Concept of?Genius Mixing	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50933	?Concept of?Determination Mixure	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50934	The?Concept of the Staging Mix	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50935	?Formula Mix. Quick Analysis	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50936	The?Concept of the Power Mix	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50937	The Dragon Scavengers'?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50938	Red Mixture (S)?Recipe	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50939	Blue Mixture (S)	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50940	The?recipe of the Elixir Sólca	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50941	The?recipe of the Prince's Elixir	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50942	Braz?formula	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50943	The?formula for Beige	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50944	?Recipe of the?potion Sóo?ca ( ? )	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50945	The?recipe of the Prince's Elixir ( ? )	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50946	?Recipe Elixir Sólca (D)	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-50947	The?recipe of the Prince Elixir (D)	?With this?subject you can?train?knowledge of the?recipe for the?preparation of a?particular?mixture.
-30361	The?Essence of?Nature	A?mystical?substance to?revive?flora and?forest?fauna.
-30362	The?Essence of Water	?Pure?essence from the?heart of the?deepest?sources.
-30363	Purifying Amulet of Water	A?magic?amulet that?restores?purity to?contaminated?water.
+50911	 Purple Mixture Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50912	Green Mixtura Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50913	Orange recipe.	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50914	 Yellow Propylene Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50915	Cyan Preparation	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50916	Blue Ease Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50917	Green Ease Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50918	 Platinum Preparation	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50919	Pink Propyder Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50920	Red Ease Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50921	 Purple Propylene Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50922	Red Ease Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50923	 Grey Flavor Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50924	 Recipe of the Spell Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50925	 Concepture of the Durability Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50926	Regen Mixture Recipe.	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50927	Regen Mixture Recipe. PE	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50928	The Concept of the Slayer's Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50929	The Formula of the Runner	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50930	 Formula Mix. Insensitivity	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50931	The Concept of Immunity Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50932	The Concept of Genius Mixing	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50933	 Concept of Determination Mixure	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50934	The Concept of the Staging Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50935	 Formula Mix. Quick Analysis	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50936	The Concept of the Power Mix	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50937	The Dragon Scavengers' Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50938	Red Mixture (S) Recipe	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50939	Blue Mixture (S)	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50940	The recipe of the Elixir Sólca	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50941	The recipe of the Prince's Elixir	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50942	Braz formula	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50943	The formula for Beige	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50944	 Recipe of the potion Sóocca ( ?? )	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50945	The recipe of the Prince's Elixir ( ?? )	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50946	 Recipe Elixir Sólca (D)	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+50947	The recipe of the Prince Elixir (D)	 With this subject you can train knowledge of the recipe for the preparation of a particular mixture.
+30361	The Essence of Nature	A mystical substance to revive flora and forest fauna.
+30362	The Essence of Water	 Pure essence from the heart of the deepest sources.
+30363	Purifying Amulet of Water	A magic amulet that restores purity to contaminated water.
 50908	Recipe for Young Water	It describes the exact manufacture of the water made from Gango Root Juice and Tue Fungi.
-30364	?Enchanted?Jewel	Condensed?magic in?sparking?glue.
-30365	?Emerald Marble	A?stone from the?heart of the?earth.
-30366	Pergamine	The parchment,?full of?forgotten?knowledge, was?exceptionally?durable.
-30367	Dragon?scales	The?untraceable?armor of the?fire?guard.
-30368	?Permission to the Powers.?Subject	?Official?document?authorising the?creation of the?Reinforcement of the?Subject.
-30369	?Permission to the Powers.?Subject	The?official?document entitling to?produce the?Reinforcement of the?Subject. The?subject?is?trade-worthy.
-30370	?Permission to the Zachard.	?Official?document entitling to?create the?Enchantment of?Subject.
-72731	Sabah's?mask	The?mask of Esoteric?is a?mystical?artifact that?has?been?worn by the adepts for?centuries by the?mysterious?arts?associated with the?worship of the God of the?Tiger Sabah. Hand-painted?patterns?inspired by the?spiritual?visions of the esoterics?symbolize the?connection with the?world of?spirits and the?understanding of?mystical?forces.
-72735	Sabah's?mask	The?mask of Esoteric?is a?mystical?artifact that?has?been?worn by the adepts for?centuries by the?mysterious?arts?associated with the?worship of the God of the?Tiger Sabah. Hand-painted?patterns?inspired by the?spiritual?visions of the esoterics?symbolize the?connection with the?world of?spirits and the?understanding of?mystical?forces.
-30371	The?Devil’s Horns	An?artifact that?strengthens?black?magic,?gained from the?hell?pits.
-30372	Black Steel	?Rare metal, absorbing?magic?energy,?ideal for?powerful?weapons and?armor.
-8101	?Bamboo Grot	Light and?flexible?grotto?made of?bamboo.?Ideal for?quick and?precise?shots,?used by?archers?who?value?mobility and?speed.
-8102	Stone?Cave	?Heavy?grotto?made of?durable?stone.?Although?slower,?it?provides?powerful?impacts and?is?ideal for?piercing?hard?armor.
-8103	?Iron Grotto	A?solid?iron?cave,?combining?good?weight with?durability.?It?is a?universal?choice for?archers?looking for a?balance?between?speed and?impact.
-8104	Steel Grotto	The?exceptionally?durable?steel?cave?provides?excellent?penetration and?is?reliable in?battles?requiring?maximum?effectiveness.
-8105	Silver Grotto	The?cave of?pure?silver,?known for?its?effectiveness?against?magic?beings.?Archers?use?it to?face the most?powerful?opponents.
-71282	Conscious?Extractor	?It?precisely?pulls?out the?broken?stone,?leaving the?rest?intact.
-72199	Triumfu?Pass	Opens the?door to?glory and?power.?Gives all Premium?Account?benefits for a?period of 30?days. ? The?subject?is?capable of?trading.
-35003	?Tiger Stone	A?stone with?tiger?power,?key to?rituals and?protection.
-35004	The BOLO	An?old parchment with a?kill?warrant?activates?missions?after?use.
-30373	The Book of Erudite	An?ancient?book,?whose?reading?significantly?increases?knowledge and?skills.
-30374	The Pen of the Sage	A?powerful?pen that?speeds up?analysis,?develops?intellect and?supports?rapid?learning.
-30375	Magic Red	A?rare mineral of?immense?power,?essential for the?creation of?powerful alchemic?objects.
-30376	?Wooden Key	?Use?it to?discover 5?locked?places in your?personal?store.
-30377	Demon Key	The?key with the demon?runs?allows you to?enter the Demon?Tower?after?reaching the?daily limit of?entry.?It?disappears 48?hours?after?purchase.
-90991	BETA: Buff M1	?It?broadcasts?buffs on M1?level Shaman Dragon with 90?intelligences for 10?minutes.	Tylko BETA
-90992	Buff G1	?It?broadcasts?buffs on G1?level Shaman Dragon with 90?intelligences for 10?minutes.	Tylko BETA
-90993	Buff P	?It?broadcasts?buffs on P Shaman Dragon?level with 90?intelligences for 10?minutes.	Tylko BETA
-72732	?Horsetail	?Prevents?loss of?horse?strength,?ideal for?long?journeys?without?interruptions.
-30162	Spider's?Eye	?Subject?required for?mission.
-35005	The?Chronicle of?Crafters	A?mysterious?book from Platnerz from the 6th?floor of the Demon?Tower,?full of?forgotten?secrets of?craftsmanship.
-35006	Red?Forest?root	?Ancient?root from the?depths of Red?Forest.
-35007	?Flame of the Condemned	?They?fossilized a fragment of Hell's?fire, in?which the?flames of the?condemned are?trapped.
-72733	Wind?Glove	This?magic?glove?increases the?user's dexterity,?allowing you to?lift?objects from the?ground by 500% s?Hurry up.
-72734	?Poison for the?water	A?mysterious?substance that?weakens the?hard?shell of?Giant?Turtle for 10?minutes,?making?it?vulnerable to?attacks with?every?weapon.
-50217	?Box of Sands	An?old?dusty?box that's?filled with?tiny?desert?sand?every?time you?move.
-50218	?Soldier?Box	?It?contains?awards for?brave?warriors?serving in the Seungryong Valley.
-30378	?Crafts?materials	?Raw?materials?needed to?create and?improve?exceptional?objects.
-30379	Magic Melted Shard	Melted mineral?power,?covering the?mysterious alchemic?energy.
-30380	The?device?shall be?capable of?being?used for the?purpose of the?application of this?Regulation.	?It?even?opens the most?difficult?locks with?lightness.
-71180	?Easter?Ring	?It?penetrates the?body with the?magic of?Easter,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object.?Duration 7?days.	Wydarzenie Wielkanocne.
-71181	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71182	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71183	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71184	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71185	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71186	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71187	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71188	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71189	?Easter?Ring	?It?penetrates the?body with?Easter?magic,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?cause the?loss of the?object.	Wydarzenie Wielkanocne.
-71190	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in the?loss of the?object.?Duration 7?days (max 60?days).	Wydarzenie Wakacyjne
-71191	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71192	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71193	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71194	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71195	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71196	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71197	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71198	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-71199	Holiday?Ring	?It?penetrates the?body with the?magic of?Vacation,?giving?its?owner?extraordinary?power. Failed?attempts to?improve the?Ring at the Blacksmith do not?result in?loss of the?object. Max.?duration of 60?days.	Wydarzenie Wakacyjne
-30381	x	Condensed form of?pure?magic - pulsates?energy that?cannot be?contained.
-30382	x	?Proof of the subduing of the?power of?three?souls –?necessary to?awaken the?power of the?Elite Stones of the?Soul.
-30383	x	The?ancient?scroll that?allows the?flow of?Woel's?power -?allows you to?draw new?blessings.
-30384	x	The?stone?is?cleared of all?faults -?crucial in?processing the Stone of the?Soul.
-30206	x	A?stone?sign with?ancient?runs,?emanating?unknown?energy.
+30364	 Enchanted Jewel	Condensed magic in sparking glue.
+30365	 Emerald Marble	A stone from the heart of the earth.
+30366	Pergamine	The parchment, full of forgotten knowledge, was exceptionally durable.
+30367	Dragon scales	The untraceable armor of the fire guard.
+30368	 Permission to the Powers. Subject	 Official document authorising the creation of the Reinforcement of the Subject.
+30369	 Permission to the Powers. Subject	The official document entitling to produce the Reinforcement of the Subject. The subject is trade-worthy.
+30370	 Permission to the Zachard.	 Official document entitling to create the Enchantment of Subject.
+72731	Sabah's mask	The mask of Esoteric is a mystical artifact that has been worn by the adepts for centuries by the mysterious arts associated with the worship of the God of the Tiger Sabah. Hand-painted patterns inspired by the spiritual visions of the esoterics symbolize the connection with the world of spirits and the understanding of mystical forces.
+72735	Sabah's mask	The mask of Esoteric is a mystical artifact that has been worn by the adepts for centuries by the mysterious arts associated with the worship of the God of the Tiger Sabah. Hand-painted patterns inspired by the spiritual visions of the esoterics symbolize the connection with the world of spirits and the understanding of mystical forces.
+30371	The Devil’s Horns	An artifact that strengthens black magic, gained from the hell pits.
+30372	Black Steel	 Rare metal, absorbing magic energy, ideal for powerful weapons and armor.
+8101	 Bamboo Grot	Light and flexible grotto made of bamboo. Ideal for quick and precise shots, used by archers who value mobility and speed.
+8102	Stone Cave	 Heavy grotto made of durable stone. Although slower, it provides powerful impacts and is ideal for piercing hard armor.
+8103	 Iron Grotto	A solid iron cave, combining good weight with durability. It is a universal choice for archers looking for a balance between speed and impact.
+8104	Steel Grotto	The exceptionally durable steel cave provides excellent penetration and is reliable in battles requiring maximum effectiveness.
+8105	Silver Grotto	The cave of pure silver, known for its effectiveness against magic beings. Archers use it to face the most powerful opponents.
+71282	Conscious Extractor	 It precisely pulls out the broken stone, leaving the rest intact.
+72199	Triumfu Pass	Opens the door to glory and power. Gives all Premium Account benefits for a period of 30 days. ?? The subject is capable of trading.
+35003	 Tiger Stone	A stone with tiger power, key to rituals and protection.
+35004	The BOLO	An old parchment with a kill warrant activates missions after use.
+30373	The Book of Erudite	An ancient book, whose reading significantly increases knowledge and skills.
+30374	The Pen of the Sage	A powerful pen that speeds up analysis, develops intellect and supports rapid learning.
+30375	Magic Red	A rare mineral of immense power, essential for the creation of powerful alchemic objects.
+30376	 Wooden Key	 Use it to discover 5 locked places in your personal store.
+30377	Demon Key	The key with the demon runs allows you to enter the Demon Tower after reaching the daily limit of entry. It disappears 48 hours after purchase.
+90991	BETA: Buff M1	 It broadcasts buffs on M1 level Shaman Dragon with 90 intelligences for 10 minutes.	Tylko BETA
+90992	Buff G1	 It broadcasts buffs on G1 level Shaman Dragon with 90 intelligences for 10 minutes.	Tylko BETA
+90993	Buff P	 It broadcasts buffs on P Shaman Dragon level with 90 intelligences for 10 minutes.	Tylko BETA
+72732	 Horsetail	 Prevents loss of horse strength, ideal for long journeys without interruptions.
+30162	Spider's Eye	 Subject required for mission.
+35005	The Chronicle of Crafters	A mysterious book from Platnerz from the 6th floor of the Demon Tower, full of forgotten secrets of craftsmanship.
+35006	Red Forest root	 Ancient root from the depths of Red Forest.
+35007	 Flame of the Condemned	 They fossilized a fragment of Hell's fire, in which the flames of the condemned are trapped.
+72733	Wind Glove	This magic glove increases the user's dexterity, allowing you to lift objects from the ground by 500% s Hurry up.
+72734	 Poison for the water	A mysterious substance that weakens the hard shell of Giant Turtle for 10 minutes, making it vulnerable to attacks with every weapon.
+50217	 Box of Sands	An old dusty box that's filled with tiny desert sand every time you move.
+50218	 Soldier Box	 It contains awards for brave warriors serving in the Seungryong Valley.
+30378	 Crafts materials	 Raw materials needed to create and improve exceptional objects.
+30379	Magic Melted Shard	Melted mineral power, covering the mysterious alchemic energy.
+30380	The device shall be capable of being used for the purpose of the application of this Regulation.	 It even opens the most difficult locks with lightness.
+71180	 Easter Ring	 It penetrates the body with the magic of Easter, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Duration 7 days.	Wydarzenie Wielkanocne.
+71181	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71182	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71183	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71184	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71185	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71186	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71187	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71188	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71189	 Easter Ring	 It penetrates the body with Easter magic, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not cause the loss of the object.	Wydarzenie Wielkanocne.
+71190	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in the loss of the object. Duration 7 days (max 60 days).	Wydarzenie Wakacyjne
+71191	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71192	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71193	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71194	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71195	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71196	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71197	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71198	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+71199	Holiday Ring	 It penetrates the body with the magic of Vacation, giving its owner extraordinary power. Failed attempts to improve the Ring at the Blacksmith do not result in loss of the object. Max. duration of 60 days.	Wydarzenie Wakacyjne
+30381	x	Condensed form of pure magic - pulsates energy that cannot be contained.
+30382	x	 Proof of the subduing of the power of three souls – necessary to awaken the power of the Elite Stones of the Soul.
+30383	x	The ancient scroll that allows the flow of Woel's power - allows you to draw new blessings.
+30384	x	The stone is cleared of all faults - crucial in processing the Stone of the Soul.
+30206	x	A stone sign with ancient runs, emanating unknown energy.
 50904	Expert's Recipe	A recipe that can only be done correctly by experts.
 50905	Recipe for Sim Water	It describes the exact manufacture of the water made from Peach Blossom Juice and Lilac.
 50906	Recipe for Dok Water	It describes the exact manufacture of the water made from Harebell Juice and Lilac.

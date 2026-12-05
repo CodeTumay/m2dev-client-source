@@ -1,4 +1,4 @@
-[DELAY deðeri;0]
+[DELAY value;0]
 Ninjalar profesyonel[ENTER]
 Kimde olan katiller[ENTER]
 Kendime saldýrmaya gidiyorum[ENTER]

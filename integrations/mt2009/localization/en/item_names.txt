@@ -3004,7 +3004,7 @@
 22001	Back to town
 22010	Scroll of the Location
 22011	Scroll of the Location
-22020	Paper
+22020	Teleportation Scroll
 22030	Teleport Scroll
 22040	Life Scroll
 22050	Incarnation Scroll
@@ -4197,7 +4197,7 @@
 41316	Azrael's Armour (f)
 41317	Azrael's Armour+ (m)
 41318	Azrael's Armour+ (f)
-41319	  ?
+41319	  
 41320	Pumpkin Jack Suit (m)
 41321	Pumpkin Jack Dress (f)
 41322	Pumpkin Jack Suit+ (m)
@@ -4975,15 +4975,15 @@
 53504	NoNAme
 53505	NoNAme
 53506	NoNAme
-53507	 ?       
-53508	 ?       
-53509	 ?       
-53510	 ?       
-53511	 ?       
-53512	 ?       
-53513	 ?       
-53514	 ?       
-53515	 ?       
+53507	        
+53508	        
+53509	        
+53510	        
+53511	        
+53512	        
+53513	        
+53514	        
+53515	        
 53516	Bone Chest
 53517	Jade Cage
 60001	Gall
@@ -5011,7 +5011,7 @@
 70004	Medal of Diligence
 70005	Experience Ring
 70006	Language Ring
-70007	Warp Ring
+70007	Ring of Stealth
 70008	White Flag
 70009	Treasure Chest
 70010	Storage Ticket
