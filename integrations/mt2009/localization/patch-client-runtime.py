@@ -128,3 +128,7 @@ edit(root / "game.py", game)
 edit(root / "musicinfo.py", music)
 edit(native / "UserInterface.cpp", mitigations)
 edit(native / "UserInterface.vcxproj", project)
+
+from runpy import run_path
+
+run_path(str(Path(__file__).resolve().parents[1] / "patch-yang-limit.py"))["apply"](root)

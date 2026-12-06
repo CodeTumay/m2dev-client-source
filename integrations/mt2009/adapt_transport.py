@@ -31,3 +31,4 @@ from runpy import run_path
 run_path(str(Path(__file__).with_name("port-routing.py")))["apply"](root)
 run_path(str(Path(__file__).with_name("saved-account-native.py")))["apply"](root)
 shutil.copy2(Path(__file__).with_name("Launcher.ico"), root / "UserInterface/metin2.ico")
+run_path(str(Path(__file__).with_name("patch-yang-limit.py")))["apply_native"](root)
