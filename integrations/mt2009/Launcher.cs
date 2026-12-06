@@ -26,6 +26,7 @@ static class GameBrand
 {
     public const string Name = "Metin2 Origins";
     public const string Server = "Golden Age";
+    public const string Website = "https://metin2origins.online/";
 }
 
 sealed class GameBridge : IDisposable
@@ -261,7 +262,21 @@ sealed class LauncherForm : Form
             try { SaveGameLanguage(AppDomain.CurrentDomain.BaseDirectory,SelectedGameLanguage()); }
             catch(Exception ex) { MessageBox.Show(this,ex.Message,"Oyun dili",MessageBoxButtons.OK,MessageBoxIcon.Warning); }
         };
-        Controls.AddRange(new Control[]{hero,sidebar,status,progressTrack,progressCaption,cancelUpdate,retry,settings,play});
+        var website = new LinkLabel {
+            Text = "metin2origins.online", AccessibleName = "metin2origins.online",
+            Bounds = new Rectangle(673, 493, 223, 25), TextAlign = ContentAlignment.MiddleRight,
+            LinkColor = Color.FromArgb(234, 190, 126), ActiveLinkColor = Color.FromArgb(255, 241, 215),
+            TabStop = true
+        };
+        website.LinkClicked += delegate {
+            try {
+                using (Process.Start(new ProcessStartInfo(GameBrand.Website) { UseShellExecute = true })) { }
+            }
+            catch (System.ComponentModel.Win32Exception) {
+                MessageBox.Show(this, GameBrand.Website, GameBrand.Name, MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+        };
+        Controls.AddRange(new Control[]{hero,sidebar,status,progressTrack,progressCaption,cancelUpdate,retry,settings,play,website});
         AcceptButton=play;
         updateTimer.Tick+=async delegate { await LookForUpdate(); };
         Shown+=async delegate {

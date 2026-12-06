@@ -1,5 +1,10 @@
 [
   {
+    "version": "Sürüm 24",
+    "title": "Resmî web sitesi bağlantısı",
+    "description": "Otopatcher ve oyun giriş ekranı metin2origins.online adresine bağlanıyor. Facebook ve Discord düğmeleri kaldırıldı."
+  },
+  {
     "version": "Sürüm 21",
     "title": "Kayıtlı hesap onarımı ve yeni simgeler",
     "description": "Hızlı girişte okunamayan şifre aynı yuvada yenilenebiliyor. Oyun ve başlatıcıya yeni Metin2 Origins simgesi eklendi."
@@ -8,10 +13,5 @@
     "version": "Sürüm 20",
     "title": "Bağlantı açılışı düzeltildi",
     "description": "Başlatıcı Windows’un ayırdığı portlar yerine boş yerel portları kullanıyor."
-  },
-  {
-    "version": "Sürüm 19",
-    "title": "Metin2 Origins · Golden Age",
-    "description": "Yeni oyun ve sunucu adları istemciye ve portala yansıtıldı."
   }
 ]

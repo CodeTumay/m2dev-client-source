@@ -874,8 +874,6 @@ class LoginWindow(ui.ScriptWindow):
 			self.versionLabel = GetObject("Version")
 			self.credentialsWindow = GetObject("Credentials")
 			self.homePageButton = GetObject("HomePageButton")
-			self.facebookButton = GetObject("FacebookButton")
-			self.discordButton = GetObject("DiscordButton")
 
 			if constInfo.ENABLE_SAVE_ACCOUNT:
 				self.__CreateSaveAccountBoard()
@@ -921,9 +919,7 @@ class LoginWindow(ui.ScriptWindow):
 		self.pwdEditLine.SetReturnEvent(ui.__mem_func__(self.__OnClickLoginButton))
 		self.pwdEditLine.SetTabEvent(ui.__mem_func__(self.idEditLine.SetFocus))
 
-		self.homePageButton.SAFE_SetEvent(self.OpenURL, "https://panel.droopshipping.com.tr/")
-		self.facebookButton.SAFE_SetEvent(self.OpenURL, "https://www.facebook.com/Metin2009PL")
-		self.discordButton.SAFE_SetEvent(self.OpenURL, "https://discord.gg/RhUaGRYZG7")
+		self.homePageButton.SAFE_SetEvent(self.OpenURL, "https://metin2origins.online/")
 
 		self.save_credential_items = []
 		for i in range(MAX_CREDENTIALS_SAVE):
