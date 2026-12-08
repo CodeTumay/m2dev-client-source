@@ -27,12 +27,12 @@ def apply(root):
 	CItemData* sprintBookData = sprintEntry == m_ItemMap.end() ? CItemData::New() : sprintEntry->second;
 	if (sprintEntry == m_ItemMap.end())
 		m_ItemMap.emplace(sprintBookVnum, sprintBookData);
-	sprintBookData->SetDefaultItemData("icon/item/book_01.tga");
+	sprintBookData->SetDefaultItemData("icon/item/50061.tga");
 	sprintBookData->SetItemTableData(&sprintBook);
 	sprintBookData->SetLocaleName(sprintBookName);
 	sprintBookData->SetDescription(isTurkish ?
-		"Sa\xf0" " t\xfd" "kla. Her kademe Sprint dayan\xfd" "kl\xfd" "l\xfd" "k t\xfc" "ketimini %8 azalt\xfd" "r ve hareket h\xfd" "z\xfd" "n\xfd" " %0,5 art\xfd" "r\xfd" "r. En fazla 10 kademe." :
-		"Right-click. Each rank reduces Sprint stamina use by 8% and increases total movement speed by 0.5%. Maximum 10 ranks.");
+		"Bu kitap Ko\xfe" "u Ustal\xfd" "\xf0\xfd" " becerisini bir kademe geli\xfe" "tirir. Okumak i\xe7" "in sa\xf0" " t\xfd" "kla. Okudu\xf0" "unda bir kitap harcan\xfd" "r." :
+		"Read this book to raise Sprint Mastery by one rank. Right-click to read. One book is consumed on use.");
 '''.replace(br'\t',b'\t')
     path.write_bytes(text.replace(anchor,code+anchor).replace(b'\n',ending))
 
