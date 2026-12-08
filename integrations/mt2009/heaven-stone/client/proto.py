@@ -75,8 +75,12 @@ assert feature.SCROLL in changed
 assert changed <= {feature.SCROLL,*feature.STONES,*(v+100 for v in feature.STONES)},changed
 icons = path.with_name('item_list.txt')
 data = icons.read_bytes()
-if b'71056\tETC\t' not in data:
-    assert b'25040\tETC\ticon/item/25040.tga' in data
+placeholder = b'71056\tETC\ticon/item/25040.tga'
+original_icon = b'71056\tETC\ticon/item/71056.tga'
+if placeholder in data:
+    assert data.count(placeholder) == 1 and original_icon not in data
+    icons.write_bytes(data.replace(placeholder,original_icon))
+elif b'71056\tETC\t' not in data:
     ending = b'\r\n' if b'\r\n' in data else b'\n'
-    icons.write_bytes(data.rstrip(b'\r\n') + ending + b'71056\tETC\ticon/item/25040.tga' + ending)
+    icons.write_bytes(data.rstrip(b'\r\n') + ending + original_icon + ending)
 print(f'{len(changed)} item records verified after compression; all unrelated records identical')
