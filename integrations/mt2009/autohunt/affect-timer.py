@@ -56,7 +56,7 @@ IMAGE = '''class AutoHuntPackageImage(BarItem):
 		if not self.tooltip or not seconds:
 			return
 		self.tooltip.ClearToolTip()
-		self.tooltip.AppendTextLine(originsautohunt.words("Oto Av Paketi", "Auto Hunt Pack"))
+		self.tooltip.AppendTextLine(originsautohunt.words("Oto Av", "Auto Hunt"))
 		self.tooltip.AppendSpace(5)
 		self.tooltipTime = self.tooltip.AppendTextLine(localeInfo.SecondToSmartDHMS(seconds))
 		self.tooltip.ShowToolTip()
@@ -95,7 +95,8 @@ def remove_legacy_timer(panel):
 
 def patch_bar(source):
     if "class AutoHuntPackageImage(" in source:
-        return source
+        return source.replace('originsautohunt.words("Oto Av Paketi", "Auto Hunt Pack"))',
+                              'originsautohunt.words("Oto Av", "Auto Hunt"))')
     source = replace_one(source, "import itemshop_subscriptionwindow\n",
                          "import itemshop_subscriptionwindow\nimport originsautohunt\n")
     source = replace_one(source, "class AffectShower(ui.Window):\n",
@@ -117,10 +118,13 @@ def patch_bar(source):
 
 
 def patch_game(source):
-    old = "\tdef __OriginsHuntBenefits(self, vip, pack):\n"
-    if old + "\t\tif self.affectBar:\n" in source:
+    callback = "\tdef __OriginsHuntBenefits(self, vip, pack):\n"
+    guarded = callback + "\t\tif self.affectBar:\n"
+    old = guarded + "\t\t\tself.affectBar.SetAutoHuntPackageTime(pack)\n"
+    updated = guarded + "\t\t\tself.affectBar.SetAutoHuntPackageTime(max(int(vip), int(pack)))\n"
+    if updated in source:
         return source
-    return replace_one(source, old, old + "\t\tif self.affectBar:\n\t\t\tself.affectBar.SetAutoHuntPackageTime(pack)\n")
+    return replace_one(source, old if old in source else callback, updated)
 
 
 def apply(root):
