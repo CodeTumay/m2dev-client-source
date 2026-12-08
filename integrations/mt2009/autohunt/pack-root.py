@@ -17,10 +17,11 @@ def install_ui(root, panel):
     interface=root/'interfacemodule.py'
     raw=interface.read_bytes()
     text=raw.decode('latin1').replace('\r\n','\n')
-    text=replace(text,'import uiMiniMap\n','import uiMiniMap\nimport originsautohunt\n')
-    text=replace(text,'\t\tself.wndMiniMap = None\n','\t\tself.wndMiniMap = None\n\t\tself.wndAutoHunt = None\n')
-    text=replace(text,'\t\tself.wndMiniMap = wndMiniMap\n','\t\tself.wndMiniMap = wndMiniMap\n\t\tself.wndAutoHunt = originsautohunt.AutoHuntPanel(wndMiniMap)\n')
-    text=replace(text,'\tdef Close(self):\n','''\tdef Close(self):
+    if 'import originsautohunt\n' not in text:
+        text=replace(text,'import uiMiniMap\n','import uiMiniMap\nimport originsautohunt\n')
+        text=replace(text,'\t\tself.wndMiniMap = None\n','\t\tself.wndMiniMap = None\n\t\tself.wndAutoHunt = None\n')
+        text=replace(text,'\t\tself.wndMiniMap = wndMiniMap\n','\t\tself.wndMiniMap = wndMiniMap\n\t\tself.wndAutoHunt = originsautohunt.AutoHuntPanel(wndMiniMap)\n')
+        text=replace(text,'\tdef Close(self):\n','''\tdef Close(self):
 \t\tif self.wndAutoHunt:
 \t\t\tself.wndAutoHunt.Destroy()
 \t\t\tself.wndAutoHunt = None
@@ -29,10 +30,23 @@ def install_ui(root, panel):
     game=root/'game.py'
     raw=game.read_bytes()
     text=raw.decode('latin1').replace('\r\n','\n')
-    text=replace(text,'\tdef OnUpdate(self):\n\t\tapp.UpdateGame()\n','''\tdef OnUpdate(self):
+    if 'self.interface.wndAutoHunt.Tick()' not in text:
+        text=replace(text,'\tdef OnUpdate(self):\n\t\tapp.UpdateGame()\n','''\tdef OnUpdate(self):
 \t\tapp.UpdateGame()
 \t\tif self.interface and self.interface.wndAutoHunt:
 \t\t\tself.interface.wndAutoHunt.Tick()
+''')
+    text=replace(text,'\t\t# CUBE_TEST\n','\t\tonPressKeyDict[app.DIK_K] = self.__ToggleOriginsHunt\n\n\t\t# CUBE_TEST\n')
+    text=replace(text,'\t\tserverCommandList={\n','\t\tserverCommandList={\n\t\t\t"OriginsHuntAccess": self.__OriginsHuntAccess,\n')
+    text=replace(text,'\tdef BINARY_ServerCommand_Run(self, line):\n','''\tdef __ToggleOriginsHunt(self):
+\t\tif self.interface and self.interface.wndAutoHunt:
+\t\t\tself.interface.wndAutoHunt.Toggle()
+
+\tdef __OriginsHuntAccess(self, sequence, lease, remaining, paid, status):
+\t\tif self.interface and self.interface.wndAutoHunt:
+\t\t\tself.interface.wndAutoHunt.Access(sequence, lease, remaining, paid, status)
+
+\tdef BINARY_ServerCommand_Run(self, line):
 ''')
     game.write_bytes(text.replace('\n','\r\n').encode('latin1') if b'\r\n' in raw else text.encode('latin1'))
     authored=panel.read_text(encoding='utf-8')

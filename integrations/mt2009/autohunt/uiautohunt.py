@@ -1,10 +1,14 @@
 # -*- coding: utf-8 -*-
 import app
+import item
 import mouseModule
 import net
 import player
 import skill
 import ui
+import os
+import binascii
+import json
 
 
 def words(turkish, english):
@@ -12,42 +16,136 @@ def words(turkish, english):
 	return turkish if path.endswith(('/tr', '/turkey')) else english
 
 
+class HuntCheckBox(ui.Window):
+	def __init__(self, title, value, click):
+		ui.Window.__init__(self)
+		self.border = self.Piece(0, 1, 14, 14, 0xff8f7650)
+		self.field = self.Piece(1, 2, 12, 12, 0xff13100d)
+		self.tick = [self.Piece(3 + x, 5 + y, 2, 2, 0xffe5c086)
+			for x, y in ((0, 3), (1, 4), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1), (7, 0))]
+		self.text = ui.MakeText(self, title, 18, 0, None)
+		self.text.AddFlag('not_pick')
+		self.SetSize(20 + self.text.GetTextSize()[0], 16)
+		self.BindStateFunc(value, click)
+
+	def Piece(self, x, y, width, height, color):
+		bar = ui.Bar()
+		bar.SetParent(self)
+		bar.AddFlag('not_pick')
+		bar.SetPosition(x, y)
+		bar.SetSize(width, height)
+		bar.SetColor(color)
+		bar.Show()
+		return bar
+
+	def BindStateFunc(self, value, click):
+		self.value = value
+		self.click = click
+		self.SetState(value())
+
+	def SetState(self, active):
+		if getattr(self, 'checked', None) == bool(active):
+			return
+		self.checked = bool(active)
+		for mark in self.tick:
+			mark.Show() if active else mark.Hide()
+
+	def IsChecked(self):
+		return self.checked
+
+	def OnMouseLeftButtonDown(self):
+		self.click()
+		self.SetState(self.value())
+		return True
+
+
 class AutoHuntPanel(ui.BoardWithTitleBar):
-	RANGES = (800, 1500, 2300)
+	RANGES = tuple(range(500, 5001, 100))
 	POTION_CODES = ((27001, 27002, 27003), (27004, 27005, 27006))
-	SKILL_COUNT = 8
+	SLOT_COUNT = 12
 
 	def __init__(self, minimap):
 		ui.BoardWithTitleBar.__init__(self)
-		self.SetSize(354, 270)
+		self.SetSize(282, 566)
 		self.AddFlag('movable')
 		self.AddFlag('float')
-		self.SetTitleName(words(u'Oto Av', 'Auto Hunt'))
+		self.SetTitleName(words(u'Otomatik Av', 'Auto Hunt'))
 		self.SetCloseEvent(self.Hide)
 		self.SetCenterPosition()
-		self.targets = 3
-		self.rangeIndex = 1
-		self.skillSlots = [None] * self.SKILL_COUNT
-		self.potionSlots = [None, None]
+		self.targets = 7
+		self.rangeIndex = 10
+		self.skillSlots = [None] * self.SLOT_COUNT
+		self.potionSlots = [None] * self.SLOT_COUNT
+		self.skillDelay = [0] * self.SLOT_COUNT
+		self.potionDelay = [50] * self.SLOT_COUNT
+		self.profile = None
+		self.leaseUntil = 0
+		self.renewAt = 0
+		self.sequence = 0
+		self.pending = None
+		self.queuedStart = False
+		self.requestAt = 0
+		self.paid = False
+		self.remaining = None
+		self.accessAt = 0
+		self.sessionActive = False
+		self.rangePreview = False
+		self.skillsEnabled = True
+		self.potionsEnabled = True
+		self.resurrect = False
+		self.collectItems = False
+		self.collectYang = False
+		self.deathAt = None
+		self.nextRevive = 0
 		self.nextAction = 0
+		self.nextLoot = 0
 		self.nextSkill = 0
-		self.nextPotion = [0, 0]
+		self.nextPotion = [0] * self.SLOT_COUNT
+		self.nextSkillSlot = [0] * self.SLOT_COUNT
 		self.lastState = None
 		self.minimap = minimap
 		self.openButton = self.Button(None, 0, 0, words(u'Oto Av', 'Auto Hunt'), self.Toggle)
 		self.openButton.Hide()
 		self.openButton.SetToolTipText(words(u'Oto Av panelini aç', 'Open the Auto Hunt panel'))
-		self.monsters = self.Button(self, 14, 36, '', lambda: self.ToggleTarget(1))
-		self.stones = self.Button(self, 116, 36, '', lambda: self.ToggleTarget(2))
-		self.rangeButton = self.Button(self, 220, 36, '', self.NextRadius)
-		self.skillTitle = self.Text(15, 70, words(u'Becerileri sürükle · Sağ tıkla kaldır', 'Drag skills here. Right-click to remove.'))
-		self.skills = self.Slots(16, 88, self.SKILL_COUNT, self.SelectSkill, self.ClearSkill)
-		self.potionTitle = self.Text(15, 133, words(u'Kırmızı ve mavi iksirleri sürükle', 'Drag red and blue potions here.'))
-		self.potions = self.Slots(16, 151, 2, self.SelectPotion, self.ClearPotion)
-		self.threshold = self.Text(96, 158, words(u'HP %55 · SP %40', 'HP 55% / SP 40%'))
-		self.status = self.Text(15, 200, '')
-		self.start = self.Button(self, 54, 229, words(u'Başlat', 'Start'), self.Start)
-		self.stop = self.Button(self, 195, 229, words(u'Durdur', 'Stop'), self.Stop)
+		self.activeBadge = ui.Bar()
+		self.activeBadge.SetParent(self.openButton)
+		self.activeBadge.AddFlag('not_pick')
+		self.activeBadge.SetPosition(5, 7)
+		self.activeBadge.SetSize(6, 6)
+		self.activeBadge.SetColor(0xff78bb5d)
+		for y, height in ((30, 127), (161, 127), (292, 212)):
+			self.Frame(y, height)
+		self.skillTitle = self.Caption(20, 35, words(u'Beceriler', 'Skills'))
+		self.skillSwitch = self.Check(179, 36, words(u'Kullan', 'Use skills'), lambda: self.paid and self.skillsEnabled, lambda: self.ToggleOption('skillsEnabled'))
+		self.skills = self.Slots(20, 53, self.SLOT_COUNT, self.SelectSkill, self.ClearSkill)
+		self.skillEdits = [self.Number(23 + 39 * (i % 6), 85 + 52 * (i // 6), 3, 0) for i in range(self.SLOT_COUNT)]
+		self.potionTitle = self.Caption(20, 166, words(u'İksirler', 'Potions'))
+		self.potionSwitch = self.Check(179, 167, words(u'Kullan', 'Use potions'), lambda: self.paid and self.potionsEnabled, lambda: self.ToggleOption('potionsEnabled'))
+		self.potions = self.Slots(20, 184, self.SLOT_COUNT, self.SelectPotion, self.ClearPotion)
+		self.potionEdits = [self.Number(23 + 39 * (i % 6), 216 + 52 * (i // 6), 4, 50) for i in range(self.SLOT_COUNT)]
+		self.settingsTitle = self.Caption(20, 298, words(u'Ayarlar', 'Settings'))
+		self.monsters = self.Check(20, 320, words(u'Canavar', 'Monsters'), lambda: bool(self.targets & 1), lambda: self.ToggleTarget(1))
+		self.stones = self.Check(108, 320, 'Metin', lambda: bool(self.targets & 2), lambda: self.ToggleTarget(2))
+		self.bosses = self.Check(190, 320, 'Boss', lambda: bool(self.targets & 4), lambda: self.ToggleTarget(4))
+		self.levelTitle = self.Text(20, 345, words(u'Seviye farkı (-/+)', 'Level difference (-/+)'))
+		self.lowEdit = self.Number(166, 345, 3, 15)
+		self.highEdit = self.Number(220, 345, 3, 15)
+		self.rangeText = self.Caption(20, 369, '')
+		self.slider = ui.SliderBar()
+		self.slider.SetParent(self)
+		self.slider.SetPosition(91, 371)
+		self.slider.SetSliderPos(float(self.rangeIndex) / (len(self.RANGES) - 1))
+		self.slider.SetEvent(self.ChangeRadius)
+		self.slider.Show()
+		self.preview = self.Check(20, 394, words(u'Çemberi göster', 'Show range ring'), lambda: self.rangePreview, self.TogglePreview)
+		self.resurrection = self.Check(20, 419, words(u'Canlandırma', 'Revive'), lambda: self.paid and self.resurrect, lambda: self.ToggleOption('resurrect'))
+		self.collectItemsBox = self.Check(20, 444, words(u'Oto Toplama', 'Auto Loot'), lambda: self.paid and self.collectItems, lambda: self.ToggleOption('collectItems'))
+		self.collectYangBox = self.Check(143, 444, words(u'Yang Toplama', 'Collect Yang'), lambda: self.paid and self.collectYang, lambda: self.ToggleOption('collectYang'))
+		self.package = self.Button(self, 20, 473, words(u'Paket al', 'Buy pack'), self.OpenPackage)
+		self.status = self.Text(20, 514, '')
+		self.saveButton = self.Button(self, 20, 535, words(u'Kaydet', 'Save'), self.Save)
+		self.start = self.Button(self, 112, 535, words(u'Başlat', 'Start'), self.Start)
+		self.stop = self.Button(self, 204, 535, words(u'Durdur', 'Stop'), self.Stop)
 		self.RefreshControls()
 		self.Hide()
 
@@ -67,11 +165,121 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 	def Text(self, x, y, caption):
 		return ui.MakeText(self, caption, x, y, None)
 
+	def Caption(self, x, y, caption):
+		label = self.Text(x, y, caption)
+		label.SetPackedFontColor(0xffe3bd7d)
+		return label
+
+	def Check(self, x, y, title, value, click):
+		control = HuntCheckBox(title, value, click)
+		control.SetParent(self)
+		control.SetPosition(x, y)
+		control.Show()
+		return control
+
+	def Frame(self, y, height):
+		if not hasattr(self, 'frames'):
+			self.frames = []
+		for x, top, width, size, tone in ((12, y, 258, height, 0xff72593c), (13, y + 1, 256, height - 2, 0xff211c17)):
+			bar = ui.Bar()
+			bar.SetParent(self)
+			bar.AddFlag('not_pick')
+			bar.SetPosition(x, top)
+			bar.SetSize(width, size)
+			bar.SetColor(tone)
+			bar.Show()
+			self.frames.append(bar)
+
+	def Number(self, x, y, digits, value):
+		edit = ui.EditLine()
+		edit.SetParent(self)
+		edit.SetPosition(x, y)
+		edit.SetSize(33, 15)
+		edit.SetMax(digits)
+		edit.SetNumberMode()
+		edit.SetText(str(value))
+		edit.Show()
+		return edit
+
+	def Values(self, edit, default, maximum):
+		try:
+			return min(maximum, max(0, int(edit.GetText())))
+		except ValueError:
+			return default
+
+	def ToggleOption(self, name):
+		if not self.paid:
+			self.VipNotice()
+			return
+		setattr(self, name, not getattr(self, name))
+		self.RefreshControls()
+		self.Save()
+
+	def TogglePreview(self):
+		self.rangePreview = not self.rangePreview
+		player.ShowAutoHuntRange(self.RANGES[self.rangeIndex] if self.rangePreview else 0)
+
+	def VipNotice(self):
+		import uicommon
+		dialog = getattr(self, 'vipDialog', None)
+		if dialog:
+			dialog.Close()
+		self.vipDialog = uicommon.PopupDialog()
+		self.vipDialog.SetText(words(u'Bu seçenek için VIP veya Oto Av paketi gerekir.', 'This feature requires VIP or an Auto Hunt Pack.'))
+		self.vipDialog.Open()
+
+	def CharacterFile(self):
+		name = player.GetName()
+		return os.path.join('UserData', 'OriginsHunt-' + binascii.hexlify(name).decode('ascii') + '.json') if name else None
+
+	def Load(self):
+		path = self.CharacterFile()
+		if not path or self.profile:
+			return
+		self.profile = path
+		try:
+			with open(path, 'r') as stream:
+				data = json.load(stream)
+			self.targets = int(data['targets']) & 7
+			self.rangeIndex = max(0, min(len(self.RANGES) - 1, int(data['range'])))
+			for name in ('skillSlots', 'potionSlots'):
+				loaded = data[name]
+				if len(loaded) == self.SLOT_COUNT:
+					setattr(self, name, [tuple(int(value) for value in entry) if entry and len(entry) == 2 else None for entry in loaded])
+			self.slider.SetSliderPos(float(self.rangeIndex) / (len(self.RANGES) - 1))
+			for name in ('skillsEnabled', 'potionsEnabled', 'resurrect', 'collectItems', 'collectYang'):
+				setattr(self, name, bool(data.get(name, getattr(self, name))))
+			for fields, values in (([self.lowEdit, self.highEdit], data['levels']),
+				(self.skillEdits, data['skillDelay']), (self.potionEdits, data['potionDelay'])):
+				for edit, value in zip(fields, values):
+					edit.SetText(str(int(value)))
+		except (ValueError, KeyError, IOError, TypeError, AttributeError):
+			pass
+
+	def Save(self):
+		if not self.profile:
+			return
+		self.skillDelay = [self.Values(edit, 0, 999) for edit in self.skillEdits]
+		self.potionDelay = [self.Values(edit, 50, 3600) for edit in self.potionEdits]
+		data = dict(targets=self.targets, range=self.rangeIndex, skillSlots=self.skillSlots,
+			potionSlots=self.potionSlots, skillDelay=self.skillDelay, potionDelay=self.potionDelay,
+			levels=[self.Values(self.lowEdit, 15, 999), self.Values(self.highEdit, 15, 999)],
+			skillsEnabled=self.skillsEnabled, potionsEnabled=self.potionsEnabled, resurrect=self.resurrect,
+			collectItems=self.collectItems, collectYang=self.collectYang)
+		try:
+			if not os.path.isdir('UserData'):
+				os.mkdir('UserData')
+			with open(self.profile + '.tmp', 'w') as stream:
+				json.dump(data, stream)
+			if not player.ReplaceAutoHuntProfile(self.profile + '.tmp', self.profile):
+				raise IOError('profile replace failed')
+		except (IOError, OSError):
+			self.status.SetText(words(u'Ayarlar kaydedilemedi.', 'Settings could not be saved.'))
 	def Slots(self, x, y, count, select, clear):
 		window = ui.GridSlotWindow()
 		window.SetParent(self)
 		window.SetPosition(x, y)
-		window.ArrangeSlot(0, count, 1, 32, 32, 6, 0)
+		window.ArrangeSlot(0, 6, count // 6, 32, 32, 7, 20)
 		window.SetSlotBaseImage('d:/ymir work/ui/public/slot_base.sub', 1.0, 1.0, 1.0, 1.0)
 		window.SetSelectEmptySlotEvent(select)
 		window.SetSelectItemSlotEvent(select)
@@ -83,59 +291,170 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		if self.IsShow():
 			self.Hide()
 		else:
+			self.Load()
+			if not self.sessionActive and not self.pending:
+				self.Request('status')
 			self.RefreshSlots()
 			self.RefreshControls()
 			self.Show()
 			self.SetTop()
 
+	def Hide(self):
+		self.Save()
+		if not self.sessionActive:
+			self.rangePreview = False
+			player.ShowAutoHuntRange(0)
+		ui.BoardWithTitleBar.Hide(self)
+
 	def ToggleTarget(self, mask):
-		if not player.IsAutoHuntRunning():
+		if not self.sessionActive:
 			self.targets ^= mask
 			self.RefreshControls()
+			self.Save()
 
-	def NextRadius(self):
-		if not player.IsAutoHuntRunning():
-			self.rangeIndex = (self.rangeIndex + 1) % len(self.RANGES)
+	def ChangeRadius(self):
+		if not self.sessionActive:
+			self.rangeIndex = int(round(self.slider.GetSliderPos() * (len(self.RANGES) - 1)))
+			self.rangeIndex = max(0, min(len(self.RANGES) - 1, self.rangeIndex))
+			self.rangePreview = True
+			player.ShowAutoHuntRange(self.RANGES[self.rangeIndex])
 			self.RefreshControls()
 
 	def RefreshControls(self):
-		self.monsters.SetText(('+ ' if self.targets & 1 else '- ') + words(u'Canavar', 'Monsters'))
-		self.stones.SetText(('+ ' if self.targets & 2 else '- ') + words(u'Metin', 'Stones'))
-		self.rangeButton.SetText((words(u'Mesafe %s', 'Range %s')) % self.RANGES[self.rangeIndex])
-		running = player.IsAutoHuntRunning()
-		for button in (self.start, self.monsters, self.stones, self.rangeButton):
-			if running:
-				button.Disable()
-			else:
-				button.Enable()
+		self.rangeText.SetText(words(u'Odak %s m', 'Focus %s m') % (self.RANGES[self.rangeIndex] // 100))
+		for check, selected in ((self.monsters, self.targets & 1), (self.stones, self.targets & 2),
+			(self.bosses, self.targets & 4), (self.preview, self.rangePreview),
+			(self.skillSwitch, self.paid and self.skillsEnabled), (self.potionSwitch, self.paid and self.potionsEnabled),
+			(self.resurrection, self.paid and self.resurrect), (self.collectItemsBox, self.paid and self.collectItems),
+			(self.collectYangBox, self.paid and self.collectYang)):
+			if check.IsChecked() != bool(selected):
+				check.SetState(bool(selected))
+		running = self.sessionActive
 		if running:
+			self.start.Disable()
+			self.slider.Disable()
 			self.stop.Enable()
+			self.package.Disable()
+			self.activeBadge.Show()
 		else:
+			self.start.Enable()
+			self.slider.Enable()
 			self.stop.Disable()
-		self.openButton.SetText(words(u'Oto Av: Açık', 'Hunt: On') if running else words(u'Oto Av', 'Auto Hunt'))
-		if not running:
-			self.status.SetText(words(u'Oto av kapalı', 'Auto hunt is off'))
-		elif player.HasAutoHuntTarget():
-			self.status.SetText(words(u'Avlanıyor', 'Hunting'))
+			self.package.Enable()
+			self.activeBadge.Hide()
+		if self.remaining is None:
+			access = words(u'Süre bilgisi bekleniyor', 'Waiting for time allowance')
+		elif self.paid:
+			access = words(u'VIP / Paket etkin', 'VIP / Pack active')
 		else:
-			self.status.SetText(words(u'Yakında hedef aranıyor', 'Looking for a nearby target'))
+			elapsed = int(app.GetTime() - self.accessAt) if running else 0
+			hours, minutes = divmod((max(0, self.remaining - elapsed) + 59) // 60, 60)
+			access = words(u'Ücretsiz kalan %02d:%02d', 'Free time left %02d:%02d') % (hours, minutes)
+		if self.deathAt is not None:
+			state = words(u'Canlandırma bekleniyor', 'Waiting to revive')
+		elif not running:
+			state = words(u'Kapalı', 'Off')
+		elif player.HasAutoHuntTarget():
+			state = words(u'Avlanıyor', 'Hunting')
+		else:
+			state = words(u'Hedef aranıyor', 'Looking for a target')
+		self.status.SetText(access + '  |  ' + state)
+
+	def OpenPackage(self):
+		import uicommon
+		if self.pending or getattr(self, 'purchaseDialog', None):
+			return
+		dialog = uicommon.QuestionDialog()
+		dialog.SetText(words(u'49 EP ile 7 günlük Oto Av paketi alınsın mı?', 'Buy a 7-day Auto Hunt Pack for 49 DC?'))
+		dialog.SetAcceptEvent(lambda: self.ClosePackage(True))
+		dialog.SetCancelEvent(lambda: self.ClosePackage(False))
+		self.purchaseDialog = dialog
+		dialog.Open()
+
+	def ClosePackage(self, buy):
+		dialog = getattr(self, 'purchaseDialog', None)
+		if dialog:
+			dialog.Close()
+			self.purchaseDialog = None
+		if buy:
+			self.Request('buy7')
+
+	def Request(self, action):
+		self.sequence += 1
+		self.requestAt = app.GetTime()
+		self.pending = (self.sequence, action, self.requestAt + 4.0)
+		net.SendChatPacket('/origins_hunt %s %d' % (action, self.sequence))
+
+	def Access(self, sequence, lease, remaining, paid, outcome):
+		if not self.pending or int(sequence) != self.pending[0]:
+			return
+		action = self.pending[1]
+		self.pending = None
+		if int(outcome) == 3:
+			self.End()
+			self.status.SetText(words(u'Oto Av süresi doğrulanamadı.', 'Could not verify Auto Hunt access.'))
+			return
+		now = app.GetTime()
+		self.paid = int(paid) > 0
+		self.accessAt = now
+		self.remaining = int(remaining) + (int(lease) if not self.paid else 0)
+		if action == 'lease':
+			if not int(lease):
+				self.End()
+				self.status.SetText(words(u'Ücretsiz av süren doldu veya başka karakter kullanıyor.', 'Free time expired or another character is using it.'))
+				return
+			self.leaseUntil = now + int(lease) - 0.4
+			self.renewAt = now + max(0.8, int(lease) - 2.0)
+			if not self.sessionActive:
+				if not self.BeginHunt():
+					self.Stop()
+					self.status.SetText(words(u'Bu konumda oto av başlatılamıyor.', 'Auto Hunt cannot start here.'))
+					return
+				self.sessionActive = True
+		self.RefreshControls()
+		if action == 'buy7':
+			self.status.SetText(words(u'Oto Av paketi etkinleşti.', 'Auto Hunt Pack activated.') if int(outcome) == 1 else words(u'Paket alınamadı. EP bakiyeni kontrol et.', 'Could not buy the pack. Check your DC balance.'))
+
+	def BeginHunt(self):
+		return player.StartAutoHunt(self.targets, self.RANGES[self.rangeIndex],
+			self.Values(self.lowEdit, 15, 999), self.Values(self.highEdit, 15, 999))
 
 	def Start(self):
+		if self.sessionActive or (self.pending and self.pending[1] in ('lease', 'buy7')):
+			return
 		if not self.targets:
 			self.status.SetText(words(u'Bir hedef türü seç.', 'Select a target type.'))
 			return
-		if player.StartAutoHunt(self.targets, self.RANGES[self.rangeIndex]):
-			self.RefreshControls()
-		else:
-			self.status.SetText(words(u'Bu konumda oto av başlatılamıyor.', 'Auto hunt cannot start here.'))
+		if self.pending or (self.requestAt and app.GetTime() < self.requestAt + 0.5):
+			self.queuedStart = True
+			return
+		self.queuedStart = False
+		self.Save()
+		self.Request('lease')
 
 	def Stop(self):
+		self.queuedStart = False
+		if self.sessionActive or self.leaseUntil or (self.pending and self.pending[1] == 'lease'):
+			self.Request('stop')
+		self.End()
+
+	def End(self):
 		player.StopAutoHunt()
+		if not self.IsShow():
+			self.rangePreview = False
+			player.ShowAutoHuntRange(0)
+		self.sessionActive = False
+		self.leaseUntil = 0
+		self.deathAt = None
 		self.RefreshControls()
 
 	def Destroy(self):
 		self.Stop()
 		self.Hide()
+		self.ClosePackage(False)
+		if getattr(self, 'vipDialog', None):
+			self.vipDialog.Close()
+			self.vipDialog = None
 		self.openButton.SetEvent(lambda: None)
 		self.openButton.Hide()
 		self.openButton = None
@@ -145,14 +464,21 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 			grid.SetSelectEmptySlotEvent(lambda _: None)
 			grid.SetSelectItemSlotEvent(lambda _: None)
 			grid.SetUnselectItemSlotEvent(lambda _: None)
-		for button in (self.start, self.stop, self.monsters, self.stones, self.rangeButton):
+		for button in (self.start, self.stop, self.saveButton, self.package):
 			button.SetEvent(lambda: None)
+		self.slider.SetEvent(None)
+		for check in (self.monsters, self.stones, self.bosses, self.preview, self.skillSwitch,
+			self.potionSwitch, self.resurrection, self.collectItemsBox, self.collectYangBox):
+			check.BindStateFunc(lambda: False, lambda: None)
 
 	def OnPressEscapeKey(self):
 		self.Hide()
 		return True
 
 	def SelectSkill(self, position):
+		if not self.paid:
+			self.VipNotice()
+			return
 		mouse = mouseModule.mouseController
 		if not mouse.isAttached() or mouse.GetAttachedType() != player.SLOT_TYPE_SKILL:
 			return
@@ -165,42 +491,65 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 			self.skillSlots[position] = (index, vnum)
 			mouse.DeattachObject()
 			self.RefreshSlots()
+			self.Save()
 		else:
 			self.status.SetText(words(u'Kullanılabilir bir savaş becerisi seç.', 'Choose an active combat skill.'))
 
 	def SelectPotion(self, position):
+		if not self.paid:
+			self.VipNotice()
+			return
 		mouse = mouseModule.mouseController
 		if not mouse.isAttached() or mouse.GetAttachedType() != player.SLOT_TYPE_INVENTORY:
 			return
 		index = mouse.GetAttachedSlotNumber()
 		vnum = player.GetItemIndex(index)
-		if vnum in self.POTION_CODES[position]:
+		if self.PotionKind(vnum) is not None:
 			self.potionSlots[position] = (index, vnum)
 			mouse.DeattachObject()
 			self.RefreshSlots()
+			self.Save()
 		else:
-			self.status.SetText(words(u'Bu yuvaya uygun iksiri seç.', 'Select the matching red or blue potion.'))
+			self.status.SetText(words(u'Uygun bir iksir veya sarf malzemesi seç.', 'Choose a supported potion or consumable.'))
+
+	def PotionKind(self, vnum):
+		if vnum in self.POTION_CODES[0]:
+			return 0
+		if vnum in self.POTION_CODES[1]:
+			return 1
+		if vnum:
+			item.SelectItem(vnum)
+			if item.GetItemType() == item.ITEM_TYPE_USE and item.GetItemSubType() in (
+				item.USE_POTION, item.USE_POTION_NODELAY, item.USE_ABILITY_UP, item.USE_AFFECT):
+				return 2
+		return None
 
 	def ClearSkill(self, position):
 		self.skillSlots[position] = None
 		self.RefreshSlots()
+		self.Save()
 
 	def ClearPotion(self, position):
 		self.potionSlots[position] = None
 		self.RefreshSlots()
+		self.Save()
 
 	def RefreshSlots(self):
 		for slot, saved in enumerate(self.skillSlots):
 			if saved and player.GetSkillIndex(saved[0]) == saved[1]:
 				index, vnum = saved
 				self.skills.SetSkillSlotNew(slot, vnum, player.GetSkillGrade(index), player.GetSkillLevel(index))
+				self.skillEdits[slot].Show()
 			else:
 				self.skills.ClearSlot(slot)
+				self.skillEdits[slot].Hide()
 		for slot, saved in enumerate(self.potionSlots):
 			if saved and player.GetItemIndex(saved[0]) == saved[1]:
 				self.potions.SetItemSlot(slot, saved[1], player.GetItemCount(saved[0]))
+				self.potionEdits[slot].Show()
 			else:
 				self.potions.ClearSlot(slot)
+				self.potionEdits[slot].Hide()
 		self.skills.RefreshSlot()
 		self.potions.RefreshSlot()
 
@@ -215,26 +564,63 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 			self.openButton.Show()
 		else:
 			self.openButton.Hide()
+		if self.pending and now >= self.pending[2]:
+			action = self.pending[1]
+			self.pending = None
+			if action == 'lease':
+				self.End()
+				self.status.SetText(words(u'Sunucu süreyi doğrulamadı.', 'The server did not confirm the time allowance.'))
+		if self.queuedStart and not self.pending and now >= self.requestAt + 0.5:
+			self.Start()
 		running = player.IsAutoHuntRunning()
-		state = (running, player.HasAutoHuntTarget())
+		if self.sessionActive:
+			if self.deathAt is None and player.GetStatus(player.HP) <= 0 and self.resurrect and self.paid:
+				self.deathAt = now
+			if now >= self.leaseUntil:
+				self.End()
+			elif self.deathAt is not None:
+				if player.GetStatus(player.HP) > 0:
+					self.deathAt = None
+					if not self.BeginHunt():
+						self.Stop()
+				elif now - self.deathAt >= 180 and now >= self.nextRevive:
+					net.SendChatPacket('/restart_here')
+					self.nextRevive = now + 10
+			elif not running:
+				self.Stop()
+			if self.sessionActive and not self.pending and now >= self.renewAt:
+				self.Request('lease')
+		state = (self.sessionActive, player.HasAutoHuntTarget(), self.deathAt is not None)
 		if state != self.lastState:
 			self.lastState = state
 			self.RefreshControls()
 		if self.IsShow():
 			self.RefreshSlots()
-		if not running:
+		if not self.sessionActive or not running or not self.paid or self.deathAt is not None:
 			return
-		for slot, (value, maximum, threshold) in enumerate(((player.HP, player.MAX_HP, 55), (player.SP, player.MAX_SP, 40))):
+		loot = (1 if self.collectItems else 0) | (2 if self.collectYang else 0)
+		if loot and now >= self.nextLoot:
+			player.PickAutoHuntLoot(loot)
+			self.nextLoot = now + 0.7
+		for slot in range(self.SLOT_COUNT) if self.potionsEnabled else ():
 			saved = self.potionSlots[slot]
 			if saved and now >= self.nextPotion[slot] and player.GetItemIndex(saved[0]) == saved[1] and player.GetItemCount(saved[0]) > 0:
-				cap = player.GetStatus(maximum)
-				if cap > 0 and player.GetStatus(value) * 100 < cap * threshold:
+				kind = self.PotionKind(saved[1])
+				delay = self.potionDelay[slot]
+				if kind in (0, 1):
+					value, maximum = ((player.HP, player.MAX_HP), (player.SP, player.MAX_SP))[kind]
+					cap = player.GetStatus(maximum)
+					if cap <= 0 or player.GetStatus(value) * 100 >= cap * min(100, delay):
+						continue
+				if kind is not None:
 					net.SendItemUsePacket(saved[0])
-					self.nextPotion[slot] = now + 1.25
-		if not state[1] or now < self.nextSkill:
+					self.nextPotion[slot] = now + (max(1.5, delay) if kind == 2 else 1.25)
+					break
+		if not self.skillsEnabled or not state[1] or now < self.nextSkill:
 			return
-		for saved in self.skillSlots:
-			if saved and player.GetSkillIndex(saved[0]) == saved[1] and player.GetSkillLevel(saved[0]) > 0 and not player.IsSkillCoolTime(saved[0]):
+		for slot, saved in enumerate(self.skillSlots):
+			if saved and now >= self.nextSkillSlot[slot] and player.GetSkillIndex(saved[0]) == saved[1] and player.GetSkillLevel(saved[0]) > 0 and not player.IsSkillCoolTime(saved[0]):
 				player.ClickSkillSlot(saved[0])
+				self.nextSkillSlot[slot] = now + self.skillDelay[slot]
 				self.nextSkill = now + 0.85
 				break
