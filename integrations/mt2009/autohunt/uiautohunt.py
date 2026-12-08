@@ -17,7 +17,7 @@ def words(turkish, english):
 
 
 VIP_HUNT_BENEFIT = {
-	'icon': 'icon/item/71095.tga',
+	'icon': 'icon/item/origins_autohunt_pack.tga',
 	'desc': words(u'Oto Av[ENTER]Oto Toplama ve Yang Toplama dahil.', 'Auto Hunt[ENTER]Includes Auto Loot and Yang collection.'),
 	'is_only_sub': True,
 }

@@ -28,7 +28,7 @@ def item_manager(text):
 	CItemData* huntPackData = resolved == m_ItemMap.end() ? CItemData::New() : resolved->second;
 	if (resolved == m_ItemMap.end())
 		m_ItemMap.emplace(huntPackVnum, huntPackData);
-	huntPackData->SetDefaultItemData("icon/item/71095.tga");
+	huntPackData->SetDefaultItemData("icon/item/origins_autohunt_pack.tga");
 	huntPackData->SetItemTableData(&huntPack);
 	huntPackData->SetLocaleName(name);
 	huntPackData->SetDescription(isTurkish ?

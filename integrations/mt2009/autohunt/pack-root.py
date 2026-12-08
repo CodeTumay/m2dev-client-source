@@ -76,7 +76,29 @@ def install_ui(root, panel):
     if 'VIP_HUNT_BENEFIT' not in text:
         text=replace(text,'BENEFITS = {\n','import originsautohunt\n\nBENEFITS = {\n')
         text=replace(text,'class ItemShopSubscriptionContent','BENEFITS[len(BENEFITS) + 1] = originsautohunt.VIP_HUNT_BENEFIT\n\nclass ItemShopSubscriptionContent')
+    old_benefit = 'BENEFITS[len(BENEFITS) + 1] = originsautohunt.VIP_HUNT_BENEFIT'
+    if old_benefit in text:
+        text=replace(text,old_benefit,'AUTO_HUNT_BENEFIT_INDEX = len(BENEFITS) + 1\nBENEFITS[AUTO_HUNT_BENEFIT_INDEX] = originsautohunt.VIP_HUNT_BENEFIT')
+    if 'mainBenefits = [1,2,3]' in text:
+        text=replace(text,'\t\tmainBenefits = [1,2,3]\n\t\tfor i in mainBenefits:\n\t\t\tbenefit = self.BenefitItem(self, i, 15, 125 + (i-1) * 32, True)',
+            '''\t\tmainBenefits = [1, 2, 3, AUTO_HUNT_BENEFIT_INDEX]
+\t\tspots = ((15, 125), (15, 157), (15, 189), (self.GetWidth() // 2, 189))
+\t\tfor index, (x, y) in zip(mainBenefits, spots):
+\t\t\tbenefit = self.BenefitItem(self, index, x, y, True)''')
+        text=replace(text,'\t\telementCount = len(BENEFITS) - len(mainBenefits)',
+            '\t\textraBenefits = [index for index in sorted(BENEFITS) if index not in mainBenefits]\n\t\telementCount = len(extraBenefits)')
+        text=replace(text,'\t\t\tbenefitIndex = len(mainBenefits) + 1 + i','\t\t\tbenefitIndex = extraBenefits[i]')
     benefit.write_bytes(text.replace('\n','\r\n').encode('latin1') if b'\r\n' in raw else text.encode('latin1'))
+    shop=root/'uiitemshop.py'
+    raw=shop.read_bytes()
+    text=raw.decode('latin1')
+    old='"items": [999, 101,102,103,104,105,106,107,108,109,110,111,112,113],'
+    if old in text:
+        text=replace(text,old,old.replace('112,113]','112,113,114]'))
+        shop.write_bytes(text.encode('latin1'))
+    icon=root/'icon/item/origins_autohunt_pack.tga'
+    icon.parent.mkdir(parents=True,exist_ok=True)
+    shutil.copyfile(panel.with_name('item-autohunt-pack.tga'),icon)
     authored=panel.read_text(encoding='utf-8')
     ast.parse(authored)
     client=re.sub(r"(?<!\w)u'(?:[^'\\]|\\.)*'",lambda match:repr(ast.literal_eval(match[0]).encode('cp1254')),authored)
@@ -97,7 +119,7 @@ def build(stage, active_pack, tool, config, panel):
     for name in ('root.index','root.data','PackMakerLite.json'):
         shutil.copy2(scratch/name,roundtrip/name)
     subprocess.run([str(tool),'--nolog','--parallel','-u','root'],cwd=roundtrip,check=True)
-    for name in ('game.py','interfacemodule.py','originsautohunt.py','itemshop_subscriptionwindow.py'):
+    for name in ('game.py','interfacemodule.py','originsautohunt.py','itemshop_subscriptionwindow.py','uiitemshop.py','icon/item/origins_autohunt_pack.tga'):
         assert (scratch/'root'/name).read_bytes()==(roundtrip/'root'/name).read_bytes()
     for name in ('root.index','root.data'):
         shutil.copy2(scratch/name,stage/name)
