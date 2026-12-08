@@ -1,0 +1,87 @@
+[locale_game.txt]
+TOOLTIP_APPLY_BREAK_RESIST_DAGGER <> Hançer Savunmasını Kırma +%d%% <> Ignore Dagger Defense +%d%%
+TOOLTIP_APPLY_POINT_BREAK_RESIST_TWOHAND <> Çift El Silahı Savunmasını Kırma +%d%% <> Ignore Two-Handed Weapon Defense +%d%%
+TOOLTIP_APPLY_RESIST_TWOHAND <> Çift El Silahı Savunması +%d%% <> Two-Handed Weapon Defense +%d%%
+TOOLTIP_APPLY_NO_DEATH_PENALTY <> Bulunduğun yerde dirildiğinde EXP kaybetmezsin. <> Revive on the spot without losing EXP.
+TOOLTIP_AUTO_POTION_REST <> Kalan miktar: %.2f%% <> Remaining: %.2f%%
+TOOLTIP_BUYPRICE <> Fiyat: %s <> Price: %s
+TOOLTIP_BUYPRICE_REPUTATION <> Fiyat: %s itibar puanı <> Price: %s reputation points
+TOOLTIP_BUYPRICE_CURRENCY <> Fiyat: %s %s <> Price: %s %s
+TOOLTIP_BUYPRICE_STACK <> Birim fiyat: %s <> Unit price: %s
+TOOLTIP_REAL_CAST_SPEED <> Beceri bekleme süresi %%%d kısalır. <> Skill cooldowns are reduced by %d%%.
+TOOLTIP_MAGIC_DAMAGE_BONUS <> Canavarlara Karşı Büyü Hasarı +%d%% <> Magic Damage against Monsters +%d%%
+TOOLTIP_MAGIC_DAMAGE_BONUS_PC <> Ek Büyü Hasarı +%d%% <> Bonus Magic Damage +%d%%
+TOOLTIP_MAGIC_BONUS_SP <> Ek SP: %d <> Bonus SP: %d
+TOOLTIP_ETC <> Diğer <> Other
+TOOLTIP_FISHINGROD_EXP <> Olta puanı: %d / %d <> Rod points: %d / %d
+TOOLTIP_FISHINGROD_UPGRADE1 <> Olta geliştirmeye hazır. <> Your fishing rod is ready to upgrade.
+TOOLTIP_FISHINGROD_UPGRADE2 <> Oltayı Balıkçı'ya götür. <> Take it to the Fisherman.
+TOOLTIP_FISHINGROD_UPGRADE3 <> Oltanı geliştirmeyi dene. <> Ask him to upgrade your rod.
+TOOLTIP_FISH_LEN <> Uzunluk: %.2f cm <> Length: %.2f cm
+TOOLTIP_HELMET <> Miğfer <> Helmet
+TOOLTIP_MAX_HP_PCT <> Azami HP +%d%% <> Max. HP +%d%%
+TOOLTIP_MAX_SP_PCT <> Azami SP +%d%% <> Max. SP +%d%%
+TOOLTIP_NEED_ALL_SP <> Tüm SP'yi tüketir. <> Consumes all SP.
+TOOLTIP_NEED_GSP <> Gerekli Ejderha Ruhu: %d <> Required Dragon Spirit: %d
+TOOLTIP_NEED_HP <> Gerekli HP: %d <> Required HP: %d
+TOOLTIP_NEED_HP_PER_SEC <> Saniyede harcanan HP: %d <> HP used per second: %d
+TOOLTIP_NEED_SKILL_POINT <> Gerekli beceri puanı: <> Required skill points:
+TOOLTIP_NEED_SP <> Gerekli SP: %d <> Required SP: %d
+TOOLTIP_NEED_SP_PER_SEC <> Saniyede harcanan SP: %d <> SP used per second: %d
+TOOLTIP_NORMAL_HIT_DAMAGE_BONUS <> Ortalama Hasar %+d%% <> Average Damage %+d%%
+TOOLTIP_PARTY_INFO_GRADE_UP1 <> Grupta %d kişiden fazla üye olmalı. <> Requires more than %d party members.
+TOOLTIP_PARTY_TITLE_GRADE_UP <> [Saldırı ve Savunma Bonusu] <> [Attack and Defense Bonus]
+TOOLTIP_PARTY_TITLE_HEAL <> [Grubu İyileştir] <> [Heal Party]
+TOOLTIP_PARTY_TITLE_RECALL <> [Grup Üyesini Çağır] <> [Summon Party Member]
+TOOLTIP_PARTY_TITLE_SET_ATTACKER <> [Saldırgan Ata] <> [Assign Attacker]
+TOOLTIP_PARTY_TITLE_SET_TANKER <> [Öncü Ata] <> [Assign Tank]
+TOOLTIP_PICK_EXP <> Alet puanı: %d / %d <> Tool points: %d / %d
+TOOLTIP_PICK_UPGRADE1 <> Kazma geliştirmeye hazır. <> Your pickaxe is ready to upgrade.
+TOOLTIP_PICK_UPGRADE2 <> Kazmayı Deokbae'ye götür. <> Take it to Deokbae.
+TOOLTIP_PICK_UPGRADE3 <> Kazmanı geliştirmeyi dene. <> Ask him to upgrade your pickaxe.
+TOOLTIP_HERB_KNIFE_UPGRADE1 <> Bitki bıçağı geliştirmeye hazır. <> Your herbalist's knife is ready to upgrade.
+TOOLTIP_HERB_KNIFE_UPGRADE2 <> Bıçağı Yu-Hwan'a götür. <> Take it to Yu-Hwan.
+TOOLTIP_HERB_KNIFE_UPGRADE3 <> Bıçağını geliştirmeyi dene. <> Ask to upgrade your knife.
+TOOLTIP_REQUIREMENT_21_LEVEL <> En az 21. seviye olmalısın. <> Requires level 21.
+TOOLTIP_REQUIREMENT_41_LEVEL <> En az 41. seviye olmalısın. <> Requires level 41.
+TOOLTIP_REQUIREMENT_LEVEL <> En az %d. seviye olmalısın. <> Requires level %d.
+TOOLTIP_REQUIREMENT_SKILL_LEVEL <> Gerekli beceri: %s, seviye %d. <> Required skill: %s, level %d.
+TOOLTIP_REQUIREMENT_STAT_LEVEL <> Gerekli %s: %d <> Required %s: %d
+TOOLTIP_REST_USABLE_COUNT <> Kalan kullanım hakkı: %d <> Uses remaining: %d
+TOOLTIP_SEALED <> Ruha bağlı <> Soulbound
+TOOLTIP_SKILL_AFFECT_HEAL <> Yenilenen HP: <> HP restored:
+TOOLTIP_SKILL_AFFECT_MOV_SPEED <> Hareket Hızı: + <> Movement Speed: +
+TOOLTIP_SKILL_AFFECT_RESIST_NORMAL <> Normal saldırı hasarına karşı dayanıklılık: <> Normal attack damage resistance:
+TOOLTIP_SKILL_COOL_TIME <> Bekleme süresi: <> Cooldown:
+TOOLTIP_SKILL_DURATION <> Süre: %d sn. <> Duration: %d sec.
+TOOLTIP_SKILL_FORGET_BOOK_NAME <> Unutkanlık Kitabı <> Book of Oblivion
+TOOLTIP_SOCKET_REFINABLE_ITEM <> [Taş yuvası olan eşya] <> [Socketed Item]
+TOOLTIP_TIME_CHARGER_FIX <> Süreyi %d sn. uzatır. <> Extends the duration by %d sec.
+TOOLTIP_TIME_CHARGER_PER <> Süreyi %d%% uzatır. <> Extends the duration by %d%%.
+TOOLTIP_UNSEAL_LEFT_TIME <> Bağın kalkmasına kalan: %d sa. %d dk. <> Unbinds in %d h %d min.
+TOOLTIP_ANTIFLAG_MYSHOP <> Oyuncu pazarına konulamaz. <> Cannot be listed in player shops.
+TOOLTIP_ANTIFLAG_GIVE <> Başka oyunculara verilemez. <> Cannot be given to other players.
+TOOLTIP_ANTIFLAG_NO_TRADE <> Takas edilemez ve oyuncu pazarına konulamaz. <> Cannot be traded or listed in player shops.
+TOOLTIP_ARROW_DAMAGE_BONUS <> Saldırı değeri: %d <> Attack value: %d
+TOOLTIP_ARROW_DAMAGE_REDUCTION <> Azami hasar kaybı: %%%d (canavarlara karşı %%%d) <> Max. damage loss: %d%% (%d%% against monsters)
+TOOLTIP_ARROW_MIN_RADIUS <> İdeal atış menzili: %.1f m'ye kadar <> Optimal shot range: up to %.1f m
+TOOLTIP_ARROW_MAX_RADIUS <> %.1f m ve üzerindeki atışlarda hasar azalır. <> Shots deal less damage at %.1f m or farther.
+TOOLTIP_AFFECT_DEVILTOWER_DAMAGE <> Yanan Karanlık;Karanlık enerji bedenini yakar.;Alınan hasar artar. <> Burning Darkness;Dark energy burns your body.;Increases damage taken.
+TOOLTIP_AFFECT_MONKEY_CURSE_NORMAL <> Maymun Laneti'ne karşı korur;Normal Maymun Zindanı'nda geçerlidir. <> Protects against the Monkey Curse;Applies in the Normal Monkey Dungeon.
+TOOLTIP_AFFECT_MONKEY_CURSE_HARD <> Maymun Laneti'ne karşı korur;Zor Maymun Zindanı'nda geçerlidir. <> Protects against the Monkey Curse;Applies in the Hard Monkey Dungeon.
+TOOLTIP_TIPS_SPLIT_ITEM <> {} + {} Yığını böl <> {} + {} Split stack
+TOOLTIP_ESCAPE_OPTION <> Haritada bir yere sıkıştığında kullan. <> Use this if you get stuck in the terrain.
+TOOLTIP_OPEN_SHOP_REQ_MONSTER <> Pazar kurmak için 800 canavar kesmelisin. <> Defeat 800 monsters to open a player shop.
+TOOLTIP_ITEM_ATT_SPEED <> Saldırı hızı: %s <> Attack speed: %s
+TOOLTIP_ITEM_DEF_GRADE <> Savunma: %d <> Defense: %d
+TOOLTIP_ITEM_LIMIT_LEVEL <> Gerekli seviye: %d <> Required level: %d
+TOOLTIP_ITEM_WEARABLE_JOB <> [Kullanabilen Sınıflar] <> [Usable by]
+TOOLTIP_DAGGER_ATT_GRADE_MONSTER <> Canavarlara Karşı Hançer Hasarı +%d <> Dagger Damage against Monsters +%d
+SOCKET_EXTRACT_QUESTION <> Bu Zihin Taşı'nı eşyadan çıkarmak istiyor musun? <> Remove this Spirit Stone from the item?
+OFFLINE_SHOP_CANNOT_PLACE_ITEM_ON_ITEM <> Bir eşyayı dolu pazar yuvasına koyamazsın. <> You cannot place an item in an occupied shop slot.
+EXCHANGE_TITLE <> %s ile Takas <> Trade with %s
+EXCHANGE_TITLE_LEVEL <> %s ile Takas (%d) <> Trade with %s (%d)
+[locale_interface.txt]
+EXCHANGE_TITLE <> Takas <> Trade
+SOCKET_EXTRACT_TITLE <> Zihin Taşı Çıkarma <> Remove Spirit Stone
+SOCKET_EXTRACT_BUTTON <> Çıkar <> Remove
