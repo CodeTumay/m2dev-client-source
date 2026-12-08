@@ -26,9 +26,11 @@ def install_ui(root, panel):
 \t\t\tself.wndAutoHunt.Destroy()
 \t\t\tself.wndAutoHunt = None
 ''')
-    if '.BindAttackMenu(self.wndTaskBar)' not in text:
+    if '.BindAttackMenu(self.wndTaskBar)' in text:
+        text=replace(text,'.BindAttackMenu(self.wndTaskBar)','.BindTaskBar(self.wndTaskBar)')
+    if '.BindTaskBar(self.wndTaskBar)' not in text:
         anchor='\t\tself.wndTaskBar = wndTaskBar\n'
-        text=replace(text,anchor,anchor+'\t\tself.wndAutoHunt.BindAttackMenu(self.wndTaskBar)\n')
+        text=replace(text,anchor,anchor+'\t\tself.wndAutoHunt.BindTaskBar(self.wndTaskBar)\n')
     interface.write_bytes(text.replace('\n','\r\n').encode('latin1') if b'\r\n' in raw else text.encode('latin1'))
     game=root/'game.py'
     raw=game.read_bytes()

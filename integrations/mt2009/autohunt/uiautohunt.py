@@ -122,12 +122,12 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 
 	def __init__(self, minimap):
 		ui.BoardWithTitleBar.__init__(self)
-		self.SetSize(282, 566)
+		self.SetSize(282, 554)
 		self.AddFlag('movable')
 		self.AddFlag('float')
 		self.SetTitleName(words(u'Otomatik Av', 'Auto Hunt'))
 		self.SetCloseEvent(self.Hide)
-		self.SetCenterPosition()
+		self.SetCenterPosition(0, -19)
 		self.targets = 7
 		self.rangeIndex = 10
 		self.skillSlots = [None] * self.SLOT_COUNT
@@ -160,7 +160,6 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.nextSkillSlot = [0] * self.SLOT_COUNT
 		self.lastState = None
 		self.minimap = minimap
-		self.attackMenu = None
 		self.attackShortcut = None
 		self.openButton = self.Button(None, 0, 0, words(u'Oto Av', 'Auto Hunt'), self.Toggle)
 		self.openButton.Hide()
@@ -200,33 +199,29 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.collectItemsBox = self.Check(20, 444, words(u'Oto Toplama', 'Auto Loot'), lambda: self.paid and self.collectItems, lambda: self.ToggleOption('collectItems'))
 		self.collectYangBox = self.Check(143, 444, words(u'Yang Toplama', 'Collect Yang'), lambda: self.paid and self.collectYang, lambda: self.ToggleOption('collectYang'))
 		self.package = self.Button(self, 20, 473, words(u'Paket al', 'Buy pack'), self.OpenPackage)
-		self.status = self.Text(20, 514, '')
-		self.saveButton = self.Button(self, 20, 535, words(u'Kaydet', 'Save'), self.Save)
-		self.start = self.Button(self, 112, 535, words(u'Başlat', 'Start'), self.Start)
-		self.stop = self.Button(self, 204, 535, words(u'Durdur', 'Stop'), self.Stop)
+		self.status = self.Text(20, 507, '')
+		self.saveButton = self.Button(self, 20, 523, words(u'Kaydet', 'Save'), self.Save)
+		self.start = self.Button(self, 112, 523, words(u'Başlat', 'Start'), self.Start)
+		self.stop = self.Button(self, 204, 523, words(u'Durdur', 'Stop'), self.Stop)
 		self.RefreshControls()
 		self.Hide()
 
-	def BindAttackMenu(self, taskbar):
+	def BindTaskBar(self, taskbar):
 		menu = taskbar.mouseModeButtonList[taskbar.MOUSE_BUTTON_LEFT]
-		attack = menu.GetChild('button_auto_attack')
-		x, y = attack.GetLocalPosition()
-		shortcut = AutoHuntShortcut(attack)
-		shortcut.SetParent(menu)
-		shortcut.SetPosition(x + attack.GetWidth(), y)
-		menu.SetSize(max(menu.GetWidth(), x + attack.GetWidth() + shortcut.GetWidth()), menu.GetHeight())
-		shortcut.SetEvent(self.OpenFromAttackMenu)
+		mouseButton = taskbar.GetChild('LeftMouseButton')
+		shortcut = AutoHuntShortcut(menu.GetChild('button_auto_attack'))
+		shortcut.SetParent(taskbar)
+		x, y = mouseButton.GetLocalPosition()
+		left = x - shortcut.GetWidth() - 2
+		shortcut.SetPosition(left, y)
+		expGauge = taskbar.GetChild('EXP_Gauge_Board')
+		expX, expY = expGauge.GetLocalPosition()
+		if left < expX + expGauge.GetWidth() and expX < x:
+			expGauge.SetPosition(expX, y - expGauge.GetHeight() - 2)
+		shortcut.SetEvent(self.Toggle)
 		shortcut.SetHunting(self.sessionActive)
 		shortcut.Show()
-		self.attackMenu = menu
 		self.attackShortcut = shortcut
-
-	def OpenFromAttackMenu(self):
-		self.attackMenu.Hide()
-		if not self.IsShow():
-			self.Toggle()
-		else:
-			self.SetTop()
 
 	def Button(self, parent, x, y, caption, callback):
 		control = ui.Button()
@@ -544,7 +539,6 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 			self.attackShortcut.ClearEvent()
 			self.attackShortcut.Hide()
 			self.attackShortcut = None
-		self.attackMenu = None
 		self.SetCloseEvent(lambda: None)
 		for grid in (self.skills, self.potions):
 			grid.SetSelectEmptySlotEvent(lambda _: None)
