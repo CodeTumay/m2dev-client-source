@@ -1,0 +1,119 @@
+[locale_game.txt]
+SKILL_SWORD_AURA <> Hava Kılıcı <> Aura of the Sword
+SKILL_WHIRLWIND <> Kılıç Çevirme <> Sword Spin
+SKILL_CHARGE <> Hamle <> Dash
+SKILL_SPIRIT_STRIKE <> Ruh Vuruşu <> Spirit Strike
+SKILL_BASH <> Şiddetli Vuruş <> Bash
+SKILL_STUMP <> Güçlü Vuruş <> Stump
+SKILL_SWORD_STRIKE <> Kılıç Darbesi <> Sword Strike
+SKILL_STEALTH <> Kamuflaj <> Stealth
+SKILL_ROLLING_DAGGER <> Bıçak Çevirme <> Rolling Dagger
+SKILL_POISON_CLOUD <> Zehirli Bulut <> Poisonous Cloud
+SKILL_REPETITIVE_SHOT <> Tekrarlanan Atış <> Repetitive Shot
+SKILL_ARROW_SHOWER <> Ok Yağmuru <> Arrow Shower
+SKILL_FIRE_ARROW <> Ateşli Ok <> Fire Arrow
+SKILL_FEATHER_WALK <> Hafif Adım <> Feather Walk
+SKILL_POISON_ARROW <> Zehirli Ok <> Poison Arrow
+SKILL_ENCHANTED_BLADE <> Büyülü Keskinlik <> Enchanted Blade
+SKILL_TERROR <> Dehşet <> Fear
+SKILL_ENCHANTED_ARMOR <> Büyülü Zırh <> Enchanted Armour
+SKILL_DRAGON_SWIRL <> Ejderha Dönüşü <> Dragon Swirl
+SKILL_DISPEL <> Büyü Çözme <> Dispel
+SKILL_FINGER_STRIKE <> Parmak Darbesi <> Finger Strike
+SKILL_DARK_STRIKE <> Karanlık Vuruş <> Dark Strike
+SKILL_FLAME_STRIKE <> Alev Vuruşu <> Flame Strike
+SKILL_FLAME_SPIRIT <> Ateş Hayaleti <> Flame Spirit
+SKILL_MANASHIELD <> Karanlık Koruma <> Dark Protection
+SKILL_SPIRIT_ORB <> Hayalet Vuruşu <> Spirit Strike
+SKILL_DARK_ORB <> Karanlık Taş <> Dark Orb
+SKILL_BLESSING <> Kutsama <> Blessing
+SKILL_REFLECT <> Yansıtma <> Reflect
+SKILL_DRAGON_HELP <> Ejderha Yardımı <> Dragon's Strength
+SKILL_LIGHTNING_THROW <> Şimşek Atma <> Lightning Throw
+SKILL_CURE <> Şifa <> Cure
+SKILL_SWIFTNESS <> Çabukluk <> Swiftness
+SKILL_ATTACK_UP <> Saldırı + <> Attack Up
+SKILL_FLYING_TALISMAN_DESC <> Tılsımı fırlatarak uzaktaki birden fazla hedefe vurur. <> Throws a talisman that can hit several targets at range.
+SKILL_SHOOTING_DRAGON_DESC <> Öndeki alana ateş hasarı verir. <> Deals fire damage to targets in an area in front of you.
+SKILL_DRAGON_ROAR_DESC <> Çevredeki hedeflere ateş hasarı verir ve Ejderha Öfkesi'ni etkinleştirir. <> Deals fire damage to nearby targets and activates Dragon's Rage.
+SKILL_BLESSING_DESC <> Alınan fiziksel hasarı azaltır. Kendine veya bir grup üyesine uygulanabilir. <> Reduces physical damage taken. Can be cast on yourself or a party member.
+SKILL_REFLECT_DESC <> Alınan fiziksel hasarın bir kısmını saldırana yansıtır. <> Reflects a portion of incoming physical damage back to the attacker.
+SKILL_DRAGON_HELP_DESC <> Kritik vuruş şansını artırır. Kendine veya bir grup üyesine uygulanabilir. <> Increases critical hit chance. Can be cast on yourself or a party member.
+SKILL_LIGHTNING_THROW_DESC <> Uzaktan yıldırım saldırısı yapar. Birden fazla hedefe vurabilir. <> Strikes with lightning at range and can hit multiple targets.
+SKILL_SUMMON_LIGHTNING_DESC <> Yıldırım çağırarak birden fazla hedefe vurur. Hedefi sersemletebilir. <> Calls down lightning that can hit multiple targets and stun the target.
+SKILL_LIGHTNING_CLAW_DESC <> Yıldırım hedefler arasında sıçrayarak birden fazla düşmana vurur. <> Lightning jumps between enemies and hits multiple targets.
+SKILL_CURE_DESC <> HP yeniler, olumsuz etkileri kaldırabilir ve Göksel Kalkan'ı etkinleştirir. <> Restores HP, can remove harmful effects and activates Celestial Shield.
+SKILL_SWIFTNESS_DESC <> Hareket hızını artırır ve becerilerin bekleme süresini kısaltır. <> Increases movement speed and reduces skill cooldowns.
+SKILL_ATTACK_UP_DESC <> Saldırı gücünü artırır. Kendine uygulandığında büyü saldırısını da artırır. <> Increases attack power. Also boosts magic attack when cast on yourself.
+SKILL_DARK_STRIKE_DESC <> Uzaktan karanlık enerjiyle saldırır. Birden fazla hedefe vurabilir. <> Uses dark energy to attack at range and can hit multiple targets.
+SKILL_FLAME_STRIKE_DESC <> Çevredeki düşmanlara ateş saldırısı yapar. <> Attacks nearby enemies with fire.
+SKILL_FLAME_SPIRIT_DESC <> Uzaktaki düşmanlara saldıran bir ateş ruhu çağırır. <> Summons a flame spirit that attacks enemies at range.
+SKILL_MANASHIELD_DESC <> Savunmayı artırır ve alınan hasarın bir kısmını SP'ye yönlendirir. <> Increases defense and redirects a portion of incoming damage to SP.
+SKILL_SPIRIT_ORB_DESC <> Uzaktan birden fazla hedefe vurabilir ve hedefleri yavaşlatabilir. <> Can hit multiple targets at range and slow them.
+SKILL_DARK_ORB_DESC <> Karanlık bir küre fırlatarak uzaktaki düşmanlara hasar verir. <> Hurls a dark orb that damages enemies at range.
+SKILL_FINGER_STRIKE_DESC <> Öndeki düşmanlara saldırır ve savunmalarını yok sayabilir. <> Strikes enemies in front of you and can ignore their defense.
+SKILL_DRAGON_SWIRL_DESC <> Bir kasırga oluşturarak çevredeki düşmanlara vurur. <> Summons a whirlwind that strikes nearby enemies.
+SKILL_ENCHANTED_BLADE_DESC <> Saldırı gücünü artırır ve verilen hasarın bir kısmını HP olarak geri kazandırır. <> Increases attack power and restores HP from a portion of damage dealt.
+SKILL_TERROR_DESC <> Rakibin saldırı gücünü düşürür ve seni ıskalama ihtimalini artırır. <> Weakens enemy attacks and increases their chance to miss you.
+SKILL_ENCHANTED_ARMOR_DESC <> Savunmayı artırır ve fiziksel hasarın bir kısmını saldırana yansıtır. <> Increases defense and reflects some physical damage back to the attacker.
+SKILL_DISPEL_DESC <> Uzaktan saldırır ve hedefin yararlı etkilerini kaldırabilir. <> Attacks at range and can remove beneficial effects from the target.
+SKILL_AMBUSH_DESC <> Hedefe arkadan vurduğunda daha fazla hasar verir. Kamuflaj hasarı artırır. <> Deals more damage from behind. Stealth boosts its damage.
+SKILL_FAST_ATTACK_DESC <> Hedefin yanına ışınlanıp saldırır. Kamuflaj bonusu alır. <> Teleports to the target and strikes. Benefits from stealth.
+SKILL_ROLLING_DAGGER_DESC <> Bıçakla art arda vurur ve hedefi zehirleyebilir. <> Strikes repeatedly with a dagger and can poison the target.
+SKILL_STEALTH_DESC <> Karakteri gizler ve Suikast becerisinin hasarını artırır. <> Conceals your character and increases Ambush damage.
+SKILL_POISON_CLOUD_DESC <> Zehirli bir bulut oluşturur. Zehir zamanla hasar verir. <> Creates a poisonous cloud. Poison deals damage over time.
+SKILL_REPETITIVE_SHOT_DESC <> Uzaktaki hedefe art arda ok atar. <> Fires several arrows in succession at a distant target.
+SKILL_ARROW_SHOWER_DESC <> Bir alana ok yağdırır. Hedefleri sersemletebilir ve geri itebilir. <> Showers an area with arrows that can stun and knock back targets.
+SKILL_FIRE_ARROW_DESC <> Alevli bir okla uzaktaki birden fazla hedefe vurabilir. <> Fires a flaming arrow that can hit multiple targets at range.
+SKILL_FEATHER_WALK_DESC <> Hareket hızını ve savaşta dayanıklılık yenilenmesini artırır. <> Increases movement speed and stamina recovery in combat.
+SKILL_POISON_ARROW_DESC <> Zehirli bir ok atar. Zehir zamanla hasar verir. <> Fires a poisoned arrow. Poison deals damage over time.
+SKILL_STRONG_BODY_DESC <> Savunmayı artırır ve hareket hızını azaltır. Beceri, yere düşmeye karşı koruma da sağlar. <> Increases defense and lowers movement speed. The skill also provides knockdown protection.
+SKILL_SPIRIT_STRIKE_DESC <> Öndeki düşmanlara güçlü bir alan saldırısı yapar. <> Unleashes a powerful area attack against enemies in front of you.
+SKILL_BASH_DESC <> Öndeki bir alana saldırır ve birden fazla hedefe vurabilir. <> Strikes an area in front of you and can hit multiple targets.
+SKILL_STUMP_DESC <> Öndeki düşmanlara vurur ve onları sersemletebilir. <> Strikes enemies in front of you and can stun them.
+SKILL_SWORD_STRIKE_DESC <> Uzaktan saldırır ve düşmanları sersemletebilir. <> Attacks at range and can stun enemies.
+SKILL_SWORD_AURA_DESC <> Saldırı gücünü geçici olarak artırır. <> Temporarily increases attack power.
+SKILL_WHIRLWIND_DESC <> Kılıcı çevirerek birden fazla düşmana vurur. <> Swings the sword in a circle to strike multiple enemies.
+SKILL_BERSERK_DESC <> Saldırı ve hareket hızını artırır. Alınan hasar da artar. <> Increases attack and movement speed. Also increases damage taken.
+SKILL_THREEWAY_CUT_DESC <> Öne doğru art arda üç kez vurur. <> Strikes three times in quick succession in front of you.
+SKILL_CHARGE_DESC <> Hedefe hızla atılıp saldırır. Hedefi sersemletebilir. <> Rushes toward the target and strikes, with a chance to stun.
+SKILL_ASSASSIN_BLOODTHIRST_DESC <> Bir canavara Suikast ile vurunca etkinleşir. Bıçakla canavarlara verilen hasarı artırır. <> Activates after hitting a monster with Ambush and boosts dagger damage against monsters.
+CHANNEL_NOT_FIND_INFO <> Kanal bilgisi alınamadı. <> Could not retrieve channel information.
+CHANNEL_SELECT_CHANNEL <> Kanal Seç <> Select Channel
+[locale_interface_ex.txt]
+GUILD_GRADE_PERMISSION_BANK <> Lonca Bankası <> Guild Bank
+SAVE_ACCOUNT_TITLE <> Kayıtlı Hesaplar <> Saved Accounts
+SAVE_ACCOUNT_SAVE <> Kaydet <> Save Account
+SAVE_ACCOUNT_CONNECT <> Hesap {} ile giriş yap <> Log in to account {}
+SAVE_ACCOUNT_CONNECT2 <> |cffff0000F{}|r {} ile giriş yap <> |cffff0000F{}|r Log in as {}
+SAVE_ACCOUNT_REMOVE <> Kaldır <> Remove
+WONEXCHANGE_TITLE <> Won Borsası <> Won Exchange
+WONEXCHANGE_TITLE_SELL <> Won Sat <> Sell Won
+WONEXCHANGE_TITLE_BUY <> Won Al <> Buy Won
+[skilldesc.txt]
+2:4 <> Kasırga <> Cyclone
+3:7 <> Hareket hızını artırır. <> Increases movement speed.
+18:4 <> Gergedan Vuruşu <> Rhino Stump
+32:3 <> Işınlanma Saldırısı <> Teleporting Strike
+35:5 <> Düşmanın çevresinde zehirli bir bulut oluşturur. <> Creates a poisonous cloud around the enemy.
+50:6 <> Uzaktan saldırı. <> Ranged attack.
+50:7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+51:3 <> Ok Fırtınası <> Arrow Storm
+51:4 <> Ok Kasırgası <> Arrow Tempest
+61:5 <> Parmak uçlarınla bir patlama oluşturur. <> Creates an explosion with your fingertips.
+66:5 <> Düşmanın yararlı etkilerini kaldırabilir. <> Can remove beneficial effects from the enemy.
+76:5 <> Düşmanlara karanlık enerjiyle saldırır. <> Attacks enemies with dark energy.
+77:6 <> Çevredeki düşmanlara vurur. <> Hits nearby enemies.
+78:6 <> Uzaktan saldırı. <> Ranged attack.
+78:7 <> Seçili veya rastgele bir hedefe saldırır. <> Attacks a selected or random target.
+94:5 <> Kendini veya bir grup üyesini koruma çemberiyle kuşatır. <> Surrounds you or a party member with a circle of protection.
+95:5 <> Kendine veya bir grup üyesine yansıtma etkisi uygular. <> Grants a reflection effect to you or a party member.
+96:5 <> Kendi kritik vuruş şansını veya bir grup üyesininkini artırır. <> Increases your critical hit chance or that of a party member.
+106:7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+107:7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+108:8 <> Hedefler arasında sıçrayan yıldırım. <> Lightning jumps between targets.
+126:5 <> Shinsoo dilini anlamanı sağlar. <> Allows you to understand the Shinsoo language.
+127:5 <> Chunjo dilini anlamanı sağlar. <> Allows you to understand the Chunjo language.
+128:5 <> Jinno dilini anlamanı sağlar. <> Allows you to understand the Jinno language.
+129:5 <> Bir canavara dönüşmeni sağlar. <> Allows you to transform into a monster.
+140:5 <> At üzerindeyken düşmanlara ok atar. <> Fires arrows at enemies while riding.
