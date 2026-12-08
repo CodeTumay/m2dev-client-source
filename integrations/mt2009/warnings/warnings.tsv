@@ -1,0 +1,36 @@
+locale_game.txt	DO_YOU_DROP_MONEY	Drop %d Yang on the ground?	%d Yangı yere bırakmak istiyor musun?
+locale_game.txt	DROP_ITEM_FAILURE_EQUIP_ITEM	Unequip this item before dropping it.	Bu eşyayı yere bırakmadan önce üzerinden çıkar.
+locale_game.txt	DROP_ITEM_FAILURE_PRIVATE_SHOP	You cannot drop items while your private shop is open.	Özel pazarın açıkken yere eşya bırakamazsın.
+locale_game.txt	DROP_MONEY_FAILURE_1000_OVER	You can drop up to 999 Yang at a time.	Tek seferde en fazla 999 Yang bırakabilirsin.
+locale_game.txt	HOW_MANY_ITEM_DO_YOU_DROP1	Drop %s on the ground?	%s eşyasını yere bırakmak istiyor musun?
+locale_game.txt	HOW_MANY_ITEM_DO_YOU_DROP2	Drop %s ×%d on the ground?	%s ×%d yere bırakılsın mı?
+locale_game.txt	ITEM_ACTION_DROP	Drop	Yere bırak
+locale_game.txt	COMB_ALREADY_APPEND	This item is already selected.	Bu eşya zaten seçildi.
+locale_game.txt	COMB_CANT_APPEND_ITEM	You cannot add this item.	Bu eşyayı ekleyemezsin.
+locale_game.txt	DONT_USE_ITEM_WHEN_SHOW_CONFIRM	Close the confirmation window before moving items.	Eşyaları taşımadan önce onay penceresini kapat.
+locale_game.txt	GAME_INIT_ERROR_ITEM_PROTO	Item data is missing. Reinstall the game.	Eşya verileri bulunamadı. Oyunu yeniden kur.
+locale_game.txt	MALL_CANNOT_INSERT	You cannot put items in Item Shop storage.	Nesne Market deposuna eşya koyamazsın.
+locale_game.txt	QUICKSLOT_REGISTER_DISABLE_ITEM	This item cannot be added to the shortcut bar.	Bu eşya kısayol çubuğuna eklenemez.
+locale_game.txt	REFINE_DESTROY_WARNING_WITH_BONUS_PERCENT_2	If the upgrade fails, the item may be destroyed. Do you want to continue?	Geliştirme başarısız olursa eşya yok olabilir. Devam etmek istiyor musun?
+locale_game.txt	REFINE_FAILURE_NO_MORE_SOCKET	This item cannot have any more sockets.	Bu eşyaya daha fazla yuva açılamaz.
+locale_game.txt	REFINE_FAILURE_SOCKET_DISABLE_ITEM	This item cannot have sockets.	Bu eşyaya yuva açılamaz.
+locale_game.txt	REFINE_FAILURE_UPGRADE_DISABLE_ITEM	This item cannot be upgraded.	Bu eşya geliştirilemez.
+locale_game.txt	SHOP_LOAD_CONFIG_QUESTION2_1	Note: If the items in your inventory have changed,	Not: Envanterindeki eşyalar değiştiyse,
+locale_game.txt	MASS_SELL_WARNING_HIGH_PRICE	This selection includes a potentially valuable item. Sell it anyway?	Seçiminde değerli olabilecek bir eşya var. Yine de satmak istiyor musun?
+locale_game.txt	MASS_SELL_WARNING_ATTRIBUTE	This selection includes an item with bonuses. Sell it anyway?	Seçiminde efsunlu bir eşya var. Yine de satmak istiyor musun?
+locale_game.txt	ITEM_EXCHANGE_WRONG_ITEM_REFINEITEM	Only refinement materials can be exchanged here.	Burada yalnızca geliştirme malzemelerini değiştirebilirsin.
+locale_game.txt	ITEM_EXCHANGE_NO_ITEM	Add the item you want to exchange.	Değiştirmek istediğin eşyayı ekle.
+locale_game.txt	CONFIG_SCALE_MODE_WARNING	Experimental option.[ENTER]Scaling the interface can affect graphics and font clarity.[ENTER]|cff8ab98eGreen|r indicates a recommended scale.[ENTER]|cffe57976Red|r indicates a scale that may make the game unresponsive.	Deneysel seçenek.[ENTER]Arayüzü ölçeklemek görsellerin ve yazıların netliğini etkileyebilir.[ENTER]|cff8ab98eYeşil|r, önerilen ölçeği gösterir.[ENTER]|cffe57976Kırmızı|r, oyunun yanıt vermemesine yol açabilecek bir ölçeği gösterir.
+locale_game.txt	ITEMSHOP_WINDOW_OPEN_FAILED	The Item Shop window could not be opened.	Nesne Market penceresi açılamadı.
+locale_game.txt	CINEMATIC_MODE_ON	Cinematic mode enabled.	Sinematik mod açıldı.
+locale_game.txt	CINEMATIC_MODE_OFF	Cinematic mode disabled.	Sinematik mod kapatıldı.
+locale_game.txt	CAMERA_WAYPOINT_ADDED	Added camera point %d (x: %d, y: %d, z: %d, distance: %d, pitch: %d, rotation: %d).	%d. kamera noktası eklendi (x: %d, y: %d, z: %d, mesafe: %d, eğim: %d, dönüş: %d).
+locale_game.txt	CAMERA_WAYPOINTS_RESET	Camera points cleared.	Kamera noktaları temizlendi.
+locale_game_ikashop.txt	IKASHOP_BUSINESS_CANCEL_SHOP_QUESTION	Items that do not fit in your inventory will go to the shop safebox. Close the shop?	Envantere sığmayan eşyalar pazar kasasına taşınacak. Pazarı kapatmak istiyor musun?
+locale_game_ikashop.txt	IKASHOP_OFFER_LIST_ACCEPT_OFFER_QUESTION	If you accept, the item will be sold for the offered amount. Accept the offer?	Kabul edersen eşya teklif edilen tutara satılacak. Teklifi kabul etmek istiyor musun?
+locale_game_ikashop.txt	IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_ADD_USED_ITEM	This used item cannot be listed for sale.	Kullanılmış bu eşya satışa konulamaz.
+locale_game_ikashop.txt	IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_ADD_SEALED_ITEM	Sealed items cannot be listed for sale.	Mühürlü eşyalar satışa konulamaz.
+locale_game_ikashop.txt	IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_CREATE_AUCTION_ITEM_SEALED	Sealed items cannot be auctioned.	Mühürlü eşyalar açık artırmaya konulamaz.
+locale_game_ikashop.txt	IKASHOP_SERVER_POPUP_MESSAGE_PENDING_PRIVATE_OFFER_ALREADY_EXIST	You already have a pending offer for this item.	Bu eşya için bekleyen bir teklifin var.
+locale_game_ikashop.txt	IKASHOP_PRO_BUSINESS_REMOVE_ALL_SIMILAR_ITEMS_QUESTION	All |cFFFFFF99{}|r items will go to your inventory or shop safebox. Continue?	Tüm |cFFFFFF99{}|r eşyaları envantere veya pazar kasasına taşınacak. Devam etmek istiyor musun?
+locale_game_ikashop.txt	IKASHOP_ULTIMATE_SEARCH_SHOP_PREMIUM_ALREADY_ACTIVE	Premium Shop Search is already active.	Premium Ticaret Camı zaten etkin.
