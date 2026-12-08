@@ -1,0 +1,58 @@
+--- a/root/game.py
++++ b/root/game.py
+@@ -3161,9 +3161,9 @@
+ 	def __EnableTestServerFlag(self):
+ 		app.EnableTestServerFlag()
+ 
+-	def __InGameShop_Show(self, _url):
++	def __InGameShop_Show(self, url):
+ 		if constInfo.IN_GAME_SHOP_ENABLE:
+-			uiItemShop.OpenWebMarket()
++			self.interface.OpenWebWindow(url)
+ 
+ 	# WEDDING
+ 	def __LoginLover(self, is_marriage_premium):
+--- a/root/uiitemshop.py
++++ b/root/uiitemshop.py
+@@ -1,4 +1,3 @@
+-import os
+ import uiScriptLocale
+ import eventManager
+ import itemshop_subscriptionwindow
+@@ -26,13 +25,6 @@
+ 
+ ITEMSHOP_SORT_TYPE_VNUM = 0
+ ITEMSHOP_SORT_TYPE_PRICE = 1
+-
+-def OpenWebMarket():
+-	url = "https://metin2origins.online/nesne-market"
+-	try:
+-		os.startfile(url)
+-	except OSError:
+-		chat.AppendChat(chat.CHAT_TYPE_INFO, "Tarayici acilamadi. Nesne Market: " + url)
+ 
+ def GetCurrencyShortName(currency):
+ 	if currency == CURRENCY_DRAGON_COIN:
+@@ -753,7 +745,7 @@
+ 			self.Close()
+ 			return
+ 
+-		OpenWebMarket()
++		net.SendChatPacket("/in_game_mall")
+ 
+ 	def __OnRefreshButton(self):
+ 		net.SendChatPacket("/itemshop refresh categories_v1")
+--- a/root/uiweb.py
++++ b/root/uiweb.py
+@@ -51,7 +51,10 @@
+ 		sx, sy = x + 10, y + 30
+ 		ex, ey = sx + self.GetWidth() - 20, sy + self.GetHeight() - 40
+ 
+-		app.ShowWebPage(url, (sx, sy, ex, ey))
++		if not app.ShowWebPage(url, (sx, sy, ex, ey)):
++			import chat
++			chat.AppendChat(chat.CHAT_TYPE_INFO, "Nesne Market penceresi acilamadi.")
++			self.Hide()
+ 
+ 
+ 	def Close(self):

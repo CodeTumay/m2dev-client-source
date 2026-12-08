@@ -1,0 +1,11 @@
+# Origins oyun içi Nesne Market WebView2
+
+Bu entegrasyon `client-mt2009-stable` kanalında kullanılan MT2009 Win32 istemcisi ve `root.index`/ `root.data` arşivleri içindir. Değişiklikler oyun içi market komutunu ve sunucunun imzaladığı giriş akışını korur. Market, oyun penceresinin içinde aynı PHP kataloğunu açar.
+
+1. MT2009 Win32 kaynak kopyasında mevcut Origins transport, dil, kayıtlı hesap, Yang limiti, proto doğrulama ve Oto Av entegrasyonlarını koru.
+2. `Source Client` dizininde `git apply --check --ignore-space-change <native.patch>` çalıştır ve yamayı uygula. `MarketWebView.cpp` dosyasını aynı kaynak ağacındaki `CWebBrowser` dizinine kopyala.
+3. Win32 Release derlemesine `WebView2SdkDirectory` olarak `Microsoft.Web.WebView2` NuGet paketinin `build/native` dizinini ver. Doğrulanan SDK sürümü `1.0.4370.26`. İstemci WebView2 yükleyicisini statik bağlar. Windows'ta WebView2 Evergreen Runtime gerekir.
+4. Canlı sürümün çıkarılmış `root/` dizininin üstünden `market-scripts.patch` yamasını uygula ve aynı paketleyiciyle `root.index` / `root.data` dosyalarını üret.
+5. `Metin2_Release.exe` ve iki kök arşivi aynı Launcher manifestinde yayımla. Önceki manifesti geri dönüş için sakla. Manifestin ve üç dosyanın indirme özetlerini doğrula.
+
+`WebViewSmoke.cpp` dosyasını `CWebBrowser` kaynak dizininde Win32 test programı olarak derle. WebView2 yükleyici statik kitaplığı ile `version.lib`, `user32.lib`, `advapi32.lib`, `uuid.lib` ve `shlwapi.lib` dosyalarını bağla. Test canlı katalog DOM’unu, pencere ebeveynini, yeniden açılışı, boyut değişikliğini, harici adres reddini ve kapanışı doğrular.

@@ -1,0 +1,151 @@
+--- a/CWebBrowser/CWebBrowser.h
++++ b/CWebBrowser/CWebBrowser.h
+@@ -13,7 +13,6 @@
+ void	WebBrowser_Move(const RECT* rcWebBrowser);
+ 
+ int WebBrowser_IsVisible();
+-const RECT& WebBrowser_GetRect();
+ }
+ //martysama0134's 4e4e75d8b719b9240e033009cf4d7b0f
+ 
+--- a/CWebBrowser/CWebBrowser.vcxproj
++++ b/CWebBrowser/CWebBrowser.vcxproj
+@@ -1,4 +1,4 @@
+-﻿<?xml version="1.0" encoding="utf-8"?>
++<?xml version="1.0" encoding="utf-8"?>
+ <Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+   <ItemGroup Label="ProjectConfigurations">
+     <ProjectConfiguration Include="Debug|Win32">
+@@ -222,7 +222,9 @@
+     </Lib>
+   </ItemDefinitionGroup>
+   <ItemGroup>
+-    <ClCompile Include="CWebBrowser.c">
++    <ClCompile Include="MarketWebView.cpp">
++      <CompileAs>CompileAsCpp</CompileAs>
++      <AdditionalIncludeDirectories>$(WebView2SdkDirectory)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+       <Optimization Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Disabled</Optimization>
+       <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">%(PreprocessorDefinitions)</PreprocessorDefinitions>
+       <BasicRuntimeChecks Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">EnableFastChecks</BasicRuntimeChecks>
+--- a/UserInterface/UserInterface.cpp
++++ b/UserInterface/UserInterface.cpp
+@@ -1196,7 +1196,7 @@
+ 
+ 	Main(hInstance, lpCmdLine);
+ 
+-	//WebBrowser_Cleanup();
++	WebBrowser_Cleanup();
+ 
+ 	::CoUninitialize();
+ 
+--- a/UserInterface/UserInterface.vcxproj
++++ b/UserInterface/UserInterface.vcxproj
+@@ -1,4 +1,4 @@
+-﻿<?xml version="1.0" encoding="utf-8"?>
++<?xml version="1.0" encoding="utf-8"?>
+ <Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+   <ItemGroup Label="ProjectConfigurations">
+     <ProjectConfiguration Include="Debug|Win32">
+@@ -551,4 +551,9 @@
+   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+   <ImportGroup Label="ExtensionTargets">
+   </ImportGroup>
++  <ItemDefinitionGroup>
++    <Link>
++      <AdditionalDependencies>$(WebView2SdkDirectory)\x86\WebView2LoaderStatic.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies>
++    </Link>
++  </ItemDefinitionGroup>
+ </Project>
+\ No newline at end of file
+--- a/UserInterface/PythonApplication.h
++++ b/UserInterface/PythonApplication.h
+@@ -137,7 +137,7 @@
+ 		virtual ~CPythonApplication();
+ 
+ 	public:
+-		void ShowWebPage(const char* c_szURL, const RECT& c_rcWebPage);
++		bool ShowWebPage(const char* c_szURL, const RECT& c_rcWebPage);
+ 		void MoveWebPage(const RECT& c_rcWebPage);
+ 		void HideWebPage();
+ 
+--- a/UserInterface/PythonApplicationModule.cpp
++++ b/UserInterface/PythonApplicationModule.cpp
+@@ -35,11 +35,7 @@
+ 	rcWebPage.right=PyInt_AsLong(PyTuple_GetItem(poRect, 2));
+ 	rcWebPage.bottom=PyInt_AsLong(PyTuple_GetItem(poRect, 3));
+ 
+-	CPythonApplication::Instance().ShowWebPage(
+-		szWebPage,
+-		rcWebPage
+-	);
+-	return Py_BuildNone();
++	return Py_BuildValue("i", CPythonApplication::Instance().ShowWebPage(szWebPage, rcWebPage));
+ }
+ 
+ PyObject* appMoveWebPage(PyObject* poSelf, PyObject* poArgs)
+--- a/UserInterface/PythonApplicationWebPage.cpp
++++ b/UserInterface/PythonApplicationWebPage.cpp
+@@ -4,46 +4,31 @@
+ 
+ bool CPythonApplication::IsWebPageMode()
+ {
+-	return WebBrowser_IsVisible() ? true : false;
++    return WebBrowser_IsVisible() != 0;
+ }
+ 
+-void CPythonApplication::ShowWebPage(const char* c_szURL, const RECT& c_rcWebPage)
++bool CPythonApplication::ShowWebPage(const char* url, const RECT& bounds)
+ {
+-	if (WebBrowser_IsVisible())
+-		return;
+-
+-	m_grpDevice.EnableWebBrowserMode(c_rcWebPage);
+-	if (!WebBrowser_Show(GetWindowHandle(), c_szURL, &c_rcWebPage))
+-	{
+-		TraceError("CREATE_WEBBROWSER_ERROR:%d", GetLastError());
+-	}
+-
+-	SetCursorMode(CURSOR_MODE_HARDWARE);
++    if (WebBrowser_IsVisible())
++        return true;
++    if (!WebBrowser_Show(GetWindowHandle(), url, &bounds))
++    {
++        TraceError("CREATE_WEBBROWSER_ERROR:%d", GetLastError());
++        return false;
++    }
++    SetCursorMode(CURSOR_MODE_HARDWARE);
++    return true;
+ }
+ 
+-void CPythonApplication::MoveWebPage(const RECT& c_rcWebPage)
++void CPythonApplication::MoveWebPage(const RECT& bounds)
+ {
+-	if (WebBrowser_IsVisible())
+-	{
+-		m_grpDevice.MoveWebBrowserRect(c_rcWebPage);
+-		WebBrowser_Move(&c_rcWebPage);
+-	}
++    WebBrowser_Move(&bounds);
+ }
+ 
+ void CPythonApplication::HideWebPage()
+ {
+-	if (WebBrowser_IsVisible())
+-	{
+-		WebBrowser_Hide();
+-
+-		m_grpDevice.DisableWebBrowserMode();
+-
+-		if (m_pySystem.IsSoftwareCursor())
+-			SetCursorMode(CURSOR_MODE_SOFTWARE);
+-		else
+-			SetCursorMode(CURSOR_MODE_HARDWARE);
+-	}
++    if (!WebBrowser_IsVisible())
++        return;
++    WebBrowser_Hide();
++    SetCursorMode(m_pySystem.IsSoftwareCursor() ? CURSOR_MODE_SOFTWARE : CURSOR_MODE_HARDWARE);
+ }
+-//martysama0134's 4e4e75d8b719b9240e033009cf4d7b0f
+-
+-// Files shared by GameCore.top
