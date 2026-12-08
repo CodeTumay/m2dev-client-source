@@ -1,0 +1,87 @@
+[locale_game.txt]
+LOGIN_CONNECT_FAILURE <> Sunucuya bağlanılamadı. <> Could not connect to the server.
+LOGIN_CONNETING <> Sunucuya bağlanılıyor. Lütfen bekle. <> Connecting to the server. Please wait.
+LOGIN_FAILURE_ALREAY <> Bu hesapla zaten oturum açılmış. <> This account is already signed in.
+LOGIN_FAILURE_NOT_EXIST_ID <> Kullanıcı adı veya şifre hatalı. <> Account name or password incorrect.
+LOGIN_FAILURE_REPAIR_ID <> Bu hesabın eşyaları geri yükleniyor. <> This account's items are being restored.
+LOGIN_FAILURE_SAMELOGIN <> Hesabınla başka bir oturum açıldı. <> Another session signed in to your account.
+LOGIN_FAILURE_TOO_MANY_USER <> Sunucu dolu. Biraz sonra tekrar dene. <> The server is full. Try again shortly.
+LOGIN_FAILURE_UNKNOWN <> Oturum açılamadı. Hata kodu: <> Sign-in failed. Error code:
+LOGIN_FAILURE_WEB_BLOCK <> Hesabının web sitesi erişimi engellendi. E-postanı kontrol et. <> Website access for this account is blocked. Check your email.
+LOGIN_FAILURE_WRONG_MATRIX_CARD_NUMBER_TRIPLE <> Üç kez yanlış numara girdin. Bağlantın kesildi. <> You entered an incorrect number three times. You were disconnected.
+LOGIN_FAILURE_NEW_PASSWORD <> Web sitesinden yeni bir şifre belirle. <> Set a new password on the website.
+LOGIN_FAILURE_NOT_ACTIVE <> Hesabın henüz etkin değil. E-postanı kontrol et. <> Your account is not active yet. Check your email.
+LOGIN_FAILURE_NO_PREMIUM <> Bu kanala yalnızca Premium hesaplar girebilir. <> Only Premium accounts can join this channel.
+LOGIN_FAILURE_DISPUTE <> Anlaşmazlık sonuçlanana kadar hesap geçici olarak kilitli. <> The account is temporarily locked pending resolution of the dispute.
+LOGIN_FAILURE_UPDATE <> İstemcin eski. Başlatıcıyı açıp oyunu güncelle. <> Your client is out of date. Open the launcher and update the game.
+LOGIN_FAILURE_ERROR <> Kanala bağlanılamadı. <> Could not connect to the channel.
+DRAGON_SOUL_CANNOT_REFINE <> Bu Ejderha Taşı yükseltilemez. <> This Dragon Stone cannot be upgraded.
+DRAGON_SOUL_CANNOT_REFINE_MORE <> Bu Ejderha Taşı yükseltme sınırına ulaştı. <> This Dragon Stone is already at its upgrade limit.
+DRAGON_SOUL_EQUIP_WARNING1 <> Ejderha Taşı'nı taktıktan sonra çıkarmak risklidir. <> Removing a Dragon Stone after equipping it carries a risk.
+DRAGON_SOUL_NOT_DRAGON_SOUL_REFINE_STONE <> Bu Ejderha Taşı işlem için uygun değil. <> This Dragon Stone is unsuitable for the operation.
+DRAGON_SOUL_NOT_ENOUGH_MATERIAL <> Yükseltme için yeterli malzemen yok. <> You do not have enough materials for the upgrade.
+DRAGON_SOUL_NOT_MATCHED_SLOT <> Ejderha Taşı bu yuvaya uymuyor. <> This Dragon Stone does not fit in this slot.
+DRAGON_SOUL_UNQUALIFIED <> Ejderha Taşı Simyası henüz açık değil. <> Dragon Stone Alchemy is not unlocked yet.
+EXCHANGE_CANNOT_GIVE <> Bu eşya takas edilemez. <> This item cannot be traded.
+EXCHANGE_CANT_EDIT_MONEY <> Şu anda takas tutarını değiştiremezsin. <> You cannot change the trade amount right now.
+GUILD_CANNOT_HEAL_GSP_ANYMORE <> Loncanın Ejderha Ruhu zaten dolu. <> Your guild's Dragon Spirit is already full.
+GUILD_DO_YOU_HEAL_GSP <> %s Yang karşılığında %d Ejderha Ruhu yenilensin mi? <> Spend %s Yang to restore %d Dragon Spirit?
+GUILD_WAR_REWARD_POTION <> Ödül: Kazanan lonca iksir alır. <> Reward: The winning guild receives a potion.
+GUILD_WAR_WIN_CHECK_SCORE <> En yüksek puanı alan lonca kazanır. <> The guild with the highest score wins.
+GUILD_WAR_WIN_WIPE_OUT_GUILD <> Kazanmak için tüm rakipleri yen. <> Defeat all opponents to win.
+PARTY_BONUS_SKILL_MASTER <> Canavarlara karşı büyü hasarı +%d%% <> Magic damage against monsters +%d%%
+PARTY_BREAK_UP <> Grubu Dağıt <> Disband Party
+PARTY_INCREASE_AREA_150 <> Grup etkilerinin menzili 1,5 katına çıkar. <> Party effects reach 1.5 times as far.
+PARTY_INCREASE_AREA_200 <> Grup etkilerinin menzili iki katına çıkar. <> Party effects reach twice as far.
+PARTY_LONGTIME_BONUS_EXP <> Grup süresi bonusu: EXP +%d%% <> Party duration bonus: EXP +%d%%
+PARTY_REGEN_BONUS <> HP ve SP yenilenmesi +%d%% <> HP and SP recovery +%d%%
+PARTY_ROLE_TANKER <> Öncü: <> Tank:
+PARTY_SKILL_ATTACKER <> Temel saldırı değeri +%.0f <> Base attack value +%.0f
+PARTY_SKILL_SKILL_MASTER <> Canavarlara karşı büyü hasarı +%.0f%% <> Magic damage against monsters +%.0f%%
+PARTY_SKILL_TANKER <> Azami HP +%.0f <> Max. HP +%.0f
+TOOLTIP_PARTY_INFO_HEAL_18_LEVEL <> Her 60 dakikada bir tüm grup üyelerinin HP ve SP'sini yenileyebilirsin. <> Restore HP and SP for all party members once every 60 minutes.
+TOOLTIP_PARTY_INFO_HEAL_40_LEVEL <> Her 30 dakikada bir tüm grup üyelerinin HP ve SP'sini yenileyebilirsin. <> Restore HP and SP for all party members once every 30 minutes.
+TOOLTIP_PARTY_INFO_RECALL_12_LEVEL <> Grup üyesi öldükten sonra onu çağırmak için 3 dakika bekle. <> Wait 3 minutes after a party member dies before summoning them.
+TOOLTIP_PARTY_INFO_RECALL_20_LEVEL <> Aynı sunucudaki grup üyelerini çağırabilirsin. <> You can summon party members on the same server.
+TOOLTIP_PARTY_INFO_SET_ATTACKER <> Saldırı seviyesi +(grup üyesi sayısı / 2). En fazla %d saldırgan seçilebilir. <> Attack level +(party members / 2). Up to %d attackers can be assigned.
+TOOLTIP_PARTY_INFO_SET_TANKER <> Savunma seviyesi +(grup üyesi sayısı). Bir öncü seçilebilir. <> Defense level +(party members). One tank can be assigned.
+TOOLTIP_PARTY_TITLE_SET_TANKER <> [Öncü olarak ata] <> [Assign Tank]
+SAFEBOX_SELL_DISABLE_SAFEITEM <> Korumalı depodaki eşyalar satılamaz. <> Items in the safebox cannot be sold.
+SAFEBOX_WRONG_PASSWORD <> Girdiğin şifreler eşleşmiyor. <> The passwords do not match.
+STAT_TOOLTIP_DEX <> Saldırı ve kaçınmayı artırır. <> Increases attack and evasion.
+STAT_TOOLTIP_INT <> SP'yi, büyü saldırısını ve büyü savunmasını artırır. <> Increases SP, magic attack, and magic defense.
+STAT_TOOLTIP_STR <> Saldırı değerini ve hasarı artırır. <> Increases attack value and damage.
+CANNOT_ATTACK_DEST_IN_SAFE <> Hedef güvenli bölgede. <> The target is in a safe zone.
+CANNOT_ATTACK_SELF_IN_SAFE <> Güvenli bölgeden saldıramazsın. <> You cannot attack from a safe zone.
+CANNOT_EQUIP_IN_EXCHANGE <> Takas sırasında ekipman değiştiremezsin. <> You cannot change equipment while trading.
+CANNOT_EQUIP_IN_SHOP <> Pazar açıkken ekipman değiştiremezsin. <> You cannot change equipment while your shop is open.
+CANNOT_SHOOT_DEST_IN_SAFE <> Hedef güvenli bölgede. <> The target is in a safe zone.
+CANNOT_SHOOT_EMPTY_ARROW <> Atış yapmak için ok takmalısın. <> Equip arrows before shooting.
+CANNOT_SHOOT_SELF_IN_SAFE <> Güvenli bölgeden ok atamazsın. <> You cannot shoot from a safe zone.
+CANNOT_SKILL_APPROACH <> Hedefe daha fazla yaklaşamıyorsun. <> You cannot get any closer to the target.
+CANNOT_SKILL_DEST_IN_SAFE <> Hedef güvenli bölgede. <> The target is in a safe zone.
+CANNOT_SKILL_HAVE_TO_RIDE <> Bu beceriyi kullanmak için ata binmelisin. <> You must be mounted to use this skill.
+CANNOT_SKILL_NEED_TARGET <> Bu beceri için bir hedef seç. <> Select a target for this skill.
+CANNOT_SKILL_NOT_ENOUGH_ST <> Yeterli dayanıklılığın yok. <> You do not have enough stamina.
+CANNOT_SKILL_WAIT_COOLTIME <> Becerinin bekleme süresi henüz dolmadı. <> This skill is still on cooldown.
+CANNOT_SKILL_ON_DEBUFF <> Mevcut olumsuz etki bitmeden bu beceriyi kullanamazsın. <> You cannot use this skill while the current debuff is active.
+CANNOT_WHISPER_DEST_REFUSE <> %s fısıltıları engelledi. <> %s has blocked whispers.
+CANNOT_WHISPER_SELF_REFUSE <> Fısıltılar kapalıyken özel mesaj gönderemezsin. <> You cannot send private messages while whispers are disabled.
+CANNOT_WHISPER_TARGET_IS_BLOCKED <> Engellediğin oyuncuya fısıltı gönderemezsin. <> You cannot whisper to a player you have blocked.
+CANNOT_WHISPER_YOU_ARE_BLOCKED <> Mesaj göndermek istediğin oyuncu seni engelledi. <> The player you are trying to whisper to has blocked you.
+CANNOT_WHISPER_LOW_LEVEL <> Premium hesabın yoksa fısıltı göndermek için 15. seviyeye ulaşmalı ve 1.000 canavar kesmelisin. <> Without a Premium account, you must reach level 15 and defeat 1,000 monsters to send whispers.
+CANNOT_SELL_ITEM_HERE <> Bu satıcı bu eşyayı satın almaz. <> This merchant does not buy this item.
+EMOTION_ANGRY <> Öfke <> Anger
+EMOTION_CHEERS_1 <> Kadeh Kaldır 1 <> Cheers 1
+EMOTION_CHEERS_2 <> Kadeh Kaldır 2 <> Cheers 2
+EMOTION_CONGRATULATION <> Tebrik <> Congratulations
+EMOTION_SHY <> Utangaçlık <> Shyness
+EMOTION_SLAP <> Tokat <> Slap
+MALL_HP_BONUS_NAME <> Ejderha Tanrısı Yaşamı <> Dragon God's Life
+MALL_ATT_BONUS_NAME <> Ejderha Tanrısı Saldırısı <> Dragon God's Attack
+MALL_IQ_BONUS_NAME <> Ejderha Tanrısı Zekâsı <> Dragon God's Intelligence
+MALL_DEF_BONUS_NAME <> Ejderha Tanrısı Savunması <> Dragon God's Defense
+MALL_CRIT_BONUS_NAME <> Kritik Vuruş Bonusu <> Critical Hit Bonus
+MALL_PENET_BONUS_NAME <> Delici Vuruş Bonusu <> Piercing Hit Bonus
+[locale_interface.txt]
+MARKLIST_TITLE <> Lonca Armasını Yükle <> Upload Guild Emblem
