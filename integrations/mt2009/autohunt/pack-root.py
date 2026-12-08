@@ -54,7 +54,29 @@ def install_ui(root, panel):
 
 \tdef BINARY_ServerCommand_Run(self, line):
 ''')
+    if 'def __OriginsHuntBenefits(self,' not in text:
+        text=replace(text,'\t\t\t"OriginsHuntAccess": self.__OriginsHuntAccess,\n','''\t\t\t"OriginsHuntAccess": self.__OriginsHuntAccess,
+\t\t\t"OriginsHuntBenefits": self.__OriginsHuntBenefits,
+\t\t\t"OriginsHuntRefresh": self.__OriginsHuntRefresh,
+''')
+        text=replace(text,'\tdef BINARY_ServerCommand_Run(self, line):\n','''\tdef __OriginsHuntBenefits(self, vip, pack):
+\t\tif self.interface and self.interface.wndAutoHunt:
+\t\t\tself.interface.wndAutoHunt.Benefits(vip, pack)
+
+\tdef __OriginsHuntRefresh(self):
+\t\tif self.interface and self.interface.wndAutoHunt:
+\t\t\tself.interface.wndAutoHunt.RefreshEntitlements()
+
+\tdef BINARY_ServerCommand_Run(self, line):
+''')
     game.write_bytes(text.replace('\n','\r\n').encode('latin1') if b'\r\n' in raw else text.encode('latin1'))
+    benefit=root/'itemshop_subscriptionwindow.py'
+    raw=benefit.read_bytes()
+    text=raw.decode('latin1').replace('\r\n','\n')
+    if 'VIP_HUNT_BENEFIT' not in text:
+        text=replace(text,'BENEFITS = {\n','import originsautohunt\n\nBENEFITS = {\n')
+        text=replace(text,'class ItemShopSubscriptionContent','BENEFITS[len(BENEFITS) + 1] = originsautohunt.VIP_HUNT_BENEFIT\n\nclass ItemShopSubscriptionContent')
+    benefit.write_bytes(text.replace('\n','\r\n').encode('latin1') if b'\r\n' in raw else text.encode('latin1'))
     authored=panel.read_text(encoding='utf-8')
     ast.parse(authored)
     client=re.sub(r"(?<!\w)u'(?:[^'\\]|\\.)*'",lambda match:repr(ast.literal_eval(match[0]).encode('cp1254')),authored)
@@ -75,7 +97,7 @@ def build(stage, active_pack, tool, config, panel):
     for name in ('root.index','root.data','PackMakerLite.json'):
         shutil.copy2(scratch/name,roundtrip/name)
     subprocess.run([str(tool),'--nolog','--parallel','-u','root'],cwd=roundtrip,check=True)
-    for name in ('game.py','interfacemodule.py','originsautohunt.py'):
+    for name in ('game.py','interfacemodule.py','originsautohunt.py','itemshop_subscriptionwindow.py'):
         assert (scratch/'root'/name).read_bytes()==(roundtrip/'root'/name).read_bytes()
     for name in ('root.index','root.data'):
         shutil.copy2(scratch/name,stage/name)

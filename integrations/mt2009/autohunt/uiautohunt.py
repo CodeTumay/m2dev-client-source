@@ -16,6 +16,13 @@ def words(turkish, english):
 	return turkish if path.endswith(('/tr', '/turkey')) else english
 
 
+VIP_HUNT_BENEFIT = {
+	'icon': 'icon/item/71095.tga',
+	'desc': words(u'Oto Av[ENTER]Oto Toplama ve Yang Toplama dahil.', 'Auto Hunt[ENTER]Includes Auto Loot and Yang collection.'),
+	'is_only_sub': True,
+}
+
+
 class HuntCheckBox(ui.Window):
 	def __init__(self, title, value, click):
 		ui.Window.__init__(self)
@@ -142,6 +149,9 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.queuedStart = False
 		self.requestAt = 0
 		self.paid = False
+		self.vipExpires = 0
+		self.packageExpires = 0
+		self.nextStatusAt = 0
 		self.remaining = None
 		self.accessAt = 0
 		self.sessionActive = False
@@ -161,15 +171,15 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.lastState = None
 		self.minimap = minimap
 		self.attackShortcut = None
-		self.openButton = self.Button(None, 0, 0, words(u'Oto Av', 'Auto Hunt'), self.Toggle)
-		self.openButton.Hide()
-		self.openButton.SetToolTipText(words(u'Oto Av panelini aç', 'Open the Auto Hunt panel'))
-		self.activeBadge = ui.Bar()
-		self.activeBadge.SetParent(self.openButton)
-		self.activeBadge.AddFlag('not_pick')
-		self.activeBadge.SetPosition(5, 7)
-		self.activeBadge.SetSize(6, 6)
-		self.activeBadge.SetColor(0xff78bb5d)
+		self.packageTimer = ui.Bar()
+		self.packageTimer.AddFlag('not_pick')
+		self.packageTimer.SetSize(145, 18)
+		self.packageTimer.SetColor(0xcf18130e)
+		self.packageTimer.Hide()
+		self.packageTimeLabel = ui.MakeText(self.packageTimer, '', 72, 2, None)
+		self.packageTimeLabel.AddFlag('not_pick')
+		self.packageTimeLabel.SetHorizontalAlignCenter()
+		self.packageTimeLabel.SetPackedFontColor(0xffe6c482)
 		for y, height in ((30, 127), (161, 127), (292, 212)):
 			self.Frame(y, height)
 		self.skillTitle = self.Caption(20, 35, words(u'Beceriler', 'Skills'))
@@ -198,7 +208,8 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.resurrection = self.Check(20, 419, words(u'Canlandırma', 'Revive'), lambda: self.paid and self.resurrect, lambda: self.ToggleOption('resurrect'))
 		self.collectItemsBox = self.Check(20, 444, words(u'Oto Toplama', 'Auto Loot'), lambda: self.paid and self.collectItems, lambda: self.ToggleOption('collectItems'))
 		self.collectYangBox = self.Check(143, 444, words(u'Yang Toplama', 'Collect Yang'), lambda: self.paid and self.collectYang, lambda: self.ToggleOption('collectYang'))
-		self.package = self.Button(self, 20, 473, words(u'Paket al', 'Buy pack'), self.OpenPackage)
+		self.package = self.Button(self, 20, 473, words(u'Market', 'Item Shop'), self.OpenPackage)
+		self.package.SetToolTipText(words(u'Oto Av Paketi · VIP kategorisi', 'Auto Hunt Pack - VIP category'))
 		self.status = self.Text(20, 507, '')
 		self.saveButton = self.Button(self, 20, 523, words(u'Kaydet', 'Save'), self.Save)
 		self.start = self.Button(self, 112, 523, words(u'Başlat', 'Start'), self.Start)
@@ -411,17 +422,15 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 			self.slider.Disable()
 			self.stop.Enable()
 			self.package.Disable()
-			self.activeBadge.Show()
 		else:
 			self.start.Enable()
 			self.slider.Enable()
 			self.stop.Disable()
 			self.package.Enable()
-			self.activeBadge.Hide()
 		if self.remaining is None:
 			access = words(u'Süre bilgisi bekleniyor', 'Waiting for time allowance')
 		elif self.paid:
-			access = words(u'VIP / Paket etkin', 'VIP / Pack active')
+			access = words(u'VIP Oto Av etkin', 'VIP Auto Hunt active') if self.vipExpires > app.GetTime() else words(u'Oto Av Paketi etkin', 'Auto Hunt Pack active')
 		else:
 			elapsed = int(app.GetTime() - self.accessAt) if running else 0
 			hours, minutes = divmod((max(0, self.remaining - elapsed) + 59) // 60, 60)
@@ -437,28 +446,40 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.status.SetText(access + '  |  ' + state)
 
 	def OpenPackage(self):
-		import uicommon
-		if self.pending or getattr(self, 'purchaseDialog', None):
-			return
-		dialog = uicommon.QuestionDialog()
-		dialog.SetText(words(u'49 EP ile 7 günlük Oto Av paketi alınsın mı?', 'Buy a 7-day Auto Hunt Pack for 49 DC?'))
-		dialog.SetAcceptEvent(lambda: self.ClosePackage(True))
-		dialog.SetCancelEvent(lambda: self.ClosePackage(False))
-		self.purchaseDialog = dialog
-		dialog.Open()
+		import eventManager
+		import uiItemShop
+		self.Hide()
+		eventManager.EventManager().send_event(uiItemShop.EVENT_OPEN_ITEMSHOP)
 
-	def ClosePackage(self, buy):
-		dialog = getattr(self, 'purchaseDialog', None)
-		if dialog:
-			dialog.Close()
-			self.purchaseDialog = None
-		if buy:
-			self.Request('buy7')
+	def Benefits(self, vip, pack):
+		now = app.GetTime()
+		self.vipExpires = now + int(vip)
+		self.packageExpires = now + int(pack)
+		self.paid = bool(int(vip) or int(pack))
+		self.UpdatePackageTimer(now)
+
+	def RefreshEntitlements(self):
+		self.nextStatusAt = 0
+
+	def UpdatePackageTimer(self, now):
+		timeLeft = max(0, int(self.packageExpires - now + 0.999))
+		if not timeLeft or not self.minimap.IsShow():
+			self.packageTimer.Hide()
+			return
+		days, rest = divmod(timeLeft, 86400)
+		hours, rest = divmod(rest, 3600)
+		minutes, seconds = divmod(rest, 60)
+		x, y = self.minimap.GetGlobalPosition()
+		self.packageTimer.SetPosition(x + self.minimap.GetWidth() - self.packageTimer.GetWidth(), y + 207)
+		self.packageTimeLabel.SetText(words(u'Oto Av %dg %02d:%02d:%02d', 'Auto Hunt %dd %02d:%02d:%02d')
+			% (days, hours, minutes, seconds))
+		self.packageTimer.Show()
 
 	def Request(self, action):
 		self.sequence += 1
 		self.requestAt = app.GetTime()
 		self.pending = (self.sequence, action, self.requestAt + 4.0)
+		self.nextStatusAt = self.requestAt + 30
 		net.SendChatPacket('/origins_hunt %s %d' % (action, self.sequence))
 
 	def Access(self, sequence, lease, remaining, paid, outcome):
@@ -488,15 +509,13 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 					return
 				self.sessionActive = True
 		self.RefreshControls()
-		if action == 'buy7':
-			self.status.SetText(words(u'Oto Av paketi etkinleşti.', 'Auto Hunt Pack activated.') if int(outcome) == 1 else words(u'Paket alınamadı. EP bakiyeni kontrol et.', 'Could not buy the pack. Check your DC balance.'))
 
 	def BeginHunt(self):
 		return player.StartAutoHunt(self.targets, self.RANGES[self.rangeIndex],
 			self.Values(self.lowEdit, 15, 999), self.Values(self.highEdit, 15, 999))
 
 	def Start(self):
-		if self.sessionActive or (self.pending and self.pending[1] in ('lease', 'buy7')):
+		if self.sessionActive or (self.pending and self.pending[1] == 'lease'):
 			return
 		if not self.targets:
 			self.status.SetText(words(u'Bir hedef türü seç.', 'Select a target type.'))
@@ -527,13 +546,10 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 	def Destroy(self):
 		self.Stop()
 		self.Hide()
-		self.ClosePackage(False)
 		if getattr(self, 'vipDialog', None):
 			self.vipDialog.Close()
 			self.vipDialog = None
-		self.openButton.SetEvent(lambda: None)
-		self.openButton.Hide()
-		self.openButton = None
+		self.packageTimer.Hide()
 		self.minimap = None
 		if self.attackShortcut:
 			self.attackShortcut.ClearEvent()
@@ -638,12 +654,7 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		if now < self.nextAction:
 			return
 		self.nextAction = now + 0.35
-		if self.minimap.IsShow():
-			x, y = self.minimap.GetGlobalPosition()
-			self.openButton.SetPosition(x + 25, y + 208)
-			self.openButton.Show()
-		else:
-			self.openButton.Hide()
+		self.UpdatePackageTimer(now)
 		if self.pending and now >= self.pending[2]:
 			action = self.pending[1]
 			self.pending = None
@@ -652,6 +663,8 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 				self.status.SetText(words(u'Sunucu süreyi doğrulamadı.', 'The server did not confirm the time allowance.'))
 		if self.queuedStart and not self.pending and now >= self.requestAt + 0.5:
 			self.Start()
+		if not self.sessionActive and not self.pending and now >= self.nextStatusAt and player.GetName():
+			self.Request('status')
 		running = player.IsAutoHuntRunning()
 		if self.sessionActive:
 			if self.deathAt is None and player.GetStatus(player.HP) <= 0 and self.resurrect and self.paid:
