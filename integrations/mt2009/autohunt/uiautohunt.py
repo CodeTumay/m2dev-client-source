@@ -59,6 +59,62 @@ class HuntCheckBox(ui.Window):
 		return True
 
 
+class AutoHuntShortcut(ui.Button):
+	# A gold tracking reticle with a diagonal arrow on the taskbar's metal frame.
+	GLYPH = (
+		'.......+........',
+		'....+++@+++.....',
+		'...+...+...+....',
+		'..+........+++..',
+		'.+.........+++..',
+		'.+........++.+..',
+		'.+.......++..+..',
+		'++......++...++.',
+		'.+.....++....+..',
+		'.+....++.....+..',
+		'.+...++......+..',
+		'..+.++......+...',
+		'...+.......+....',
+		'....+++@+++.....',
+		'.......+........',
+	)
+
+	def __init__(self, attack):
+		ui.Button.__init__(self, 'TOP_MOST')
+		self.SetUpVisual(attack.GetUpVisualFileName())
+		self.SetOverVisual(attack.GetOverVisualFileName())
+		self.SetDownVisual(attack.GetDownVisualFileName())
+		self.tiles = []
+		self.Tile(6, 5, 20, 21, 0xff554120)
+		self.Tile(7, 6, 18, 19, 0xff191712)
+		for row, line in enumerate(self.GLYPH):
+			for column, point in enumerate(line):
+				if point != '.':
+					self.Tile(8 + column, 8 + row, 1, 1, 0xffffe7a0 if point == '@' else 0xffd3ab61)
+		self.indicator = self.Tile(24, 6, 3, 3, 0xff82ce66)
+		self.indicator.Hide()
+
+	def Tile(self, x, y, width, height, color):
+		bar = ui.Bar()
+		bar.SetParent(self)
+		bar.AddFlag('not_pick')
+		bar.SetPosition(x, y)
+		bar.SetSize(width, height)
+		bar.SetColor(color)
+		bar.Show()
+		self.tiles.append(bar)
+		return bar
+
+	def SetHunting(self, active):
+		if getattr(self, 'hunting', None) == active:
+			return
+		self.hunting = active
+		self.indicator.Show() if active else self.indicator.Hide()
+		self.SetToolTipText(
+			words(u'Oto Av etkin (K)', 'Auto Hunt active (K)') if active else words(u'Oto Av (K)', 'Auto Hunt (K)'),
+			0, -16)
+
+
 class AutoHuntPanel(ui.BoardWithTitleBar):
 	RANGES = tuple(range(500, 5001, 100))
 	POTION_CODES = ((27001, 27002, 27003), (27004, 27005, 27006))
@@ -104,6 +160,8 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.nextSkillSlot = [0] * self.SLOT_COUNT
 		self.lastState = None
 		self.minimap = minimap
+		self.attackMenu = None
+		self.attackShortcut = None
 		self.openButton = self.Button(None, 0, 0, words(u'Oto Av', 'Auto Hunt'), self.Toggle)
 		self.openButton.Hide()
 		self.openButton.SetToolTipText(words(u'Oto Av panelini aç', 'Open the Auto Hunt panel'))
@@ -148,6 +206,27 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.stop = self.Button(self, 204, 535, words(u'Durdur', 'Stop'), self.Stop)
 		self.RefreshControls()
 		self.Hide()
+
+	def BindAttackMenu(self, taskbar):
+		menu = taskbar.mouseModeButtonList[taskbar.MOUSE_BUTTON_LEFT]
+		attack = menu.GetChild('button_auto_attack')
+		x, y = attack.GetLocalPosition()
+		shortcut = AutoHuntShortcut(attack)
+		shortcut.SetParent(menu)
+		shortcut.SetPosition(x + attack.GetWidth(), y)
+		menu.SetSize(max(menu.GetWidth(), x + attack.GetWidth() + shortcut.GetWidth()), menu.GetHeight())
+		shortcut.SetEvent(self.OpenFromAttackMenu)
+		shortcut.SetHunting(self.sessionActive)
+		shortcut.Show()
+		self.attackMenu = menu
+		self.attackShortcut = shortcut
+
+	def OpenFromAttackMenu(self):
+		self.attackMenu.Hide()
+		if not self.IsShow():
+			self.Toggle()
+		else:
+			self.SetTop()
 
 	def Button(self, parent, x, y, caption, callback):
 		control = ui.Button()
@@ -330,6 +409,8 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 			if check.IsChecked() != bool(selected):
 				check.SetState(bool(selected))
 		running = self.sessionActive
+		if self.attackShortcut:
+			self.attackShortcut.SetHunting(running)
 		if running:
 			self.start.Disable()
 			self.slider.Disable()
@@ -459,6 +540,11 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.openButton.Hide()
 		self.openButton = None
 		self.minimap = None
+		if self.attackShortcut:
+			self.attackShortcut.ClearEvent()
+			self.attackShortcut.Hide()
+			self.attackShortcut = None
+		self.attackMenu = None
 		self.SetCloseEvent(lambda: None)
 		for grid in (self.skills, self.potions):
 			grid.SetSelectEmptySlotEvent(lambda _: None)
