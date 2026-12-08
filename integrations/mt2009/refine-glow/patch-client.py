@@ -21,10 +21,15 @@ def choose_effect(text):
     start=text.index('UINT CInstanceBase::__GetRefinedEffect(CItemData* pItem)')
     end=text.index('\tcase ITEM_ARMOR:',start)
     block=text[start:end]
-    old='\t\tswitch(pItem->GetSubType())'
-    new='''\t\tif (pItem->GetIndex() >= 3157 && pItem->GetIndex() <= 3159 && pItem->GetSubType() == WEAPON_TWO_HANDED)
-\t\t\tm_swordRefineEffectRight = EFFECT_YARI_INSAN_REFINED7 + (pItem->GetIndex() - 3157);
-\t\telse switch(pItem->GetSubType())'''
+    old='\t\t__ClearWeaponRefineEffect();\n\t\tif (refine < 7)'
+    new='''\t\t__ClearWeaponRefineEffect();
+\t\tif (m_awPart[CRaceData::EQUIP_PART_WEAPON] >= 3157 && m_awPart[CRaceData::EQUIP_PART_WEAPON] <= 3159)
+\t\t{
+\t\t\tconst DWORD weapon = m_awPart[CRaceData::EQUIP_PART_WEAPON];
+\t\t\tm_swordRefineEffectRight = __AttachEffect(EFFECT_YARI_INSAN_REFINED7 + (weapon - 3157));
+\t\t\treturn 0;
+\t\t}
+\t\tif (refine < 7)'''
     return text[:start]+once(block,old,new)+text[end:]
 
 

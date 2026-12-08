@@ -10,13 +10,13 @@ SWORD_FOLDER=Path('ymir work/pc/common/effect/sword')
 
 
 def sword_effect(original):
-    # The model spans roughly 254 units along its blade. Keep the stock sprite
-    # and color, and move its emitter through the blade on each cycle.
+    # The length from the attachment bone is larger than the mesh's span.
+    # Use the visible tip measured with the equipped model in the preview.
     native=re.search(r'(?ms)^Group Particle[ \t]*\n\{\n.*?^\}',original)
     if not native:
         raise ValueError('Missing original blade emitter')
     group=native[0]
-    motion=[(0.0,8.0),(0.37,118.0),(0.73,224.0),(0.94,252.0),(0.99,254.0)]
+    motion=[(0.0,12.0),(0.37,138.0),(0.73,260.0),(0.94,325.0),(0.99,334.0)]
     points='\n'.join(f'        {time:.6f} "MOVING_TYPE_DIRECT" 0.000000 0.000000 {position:.6f}' for time,position in motion)
     group,count=re.subn(r'(?ms)(List TimeEventPosition[ \t]*\n[ \t]*\{\n).*?(\n[ \t]*\})',lambda match:match[1]+points+match[2],group,count=1)
     if count!=1:
@@ -37,7 +37,7 @@ def build(stage,current_pack,tool,config):
     for grade in (7,8,9):
         original=(stock/f'sword_{grade}.mse').read_text(encoding='ascii')
         effect=sword_effect(original)
-        assert '254.000000' in effect
+        assert '334.000000' in effect
         (output/f'origins_yari_insan_{grade}.mse').write_text(effect,encoding='ascii',newline='\r\n')
     shutil.copyfile(config,stage/'PackMakerLite.json')
     subprocess.run([str(tool),'--nolog','--parallel','-p',PACK],cwd=stage,check=True)
