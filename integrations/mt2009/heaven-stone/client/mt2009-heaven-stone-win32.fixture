@@ -1,0 +1,62 @@
+_heaven_update = GameWindow.OnUpdate
+def _heaven_probe(self):
+    _heaven_update(self)
+    if not self.interface or not player.GetMainCharacterIndex() or getattr(self, '_heaven_done', False):
+        return
+    try:
+        import item
+        import pack
+        step = getattr(self, '_heaven_step', 0)
+        now = app.GetTime()
+        if not step:
+            if player.GetItemIndex(30) != 71056 or player.GetItemIndex(34) != 28330:
+                if now >= getattr(self, '_heaven_inventory_deadline', float('inf')):
+                    raise AssertionError(('fixture inventory', [player.GetItemIndex(i) for i in xrange(29, 38)]))
+                if not hasattr(self, '_heaven_inventory_deadline'):
+                    self._heaven_inventory_deadline = now + 8.0
+                return
+            assert app.GetLocalePath().rstrip('/').endswith(QA_LANGUAGE)
+            assert item.IsRefineScroll(71056)
+            item.SelectItem(71056)
+            assert pack.Exist(item.GetIconImageFileName())
+            assert '%100' in item.GetItemDescription() if QA_LANGUAGE == 'tr' else '100%' in item.GetItemDescription()
+            assert player.CanRefine(71056, 34) != player.REFINE_OK
+            assert player.GetItemCount(30) == 3
+            self._heaven_step = 1
+            self._heaven_when = now + 8.0
+            self._heaven_deadline = now + 42
+        elif now >= self._heaven_when:
+            assert now <= self._heaven_deadline, ('upgrade timeout', step, player.GetItemCount(30), [player.GetItemIndex(i) for i in xrange(30,35)])
+            slot, before, after = ((31,28430,28530),(32,28441,28541),(33,28400,28500))[(step-1)//3]
+            dialog = self.interface.dlgRefineNew
+            phase = (step-1)%3
+            if phase == 0:
+                assert player.GetItemIndex(slot) == before
+                assert player.CanRefine(71056, slot) == player.REFINE_OK
+                self.interface.wndInventory.RefineItem(30, slot)
+            elif phase == 1:
+                if not dialog.IsShow() or dialog.vnum != after:
+                    return
+                assert dialog.percentage == 100 and dialog.cost == 0
+                item.SelectItem(after)
+                assert item.GetItemType() == item.ITEM_TYPE_METIN
+                assert '+5' in item.GetItemName(), item.GetItemName()
+                assert pack.Exist(item.GetIconImageFileName())
+                dialog.OpenQuestionDialog()
+            else:
+                if player.GetItemIndex(slot) != after:
+                    return
+                remaining = 2 - (step-1)//3
+                assert player.GetItemCount(30) == remaining
+                if remaining == 0:
+                    self._heaven_done = True
+                    with open('ikarus-native-proof.txt', 'w') as proof:
+                        proof.write('live Heaven: ' + QA_LANGUAGE + ' three upgrades, 100%, zero Yang, one consumed per stone, +3 rejected')
+            self._heaven_step += 1
+            self._heaven_when = now + (1.3 if phase == 2 else 0.65)
+    except Exception as ex:
+        self._heaven_done = True
+        import traceback
+        with open('ikarus-native-proof.txt', 'w') as proof:
+            proof.write('FAIL: '+repr(ex)+' '+traceback.format_exc())
+GameWindow.OnUpdate = _heaven_probe

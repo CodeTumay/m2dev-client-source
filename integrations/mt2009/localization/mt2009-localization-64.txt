@@ -1,0 +1,11 @@
+[itemdesc.txt]
+71056:2 <> +4 Zihin Taşının üzerine sürükle. Taşı %100 başarıyla +5'e yükseltir. Her yükseltmede bir Cennetin İzi tüketilir. <> Drag onto a +4 Spirit Stone to upgrade it to +5 with a 100% success rate. Each upgrade consumes one Tincture of Heaven.
+[item_names.txt]
+28400:1 <> Katliam Taşı+4 <> Stone of Massacre+4
+28404:1 <> Paranoya Taşı+4 <> Stone of Paranoia+4
+28408:1 <> Travma Taşı+4 <> Stone of Trauma+4
+28412:1 <> Aptallık Taşı+4 <> Stone of Stupidity+4
+28500:1 <> Katliam Taşı+5 <> Stone of Massacre+5
+28504:1 <> Paranoya Taşı+5 <> Stone of Paranoia+5
+28508:1 <> Travma Taşı+5 <> Stone of Trauma+5
+28512:1 <> Aptallık Taşı+5 <> Stone of Stupidity+5
