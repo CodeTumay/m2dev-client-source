@@ -297,6 +297,8 @@ subprocess.run([sys.executable, str(Path(__file__).with_name("mt2009-localizatio
 
 subprocess.run([sys.executable, str(Path(__file__).with_name("mt2009-localization-57.py")), str(out)], check=True)
 
+subprocess.run([sys.executable, str(Path(__file__).with_name("mt2009-localization-58.py")), str(out)], check=True)
+
 for name in ("root", "locale"):
     subprocess.run([str(tool), "--nolog", "--parallel", "-p", name], cwd=out, check=True)
     for ext in (".index", ".data"):

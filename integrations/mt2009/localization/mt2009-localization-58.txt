@@ -1,0 +1,120 @@
+[locale_game.txt]
+CHAT_BLOCK <> Engellenenler <> Blocked
+CHAT_INSULT_STRING <> Mesaj uygun olmayan kelimeler içeriyor. <> Your message contains disallowed words.
+CHAT_LOG <> Sohbet geçmişini göster [L] <> Show chat history [L]
+CHAT_LOG_TITLE <> Sohbet Geçmişi <> Chat History
+CHAT_SEND_CHAT <> Mesaj gönder <> Send Message
+CHAT_SEND_MEMO <> Fısıltı gönder [Shift+Enter] <> Send a whisper [Shift+Enter]
+CHAT_SHOUT <> Bağırma <> Shout
+CHAT_SHOUT_LIMIT <> Bağırma sohbetinde yeni mesaj göndermek için 15 saniye bekle. <> Wait 15 seconds between shouts.
+CHAT_WHISPER <> Fısıltı <> Whisper
+GUILD_BUILDING_NAME <> Yapı Adı <> Building Name
+GUILD_HEAL_GSP <> Ejderha Ruhunu Yenile <> Restore Dragon Spirit
+GUILD_TILE_BASEINFO <> Lonca Bölgesi <> Guild Territory
+GUILD_TILE_BOARD <> Lonca Duyuruları <> Guild Notices
+GUILD_TILE_GRADE <> Rütbeler ve Yetkiler <> Ranks and Permissions
+GUILD_TILE_SKILL <> Lonca Becerileri <> Guild Skills
+GUILD_WITHDRAW <> Para Çek <> Withdraw Yang
+GUILDWAR_CTF_TITLE <> Bayrak Kapmaca <> Capture the Flag
+GUILDWAR_QUESTION_LINE_1 <> %s loncası, loncana savaş ilan etti. <> The guild %s has declared war on your guild.
+GUILDWAR_QUESTION_LINE_2 <> Savaşı kabul ediyor musun? (%s) <> Accept the war declaration? (%s)
+HORSE_HEALTH1 <> Çok Aç <> Starving
+HORSE_HEALTH2 <> Aç <> Hungry
+HORSE_LEVEL1 <> Normal At <> Normal Horse
+HORSE_LEVEL3 <> Askerî At <> Military Horse
+OPTION_PVPMODE_CANNOT_SET_GUILD_MODE <> Lonca moduna geçmek için bir loncaya üye olmalısın. <> Join a guild before switching to Guild mode.
+OPTION_PVPMODE_NOT_SUPPORT <> Bu PvP moduna geçemezsin. <> You cannot switch to this PvP mode.
+OPTION_PVPMODE_PROTECT <> PvP modunu değiştirmek için en az %d. seviye olmalısın. <> You must be at least level %d to change PvP mode.
+TARGET_BUTTON_ACCEPT_FIGHT <> Kabul Et <> Accept Duel
+TARGET_BUTTON_BUILDING_DESTROY <> Yapıyı Yık <> Demolish
+TARGET_BUTTON_DISMOUNT <> Binekten İn <> Dismount
+TARGET_BUTTON_EMOTION_ALLOW <> İfade İzni <> Allow Emote
+TARGET_BUTTON_EXCHANGE <> Takas <> Trade
+TARGET_BUTTON_EXCLUDE <> Gruptan At <> Expel
+TARGET_BUTTON_EXIT_OBSERVER <> İzlemeyi Bırak <> Stop Watching
+TARGET_BUTTON_FRIEND <> Arkadaş Ekle <> Add Friend
+TARGET_BUTTON_INVITE_GUILD <> Lonca Daveti <> Guild Invite
+TARGET_BUTTON_INVITE_PARTY <> Grup Daveti <> Party Invite
+TARGET_BUTTON_LEAVE_PARTY <> Gruptan Ayrıl <> Leave Party
+TARGET_BUTTON_REQUEST_ENTER_PARTY <> Katılma İsteği <> Join Request
+TARGET_BUTTON_VIEW_EQUIPMENT <> Donanım <> Gear
+TARGET_BUTTON_WHISPER <> Fısılda <> Whisper
+TARGET_BUTTON_REPORT <> Bildir <> Report
+AFFECT_BLOODTHIRST <> Kana Susamışlık <> Blood Thirst
+SKILL_ASSASSIN_BLOODTHIRST <> Kana Susamışlık <> Blood Thirst
+AFFECT_INFINITE <> Süresiz <> No time limit
+AFFECT_NEAR_END <> 10 saniyeden az <> Less than 10 seconds
+AFFECT_REMOVE_ALL_RESIST <> Dirençler Devre Dışı <> Resistances Disabled
+AFFECT_DEATH_PENALTY <> Negatif derecede ölüm nedeniyle eşya kaybını önler.;Bir eşya kaybı önlendiğinde bir koruma hakkı kullanılır. <> Prevents item loss on death at a negative rank.;One charge is used when item loss is prevented.
+MINING_SKILL_BONUS <> Maden çıkarma şansı +%d%% <> Chance to extract ore +%d%%
+GATHER_SKILL_BONUS <> Çiçek toplama şansı +%d%% <> Chance to gather flowers +%d%%
+TOOLTIP_NEED_STAMINA <> Gerekli dayanıklılık: %d <> Required stamina: %d
+TOOLTIP_NEED_STAMINA_PER_SEC <> Saniyede harcanan dayanıklılık: %d <> Stamina used per second: %d
+HOUR_SHORT <> sa. <> h
+MINUTE_SHORT <> dk. <> m
+ALIGNMENT_NAME <> Derece puanı: <> Alignment points:
+PVP_LEVEL3 <> Dostça <> Friendly
+PVP_MODE_GUILD <> PvP modu Lonca olarak değiştirildi. <> PvP mode set to Guild.
+PVP_MODE_KILL <> PvP modu Serbest olarak değiştirildi. <> PvP mode set to Free.
+PVP_MODE_NORMAL <> PvP modu Barış olarak değiştirildi. <> PvP mode set to Peace.
+PVP_MODE_PROTECT <> PvP koruması etkinleştirildi. <> PvP protection enabled.
+PVP_MODE_REVENGE <> PvP modu Düşman olarak değiştirildi. <> PvP mode set to Hostile.
+PVP_OPTION_REVENGE <> Düşman <> Hostile
+PARTY_BONUS_ATTACKER <> Saldırı gücü: +%d <> Attack power: +%d
+PARTY_BONUS_BERSERKER <> Saldırı hızı: +%d <> Attack speed: +%d
+PARTY_EXP_DISTRIBUTION_MODE_LEVEL <> Seviyeye Göre <> By Level
+PARTY_EXP_DISTRIBUTION_MODE_PARITY <> Eşit <> Equal
+PARTY_HEAL_ALL_MEMBER <> Grup üyelerini iyileştir <> Heal Party Members
+PARTY_LEAVE <> Gruptan Ayrıl <> Leave Party
+PARTY_RECALL_MEMBER <> Grup üyesini yanına çağır. <> Summon the party member to you.
+PARTY_ROLE_ATTACKER <> Saldırgan rolü: <> Attacker role:
+PARTY_ROLE_BERSERK <> Öfkeli Savaşçı rolü: <> Berserker role:
+PARTY_ROLE_BUFFER <> Destekçi rolü: <> Support role:
+PARTY_ROLE_SKILL_MASTER <> Beceri Ustası rolü: <> Skill Master role:
+PARTY_ROLE_TANKER <> Öncü rolü: <> Tank role:
+PARTY_ROLE_DEFENDER <> Savunmacı rolü: <> Defender role:
+PARTY_SKILL_BERSERKER <> Öfkeli Savaşçı saldırı hızı +%.0f <> Berserker attack speed +%.0f
+PARTY_SKILL_BUFFER <> Destekçi beceri süresi +%.0f <> Support skill duration +%.0f
+PARTY_SKILL_DEFENDER <> Savunmacı savunması +%.0f <> Defender defense +%.0f
+PARTY_SKILL_HP_REGEN <> HP yenilenmesi +%.0f%% <> HP regeneration +%.0f%%
+PARTY_SKILL_PARTY_AREA <> Grup etkilerinin menzili +%d%% <> Party effect range +%d%%
+PARTY_SKILL_SP_REGEN <> SP yenilenmesi +%.0f%% <> SP regeneration +%.0f%%
+PARTY_SKILL_WARP <> Grup üyelerini yanına çağırabilirsin. <> You can summon party members to you.
+WHISPER_ANOTHER_EMPIRE_WARNING <> Bu oyuncu başka bir krallıktan. Konuşabilmek için onun dilini bilmelisin. <> This player is from another kingdom. You need to know their language to communicate.
+MESSENGER_BLOCK <> Oyuncuyu Engelle <> Block Player
+MESSENGER_BLOCKED <> Engellenenler <> Blocked
+MESSENGER_DO_YOU_ACCEPT_ADD_FRIEND_2 <> Arkadaşlık isteğini kabul ediyor musun? <> Accept the friend request?
+TASKBAR_ATTACK <> Saldır <> Attack
+TASKBAR_AUTO <> Otomatik Saldırı <> Auto Attack
+TASKBAR_MOVE <> Hareket Et <> Move
+ITEM_EXCHANGE_WRONG_ITEM_SOULSTONE <> Buraya yalnızca +0 ile +3 arasındaki Zihin Taşlarını koyabilirsin. <> Only +0 to +3 Spirit Stones can be exchanged here.
+ITEM_EXCHANGE_WRONG_ITEM_SKILLBOOK <> Buraya yalnızca Beceri Kitabı koyabilirsin. <> This slot only accepts Skill Books.
+ITEM_EXCHANGE_WRONG_ITEM_BOOK <> Buraya yalnızca beceri veya unutkanlık kitabı ya da tarif koyabilirsin. <> This slot only accepts skill books, forgetting books or recipes.
+ITEM_EXCHANGE_WRONG_ITEM <> Bu eşyayı takasa ekleyemezsin. <> You cannot add this item to the exchange.
+ITEM_EXCHANGE_NO_ITEM_SOUL_STONE <> Takas etmek istediğin Zihin Taşı'nı ekle. <> Add the Spirit Stone you want to exchange.
+ITEM_EXCHANGE_NO_ITEM_SKILLBOOK <> Takas etmek istediğin Beceri Kitabı'nı ekle. <> Add the Skill Book you want to exchange.
+ITEM_EXCHANGE_NO_ITEM_REFINEITEM <> Takas etmek istediğin geliştirme malzemesini ekle. <> Add the upgrade material you want to exchange.
+POTION_RECHARGE_WRONG_ITEM <> Bu eşyayı dolum için kullanamazsın. <> This item cannot be used for refilling.
+POTION_RECHARGE_NO_SLOTS <> Dolum yuvalarının tümü dolu. <> All refill slots are occupied.
+POTION_RECHARGE_TOOLTIP <> Otomatik iksirin boş. Doldurmak için Simyacı'ya git. <> Your auto-potion is empty. Visit the Alchemist to refill it.
+[locale_interface.txt]
+GUILD_SKIlL_HEAL_GSP <> Ejderha Ruhunu Yenile <> Restore Dragon Spirit
+GUILD_SKILL_POWER <> Ejderha Ruhu <> Dragon Spirit
+GUILD_GRADE_PERMISSION_DELETE <> Loncadan Çıkar <> Remove Members
+GUILD_GRADE_PERMISSION_JOIN <> Loncaya Davet Et <> Invite Members
+GUILD_GRADE_PERMISSION_SKILL <> Lonca Becerilerini Kullan <> Use Guild Skills
+MESSENGER_BLOCK <> Engelle <> Block
+MESSENGER_USE_GUILD_MOVE_SKILL <> Lonca Üyesine Işınlan <> Warp to Guild Member
+PARTY_MEMBER_INFO_NAME <> Grup Üyesinin Adı <> Party Member Name
+TASKBAR_NEXT_QUICKSLOT <> Sonraki Hızlı Erişim Sayfası <> Next Quickslot Page
+TASKBAR_PREV_QUICKSLOT <> Önceki Hızlı Erişim Sayfası <> Previous Quickslot Page
+TASKBAR_SYSTEM <> Seçenekler [ESC] <> Options [Esc]
+POTION_RECHARGE_TITLE <> Otomatik İksir Dolumu <> Refill Auto-Potion
+POTION_RECHARGE_BUTTON_TOOLTIP <> Otomatik iksiri doldur <> Refill the auto-potion
+[add:locale_interface.txt]
+CONFIG_SCALE_VALUE <> Ölçek (%s) <> Scale (%s)
+ITEM_EXCHANGE_TITLE <> Eşya Takası <> Item Exchange
+ITEM_EXCHANGE_RESULT <> Sonuç <> Result
+ITEM_EXCHANGE_CONFIRM <> Takas Et <> Exchange
+POTION_RECHARGE_SLOT <> Otomatik İksir Yuvası <> Auto-Potion Slot
+CHARACTER_BONUS_LIST <> Bonuslar <> Bonuses
