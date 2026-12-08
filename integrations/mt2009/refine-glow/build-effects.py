@@ -5,74 +5,53 @@ import subprocess
 import sys
 import tempfile
 
-
-def foot_effect(asset):
-    groups=list(re.finditer(r'^Group Particle\s*\n\{\n[\s\S]*?^\}',asset,re.M))
-    if not groups:
-        raise ValueError('Missing armor particles')
-    group=next((m[0] for m in groups if '40.000000 40.000000 110.000000' in m[0]),None)
-    if not group:
-        raise ValueError('Missing attached armor sparkle emitter')
-    group=emitter_path(group,[(0.0,18.0),(0.50,7.0),(0.90,0.0)])
-    group=re.sub(r'(?m)^(\s*MaxEmissionCount\s*)\d+',r'\g<1>6',group,count=1)
-    group=re.sub(r'(?m)^(\s*EmittingSize\s*)[\d. ]+$',r'\g<1>22.000000 20.000000 20.000000',group,count=1)
-    group=re.sub(r'(?m)^(\s*EmitterEmitFromEdgeFlag\s*)1',r'\g<1>0',group,count=1)
-    group=re.sub(r'(?ms)(List TimeEventEmissionCountPerSecond\s*\{\s*0\.000000\s*)[\d.]+',r'\g<1>8.000000',group,count=1)
-    group=re.sub(r'(?ms)(List TimeEventSize[XY]\s*\{\s*0\.000000\s*)[\d.]+',r'\g<1>44.000000',group)
-    assert re.search(r'AttachEnable\s+1',group)
-    return 'BoundingSphereRadius   38.000000\nBoundingSpherePosition 0.000000 0.000000 0.000000\n\n'+group+'\n'
+PACK='origins_yari_insan'
+SWORD_FOLDER=Path('ymir work/pc/common/effect/sword')
 
 
-def emitter_path(group, samples):
-    points='\n'.join(f'        {time:.6f} "MOVING_TYPE_DIRECT" 0.000000 0.000000 {position:.6f}' for time,position in samples)
-    updated,count=re.subn(r'(?ms)(List TimeEventPosition[ \t]*\n[ \t]*\{\n).*?(\n[ \t]*\})',lambda match:match[1]+points+match[2],group,count=1)
-    if count!=1:
-        raise ValueError('Missing emitter motion track')
-    return updated
-
-
-def long_blade_effect(asset):
-    # Retain the original sprite, thickness and color curves. The whole emitter
-    # moves from the hilt to the tip and repeats at its original cycle length.
-    native=re.search(r'(?ms)^Group Particle[ \t]*\n\{\n.*?^\}',asset)
+def sword_effect(original):
+    # The model spans roughly 254 units along its blade. Keep the stock sprite
+    # and color, and move its emitter through the blade on each cycle.
+    native=re.search(r'(?ms)^Group Particle[ \t]*\n\{\n.*?^\}',original)
     if not native:
         raise ValueError('Missing original blade emitter')
-    group=emitter_path(native[0],[(0.0,9.0),(0.44,69.0),(0.93,121.0),(0.99,125.0)])
-    group=re.sub(r'(?m)^(\s*EmitterShape\s*)\d+',r'\g<1>0',group,count=1)
-    group=re.sub(r'(?m)^(\s*AttachEnable\s*)0',r'\g<1>1',group,count=1)
-    group=re.sub(r'(?m)^(\s*MaxEmissionCount\s*)\d+',r'\g<1>20',group,count=1)
+    group=native[0]
+    motion=[(0.0,8.0),(0.37,118.0),(0.73,224.0),(0.94,252.0),(0.99,254.0)]
+    points='\n'.join(f'        {time:.6f} "MOVING_TYPE_DIRECT" 0.000000 0.000000 {position:.6f}' for time,position in motion)
+    group,count=re.subn(r'(?ms)(List TimeEventPosition[ \t]*\n[ \t]*\{\n).*?(\n[ \t]*\})',lambda match:match[1]+points+match[2],group,count=1)
+    if count!=1:
+        raise ValueError('Missing original motion track')
+    for field,value in (('EmitterShape','0'),('AttachEnable','1'),('MaxEmissionCount','20')):
+        group,count=re.subn(r'(?m)^([ \t]*'+field+r'[ \t]+)\d+',lambda match:match[1]+value,group,count=1)
+        if count!=1:
+            raise ValueError(f'Missing emitter setting {field}')
     group=re.sub(r'(?ms)(List TimeEventEmissionCountPerSecond\s*\{\s*0\.000000\s*)[\d.]+',r'\g<1>42.000000',group,count=1)
-    group=re.sub(r'(?ms)(List TimeEventLifeTime\s*\{\s*0\.000000\s*)[\d.]+',r'\g<1>0.310000',group,count=1)
-    return asset[:native.start()]+group+asset[native.end():]
+    group=re.sub(r'(?ms)(List TimeEventLifeTime\s*\{\s*0\.000000\s*)[\d.]+',r'\g<1>0.280000',group,count=1)
+    return original[:native.start()]+group+original[native.end():]
 
 
-def build(stage, current_pack, tool, config):
-    target=stage/'origins_glow/ymir work/pc/common/effect/armor'
-    target.mkdir(parents=True,exist_ok=True)
-    blade=target.parent/'sword'
-    blade.mkdir(exist_ok=True)
-    armor=stage/'pc_1/pc_1/ymir work/pc/common/effect/armor'
+def build(stage,current_pack,tool,config):
+    output=stage/PACK/SWORD_FOLDER
+    output.mkdir(parents=True,exist_ok=True)
+    stock=stage/'pc_1/pc_1'/SWORD_FOLDER
     for grade in (7,8,9):
-        text=foot_effect((armor/f'armor_{grade}.mse').read_text(encoding='ascii'))
-        for texture in re.findall(r'(?ms)List TextureFiles\s*\{\s*"([^"]+)"',text):
-            assert (armor/texture).exists(),texture
-        (target/f'origins_foot_{grade}.mse').write_text(text,encoding='ascii',newline='\r\n')
-        original=(armor.parent/'sword'/f'sword_{grade}.mse').read_text(encoding='ascii')
-        long_effect=long_blade_effect(original)
-        assert '125.000000' in long_effect and '91.000000' not in long_effect
-        (blade/f'origins_long_blade_{grade}.mse').write_text(long_effect,encoding='ascii',newline='\r\n')
+        original=(stock/f'sword_{grade}.mse').read_text(encoding='ascii')
+        effect=sword_effect(original)
+        assert '254.000000' in effect
+        (output/f'origins_yari_insan_{grade}.mse').write_text(effect,encoding='ascii',newline='\r\n')
     shutil.copyfile(config,stage/'PackMakerLite.json')
-    subprocess.run([str(tool),'--nolog','--parallel','-p','origins_glow'],cwd=stage,check=True)
-    proof=Path(tempfile.mkdtemp(prefix='effect-pack-roundtrip-',dir=stage))
-    for file in ('origins_glow.index','origins_glow.data','PackMakerLite.json'):
-        shutil.copyfile(stage/file,proof/file)
-    subprocess.run([str(tool),'--nolog','--parallel','-u','origins_glow'],cwd=proof,check=True)
-    for file in target.parent.rglob('origins_*.mse'):
-        assert (proof/file.relative_to(stage)).read_bytes()==file.read_bytes()
-    raw=(current_pack/'Index').read_bytes()
-    assert raw.startswith(b'PACK\r\n') and b'origins_glow' not in raw
-    (stage/'Index').write_bytes(raw.rstrip(b'\r\n')+b'\r\n*\r\norigins_glow\r\n')
-    print('Verified six equipment effects and the additive pack index.',flush=True)
+    subprocess.run([str(tool),'--nolog','--parallel','-p',PACK],cwd=stage,check=True)
+    check=Path(tempfile.mkdtemp(prefix='yari-insan-roundtrip-',dir=stage))
+    for name in (PACK+'.index',PACK+'.data','PackMakerLite.json'):
+        shutil.copyfile(stage/name,check/name)
+    subprocess.run([str(tool),'--nolog','--parallel','-u',PACK],cwd=check,check=True)
+    expected={file.relative_to(stage):file.read_bytes() for file in output.glob('*.mse')}
+    actual={file.relative_to(check):file.read_bytes() for file in (check/PACK).rglob('*') if file.is_file()}
+    assert len(expected)==3 and expected==actual
+    index=(current_pack/'Index').read_bytes()
+    assert index.startswith(b'PACK\r\n') and b'origins_glow' not in index and PACK.encode() not in index
+    (stage/'Index').write_bytes(index.rstrip(b'\r\n')+b'\r\n*\r\n'+PACK.encode()+b'\r\n')
+    print('Verified exactly three Yari Insan effect assets and the additive pack index.',flush=True)
 
 
 if __name__=='__main__':
