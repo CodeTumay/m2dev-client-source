@@ -1,0 +1,73 @@
+[locale_game.txt]
+CRAFTING_FILTER_ALL <> Tüm Tarifler <> All Recipes
+CRAFTING_FILTER_AVAILABLE <> Kullanılabilir Tarifler <> Available Recipes
+CRAFTING_FILTER_NOT_AVAILABLE <> Kilitli Tarifler <> Locked Recipes
+CRAFTING_SELECT_ITEM <> Üretmek istediğin eşyayı seç. <> Select the item you want to craft.
+CRAFTING_REQUIRE_LEVEL <> Gerekli karakter seviyesi: %d <> Required character level: %d
+CRAFTING_REQUIRE_RECIPE <> Tarifi öğrenme ilerlemesi: %d/%d <> Recipe learning progress: %d/%d
+CRAFTING_ITEM_NOT_AVAILABLE <> Bu eşya şu anda üretilemiyor. <> This item cannot be crafted right now.
+CRAFTING_ATTR_CHANGER_INFO <> Efsun değiştirme ücreti sabit değildir.[ENTER]Ücret, oyun ekonomisine göre değişir.[ENTER]Yönetim, ekonomiyi ve ücretleri[ENTER]düzenli olarak izler. <> The bonus change fee can vary.[ENTER]The fee depends on the game economy.[ENTER]The team regularly monitors the economy[ENTER]and the fees.
+CRAFT_SCROLLS_AND_MARBLES <> Parşömenler ve Küreler <> Scrolls and Orbs
+MAINTENANCE_DIALOG_START_TIME <> Başlangıç: |cffffaa21%s|r <> Start time: |cffffaa21%s|r
+MAINTENANCE_DIALOG_DURATION <> Tahmini süre: |cffffaa21%s|r <> Estimated duration: |cffffaa21%s|r
+MAINTENANCE_WHISPER <> Planlı bakım saat %s itibarıyla başlayacak. Tahmini süre: %s. <> Scheduled maintenance starts at %s. Estimated duration: %s.
+INPUT_MATRIX_CARD_NUMBER <> Matris kartı numaranı gir. <> Enter your matrix card number.
+INPUT_MATRIX_CARD_TITLE <> Matris Kartı <> Matrix Card
+INPUT_PRIVATE_CODE_DIALOG_DESCRIPTION <> Hesap ayarlarında belirlediğin karakter silme kodunu gir. <> Enter the character deletion code from your account settings.
+REPUTATION_DESERT <> Çölün Evlatları <> Sons of the Desert
+REPUTATION_SNAKE <> Yeşil Dişler <> Green Fangs
+REPUTATION_RANK1 <> Dost <> Friendly
+REPORT_PLAYER_REASON_HACK <> Diğer hileler <> Other cheats
+REPORT_PLAYER_REASON_FISHBOT <> Balık tutma botu <> Fishing bot
+REPORT_PLAYER_SELECT_REASON <> Oyuncuyu bildirme nedenini seç. <> Select a reason to report the player.
+REPORT_DONE <> Bildirimin alındı. <> Your report was received.
+REPORT_PLAYER_PICK_REASON <> Neden Seç <> Select Reason
+ITEMSHOP_CATEGORY_ADD_COINS <> EP Al <> Get Dragon Coins
+ITEMSHOP_CATEGORY_EQUIPMENT <> Ekipman <> Equipment
+ITEMSHOP_CATEGORY_DRAGON_VOUCHERS <> EP Kuponları <> Dragon Coin Vouchers
+ITEMSHOP_EVENT_HAPPYHOUR <> Ek EP Etkinliği <> Happy Hour
+ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION <> |cffe093f5Ek EP etkinliği|r başladı.[ENTER]Bakiye yüklerken |cffe093f5+%d%%|r ek EP kazan.[ENTER]Etkinlik |cffe093f5%s|r tarihinde sona erer. <> |cffe093f5Happy Hour|r is live.[ENTER]Get |cffe093f5+%d%%|r extra DC when you add funds.[ENTER]The event ends at |cffe093f5%s|r.
+ITEMSHOP_USE_VOUCHER_PLACEHOLDER <> Kupon kodunu gir… <> Enter voucher code…
+ITEMSHOP_USE_VOUCHER <> Kuponu Kullan <> Redeem
+ITEMSHOP_TIME_PROGRESS_TOOLTIP <> Stokta %%%d kaldı <> %d%% of stock remaining
+TOOLTIP_POTION_MIN <> dk. <> min.
+TOOLTIP_POTION_SEC <> sn. <> sec.
+QUEST_APPEND <> Yeni görev alındı. <> New quest received.
+QUEST_TIMEOVER <> Görev süresi doldu. <> Quest time expired.
+QUEST_UNLIMITED_TIME <> Süre sınırı yok. <> No time limit.
+MUSIC_EMPTY_MUSIC_LIST <> Müzik listesi boş. <> The music list is empty.
+MUSIC_METIN2_DEFAULT_THEMA <> Metin2 Origins varsayılan müziği <> Metin2 Origins default music
+MUSIC_NOT_SELECT_MUSIC <> Bir müzik dosyası seç. <> Select a music file.
+[locale_interface.txt]
+CRAFT_QUANTITY <> Adet <> Quantity
+CRAFTING_WINDOW <> Eşya Üretimi <> Item Crafting
+CUBE_INFO_TITLE <> Üretim Tarifi <> Recipe
+CUBE_REQUIRE_MATERIAL <> Gerekli malzemeler <> Required materials
+CUBE_TITLE <> Eşya Üretimi <> Item Crafting
+RESTART_HERE <> Burada Diril <> Revive Here
+RESTART_TOWN <> Şehirde Diril <> Revive in Town
+GAMEMASTER_WHIPSER_TIP1 <> Sorunu doğrudan yaz. <> State your question directly.
+GAMEMASTER_WHIPSER_TIP2 <> Gerekli ayrıntıları kısa ve açık biçimde belirt. <> Include the relevant details clearly and briefly.
+GAMEMASTER_WHIPSER_TIP3 <> Oyun yöneticisinin yanıtını bekle. <> Wait for the Game Master's reply.
+MAINTENANCE_DIALOG_TITLE <> Planlı Bakım <> Scheduled Maintenance
+MAINTENANCE_DIALOG_INFO1 <> Sunucu planlı bakım sırasında geçici olarak kapanacak. <> The server will be temporarily unavailable during maintenance.
+MAINTENANCE_DIALOG_INFO2 <> Bakım tamamlandığında yeniden giriş yapabilirsin. <> You can log in again when maintenance is complete.
+CAPTCHA_REQUEST_NEW_IMAGE <> Yeni kod iste (en fazla 2) <> Request new code (max. 2)
+CAPTCHA_TIP1 <> |cfff58742Dikkat!|r Güvenlik doğrulaması <> |cfff58742Attention!|r Security verification
+CAPTCHA_TIP4 <> Doğrulama tamamlanınca oyuna devam edebilirsin. <> You can resume playing after verification.
+CAPTCHA_TIP5 <> Yanlış kod girersen <> Entering an incorrect code
+CAPTCHA_TIP6 <> hesabın kalıcı olarak engellenebilir. <> may result in a permanent account ban.
+REPORT_PLAYER_REASON <> Bildirim nedeni: <> Report reason:
+REPORT_PLAYER_SUBMIT <> Bildir <> Report
+GM_BAN_TITLE <> %s için hesap yasağı (No: %d) <> Account ban for %s (ID: %d)
+GM_CAPTCHA_TITLE <> GM: Güvenlik Doğrulaması <> GM: Security Verification
+GM_CAPTCHA_NO_ATTEMPTS <> Deneme hakkı kalmadı. Kod: |cffffa826%s|r <> No attempts left. Code: |cffffa826%s|r
+GM_CAPTCHA_CHECK <> %s doğrulanıyor (No: %d). Kod: %s <> Checking %s (ID: %d). Code: %s
+[add:locale_game.txt]
+BLEND_POTION_NO_TIME <> Etki süresi belirtilmemiş. <> No effect duration is specified.
+BLEND_POTION_NO_INFO <> İksir etkisi hakkında bilgi yok. <> No potion effect information is available.
+LOGIN_FAILURE_WRONG_SOCIALID <> Hesap kimlik doğrulaması başarısız oldu. <> Account identity verification failed.
+LOGIN_FAILURE_SHUTDOWN_TIME <> Yaş kısıtlaması nedeniyle şu anda giriş yapamazsın. <> You cannot log in at this time because of age restrictions.
+ITEMSHOP_CATEGORY_PAGE <> Kategoriler %d/%d <> Categories %d/%d
+[add:locale_interface.txt]
+GM_CAPTCHA_STARTED <> Doğrulama başladı. Kod: |cffffa826%s|r <> Verification started. Code: |cffffa826%s|r
