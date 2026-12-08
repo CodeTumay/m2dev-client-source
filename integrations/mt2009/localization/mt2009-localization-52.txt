@@ -1,0 +1,246 @@
+[skilldesc.txt]
+1.6 <> Öne doğru üç kez saldırır. <> Strikes three times in front of you.
+1.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+1.17 <> Toplam saldırı gücü %.0f-%.0f <> Total Attack Power %.0f-%.0f
+2.6 <> Öndeki alana saldırır. <> Hits an area in front of you.
+2.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+3.5 <> Saldırıya odaklanarak hız kazanırsın. <> Focus on offense to gain speed.
+3.6 <> Saldırı hızını artırır. <> Increases attack speed.
+3.8 <> Alınan hasarı artırır. <> Increases damage taken.
+3.17 <> Saldırı hızı +%.0f%% <> Attack Speed +%.0f%%
+3.20 <> Hareket hızı +%.0f%% <> Movement Speed +%.0f%%
+3.23 <> Alınan hasar +%.0f%% <> Damage Taken +%.0f%%
+4.5 <> Saldırı gücünü geçici olarak artırır. <> Temporarily increases attack power.
+4.6 <> Saldırı gücünü artırır. <> Increases attack power.
+5.5 <> Düşmana hızla atılarak saldır. <> Rush forward and strike an enemy.
+5.6 <> Güçlü bir alan saldırısı. <> A powerful area attack.
+5.20 <> Sersemletme şansı +%.0f%% <> Stun Chance +%.0f%%
+16.6 <> Öndeki alana saldırır. <> Hits an area in front of you.
+17.6 <> Yakındaki bir alana saldırır. <> Hits a nearby area.
+17.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+18.6 <> Öndeki alana saldırır. <> Hits an area in front of you.
+18.7 <> Hedefleri sersemletebilir. <> Can stun targets.
+18.20 <> Sersemletme şansı %.0f%% <> Stun Chance %.0f%%
+19.5 <> Savunmayı artırır ve yere düşmeyi önler. <> Increases defense and prevents knockdown.
+19.6 <> Savunmayı artırır. <> Increases defense.
+19.7 <> Hareket hızını azaltır. <> Reduces movement speed.
+19.8 <> Yere düşmeni engeller. <> Prevents knockdown.
+19.17 <> Savunma +%.0f <> Defense +%.0f
+19.20 <> Hareket hızı -%.0f <> Movement Speed -%.0f
+20.6 <> Uzaktan saldırı. <> Ranged attack.
+20.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+20.8 <> Hedefleri sersemletebilir. <> Can stun targets.
+20.20 <> Sersemletme şansı %.0f%% <> Stun Chance %.0f%%
+31.5 <> Düşmana arkadan yaklaş ve ölümcül bir darbe vur. <> Approach an enemy from behind and deliver a deadly strike.
+31.6 <> Arkadan vurduğunda daha fazla hasar verir. <> Deals more damage when you strike from behind.
+31.7 <> Kamuflaj bonusu. <> Stealth bonus.
+31.20 <> Kana Susamışlık +%.0f <> Blood Thirst +%.0f
+31.23 <> Birikim bonusu (en fazla 2) +%.0f <> Stack Bonus (up to 2) +%.0f
+32.5 <> Hedefe hızla yaklaş ve saldır. <> Rush to the target and strike.
+32.6 <> Hedefin yanına ışınlanır. <> Teleports you to the target.
+32.7 <> Kamuflaj bonusu. <> Stealth bonus.
+32.20 <> Yere düşürme şansı %.0f%% <> Knockdown Chance %.0f%%
+33.6 <> Birden fazla vuruş yapabilir. <> Can hit multiple times.
+33.7 <> Hedefi zehirleyebilir. <> Can poison the target.
+34.6 <> Kamuflaja girdiğinde saldırmayı bırakırsın. <> Entering stealth stops your attacks.
+34.7 <> Beceri seviyesi Kana Susamışlık etkisini artırır. <> Higher skill levels increase the Blood Thirst effect.
+34.20 <> Kana Susamışlık +%.0f <> Blood Thirst +%.0f
+34.23 <> Birikim bonusu (en fazla 2) +%.0f <> Stack Bonus (up to 2) +%.0f
+35.6 <> Uzaktan saldırı. <> Ranged attack.
+35.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+35.8 <> Zehir zamanla hasar verir. <> Poison deals damage over time.
+46.5 <> Tek bir düşmana art arda ok at. <> Fire several arrows at one enemy.
+46.6 <> Uzaktan saldırı. <> Ranged attack.
+46.7 <> Birden fazla vuruş yapar. <> Strikes multiple times.
+46.17 <> Toplam saldırı gücü %.0f-%.0f <> Total Attack Power %.0f-%.0f
+46.20 <> Atılan ok sayısı %.0f <> Arrows Fired %.0f
+46.23 <> Delici vuruş şansı +%.0f%% <> Piercing Hit Chance +%.0f%%
+47.6 <> Alan saldırısı. <> Area attack.
+47.7 <> Hedefi sersemletebilir. <> Can stun the target.
+47.8 <> Hedefi geri iter. <> Knocks the target back.
+47.20 <> Sersemletme şansı %.0f%% <> Stun Chance %.0f%%
+48.6 <> Uzaktan saldırı. <> Ranged attack.
+48.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+48.8 <> Ateş saldırısı. Canavarları yere düşürebilir. <> Fire attack. Can knock monsters down.
+48.20 <> Yakma şansı %.0f%% <> Burn Chance %.0f%%
+48.23 <> Metinlere ve bosslara hasar +%.0f%% <> Damage to Metin Stones and Bosses +%.0f%%
+49.6 <> Hareket hızını artırır. <> Increases movement speed.
+49.7 <> Savaşta dayanıklılık daha hızlı yenilenir. <> Stamina recovers more quickly in combat.
+49.17 <> Hareket hızı +%.0f <> Movement Speed +%.0f
+50.8 <> Zehir zamanla hasar verir. <> Poison deals damage over time.
+50.23 <> Sersemletme şansı +%0.f%% <> Stun Chance +%0.f%%
+51.2 <> Ok Sağanağı <> Arrow Barrage
+51.5 <> Birden fazla düşmana art arda ok at. <> Fire a barrage of arrows at several enemies.
+51.6 <> Uzaktan saldırı. <> Ranged attack.
+51.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+51.17 <> Saldırı gücü %.0f-%0.f <> Attack Power %.0f-%0.f
+61.6 <> Öndeki alana saldırır. <> Hits an area in front of you.
+61.7 <> Düşmanın savunmasını yok sayar. <> Ignores the enemy's defense.
+61.8 <> Zekâdan bonus alır. <> Gains a bonus from Intelligence.
+61.20 <> Delici vuruş şansı %.0f%% <> Piercing Hit Chance %.0f%%
+61.23 <> Sersemletme şansı +%0.f%% <> Stun Chance +%0.f%%
+62.6 <> Alan saldırısı. <> Area attack.
+62.7 <> Düşmanın kaçınmasını yok sayabilir. <> Can ignore enemy evasion.
+62.8 <> Zekâdan bonus alır. <> Gains a bonus from Intelligence.
+62.20 <> Kaçınmayı yok sayma şansı %.0f%% <> Chance to Ignore Evasion %.0f%%
+63.5 <> Kılıcını büyüyle güçlendir. <> Enchant your blade to make it stronger.
+63.6 <> Saldırı gücünü artırır. <> Increases attack power.
+63.7 <> Zekâdan bonus alır. <> Gains a bonus from Intelligence.
+63.8 <> Verilen hasarın bir kısmını HP olarak geri kazandırır. <> Restores HP from a portion of damage dealt.
+63.20 <> HP emilimi %.0f%% <> HP Absorption %.0f%%
+65.5 <> Kendini karanlık bir zırhla koru. <> Protect yourself with dark armor.
+65.6 <> Hasarın bir kısmını saldırana yansıtır. <> Reflects some damage back to the attacker.
+65.7 <> Savunmayı artırır. <> Increases defense.
+65.8 <> Zekâdan bonus alır. <> Gains a bonus from Intelligence.
+65.20 <> Fiziksel hasar yansıtma %.0f%% <> Physical Damage Reflection %.0f%%
+66.6 <> Uzaktan saldırı. <> Ranged attack.
+66.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+66.8 <> Rakibin yararlı etkilerini kaldırabilir. <> Can remove beneficial effects from the enemy.
+66.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+66.20 <> Büyü çözme şansı %.0f%% <> Dispel Chance %.0f%%
+76.6 <> Uzaktan saldırı. <> Ranged attack.
+76.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+76.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+77.7 <> Ateş saldırısı. <> Fire attack.
+77.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+77.20 <> Yakma şansı %.0f%% <> Burn Chance %.0f%%
+79.5 <> Karanlık güçle korun. Alınan hasarın bir kısmı SP'ye yönlendirilir. <> Use dark power to protect yourself. Some incoming damage is redirected to SP.
+79.6 <> Alınan büyü hasarını azaltır. <> Reduces incoming magic damage.
+79.7 <> Savunmayı artırır. <> Increases defense.
+79.20 <> Yönlendirilen hasarda azalma %.1f%% <> Redirected Damage Reduction %.1f%%
+79.23 <> SP'ye yönlendirilen hasar %.0f%% <> Damage Redirected to SP %.0f%%
+80.6 <> Uzaktan saldırı. <> Ranged attack.
+80.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+80.8 <> Rakipleri yavaşlatabilir. <> Can slow enemies.
+80.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+81.6 <> Uzaktan saldırı. <> Ranged attack.
+81.7 <> Birden fazla hedefe vurabilir. <> Can hit multiple targets.
+81.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+91.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+91.20 <> Yakma şansı %.0f%% <> Burn Chance %.0f%%
+92.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+92.20 <> Yakma şansı %.0f%% <> Burn Chance %.0f%%
+93.6 <> Alan saldırısı. <> Area attack.
+93.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+93.20 <> Yakma şansı %.0f%% <> Burn Chance %.0f%%
+93.23 <> Ejderha Öfkesi +%.1f <> Dragon's Rage +%.1f
+94.17 <> Fiziksel hasara direnç %.1f%% <> Physical Damage Resistance %.1f%%
+95.17 <> Fiziksel hasar yansıtma %.1f%% <> Physical Damage Reflection %.1f%%
+96.17 <> Kritik vuruş şansı %.1f%% <> Critical Hit Chance %.1f%%
+106.6 <> Uzaktan saldırı. <> Ranged attack.
+106.8 <> Şimşek özelliği. <> Lightning element.
+106.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+107.5 <> Gökyüzünden yıldırım çağır. <> Call down lightning from the sky.
+107.6 <> Uzaktan saldırı. <> Ranged attack.
+107.8 <> Şimşek saldırısı. Hedefi sersemletebilir. <> Lightning attack. Can stun the target.
+107.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+107.20 <> Sersemletme şansı %.0f%% <> Stun Chance %.0f%%
+108.5 <> Yumruğuna yıldırım topla ve düşmana gönder. <> Gather lightning in your fist and send it at the enemy.
+108.6 <> Uzaktan saldırı. <> Ranged attack.
+108.7 <> Şimşek özelliği. <> Lightning element.
+108.17 <> Büyü saldırı gücü %.0f-%.0f <> Magic Attack Power %.0f-%.0f
+109.5 <> Işığın gücüyle yaraları iyileştir. <> Heal wounds with the power of light.
+109.17 <> Yenilenen HP %.0f <> HP Restored %.0f
+109.20 <> Olumsuz etkiyi kaldırma şansı %.0f%% <> Chance to Remove Harmful Effects %.0f%%
+109.23 <> Canavar hasarı emilimi +%.0f <> Monster Damage Absorption +%.0f
+110.17 <> Hareket hızı +%.0f%% <> Movement Speed +%.0f%%
+110.20 <> Beceri bekleme süresi -%.0f%% <> Skill Cooldown -%.0f%%
+111.20 <> Büyü hasarı +%.0f%% <> Magic Damage +%.0f%%
+111.23 <> Canavarlara büyü hasarı +%.0f%% <> Magic Damage to Monsters +%.0f%%
+121.5 <> Grup üyelerine liderlik etmeni sağlar. <> Allows you to lead a party.
+122.5 <> Normal saldırı kombosunu geliştirir. <> Improves your normal attack combo.
+124.2 <> Toplayıcılık <> Gathering
+124.5 <> Doğal kaynakları toplama becerisi. <> Allows you to gather natural resources.
+125.2 <> Eşya Üretimi <> Crafting
+125.5 <> Malzemelerden eşya üretmeni sağlar. <> Allows you to craft items from materials.
+137.5 <> At üzerinde düşmanlara saldır. (50. seviyeden itibaren) <> Attack enemies from horseback. (Level 50 and above)
+137.6 <> At becerisi. <> Horse skill.
+138.2 <> At Tekmesi <> Horse Stomp
+138.5 <> Yakındaki düşmanlara saldır. (52. seviyeden itibaren) <> Attack nearby enemies. (Level 52 and above)
+138.6 <> At becerisi. <> Horse skill.
+139.5 <> At üzerinde çevrendeki düşmanlara saldır. (55. seviyeden itibaren) <> Attack enemies around you from horseback. (Level 55 and above)
+139.6 <> At becerisi. <> Horse skill.
+140.6 <> At becerisi. <> Horse skill.
+151.5 <> Azami Ejderha Ruhu değerini artırır. <> Increases your maximum Dragon Spirit.
+151.17 <> Azami Ejderha Ruhu +%.0f <> Max. Dragon Spirit +%.0f
+152.5 <> Tüm lonca üyelerinin azami HP'sini geçici olarak artırır. <> Temporarily increases all guild members' max. HP.
+152.6 <> Yalnızca lonca savaşında kullanılabilir. <> Guild wars only.
+152.17 <> Azami HP +%.0f%% <> Max. HP +%.0f%%
+153.5 <> Tüm lonca üyelerinin azami SP'sini geçici olarak artırır. <> Temporarily increases all guild members' max. SP.
+153.6 <> Yalnızca lonca savaşında kullanılabilir. <> Guild wars only.
+153.17 <> Azami SP +%.0f%% <> Max. SP +%.0f%%
+154.5 <> Tüm lonca üyelerinin savunmasını geçici olarak artırır. <> Temporarily increases all guild members' defense.
+154.6 <> Yalnızca lonca savaşında kullanılabilir. <> Guild wars only.
+154.17 <> Savunma +%.1f%% <> Defense +%.1f%%
+155.5 <> Tüm lonca üyelerinin saldırı ve hareket hızını geçici olarak artırır. <> Temporarily increases all guild members' attack and movement speed.
+155.6 <> Yalnızca lonca savaşında kullanılabilir. <> Guild wars only.
+155.17 <> Saldırı ve hareket hızı +%.1f <> Attack and Movement Speed +%.1f
+156.17 <> Kritik vuruş şansı +%.0f%% <> Critical Hit Chance +%.0f%%
+157.5 <> Tüm lonca üyelerinin büyü hızını geçici olarak artırır. <> Temporarily increases all guild members' casting speed.
+157.6 <> Yalnızca lonca savaşında kullanılabilir. <> Guild wars only.
+157.17 <> Büyü hızı +%.0f%% <> Casting Speed +%.0f%%
+[itemdesc.txt]
+25052.1 <> Zanaat Güvencesi (Silah) <> Craftsman's Guarantee (Weapon)
+25052.2 <> Bir eşyayı yükseltmek için kullanılır. Yükseltme başarısız olursa eşya yok olabilir. <> Use to upgrade an item. The item may be destroyed if the upgrade fails.
+25053.1 <> Zanaat Güvencesi (Takı) <> Craftsman's Guarantee (Jewelry)
+25053.2 <> Bir eşyayı yükseltmek için kullanılır. Yükseltme başarısız olursa eşya yok olabilir. <> Use to upgrade an item. The item may be destroyed if the upgrade fails.
+50406.1 <> Yaşama İsteği Kılavuzu <> Will to Live Manual
+50406.2 <> Yaşama İsteği becerisini geliştirmek için okunur. Okunduktan sonra kaybolur. <> Read to improve Will to Live. The manual disappears after use.
+50535.1 <> Çivit Kurdu Ruhu Kılavuzu <> Indigo Wolf Soul Manual
+50535.2 <> Çivit Kurdu Ruhu becerisini geliştirmek için okunur. Okunduktan sonra kaybolur. <> Read to improve Indigo Wolf Soul. The manual disappears after use.
+50734.1 <> İnci Başakları <> Pearl Panicles
+50734.2 <> Cildi yatıştırır. Yanık ve tahrişlerin tedavisinde kullanılır. <> Soothes the skin and is used to treat burns and irritation.
+53222.1 <> Balkabağı Kafa Mührü <> Pumpkin Head Seal
+53222.2 <> Balkabağı Kafa'yı çağırmak için kullanılır. <> Use this seal to summon Pumpkin Head.
+70138.1 <> Cesaret Pelerini <> Bravery Cape
+70138.2 <> Çevredeki canavarların dikkatini üzerine çeker. <> Draws the attention of nearby monsters.
+74557.1 <> Baş Koruması (Kırmızı) <> Head Guard (Red)
+74557.2 <> Şakakları koruyan, geleneksel saç süsüyle tamamlanmış bir başlık. <> A head guard with reinforced temples and a traditional hair ornament.
+50924.1 <> Büyü İksiri Tarifi <> Spell Potion Recipe
+50924.2 <> İksirin tarifini öğrenmek için kullanılır. <> Use to learn the potion recipe.
+50929.1 <> Koşucu İksiri Tarifi <> Runner's Potion Recipe
+50929.2 <> İksirin tarifini öğrenmek için kullanılır. <> Use to learn the potion recipe.
+50934.1 <> Durgunluk İksiri Tarifi <> Stagnation Potion Recipe
+50934.2 <> İksirin tarifini öğrenmek için kullanılır. <> Use to learn the potion recipe.
+[locale_game.txt]
+CANNOT_OPEN_PRIVATE_SHOP_IN_SAFE_AREA <> Bu alanda özel pazar açamazsın. <> You cannot open a private shop in this area.
+CHAT_TRADE_LIMIT <> Ticaret sohbetinde yeni mesaj göndermek için 30 saniye bekle. <> Wait 30 seconds between messages in trade chat.
+COMB_NOTICE <> Kitap takası yaparken özel pazar açamazsın. <> You cannot open a private shop while exchanging books.
+COMB_NOTICE_NOT_OPEN <> Özel pazar açıkken kitap takası yapamazsın. <> You cannot exchange books while your private shop is open.
+COMB_NOT_ALL_SLOT_APPEND_ITEM <> Efsunları aktarmak için kaynak eşyayı, hedef eşyayı ve aktarım eşyasını ekle. <> To transfer bonuses, add the source item, the target item, and the transfer item.
+COMB_NOT_FULL_BOOK <> Takas için 10 beceri kitabı getirmen gerekiyor. <> Bring 10 skill books to make the exchange.
+INVENTORY_REALLY_USE_ITEM <> Bu eşyayı seçili eşyada kullanmak istiyor musun? <> Use this item on the selected item?
+ITEM_EXCHANGE_NO_ITEM_SOUL_STONE <> Takas etmek istediğin Zihin Taşı'nı ekle. <> Add the Spirit Stone you want to exchange.
+MOVE_ITEM_FAILURE_PRIVATE_SHOP <> Özel pazar açıkken envanterdeki eşyaları taşıyamazsın. <> You cannot move inventory items while your private shop is open.
+MYSHOP_MANAGE_OPEN_ERROR <> Açık pazarın yok ve pazar kasan boş. <> You have no open shop and your shop safebox is empty.
+PARTY_SET_NORMAL <> Grup Rolünü Kaldır <> Remove Party Role
+PARTY_SET_ATTACKER <> Saldırgan Olarak Ata <> Assign Attacker
+PARTY_SET_BERSERKER <> Öfkeli Savaşçı Olarak Ata <> Assign Berserker
+PARTY_SET_BUFFER <> Destekçi Olarak Ata <> Assign Buffer
+PARTY_SET_DEFENDER <> Savunmacı Olarak Ata <> Assign Defender
+PARTY_SET_SKILL_MASTER <> Beceri Ustası Olarak Ata <> Assign Skill Master
+PARTY_SET_TANKER <> Öncü Olarak Ata <> Assign Tank
+PARTY_EXP_DISTRIBUTION_MODE_PARITY_TOOLTIP <> Tüm grup üyeleri aynı miktarda EXP alır. <> All party members receive the same amount of EXP.
+PRIVATE_SHOP_CANNOT_SELL_ITEM <> Bu eşyayı özel pazarda satamazsın. <> You cannot sell this item in a private shop.
+PRIVATE_SHOP_CLOSE_QUESTION <> Özel pazarı kapatmak istiyor musun? <> Close the private shop?
+PRIVATE_SHOP_INPUT_NAME_DIALOG_TITLE <> Özel Pazar Adı <> Private Shop Name
+SELECT_CANNOT_DELETE_USING_OFFLINESHOP <> Karakteri silmeden önce pazar kasasındaki eşyaları al. <> Empty the shop safebox before deleting this character.
+SHOP_ERROR_EMPTY_SIGN <> Pazara bir ad ver. <> Enter a name for the shop.
+SHOP_ERROR_EMPTY_STOCK <> Pazara en az bir eşya ekle. <> Add at least one item to the shop.
+SHOP_NAME_TITLE <> Pazar - %s <> Shop - %s
+SKILL_FLYING_TALISMAN <> Uçan Tılsım <> Flying Talisman
+TOOLTIP_ANTI_SELL <> NPC'ye satılamaz <> Cannot be sold to NPCs
+TOOLTIP_MALL_SAFEBOX <> Depoda iki ek sayfa açar <> Adds two extra storage pages
+TOOLTIP_PARTY_TITLE_INFO_BONUS_EXP <> Grup %d üyeye ulaştığında ek EXP +%d%%. <> With %d party members, bonus EXP is +%d%%.
+TOOLTIP_APPLY_ATTBONUS_BOSS <> Bosslara Karşı Güçlü +%d%% <> Strong Against Bosses +%d%%
+TOOLTIP_APPLY_BREAK_RESIST_DAGGER <> Hançer Savunmasını Kırma +%d%% <> Dagger Resistance Break +%d%%
+TOOLTIP_APPLY_RESIST_DAGGER <> Hançer Savunması +%d%% <> Dagger Defense +%d%%
+TOOLTIP_APPLY_REFLECT_CURSE <> Laneti Yansıtma Şansı %d%% <> Curse Reflection Chance %d%%
+[locale_interface.txt]
+COMB_SKILLBOOK_TILE <> Beceri Kitabı Takası <> Skill Book Exchange
+MALL_TITLE <> Nesne Market Deposu <> Item Shop Storage
+PRIVATE_SHOP_CLOSE_BUTTON <> Pazarı Kapat <> Close Shop
+PRIVATE_SHOP_NAME <> Pazar Adı <> Shop Name
+PRIVATE_SHOP_TITLE <> Özel Pazar Aç <> Open Private Shop
+SHOP_MANAGE_TOOLTIP_FIND_SHOP <> Pazarı Bul <> Find Shop
+SHOP_MANAGE_TOOLTIP_CLOSE_SHOP <> Pazarı Kapat <> Close Shop
