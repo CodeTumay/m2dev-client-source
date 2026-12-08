@@ -1,3 +1,0 @@
-# Golden Age gameplay panels
-
-Apply `python patch-root.py ROOT` to the current unpacked client root after the Ikarus search patch and repack root. The shortcut row opens the Wiki, Auto Hunt, offline shop, market search, shop history, Item Shop, guild, stats, rankings and country selection. The Wiki snapshot contains open-map monster and drop identifiers; localized names come from the game catalogues. The live target and ranking replies require the matching Golden Age Game build. Country flag icons use the public national flag designs distributed in the Country Flag System package by ybeststudio.
