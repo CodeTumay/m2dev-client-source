@@ -150,7 +150,6 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.requestAt = 0
 		self.paid = False
 		self.vipExpires = 0
-		self.packageExpires = 0
 		self.nextStatusAt = 0
 		self.remaining = None
 		self.accessAt = 0
@@ -169,17 +168,7 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		self.nextPotion = [0] * self.SLOT_COUNT
 		self.nextSkillSlot = [0] * self.SLOT_COUNT
 		self.lastState = None
-		self.minimap = minimap
 		self.attackShortcut = None
-		self.packageTimer = ui.Bar()
-		self.packageTimer.AddFlag('not_pick')
-		self.packageTimer.SetSize(145, 18)
-		self.packageTimer.SetColor(0xcf18130e)
-		self.packageTimer.Hide()
-		self.packageTimeLabel = ui.MakeText(self.packageTimer, '', 72, 2, None)
-		self.packageTimeLabel.AddFlag('not_pick')
-		self.packageTimeLabel.SetHorizontalAlignCenter()
-		self.packageTimeLabel.SetPackedFontColor(0xffe6c482)
 		for y, height in ((30, 127), (161, 127), (292, 212)):
 			self.Frame(y, height)
 		self.skillTitle = self.Caption(20, 35, words(u'Beceriler', 'Skills'))
@@ -454,26 +443,10 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 	def Benefits(self, vip, pack):
 		now = app.GetTime()
 		self.vipExpires = now + int(vip)
-		self.packageExpires = now + int(pack)
 		self.paid = bool(int(vip) or int(pack))
-		self.UpdatePackageTimer(now)
 
 	def RefreshEntitlements(self):
 		self.nextStatusAt = 0
-
-	def UpdatePackageTimer(self, now):
-		timeLeft = max(0, int(self.packageExpires - now + 0.999))
-		if not timeLeft or not self.minimap.IsShow():
-			self.packageTimer.Hide()
-			return
-		days, rest = divmod(timeLeft, 86400)
-		hours, rest = divmod(rest, 3600)
-		minutes, seconds = divmod(rest, 60)
-		x, y = self.minimap.GetGlobalPosition()
-		self.packageTimer.SetPosition(x + self.minimap.GetWidth() - self.packageTimer.GetWidth(), y + 207)
-		self.packageTimeLabel.SetText(words(u'Oto Av %dg %02d:%02d:%02d', 'Auto Hunt %dd %02d:%02d:%02d')
-			% (days, hours, minutes, seconds))
-		self.packageTimer.Show()
 
 	def Request(self, action):
 		self.sequence += 1
@@ -549,8 +522,6 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		if getattr(self, 'vipDialog', None):
 			self.vipDialog.Close()
 			self.vipDialog = None
-		self.packageTimer.Hide()
-		self.minimap = None
 		if self.attackShortcut:
 			self.attackShortcut.ClearEvent()
 			self.attackShortcut.Hide()
@@ -654,7 +625,6 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 		if now < self.nextAction:
 			return
 		self.nextAction = now + 0.35
-		self.UpdatePackageTimer(now)
 		if self.pending and now >= self.pending[2]:
 			action = self.pending[1]
 			self.pending = None

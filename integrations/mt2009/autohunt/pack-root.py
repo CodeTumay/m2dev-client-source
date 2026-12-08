@@ -1,6 +1,7 @@
 from pathlib import Path
 import ast
 import re
+import runpy
 import shutil
 import subprocess
 import sys
@@ -104,6 +105,10 @@ def install_ui(root, panel):
     client=re.sub(r"(?<!\w)u'(?:[^'\\]|\\.)*'",lambda match:repr(ast.literal_eval(match[0]).encode('cp1254')),authored)
     client=client.removeprefix('# -*- coding: utf-8 -*-\n')
     (root/'originsautohunt.py').write_bytes(client.encode('ascii'))
+    timer = Path(__file__).with_name('affect-timer.py')
+    if not timer.is_file():
+        timer = Path(__file__).with_name('mt2009-autohunt-affect-timer.py')
+    runpy.run_path(str(timer))['apply'](root)
 
 
 def build(stage, active_pack, tool, config, panel):
@@ -119,7 +124,7 @@ def build(stage, active_pack, tool, config, panel):
     for name in ('root.index','root.data','PackMakerLite.json'):
         shutil.copy2(scratch/name,roundtrip/name)
     subprocess.run([str(tool),'--nolog','--parallel','-u','root'],cwd=roundtrip,check=True)
-    for name in ('game.py','interfacemodule.py','originsautohunt.py','itemshop_subscriptionwindow.py','uiitemshop.py','icon/item/origins_autohunt_pack.tga'):
+    for name in ('game.py','interfacemodule.py','originsautohunt.py','uiaffectbar.py','itemshop_subscriptionwindow.py','uiitemshop.py','icon/item/origins_autohunt_pack.tga'):
         assert (scratch/'root'/name).read_bytes()==(roundtrip/'root'/name).read_bytes()
     for name in ('root.index','root.data'):
         shutil.copy2(scratch/name,stage/name)
