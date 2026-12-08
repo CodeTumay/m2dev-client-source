@@ -1,0 +1,71 @@
+from pathlib import Path
+import ast
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+
+def replace(text, anchor, value):
+    if text.count(anchor)!=1:
+        raise ValueError(f'Expected one root anchor for {anchor[:80]}')
+    return text.replace(anchor,value,1)
+
+
+def install_ui(root, panel):
+    interface=root/'interfacemodule.py'
+    raw=interface.read_bytes()
+    text=raw.decode('latin1').replace('\r\n','\n')
+    text=replace(text,'import uiMiniMap\n','import uiMiniMap\nimport originsautohunt\n')
+    text=replace(text,'\t\tself.wndMiniMap = None\n','\t\tself.wndMiniMap = None\n\t\tself.wndAutoHunt = None\n')
+    text=replace(text,'\t\tself.wndMiniMap = wndMiniMap\n','\t\tself.wndMiniMap = wndMiniMap\n\t\tself.wndAutoHunt = originsautohunt.AutoHuntPanel(wndMiniMap)\n')
+    text=replace(text,'\tdef Close(self):\n','''\tdef Close(self):
+\t\tif self.wndAutoHunt:
+\t\t\tself.wndAutoHunt.Destroy()
+\t\t\tself.wndAutoHunt = None
+''')
+    interface.write_bytes(text.replace('\n','\r\n').encode('latin1') if b'\r\n' in raw else text.encode('latin1'))
+    game=root/'game.py'
+    raw=game.read_bytes()
+    text=raw.decode('latin1').replace('\r\n','\n')
+    text=replace(text,'\tdef OnUpdate(self):\n\t\tapp.UpdateGame()\n','''\tdef OnUpdate(self):
+\t\tapp.UpdateGame()
+\t\tif self.interface and self.interface.wndAutoHunt:
+\t\t\tself.interface.wndAutoHunt.Tick()
+''')
+    game.write_bytes(text.replace('\n','\r\n').encode('latin1') if b'\r\n' in raw else text.encode('latin1'))
+    authored=panel.read_text(encoding='utf-8')
+    ast.parse(authored)
+    client=re.sub(r"(?<!\w)u'(?:[^'\\]|\\.)*'",lambda match:repr(ast.literal_eval(match[0]).encode('cp1254')),authored)
+    client=client.removeprefix('# -*- coding: utf-8 -*-\n')
+    (root/'originsautohunt.py').write_bytes(client.encode('ascii'))
+
+
+def build(stage, active_pack, tool, config, panel):
+    stage.mkdir(exist_ok=True)
+    scratch=Path(tempfile.mkdtemp(prefix='autohunt-root-',dir=stage))
+    for name in ('root.index','root.data'):
+        shutil.copy2(active_pack/name,scratch/name)
+    shutil.copy2(config,scratch/'PackMakerLite.json')
+    subprocess.run([str(tool),'--nolog','--parallel','-u','root'],cwd=scratch,check=True)
+    install_ui(scratch/'root',panel)
+    subprocess.run([str(tool),'--nolog','--parallel','-p','root'],cwd=scratch,check=True)
+    roundtrip=Path(tempfile.mkdtemp(prefix='autohunt-verify-',dir=stage))
+    for name in ('root.index','root.data','PackMakerLite.json'):
+        shutil.copy2(scratch/name,roundtrip/name)
+    subprocess.run([str(tool),'--nolog','--parallel','-u','root'],cwd=roundtrip,check=True)
+    for name in ('game.py','interfacemodule.py','originsautohunt.py'):
+        assert (scratch/'root'/name).read_bytes()==(roundtrip/'root'/name).read_bytes()
+    for name in ('root.index','root.data'):
+        shutil.copy2(scratch/name,stage/name)
+    print(f'Root candidate and round-trip validation: {scratch}',flush=True)
+
+
+if __name__=='__main__':
+    if len(sys.argv)==6:
+        build(*map(Path,sys.argv[1:]))
+    else:
+        work=Path(__file__).resolve().parent
+        root=Path(r'D:\CodexBuild\mt2009-aervyron')
+        build(work/'mt2009-autohunt',root/'Aervyron-Mt2009/pack',Path(r'D:\CodexBuild\marty58-client\sources\source-client\Srcs\Tools\PackMakerLite\PackMakerLite.exe'),root/'localize/PackMakerLite.json',work/'mt2009-uiautohunt.py')
