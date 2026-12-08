@@ -1,0 +1,105 @@
+[locale_game.txt]
+ATTRIBUTE_LIST_OFFENSIVE <> Saldırı <> Offense
+ATTRIBUTE_LIST_OFFENSIVE_PLAYER <> Oyunculara Karşı Saldırı <> Offense vs. Players
+ATTRIBUTE_LIST_OFFENSIVE_MONSTER <> Canavarlara Karşı Saldırı <> Offense vs. Monsters
+ATTRIBUTE_LIST_DEFENSIVE <> Savunma <> Defense
+ATTRIBUTE_LIST_DEFENSIVE_PLAYER <> Oyunculara Karşı Savunma <> Defense vs. Players
+ATTRIBUTE_LIST_DEFENSIVE_MONSTER <> Canavarlara Karşı Savunma <> Defense vs. Monsters
+ATTRIBUTE_LIST_OTHER <> Diğer <> Other
+SPECIAL_SHOP_LIMIT_LEVEL <> Gerekli seviye: %d <> Required level: %d
+SPECIAL_SHOP_LIMIT_REPUTATION <> Gerekli itibar derecesi: %s <> Required reputation rank: %s
+SPECIAL_SHOP_REQ_ITEMS <> Gerekli eşyalar: <> Required items:
+SPECIAL_SHOP_ACCOUNT_LIMIT <> Hesap başına satın alma sınırı: %d <> Purchase limit per account: %d
+SPECIAL_SHOP_LIMIT_TIME <> Her %s içinde bir kez alınabilir. <> Can be purchased once every %s.
+SPECIAL_SHOP_UPDATE_POPUP <> Mağazadaki ürünler güncellendi. <> The shop's offers have been updated.
+CHARACTER_CREATE_MODE <> Karakter Oluştur <> Create Character
+CHARACTER_SELECT_MODE <> Karakter Seç <> Select Character
+CREATE_ERROR_GM_NAME <> Karakter adında GM ifadesini kullanamazsın. <> You cannot use GM in your character name.
+CREATE_ERROR_INSULT_NAME <> Bu karakter adı geçersiz. <> This character name is invalid.
+CREATE_ERROR_LIMIT_LEVEL <> Karakterin en az 80. seviye olmalı. <> Your character must be at least level 80.
+CREATE_ERROR_TIME_LIMIT <> Her 30 saniyede bir karakter oluşturabilirsin. <> You can create one character every 30 seconds.
+CREATE_ERROR_WRONG_STRING <> Karakter adı özel karakterler içeremez. <> Character names cannot contain special characters.
+CREATE_FAILURE <> Karakter oluşturulamadı. <> Could not create the character.
+CREATE_FULL <> Boş karakter yuvası yok. <> There are no free character slots.
+CREATE_INPUT_NAME <> Karakter adını gir. <> Enter a character name.
+CREATE_PLUS_STAT <> Dağıtabileceğin özellik puanları var. <> You still have stat points to allocate.
+CHANGE_PLAYER_NAME <> Karakter Adını Değiştir <> Rename Character
+CHANGE_PLAYER_NAME_ERROR <> Karakter adı geçersiz. <> The character name is invalid.
+SELECT_CAN_NOT_DELETE <> Karakter silinemedi. <> Could not delete the character.
+SELECT_CANNOT_DELETE_WRONG_SOCIAL_ID <> Karakter silme kodu yanlış. <> The character deletion code is incorrect.
+SELECT_CANNOT_DELETE_LEVEL_LIMIT <> Bu seviyedeki karakterleri silemezsin. <> Characters at this level cannot be deleted.
+SELECT_CHANGED_NAME <> Karakter adı değiştirildi. <> Character name changed.
+SELECT_CHANGE_FAILURE_ALREADY_EXIST_NAME <> Bu karakter adı zaten kullanılıyor. <> This character name is already taken.
+SELECT_CHANGE_FAILURE_SAME_AS_LOGIN <> Karakter adı, hesap adıyla aynı olamaz. <> The character name cannot match the account name.
+SELECT_CHANGE_FAILURE_STRANGE_INDEX <> Karakter adı değiştirilemedi. Tekrar dene. <> Could not rename the character. Try again.
+SELECT_CHANGE_FAILURE_STRANGE_NAME <> Bu karakter adı geçersiz. <> This character name is invalid.
+SELECT_CHANGE_NAME_TITLE <> Karakter Adını Değiştir <> Rename Character
+SELECT_DELEING <> Karakter siliniyor… <> Deleting character…
+SELECT_DELETED <> Karakter silindi. <> Character deleted.
+SELECT_DO_YOU_DELETE_REALLY <> Bu karakteri silmek istiyor musun? <> Delete this character?
+SELECT_EMPTY_SLOT <> Bu karakter yuvası boş. <> This character slot is empty.
+SELECT_INPUT_CHANGING_NAME <> Yeni karakter adını gir. <> Enter a new character name.
+SELECT_NOT_JOIN_GUILD <> Lonca Yok <> No Guild
+LOGIN_FAILURE_MAINTENANCE <> Sunucu bakımda. Biraz sonra tekrar dene. <> The server is undergoing maintenance. Try again later.
+LOGIN_INPUT_ID <> Kullanıcı adını gir. <> Enter your username.
+LOGIN_INPUT_PIN <> PIN kodunu gir. <> Enter your PIN.
+JOB_ASSASSIN0 <> Uzmanlık seçilmedi <> No specialization
+JOB_ASSASSIN1 <> Bıçakçı Ninja <> Dagger Ninja
+JOB_ASSASSIN2 <> Okçu Ninja <> Archery Ninja
+JOB_SHAMAN0 <> Uzmanlık seçilmedi <> No specialization
+JOB_SHAMAN1 <> Ejderha Şamanı <> Dragon Shaman
+JOB_SHAMAN2 <> Şifacı Şaman <> Healing Shaman
+JOB_SURA0 <> Uzmanlık seçilmedi <> No specialization
+JOB_SURA1 <> Silah Surası <> Weapon Sura
+JOB_SURA2 <> Kara Büyü Surası <> Black Magic Sura
+JOB_WARRIOR0 <> Uzmanlık seçilmedi <> No specialization
+JOB_WARRIOR1 <> Bedensel Savaşçı <> Body Warrior
+JOB_WARRIOR2 <> Zihinsel Savaşçı <> Mental Warrior
+SKILL_GROUP_ASSASSIN_1 <> Bıçakçı <> Dagger
+SKILL_GROUP_ASSASSIN_2 <> Okçu <> Archery
+SKILL_GROUP_SHAMAN_1 <> Ejderha <> Dragon
+SKILL_GROUP_SHAMAN_2 <> Şifa <> Healing
+SKILL_GROUP_SURA_2 <> Kara Büyü <> Black Magic
+PLAYER_STATS_MONSTER <> Kesilen canavarlar <> Monsters defeated
+PLAYER_STATS_EMPIRE <> Yenilen rakip krallık oyuncuları <> Players defeated from rival kingdoms
+PLAYER_STATS_DUEL <> Kazanılan düellolar <> Duels won
+PLAYER_STATS_STONE <> Kırılan Metin Taşları <> Metin Stones destroyed
+PLAYER_STATS_MINING <> Çıkarılan madenler <> Ore mined
+PLAYER_STATS_FISHING <> Yakalanan balıklar <> Fish caught
+PLAYER_STATS_CHEST <> Açılan sandıklar <> Chests opened
+PLAYER_STATS_DEATH <> Toplam ölüm <> Total deaths
+PLAYER_STATS_DEATH_PLAYER <> Oyunculara karşı ölümler <> Deaths to players
+PLAYER_STATS_DEATH_MOB <> Canavarlara karşı ölümler <> Deaths to monsters
+PLAYER_STATS_DAMAGE <> En yüksek normal saldırı hasarı <> Highest normal attack damage
+PLAYER_STATS_DAMAGE_HORSE <> At üstünde en yüksek hasar <> Highest mounted attack damage
+PLAYER_STATS_DAMAGE_SKILL <> En yüksek beceri hasarı <> Highest skill damage
+PLAYER_STATS_GOLD <> Toplanan Yang <> Yang collected
+PLAYER_STATS_GOLD_SELL_SHOP <> NPC satışlarından kazanılan Yang <> Yang earned from NPC shop sales
+PLAYER_STATS_REFINE_SUCCESS <> Başarılı eşya geliştirmeleri <> Successful item upgrades
+PLAYER_SHOP_TITLE <> %s adlı oyuncunun pazarı <> %s's Shop
+EXIT_GUILD_WAR_ASK <> Lonca savaşından ayrılmak istiyor musun? <> Leave the guild war?
+MONETARY_UNIT2 <> Yüz Milyon <> Hundred Million
+GUILDMARK_UPLOADER_ERROR_128_HEIGHT <> Görselin yüksekliği 128 piksel olmalı. <> The image must be 128 pixels high.
+GUILDMARK_UPLOADER_ERROR_12_HEIGHT <> Görselin yüksekliği 12 piksel olmalı. <> The image must be 12 pixels high.
+GUILDMARK_UPLOADER_ERROR_16_WIDTH <> Görselin genişliği 16 piksel olmalı. <> The image must be 16 pixels wide.
+GUILDMARK_UPLOADER_ERROR_64_WIDTH <> Görselin genişliği 64 piksel olmalı. <> The image must be 64 pixels wide.
+GUILDMARK_UPLOADER_ERROR_FILE_FORMAT <> Bu görsel biçimi desteklenmiyor. <> This image format is unsupported.
+GUILDMARK_UPLOADER_ERROR_PATH <> Görseli oyun klasöründeki upload dizinine taşı. <> Move the image to the upload folder in your game directory.
+GUILDMARK_UPLOADER_ERROR_SELECT <> Bir görsel dosyası seç. <> Select an image file.
+[locale_interface.txt]
+ATTRIBUTE_LIST_TITLE <> Karakter Bonusları <> Character Bonuses
+PLAYER_STATS_TITLE <> Karakter İstatistikleri <> Character Statistics
+PLAYER_STATS_CURRENT_SESSION <> Mevcut Oturum <> Current Session
+PLAYER_STATS_RESET_SESSION <> Oturum İstatistiklerini Sıfırla <> Reset Session Stats
+CREATE_NAME <> İsim <> Name
+SELECT_NAME <> İsim <> Name
+SELECT_EMPIRE_NAME <> Krallık Adı <> Kingdom Name
+CREATE_SHAPE <> Görünüm <> Appearance
+LOGIN_SELECT_TITLE <> Sunucu Seç <> Select Server
+PASSWORD_TITLE <> Depo Şifresi <> Storage Password
+CHANGE_PASSWORD_CONFIRM <> Yeni şifreyi doğrula <> Confirm New Password
+CHANGE_PASSWORD_NEW <> Yeni şifre <> New Password
+CHANGE_PASSWORD_OLD <> Eski şifre <> Current Password
+MALL_PASSWORD_TITLE <> Depo Şifresi <> Storage Password
+[add:locale_game.txt]
+SPECIAL_SHOP_ITEM_REQUIREMENT <> %d× %s (%d/%d) <> %d× %s (%d/%d)
