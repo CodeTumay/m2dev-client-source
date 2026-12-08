@@ -36,9 +36,10 @@ def install_ui(root, panel):
 \t\tif self.interface and self.interface.wndAutoHunt:
 \t\t\tself.interface.wndAutoHunt.Tick()
 ''')
-    text=replace(text,'\t\t# CUBE_TEST\n','\t\tonPressKeyDict[app.DIK_K] = self.__ToggleOriginsHunt\n\n\t\t# CUBE_TEST\n')
-    text=replace(text,'\t\tserverCommandList={\n','\t\tserverCommandList={\n\t\t\t"OriginsHuntAccess": self.__OriginsHuntAccess,\n')
-    text=replace(text,'\tdef BINARY_ServerCommand_Run(self, line):\n','''\tdef __ToggleOriginsHunt(self):
+    if 'def __ToggleOriginsHunt(self):' not in text:
+        text=replace(text,'\t\t# CUBE_TEST\n','\t\tonPressKeyDict[app.DIK_K] = self.__ToggleOriginsHunt\n\n\t\t# CUBE_TEST\n')
+        text=replace(text,'\t\tserverCommandList={\n','\t\tserverCommandList={\n\t\t\t"OriginsHuntAccess": self.__OriginsHuntAccess,\n')
+        text=replace(text,'\tdef BINARY_ServerCommand_Run(self, line):\n','''\tdef __ToggleOriginsHunt(self):
 \t\tif self.interface and self.interface.wndAutoHunt:
 \t\t\tself.interface.wndAutoHunt.Toggle()
 

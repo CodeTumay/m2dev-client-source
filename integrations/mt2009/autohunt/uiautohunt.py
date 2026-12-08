@@ -230,7 +230,7 @@ class AutoHuntPanel(ui.BoardWithTitleBar):
 
 	def CharacterFile(self):
 		name = player.GetName()
-		return os.path.join('UserData', 'OriginsHunt-' + binascii.hexlify(name).decode('ascii') + '.json') if name else None
+		return os.path.join('UserData', 'OriginsHunt-' + binascii.hexlify(name) + '.json') if name else None
 
 	def Load(self):
 		path = self.CharacterFile()
