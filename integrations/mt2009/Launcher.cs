@@ -176,6 +176,9 @@ sealed class LauncherForm : Form
     readonly Button play=new Button();readonly Button settings=new Button(), cancelUpdate=new Button();
     readonly ComboBox languages=new ComboBox { DropDownStyle=ComboBoxStyle.DropDownList };
     readonly FlowLayoutPanel news=new FlowLayoutPanel();
+    readonly Label newsTitle=new Label();
+    readonly LinkLabel advancedSettings=new LinkLabel();
+    ClientUpdater.ReleaseNote[] visibleNotes=ClientUpdater.DefaultNotes;
     readonly Panel progressTrack=new Panel(), progressFill=new Panel();
     readonly Label progressCaption=new Label();
     PatchWindow patchWindow;
@@ -229,12 +232,12 @@ sealed class LauncherForm : Form
         var languageLabel=new Label {Text="Oyun dili",AutoSize=true,Location=new Point(22,26),ForeColor=Color.FromArgb(205,193,179)};
         languages.SetBounds(232,20,105,27);
         languages.AccessibleName=languageLabel.Text;
-        var newsTitle=new Label {Text="Yenilikler",Font=new Font("Georgia",22,FontStyle.Bold),AutoSize=true,Location=new Point(19,65)};
+        newsTitle.Text="Yenilikler";newsTitle.Font=new Font("Georgia",22,FontStyle.Bold);
+        newsTitle.AutoSize=true;newsTitle.Location=new Point(19,65);
         news.SetBounds(21,115,319,266);
         news.FlowDirection=FlowDirection.TopDown;
-        news.WrapContents=false;
+        news.WrapContents=false;news.AutoScroll=true;news.TabStop=true;
         sidebar.Controls.AddRange(new Control[]{languageLabel,languages,newsTitle,news});
-        DrawNotes(ClientUpdater.DefaultNotes);
         status.SetBounds(24,421,532,28);status.AutoEllipsis=true;status.Text="Oyun dosyaları kontrol ediliyor…";
         progressCaption.SetBounds(24,479,532,23);progressCaption.AutoEllipsis=true;
         progressCaption.ForeColor=Color.FromArgb(189,175,159);
@@ -258,10 +261,16 @@ sealed class LauncherForm : Form
         };
         languages.Items.AddRange(new object[]{"Türkçe","English"});
         languages.SelectedIndex=ReadGameLanguage(AppDomain.CurrentDomain.BaseDirectory)=="en" ? 1 : 0;
+        DrawNotes(visibleNotes);
         languages.SelectedIndexChanged+=delegate {
             try { SaveGameLanguage(AppDomain.CurrentDomain.BaseDirectory,SelectedGameLanguage()); }
             catch(Exception ex) { MessageBox.Show(this,ex.Message,"Oyun dili",MessageBoxButtons.OK,MessageBoxIcon.Warning); }
+            DrawNotes(visibleNotes);
         };
+        advancedSettings.SetBounds(566,493,101,25);
+        advancedSettings.LinkColor=Color.FromArgb(234,190,126);
+        advancedSettings.TabStop=true;
+        advancedSettings.LinkClicked+=delegate { OpenAdvancedSettings(); };
         var website = new LinkLabel {
             Text = "metin2origins.online", AccessibleName = "metin2origins.online",
             Bounds = new Rectangle(673, 493, 223, 25), TextAlign = ContentAlignment.MiddleRight,
@@ -276,13 +285,12 @@ sealed class LauncherForm : Form
                 MessageBox.Show(this, GameBrand.Website, GameBrand.Name, MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         };
-        Controls.AddRange(new Control[]{hero,sidebar,status,progressTrack,progressCaption,cancelUpdate,retry,settings,play,website});
+        Controls.AddRange(new Control[]{hero,sidebar,status,progressTrack,progressCaption,cancelUpdate,retry,settings,play,advancedSettings,website});
         AcceptButton=play;
         updateTimer.Tick+=async delegate { await LookForUpdate(); };
         Shown+=async delegate {
             if(Array.IndexOf(args,"--transport-only")>=0) await Start();
             else {
-                RefreshNotes();
                 await CheckUpdates();
                 if(!IsDisposed && !closing) updateTimer.Start();
             }
@@ -322,17 +330,74 @@ sealed class LauncherForm : Form
 
     void DrawNotes(ClientUpdater.ReleaseNote[] releases)
     {
-        while(news.Controls.Count>0)news.Controls[0].Dispose();
-        foreach(var release in releases.Take(3))
+        visibleNotes=releases;
+        bool english=SelectedGameLanguage()=="en";
+        newsTitle.Text=english?"Release notes":"Sürüm notları";
+        news.AccessibleName=newsTitle.Text;
+        advancedSettings.Text=english?"Advanced":"Gelişmiş";
+        news.SuspendLayout();
+        try
         {
-            var card=new Panel {Size=new Size(319,81),Margin=new Padding(0,0,0,7),BackColor=Color.FromArgb(44,36,31)};
-            var mark=new Panel {Bounds=new Rectangle(0,0,3,81),BackColor=Color.FromArgb(151,101,55)};
-            var version=new Label {Text=release.version,Location=new Point(12,6),AutoSize=true,ForeColor=Color.FromArgb(228,176,111),Font=new Font("Segoe UI",9,FontStyle.Bold)};
-            var heading=new Label {Text=release.title,Bounds=new Rectangle(12,25,295,20),AutoEllipsis=true,Font=new Font("Segoe UI",10,FontStyle.Bold)};
-            var text=new Label {Text=release.description,Bounds=new Rectangle(12,46,295,32),ForeColor=Color.FromArgb(215,201,185),Font=new Font("Segoe UI",9)};
-            card.Controls.AddRange(new Control[]{mark,version,heading,text});
-            news.Controls.Add(card);
+            while(news.Controls.Count>0)news.Controls[0].Dispose();
+            foreach(var release in releases)
+            {
+                string version=(english?"Version ":"Sürüm ")+release.version;
+                var row=new Button {Size=new Size(news.ClientSize.Width-SystemInformation.VerticalScrollBarWidth-2,51),
+                    Margin=new Padding(0,0,0,5),Text=version+"  ·  "+(english?release.titleEn:release.titleTr),
+                    TextAlign=ContentAlignment.MiddleLeft,Padding=new Padding(8,0,8,0),TabStop=true,
+                    AutoEllipsis=true,FlatStyle=FlatStyle.Flat,Font=new Font("Segoe UI",9,FontStyle.Bold),
+                    BackColor=Color.FromArgb(44,36,31),ForeColor=Color.FromArgb(255,235,209)};
+                row.FlatAppearance.BorderColor=Color.FromArgb(104,74,48);
+                row.Click+=delegate { ShowReleaseNote(release); };
+                news.Controls.Add(row);
+            }
         }
+        finally { news.ResumeLayout(true); }
+    }
+
+    void UpdateReleaseNotes(ClientUpdater.Manifest manifest)
+    {
+        var updated=ClientUpdater.ValidNotes(manifest.releaseNotes);
+        if(updated.Length==0 || (visibleNotes.Length>0 && updated[0].version<visibleNotes[0].version))return;
+        if(updated.Length==visibleNotes.Length && updated.Zip(visibleNotes,(a,b)=>a.version==b.version &&
+            a.titleTr==b.titleTr && a.titleEn==b.titleEn &&
+            a.descriptionTr==b.descriptionTr && a.descriptionEn==b.descriptionEn).All(same=>same))return;
+        DrawNotes(updated);
+    }
+
+    void ShowReleaseNote(ClientUpdater.ReleaseNote release)
+    {
+        bool english=SelectedGameLanguage()=="en";
+        using(var dialog=new Form())
+        {
+            dialog.Text=(english?"Version ":"Sürüm ")+release.version;
+            dialog.StartPosition=FormStartPosition.CenterParent;
+            dialog.ClientSize=new Size(492,278);
+            dialog.FormBorderStyle=FormBorderStyle.FixedDialog;
+            dialog.MinimizeBox=dialog.MaximizeBox=false;
+            dialog.BackColor=Color.FromArgb(33,28,25);
+            dialog.ForeColor=Color.FromArgb(244,232,213);
+            var title=new Label {Bounds=new Rectangle(22,18,448,29),Text=english?release.titleEn:release.titleTr,
+                Font=new Font("Segoe UI",13,FontStyle.Bold),AutoEllipsis=true};
+            var details=new TextBox {Bounds=new Rectangle(22,57,448,153),Multiline=true,ReadOnly=true,
+                ScrollBars=ScrollBars.Vertical,Text=english?release.descriptionEn:release.descriptionTr,
+                Font=new Font("Segoe UI",10),BackColor=Color.FromArgb(44,36,31),ForeColor=dialog.ForeColor};
+            var close=new Button {DialogResult=DialogResult.OK};
+            StyleButton(close,new Rectangle(357,223,113,36),english?"Close":"Kapat",false);
+            dialog.Controls.AddRange(new Control[]{title,details,close});
+            dialog.AcceptButton=dialog.CancelButton=close;
+            dialog.Shown+=delegate { close.Focus(); };
+            dialog.ShowDialog(this);
+        }
+    }
+
+    void OpenAdvancedSettings()
+    {
+        if(configuring || updating || starting || game!=null)return;
+        configuring=true;
+        try { LauncherSettings.Edit(this,PrepareGameConfig(AppDomain.CurrentDomain.BaseDirectory),SelectedGameLanguage()=="en"); }
+        catch(Exception error) { MessageBox.Show(this,error.Message,advancedSettings.Text,MessageBoxButtons.OK,MessageBoxIcon.Warning); }
+        finally { configuring=false; }
     }
 
     void SetPatchProgress(string file,long bytes,long total)
@@ -340,20 +405,6 @@ sealed class LauncherForm : Form
         var fraction=total<=0?0:Math.Min(1,(double)bytes/total);
         progressFill.Width=(int)Math.Round(progressTrack.Width*fraction);
         progressCaption.Text=string.Format("{0}  ·  {1:N1} / {2:N1} MB  ·  {3:0%}",file,bytes/1048576.0,total/1048576.0,fraction);
-    }
-
-    async void RefreshNotes()
-    {
-        try
-        {
-            var releases=await ClientUpdater.LatestNotes();
-            if(!IsDisposed && !closing)DrawNotes(releases);
-        }
-        catch(IOException) { }
-        catch(HttpRequestException) { }
-        catch(ArgumentException) { }
-        catch(InvalidOperationException) { }
-        catch(OperationCanceledException) { }
     }
 
     string SelectedGameLanguage()
@@ -474,7 +525,17 @@ sealed class LauncherForm : Form
             string root=AppDomain.CurrentDomain.BaseDirectory;
             WriteGameLanguage(root,SelectedGameLanguage());
             SetStatus("Oyun ayarları açılıyor…");
+            string configPath=Path.Combine(root,"game1.cfg");
+            var beforeConfig=File.ReadAllLines(configPath);
+            DateTime beforeWrite=File.GetLastWriteTimeUtc(configPath);
             await RunNativeConfig(root,SelectedGameLanguage());
+            bool savedDisplay=File.GetLastWriteTimeUtc(configPath)!=beforeWrite ||
+                !File.ReadAllLines(configPath).SequenceEqual(beforeConfig);
+            if(savedDisplay)
+            {
+                LauncherSettings.KeepAdvancedSettings(configPath,beforeConfig);
+                LauncherSettings.ApplySavedDisplay(configPath);
+            }
             var saved=File.ReadLines(Path.Combine(root,"game1.cfg")).LastOrDefault(IsLanguageSetting);
             if(saved!=null)
             {
@@ -533,6 +594,7 @@ sealed class LauncherForm : Form
         {
             var latest=await ClientUpdater.LatestManifest();
             if(IsDisposed || updating || starting || configuring || closing)return;
+            UpdateReleaseNotes(latest);
             var installed=installedManifest;
             bool needsUpdate=await Task.Run(() => ClientUpdater.RequiresUpdate(AppDomain.CurrentDomain.BaseDirectory,installed,latest));
             if(IsDisposed || updating || starting || configuring || closing || installedManifest!=installed)return;
@@ -603,7 +665,7 @@ sealed class LauncherForm : Form
         try
         {
             ClientUpdater.Recover(root);
-            restart=await ClientUpdater.Run(root,patch,manifest => installedManifest=manifest);
+            restart=await ClientUpdater.Run(root,patch,manifest => { installedManifest=manifest;UpdateReleaseNotes(manifest); });
             updatePending=false;
             play.Text="Oyunu başlat";
             updateRetry=false;

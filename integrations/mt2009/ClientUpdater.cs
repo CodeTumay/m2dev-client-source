@@ -49,39 +49,46 @@ static class ClientUpdater
         public int schema { get; set; }
         public string version { get; set; }
         public Entry[] files { get; set; }
+        public ReleaseNote[] releaseNotes { get; set; }
     }
 
     public sealed class ReleaseNote
     {
-        public string version { get; set; }
-        public string title { get; set; }
-        public string description { get; set; }
+        public int version { get; set; }
+        public string titleTr { get; set; }
+        public string titleEn { get; set; }
+        public string descriptionTr { get; set; }
+        public string descriptionEn { get; set; }
     }
 
-    public static readonly ReleaseNote[] DefaultNotes = {
-        new ReleaseNote {version="Sürüm 20",title="Bağlantı açılışı düzeltildi",description="Başlatıcı Windows’un ayırdığı portlar yerine boş yerel portları kullanıyor."},
-        new ReleaseNote {version="Sürüm 19",title="Metin2 Origins · Golden Age",description="Yeni oyun ve sunucu adları istemciye ve portala yansıtıldı."},
-        new ReleaseNote {version="Sürüm 18",title="Yenilenen patcher",description="Yeni görünüm, sürüm notları ve iki dilde oyun ayarları."}
-    };
-
-    public static async Task<ReleaseNote[]> LatestNotes()
+    internal static ReleaseNote[] ValidNotes(IEnumerable<ReleaseNote> notes)
     {
-        ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
-        using(var handler=new HttpClientHandler {AllowAutoRedirect=false,UseCookies=false,UseDefaultCredentials=false})
-        using(var http=CreateClient(handler))
-        using(var deadline=new CancellationTokenSource(TimeSpan.FromSeconds(8)))
-        using(var response=await Download(http,new Uri(Releases+"download/client-mt2009-stable/client-release-notes-mt2009.json"),deadline.Token))
-        using(var buffer=new MemoryStream())
-        {
-            await CopyDownload(response.Content,buffer,12*1024,null,deadline.Token);
-            var notes=Json.Deserialize<ReleaseNote[]>(System.Text.Encoding.UTF8.GetString(buffer.ToArray()));
-            if(notes==null || notes.Length!=3 || notes.Any(n=>n==null ||
-                string.IsNullOrWhiteSpace(n.version) || n.version.Length>24 ||
-                string.IsNullOrWhiteSpace(n.title) || n.title.Length>55 ||
-                string.IsNullOrWhiteSpace(n.description) || n.description.Length>95))
-                throw new IOException("Sürüm notları okunamadı.");
-            return notes;
-        }
+        if(notes==null)return new ReleaseNote[0];
+        return notes.Where(n=>n!=null && n.version>0 &&
+            NoteField(n.titleTr,95) && NoteField(n.titleEn,95) &&
+            NoteField(n.descriptionTr,1800) && NoteField(n.descriptionEn,1800))
+            .OrderByDescending(n=>n.version).GroupBy(n=>n.version).Select(group=>group.First())
+            .Take(20).ToArray();
+    }
+
+    static bool NoteField(string value,int maximum)
+    {
+        return !string.IsNullOrWhiteSpace(value) && value.Length<=maximum;
+    }
+
+    public static readonly ReleaseNote[] DefaultNotes = EmbeddedNotes();
+
+    static ReleaseNote[] EmbeddedNotes()
+    {
+        using(var stream=typeof(ClientUpdater).Assembly.GetManifestResourceStream("Origins.ReleaseNotes"))
+        using(var reader=new StreamReader(stream,System.Text.Encoding.UTF8))
+            return ValidNotes(Json.Deserialize<ReleaseNote[]>(reader.ReadToEnd()));
+    }
+
+    static string ReleaseLabel(string version)
+    {
+        var match=Regex.Match(version,@"\Aclient-mt2009-(\d+)\z");
+        return match.Success ? "Sürüm "+match.Groups[1].Value : "Metin2 Origins | Golden Age";
     }
 
     public sealed class JournalEntry
@@ -265,7 +272,7 @@ static class ClientUpdater
         using (var deadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
         {
             deadline.CancelAfter(TimeSpan.FromSeconds(30));
-            using (var response = await Download(http, new Uri(Releases + "download/client-mt2009-stable/client-update-mt2009.json"), deadline.Token))
+            using (var response = await Download(http, new Uri(Releases + "download/client-mt2009-stable/client-update-mt2009.json?rollout="+Guid.NewGuid().ToString("N")), deadline.Token))
             using (var buffer = new MemoryStream())
             {
                 await CopyDownload(response.Content, buffer, MaxManifestBytes, null, deadline.Token);
@@ -452,10 +459,10 @@ static class ClientUpdater
                     throw new IOException("GitHub sürümü alınamadı. İlk kurulum için bağlantıyı kontrol edip tekrar dene.", error);
                 manifest = Parse(File.ReadAllText(localManifest));
                 if (manifest.files.Any(file => !InstalledFileMatches(root, file)))
-                    throw new IOException("Kurulu Mt2009 paketinin SHA-256 kontrolü başarısız.");
+                    throw new IOException("Kurulu Metin2 Origins paketinin SHA-256 kontrolü başarısız.");
             }
             await EnsureBase(root, work, http, window, stop);
-            window.Say("Sürüm: " + manifest.version);
+            window.Say(ReleaseLabel(manifest.version));
             var changed = await Task.Run(() => manifest.files.Where(file => !InstalledFileMatches(root, file)).ToArray(), stop);
             var launcher = changed.FirstOrDefault(f => f.path == "Launcher.exe");
             // Install the launcher first, so new protocol support is active before game files are applied.

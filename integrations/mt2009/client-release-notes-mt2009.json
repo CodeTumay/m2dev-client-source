@@ -1,17 +1,142 @@
 [
   {
-    "version": "Sürüm 24",
-    "title": "Resmî web sitesi bağlantısı",
-    "description": "Otopatcher ve oyun giriş ekranı metin2origins.online adresine bağlanıyor. Facebook ve Discord düğmeleri kaldırıldı."
+    "version": 67,
+    "titleTr": "Patcher, Ayarlar ve Seyis",
+    "descriptionTr": "Patcher son 20 sürümü kaydırılabilir listede gösterir. Ayarlarda seçilen pencere çözünürlüğü oyuna uygulanır. Seyis’in at envanteri görevi Türkçe ve İngilizce yenilendi. Başarısız +5 denemesinde taş yok olur. Eski oyun içi adlar ve portal bağlantıları güncellendi.",
+    "titleEn": "Patcher, Settings and Stable Boy",
+    "descriptionEn": "The patcher lists the last 20 releases in a scrollable view. The game respects the selected window resolution. The horse inventory quest was revised in Turkish and English. A failed +5 attempt destroys the stone. Old in-game names and portal links were updated."
   },
   {
-    "version": "Sürüm 21",
-    "title": "Kayıtlı hesap onarımı ve yeni simgeler",
-    "description": "Hızlı girişte okunamayan şifre aynı yuvada yenilenebiliyor. Oyun ve başlatıcıya yeni Metin2 Origins simgesi eklendi."
+    "version": 66,
+    "titleTr": "Zihin Taşı şansı ve Yang ücreti",
+    "descriptionTr": "Cennetin İzi ile +4’ten +5’e başarı şansı %30 oldu. Her denemeye 2.000.000 Yang ücreti eklendi. Eşya açıklaması iki dilde güncellendi.",
+    "titleEn": "Spirit Stone odds and Yang fee",
+    "descriptionEn": "The chance to upgrade a Spirit Stone from +4 to +5 became 30%. Each attempt costs 2,000,000 Yang. The item description was updated in both languages."
   },
   {
-    "version": "Sürüm 20",
-    "title": "Bağlantı açılışı düzeltildi",
-    "description": "Başlatıcı Windows’un ayırdığı portlar yerine boş yerel portları kullanıyor."
+    "version": 65,
+    "titleTr": "Cennetin İzi simgesi ve %80 oranı",
+    "descriptionTr": "Cennetin İzi’nin özgün simgesi geri geldi. Yükseltme penceresi %80 başarı şansını gösterdi.",
+    "titleEn": "Tincture icon and 80% odds",
+    "descriptionEn": "The original Tincture of Heaven icon was restored. The upgrade dialog showed the 80% success chance."
+  },
+  {
+    "version": 64,
+    "titleTr": "Cennetin İzi ve +5 Zihin Taşları",
+    "descriptionTr": "+4 Zihin Taşları Cennetin İzi ile +5’e yükseltilebilir oldu. Eşya nadir düşüşlere ve Ikarus ticaretine açıldı.",
+    "titleEn": "Tincture of Heaven and +5 Spirit Stones",
+    "descriptionEn": "The Tincture of Heaven enabled Spirit Stone upgrades from +4 to +5. It became available as a rare drop and could be listed in Ikarus."
+  },
+  {
+    "version": 63,
+    "titleTr": "Kupon, beceri ve Won metinleri",
+    "descriptionTr": "Kupon yanıtları, beceri uyarıları, Won etiketleri ve Ikarus bildirimleri düzeltildi.",
+    "titleEn": "Voucher, skill and Won text",
+    "descriptionEn": "Voucher responses, skill warnings, Won labels and Ikarus notifications were corrected."
+  },
+  {
+    "version": 62,
+    "titleTr": "Açık artırma ve eşya metinleri",
+    "descriptionTr": "Açık artırma bildirimleri, eşya açıklamaları ve canavar adları Türkçe ve İngilizce düzenlendi.",
+    "titleEn": "Auction and item text",
+    "descriptionEn": "Auction notifications, item descriptions and monster names were revised in Turkish and English."
+  },
+  {
+    "version": 61,
+    "titleTr": "Karakter ve mağaza metinleri",
+    "descriptionTr": "Karakter istatistikleri, beceri grupları ve özel mağaza şartlarının çevirileri düzeltildi.",
+    "titleEn": "Character and shop text",
+    "descriptionEn": "Character statistics, skill groups and special-shop requirements were localized."
+  },
+  {
+    "version": 60,
+    "titleTr": "Eşya kısıtları ve araç ipuçları",
+    "descriptionTr": "Kuşanma şartları ve eşya kısıtlarının yazımı ile ekipman bilgi kutuları düzeltildi.",
+    "titleEn": "Item restrictions and tooltips",
+    "descriptionEn": "Equipment tooltips and the wording of item requirements and restrictions were corrected."
+  },
+  {
+    "version": 59,
+    "titleTr": "Üretim, pazar ve doğrulama",
+    "descriptionTr": "Üretim metinleri, pazar kategorileri ve doğrulama bildirimlerinin çevirileri düzeltildi.",
+    "titleEn": "Crafting, market and verification",
+    "descriptionEn": "Crafting text, market categories and verification notices were localized."
+  },
+  {
+    "version": 58,
+    "titleTr": "Ayarlar, eşya takası ve savaş",
+    "descriptionTr": "Ayar metinleri, eşya takası ve savaş etkileri Türkçe ve İngilizce düzenlendi.",
+    "titleEn": "Settings, item exchange and combat",
+    "descriptionEn": "Settings, item exchange and combat-effect text were revised in Turkish and English."
+  },
+  {
+    "version": 57,
+    "titleTr": "Mağaza, yükseltme ve lonca",
+    "descriptionTr": "Mağaza uyarıları, yükseltme metinleri ve lonca yapısı terimleri düzeltildi.",
+    "titleEn": "Shop, refining and guilds",
+    "descriptionEn": "Shop prompts, refining text and guild building terminology were corrected."
+  },
+  {
+    "version": 56,
+    "titleTr": "Karakter oluşturma ve hesaplar",
+    "descriptionTr": "Karakter oluşturma ekranı ve kayıtlı hesap yönetimindeki çeviri hataları giderildi.",
+    "titleEn": "Character creation and accounts",
+    "descriptionEn": "Translations in character creation and saved-account management were corrected."
+  },
+  {
+    "version": 55,
+    "titleTr": "Giriş, grup ve savaş mesajları",
+    "descriptionTr": "Giriş ekranı, grup işlemleri ve savaş mesajları iki dilde düzenlendi.",
+    "titleEn": "Login, party and combat messages",
+    "descriptionEn": "Login, party and combat messages were revised in both languages."
+  },
+  {
+    "version": 54,
+    "titleTr": "Atlas, lonca ve sistem mesajları",
+    "descriptionTr": "Atlas işaretleri, lonca ekranları ve sistem bildirimleri düzeltildi.",
+    "titleEn": "Atlas, guild and system messages",
+    "descriptionEn": "Atlas markers, guild screens and system notifications were corrected."
+  },
+  {
+    "version": 53,
+    "titleTr": "Ticaret, eşya ve NPC adları",
+    "descriptionTr": "Ticaret arayüzü metinleri ile eşya ve NPC adları iki dilde düzenlendi.",
+    "titleEn": "Trade, item and NPC labels",
+    "descriptionEn": "Trade UI text and item and NPC names were revised in both languages."
+  },
+  {
+    "version": 52,
+    "titleTr": "Beceri etkileri ve mağaza mesajları",
+    "descriptionTr": "Beceri etkileri, eşya bilgi kutuları ve mağaza mesajlarındaki çeviriler düzeltildi.",
+    "titleEn": "Skill effects and shop messages",
+    "descriptionEn": "Skill effects, item tooltips and shop messages were corrected in both languages."
+  },
+  {
+    "version": 51,
+    "titleTr": "Üretim ve ticaret camı",
+    "descriptionTr": "Üretim arayüzü ve ticaret camı arama metinleri Türkçe ve İngilizce düzenlendi.",
+    "titleEn": "Crafting and market search",
+    "descriptionEn": "Crafting UI and market-search text were revised in Turkish and English."
+  },
+  {
+    "version": 50,
+    "titleTr": "Oyun sistemlerine geri dönüş",
+    "descriptionTr": "Yeni eklenen altı entegrasyon geri alındı. İstemci önceki sistem düzenine döndü.",
+    "titleEn": "Gameplay integration rollback",
+    "descriptionEn": "Six newly added integrations were reverted. The client returned to its previous gameplay setup."
+  },
+  {
+    "version": 49,
+    "titleTr": "Hedef bilgisi ve hasar takibi",
+    "descriptionTr": "Hedef bilgi düğmesi sağlık çubuğu başlığına alındı. Hedef ayrıntıları ve hasar hesabı ayrı pencerelerde gösterildi.",
+    "titleEn": "Target info and damage tracing",
+    "descriptionEn": "The target-info button moved into the health header. Target details and damage calculations were shown in separate panels."
+  },
+  {
+    "version": 48,
+    "titleTr": "Wiki, sıralama ve bayraklar",
+    "descriptionTr": "Bayrak gösterimleri, haftalık sıralamalar, üç boyutlu Wiki, canlı düşüş oranları ve Metin hasar sınırı eklendi.",
+    "titleEn": "Wiki, rankings and flags",
+    "descriptionEn": "Flag displays, weekly rankings, the 3D Wiki, live drop rates and Metin damage limits were added."
   }
 ]

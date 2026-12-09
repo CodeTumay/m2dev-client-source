@@ -1,0 +1,4 @@
+[itemdesc.txt]
+71056:2 <> +4 Zihin Taşının üzerine sürükle. +5'e yükseltme şansı %30. Her denemede 2.000.000 Yang ve bir Cennetin İzi harcanır. Başarısız olursa taş yok olur. <> Drag onto a +4 Spirit Stone for a 30% chance to upgrade it to +5. Each attempt costs 2,000,000 Yang and one Tincture of Heaven. The stone is destroyed on failure.
+[locale_interface.txt]
+HELP_SCREEN_CAPTURE <> Ekran görüntüsü almak için Print Screen tuşuna bas. Görüntü, oyun klasöründeki screenshot klasörüne kaydedilir. <> Press Print Screen to save a screenshot in the game's screenshot folder.
