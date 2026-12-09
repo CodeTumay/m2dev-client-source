@@ -99,8 +99,8 @@ static class LauncherDisplaySettings
             form.ForeColor=Color.FromArgb(244,232,213);
             var layout=new TableLayoutPanel {Bounds=new Rectangle(22,18,470,384),
                 ColumnCount=2,AutoScroll=true,Padding=new Padding(0,0,10,0)};
-            layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,54));
-            layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,46));
+            layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,45));
+            layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,55));
             int row=0;
             Action<string,Control> add=(label,control)=>{
                 layout.RowStyles.Add(new RowStyle(SizeType.Absolute,32));
@@ -135,23 +135,39 @@ static class LauncherDisplaySettings
             updateFrequency();
             add(english?"Refresh rate (Hz)":"Yenileme hızı (Hz)",frequency);
 
-            var numeric=new Dictionary<string,NumericUpDown>();
-            Action<string,string,int,int,int> number=(key,label,fallback,min,max)=>{
-                var field=new NumericUpDown {Minimum=min,Maximum=max,Value=Math.Max(min,Math.Min(max,Value(cfg,key,fallback)))};
-                numeric[key]=field;add(label,field);
+            var values=new Dictionary<string,Func<int>>();
+            Action<string,string,int,int,int> slider=(key,label,fallback,min,max)=>{
+                TrackBar track;
+                add(label,LauncherSettings.Slider(key,label,min,max,Value(cfg,key,fallback),
+                    n=>n.ToString(CultureInfo.InvariantCulture),out track));
+                values.Add(key,()=>track.Value);
+            };
+            Action<string,string,int,string[]> choice=(key,label,selectedValue,labels)=>{
+                var field=LauncherSettings.Choices(key,label,selectedValue,labels);
+                add(label,field);
+                values.Add(key,()=>field.SelectedIndex);
             };
             double savedMusic;
             var musicText=LauncherSettings.Get(cfg,"MUSIC_VOLUME");
             if(!double.TryParse(musicText,NumberStyles.Number,CultureInfo.InvariantCulture,out savedMusic))savedMusic=1;
             else if(!musicText.Contains("."))savedMusic=savedMusic==0?0:Math.Pow(10,-1+savedMusic/5);
-            var music=new NumericUpDown {Minimum=0,Maximum=100,Value=(int)Math.Round(100*Math.Max(0,Math.Min(1,savedMusic)))};
-            add(english?"Music (%)":"Müzik (%)",music);
-            number("VOICE_VOLUME",english?"Effects volume":"Efekt sesi",5,0,5);
-            number("GAMMA",english?"Brightness":"Parlaklık",3,0,5);
-            number("VISIBILITY",english?"Draw distance":"Görüş mesafesi",3,0,4);
-            number("SOFTWARE_TILING",english?"Terrain rendering":"Arazi işleme",0,0,2);
-            number("SHADOW_LEVEL",english?"Shadow quality":"Gölge kalitesi",7,0,7);
-            number("ANTIALIASING_LEVEL",english?"Antialiasing":"Kenar yumuşatma",2,0,4);
+            if(double.IsNaN(savedMusic))savedMusic=1;
+            string musicLabel=english?"Music volume":"Müzik sesi";
+            TrackBar music;
+            add(musicLabel,LauncherSettings.Slider("MUSIC_VOLUME",musicLabel,0,100,
+                (int)Math.Round(100*Math.Max(0,Math.Min(1,savedMusic))),n=>n+"%",out music));
+            slider("VOICE_VOLUME",english?"Effects volume":"Efekt sesi",5,0,5);
+            slider("GAMMA",english?"Brightness":"Parlaklık",3,0,5);
+            slider("VISIBILITY",english?"Draw distance":"Görüş mesafesi",3,0,4);
+            choice("SOFTWARE_TILING",english?"Terrain rendering":"Arazi işleme",Value(cfg,"SOFTWARE_TILING",0),
+                english?new[]{"Automatic","Software","Hardware"}:new[]{"Otomatik","Yazılım","Donanım"});
+            choice("SHADOW_LEVEL",english?"Shadows":"Gölgeler",Value(cfg,"SHADOW_LEVEL",7),
+                english?new[]{"Off","Ground only","Ground and player","Ground and characters","Low","Medium","High","Very high"}:
+                    new[]{"Kapalı","Yalnızca zemin","Zemin ve oyuncu","Zemin ve karakterler","Düşük","Orta","Yüksek","Çok yüksek"});
+            int antialiasing=Value(cfg,"ANTIALIASING_LEVEL",2);
+            choice("ANTIALIASING_LEVEL",english?"Antialiasing":"Kenar yumuşatma",
+                antialiasing>=0 && antialiasing<=3?antialiasing:0,
+                english?new[]{"Off","2×","4×","8×"}:new[]{"Kapalı","2×","4×","8×"});
             var cursor=new CheckBox {Checked=Value(cfg,"SOFTWARE_CURSOR",0)!=0};
             add(english?"Software cursor":"Yazılım imleci",cursor);
             var ime=new CheckBox {Checked=Value(cfg,"USE_DEFAULT_IME",0)!=0};
@@ -174,11 +190,11 @@ static class LauncherDisplaySettings
             LauncherSettings.Set(cfg,"BPP","32");
             LauncherSettings.Set(cfg,"FREQUENCY",frequency.SelectedItem is int ?
                 ((int)frequency.SelectedItem).ToString(CultureInfo.InvariantCulture) : "0");
-            LauncherSettings.Set(cfg,"MUSIC_VOLUME",(music.Value/100).ToString("0.000",CultureInfo.InvariantCulture));
+            LauncherSettings.Set(cfg,"MUSIC_VOLUME",(music.Value/100.0).ToString("0.000",CultureInfo.InvariantCulture));
             LauncherSettings.Set(cfg,"SOFTWARE_CURSOR",cursor.Checked?"1":"0");
             LauncherSettings.Set(cfg,"USE_DEFAULT_IME",ime.Checked?"1":"0");
-            foreach(var pair in numeric)
-                LauncherSettings.Set(cfg,pair.Key,pair.Value.Value.ToString(CultureInfo.InvariantCulture));
+            foreach(var pair in values)
+                LauncherSettings.Set(cfg,pair.Key,pair.Value().ToString(CultureInfo.InvariantCulture));
             LauncherSettings.Save(path,cfg);
             return true;
         }

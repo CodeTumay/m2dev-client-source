@@ -27,12 +27,12 @@ static class LauncherSettings
         new Option("SHOW_FLOATING_TEXT","Uçuşan metin","Floating text",1),
         new Option("SHOW_EMPIRE_FLAG","Krallık bayrakları","Kingdom flags",1),
         new Option("MAP_SHRINK","Mini haritayı küçült","Use the compact minimap",0),
-        new Option("NIGHT_MODE","Gece modu (0 kapalı, 1 açık, 2 otomatik)","Night mode (0 off, 1 on, 2 automatic)",2,0,2),
+        new Option("NIGHT_MODE","Gece modu","Night mode",2,0,2),
         new Option("QUEST_TEXT_DELAY","Görev metni gecikmesi","Quest text delay",0,0,10),
         new Option("FONT_SIZE","Yazı boyutu","Font size",12,8,20),
         new Option("IS_SCALE_INTERFACE","Arayüz ölçeklendirmesi","Scale the interface",0),
-        new Option("SCALE_INTERFACE","Arayüz ölçeği (1–3)","Interface scale (1–3)",1,1,3),
-        new Option("TEXTURE_VIEW_TYPE","Doku görüntüleme kipi","Texture display mode",0,0,2),
+        new Option("SCALE_INTERFACE","Arayüz ölçeği","Interface scale",1,1,3),
+        new Option("TEXTURE_VIEW_TYPE","Doku görüntüleme kipi","Texture display mode",0,0,3),
         new Option("OBJECT_CULLING","Görüş dışı nesneleri çizme","Cull objects outside the view",1),
         new Option("DECOMPRESSED_TEXTURE","Dokuları sıkıştırmadan kullan","Use uncompressed textures",0),
         new Option("NO_SOUND_CARD","Sesi tamamen devre dışı bırak","Disable all sound",0),
@@ -90,6 +90,33 @@ static class LauncherSettings
         }
     }
 
+    internal static Control Slider(string key,string label,int min,int max,int value,
+        Func<int,string> format,out TrackBar slider)
+    {
+        var track=new TrackBar {Name=key,AccessibleName=label,Minimum=min,Maximum=max,
+            Value=Math.Max(min,Math.Min(max,value)),TickStyle=TickStyle.None,
+            LargeChange=Math.Max(1,(max-min)/5),AutoSize=false,Dock=DockStyle.Fill,Margin=Padding.Empty};
+        var display=new Label {Dock=DockStyle.Fill,TextAlign=ContentAlignment.MiddleRight,Margin=Padding.Empty};
+        display.Text=format(track.Value);
+        track.ValueChanged+=delegate { display.Text=format(track.Value); };
+        var row=new TableLayoutPanel {Height=27,ColumnCount=2,RowCount=1,Margin=new Padding(3,0,3,0),TabStop=false};
+        row.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));
+        row.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,64));
+        row.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+        row.Controls.Add(track,0,0);
+        row.Controls.Add(display,1,0);
+        slider=track;
+        return row;
+    }
+
+    internal static ComboBox Choices(string key,string label,int index,string[] labels)
+    {
+        var field=new ComboBox {Name=key,AccessibleName=label,DropDownStyle=ComboBoxStyle.DropDownList};
+        field.Items.AddRange(labels);
+        field.SelectedIndex=Math.Max(0,Math.Min(labels.Length-1,index));
+        return field;
+    }
+
     public static void Edit(IWin32Window owner,string path,bool english)
     {
         var lines=File.Exists(path) ? File.ReadAllLines(path).ToList() : new List<string>();
@@ -108,7 +135,7 @@ static class LauncherSettings
             var read=new Dictionary<Option,Func<int>>();
             foreach(var option in Options)
             {
-                var row=new Panel {Size=new Size(465,31),Margin=new Padding(0,0,0,1)};
+                var row=new Panel {Size=new Size(465,33),Margin=new Padding(0,0,0,1)};
                 string label=english?option.English:option.Turkish;
                 int value=Math.Max(option.Min,Math.Min(option.Max,Number(lines,option.Key,option.Default)));
                 if(option.Max==1)
@@ -119,11 +146,41 @@ static class LauncherSettings
                 }
                 else
                 {
-                    var caption=new Label {Text=label,Bounds=new Rectangle(0,4,385,24)};
-                    var number=new NumericUpDown {Minimum=option.Min,Maximum=option.Max,Value=value,
-                        Bounds=new Rectangle(387,1,68,26),AccessibleName=label};
-                    row.Controls.AddRange(new Control[]{caption,number});
-                    read.Add(option,()=>(int)number.Value);
+                    var caption=new Label {Text=label,Bounds=new Rectangle(0,4,236,24),AutoEllipsis=true};
+                    string[] labels=null;
+                    switch(option.Key)
+                    {
+                        case "SHOW_DAMAGE":
+                            labels=english?new[]{"Off","Target only","All"}:new[]{"Kapalı","Yalnızca hedef","Tümü"};
+                            break;
+                        case "NIGHT_MODE":
+                            labels=english?new[]{"Off","On","Automatic"}:new[]{"Kapalı","Açık","Otomatik"};
+                            break;
+                        case "SCALE_INTERFACE":
+                            labels=new[]{"1×","2×","3×"};
+                            break;
+                        case "TEXTURE_VIEW_TYPE":
+                            labels=english?new[]{"Default","Classic textures","Classic effects","Classic textures and effects"}:
+                                new[]{"Varsayılan","Klasik dokular","Klasik efektler","Klasik dokular ve efektler"};
+                            break;
+                    }
+                    Control field;
+                    if(labels!=null)
+                    {
+                        var choice=Choices(option.Key,label,value-option.Min,labels);
+                        field=choice;
+                        read.Add(option,()=>choice.SelectedIndex+option.Min);
+                    }
+                    else
+                    {
+                        TrackBar track;
+                        field=Slider(option.Key,label,option.Min,option.Max,value,
+                            n=>option.Key=="QUEST_TEXT_DELAY" && n==0?(english?"Instant":"Anında"):
+                                n.ToString(CultureInfo.InvariantCulture),out track);
+                        read.Add(option,()=>track.Value);
+                    }
+                    field.Bounds=new Rectangle(239,2,219,27);
+                    row.Controls.AddRange(new[]{caption,field});
                 }
                 list.Controls.Add(row);
             }

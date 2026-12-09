@@ -1,5 +1,12 @@
 [
   {
+    "version": 69,
+    "titleTr": "Sürgüler ve kademeli ayarlar",
+    "descriptionTr": "Ses, parlaklık, görüş mesafesi, yazı boyutu ve görev metni gecikmesi artık sürgüyle ayarlanır. Gölge, kenar yumuşatma ve diğer kademeli ayarların seçenekleri adlarıyla gösterilir.",
+    "titleEn": "Sliders and named presets",
+    "descriptionEn": "Use sliders for volume, brightness, draw distance, font size and quest text delay. Shadows, antialiasing and other preset settings now display named options."
+  },
+  {
     "version": 68,
     "titleTr": "800×600 kaldırıldı",
     "descriptionTr": "800×600 seçeneği başlatıcıdan ve oyun içi ayarlardan kaldırıldı. Önceden 800×600 kaydeden oyuncular 1024×768 çözünürlükle açılır.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Yeni eklenen altı entegrasyon geri alındı. İstemci önceki sistem düzenine döndü.",
     "titleEn": "Gameplay integration rollback",
     "descriptionEn": "Six newly added integrations were reverted. The client returned to its previous gameplay setup."
-  },
-  {
-    "version": 49,
-    "titleTr": "Hedef bilgisi ve hasar takibi",
-    "descriptionTr": "Hedef bilgi düğmesi sağlık çubuğu başlığına alındı. Hedef ayrıntıları ve hasar hesabı ayrı pencerelerde gösterildi.",
-    "titleEn": "Target info and damage tracing",
-    "descriptionEn": "The target-info button moved into the health header. Target details and damage calculations were shown in separate panels."
   }
 ]
