@@ -253,7 +253,7 @@ sealed class LauncherForm : Form
             if(patch!=null) { patch.Stop.Cancel();cancelUpdate.Enabled=false; }
         };
         StyleButton(settings,new Rectangle(673,444,88,42),"Ayarlar",false);
-        settings.Enabled=false;settings.Click+=async delegate { await OpenSettings(); };
+        settings.Enabled=false;settings.Click+=delegate { OpenSettings(); };
         StyleButton(play,new Rectangle(768,444,128,42),"Oyunu başlat",true);
         play.Enabled=false;play.Click+=async delegate {
             if(updatePending) await CheckUpdates();
@@ -449,6 +449,7 @@ sealed class LauncherForm : Form
         string path=PrepareGameConfig(root);
         var lines=File.Exists(path) ? File.ReadAllLines(path).ToList() : new List<string>();
         var original=lines.ToArray();
+        LauncherDisplaySettings.NormalizeLegacy(lines);
         for(int i=0;i<lines.Count;i++)
         {
             var fields=lines[i].TrimStart().Split(new[]{' ','\t'},2,StringSplitOptions.RemoveEmptyEntries);
@@ -494,69 +495,19 @@ sealed class LauncherForm : Form
         return fields.Length>0 && fields[0].Equals("LANGUAGE",StringComparison.OrdinalIgnoreCase);
     }
 
-    static async Task RunNativeConfig(string root,string language)
-    {
-        string executable=await ClientUpdater.EnsureConfigTool(root,language);
-        using(var config=new Process {
-            StartInfo=new ProcessStartInfo(executable){WorkingDirectory=root,UseShellExecute=false},
-            EnableRaisingEvents=true
-        })
-        {
-            var closed=new TaskCompletionSource<bool>();
-            config.Exited+=delegate { closed.TrySetResult(true); };
-            if(!config.Start())throw new IOException("Oyunun ayar aracı açılamadı.");
-            await closed.Task;
-            int code=config.ExitCode;
-            if(code!=0 && code!=1 && code!=2)
-                throw new IOException("Oyunun ayar aracı beklenmedik şekilde kapandı (0x"+code.ToString("X8") + ").");
-        }
-    }
-
-    async Task OpenSettings()
+    void OpenSettings()
     {
         if(configuring || updating || starting || game!=null)return;
         configuring=true;
-        bool couldPlay=play.Enabled;
-        bool retryEnabled=retry.Enabled;
-        string previousStatus=status.Text;
-        settings.Enabled=play.Enabled=retry.Enabled=languages.Enabled=false;
         try
         {
             string root=AppDomain.CurrentDomain.BaseDirectory;
-            WriteGameLanguage(root,SelectedGameLanguage());
-            SetStatus("Oyun ayarları açılıyor…");
-            string configPath=Path.Combine(root,"game1.cfg");
-            var beforeConfig=File.ReadAllLines(configPath);
-            DateTime beforeWrite=File.GetLastWriteTimeUtc(configPath);
-            await RunNativeConfig(root,SelectedGameLanguage());
-            bool savedDisplay=File.GetLastWriteTimeUtc(configPath)!=beforeWrite ||
-                !File.ReadAllLines(configPath).SequenceEqual(beforeConfig);
-            if(savedDisplay)
-            {
-                LauncherSettings.KeepAdvancedSettings(configPath,beforeConfig);
-                LauncherSettings.ApplySavedDisplay(configPath);
-            }
-            var saved=File.ReadLines(Path.Combine(root,"game1.cfg")).LastOrDefault(IsLanguageSetting);
-            if(saved!=null)
-            {
-                var fields=saved.Split(new[]{' ','\t'},StringSplitOptions.RemoveEmptyEntries);
-                if(fields.Length==2)languages.SelectedIndex=fields[1].Equals("en",StringComparison.OrdinalIgnoreCase) ? 1 : 0;
-            }
-            WriteGameLanguage(root,SelectedGameLanguage());
-            SetStatus(previousStatus);
+            string path=PrepareGameConfig(root);
+            if(LauncherDisplaySettings.Edit(this,path,SelectedGameLanguage()=="en"))
+                WriteGameLanguage(root,SelectedGameLanguage());
         }
-        catch(Exception ex)
-        {
-            SetStatus("Oyun ayarları açılamadı.");
-            MessageBox.Show(this,ex.Message,"Ayarlar",MessageBoxButtons.OK,MessageBoxIcon.Warning);
-        }
-        finally
-        {
-            configuring=false;
-            settings.Enabled=languages.Enabled=true;
-            play.Enabled=couldPlay || updatePending;
-            retry.Enabled=retryEnabled;
-        }
+        catch(Exception error) { MessageBox.Show(this,error.Message,settings.Text,MessageBoxButtons.OK,MessageBoxIcon.Warning); }
+        finally { configuring=false; }
     }
 
     void SetStatus(string text)

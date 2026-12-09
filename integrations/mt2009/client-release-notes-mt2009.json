@@ -1,5 +1,12 @@
 [
   {
+    "version": 68,
+    "titleTr": "800×600 kaldırıldı",
+    "descriptionTr": "800×600 seçeneği başlatıcıdan ve oyun içi ayarlardan kaldırıldı. Önceden 800×600 kaydeden oyuncular 1024×768 çözünürlükle açılır.",
+    "titleEn": "800×600 removed",
+    "descriptionEn": "The 800×600 option was removed from launcher and in-game settings. Clients previously set to 800×600 start at 1024×768."
+  },
+  {
     "version": 67,
     "titleTr": "Patcher, Ayarlar ve Seyis",
     "descriptionTr": "Patcher son 20 sürümü kaydırılabilir listede gösterir. Ayarlarda seçilen pencere çözünürlüğü oyuna uygulanır. Seyis’in at envanteri görevi Türkçe ve İngilizce yenilendi. Başarısız +5 denemesinde taş yok olur. Eski oyun içi adlar ve portal bağlantıları güncellendi.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Hedef bilgi düğmesi sağlık çubuğu başlığına alındı. Hedef ayrıntıları ve hasar hesabı ayrı pencerelerde gösterildi.",
     "titleEn": "Target info and damage tracing",
     "descriptionEn": "The target-info button moved into the health header. Target details and damage calculations were shown in separate panels."
-  },
-  {
-    "version": 48,
-    "titleTr": "Wiki, sıralama ve bayraklar",
-    "descriptionTr": "Bayrak gösterimleri, haftalık sıralamalar, üç boyutlu Wiki, canlı düşüş oranları ve Metin hasar sınırı eklendi.",
-    "titleEn": "Wiki, rankings and flags",
-    "descriptionEn": "Flag displays, weekly rankings, the 3D Wiki, live drop rates and Metin damage limits were added."
   }
 ]

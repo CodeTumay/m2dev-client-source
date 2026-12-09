@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Globalization;
@@ -62,7 +62,7 @@ static class LauncherSettings
             && parsed>=int.MinValue && parsed<int.MaxValue ? (int)parsed : fallback;
     }
 
-    static void Set(List<string> lines,string name,string value)
+    internal static void Set(List<string> lines,string name,string value)
     {
         string entry=name+"\t"+value;
         int first=lines.FindIndex(line=>Key(line).Equals(name,StringComparison.OrdinalIgnoreCase));
@@ -75,36 +75,7 @@ static class LauncherSettings
         }
     }
 
-    public static void ApplyWindowPreset(List<string> lines)
-    {
-        if(Number(lines,"WINDOWED",-1)!=1 || Number(lines,"WIDTH",0)<=0 || Number(lines,"HEIGHT",0)<=0)return;
-        // The game gives old custom dimensions precedence over the resolution selected in Config.
-        Set(lines,"CUSTOM_WIDTH","0");
-        Set(lines,"CUSTOM_HEIGHT","0");
-    }
-
-    public static void KeepAdvancedSettings(string path,string[] before)
-    {
-        if(!File.Exists(path))return;
-        var current=File.ReadAllLines(path).ToList();
-        var original=current.ToArray();
-        foreach(var option in Options)
-        {
-            string value=Get(before,option.Key);
-            if(value.Length>0)Set(current,option.Key,value);
-        }
-        if(!current.SequenceEqual(original))Save(path,current);
-    }
-
-    public static void ApplySavedDisplay(string path)
-    {
-        var lines=File.ReadAllLines(path).ToList();
-        var original=lines.ToArray();
-        ApplyWindowPreset(lines);
-        if(!lines.SequenceEqual(original))Save(path,lines);
-    }
-
-    static void Save(string path,IEnumerable<string> lines)
+    internal static void Save(string path,IEnumerable<string> lines)
     {
         var temporary=path+"."+Guid.NewGuid().ToString("N")+".tmp";
         try
