@@ -1,5 +1,12 @@
 [
   {
+    "version": 71,
+    "titleTr": "Nesne Market açılışı düzeltildi",
+    "descriptionTr": "Oyun içi Nesne Market yeniden WebView2 üzerinden açılıyor. Mevcut satın alma onayı ve market kataloğu korunuyor.",
+    "titleEn": "In-game Item Shop fixed",
+    "descriptionEn": "The in-game Item Shop opens through WebView2 again. The catalogue and purchase confirmation remain available."
+  },
+  {
     "version": 70,
     "titleTr": "Envanter birleştirme ve Depocu",
     "descriptionTr": "Envanterde aynı nesneleri birleştirme düğmesi sonucu gösterir. Depocu’nun Üretim Malzemesi Takası menüsü Türkçe ve İngilizce güncellendi.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Beceri etkileri, eşya bilgi kutuları ve mağaza mesajlarındaki çeviriler düzeltildi.",
     "titleEn": "Skill effects and shop messages",
     "descriptionEn": "Skill effects, item tooltips and shop messages were corrected in both languages."
-  },
-  {
-    "version": 51,
-    "titleTr": "Üretim ve ticaret camı",
-    "descriptionTr": "Üretim arayüzü ve ticaret camı arama metinleri Türkçe ve İngilizce düzenlendi.",
-    "titleEn": "Crafting and market search",
-    "descriptionEn": "Crafting UI and market-search text were revised in Turkish and English."
   }
 ]

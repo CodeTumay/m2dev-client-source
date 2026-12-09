@@ -11,3 +11,7 @@ Bu entegrasyon `client-mt2009-stable` kanalında kullanılan MT2009 Win32 istemc
 `WebViewSmoke.cpp` dosyasını `CWebBrowser` kaynak dizininde Win32 test programı olarak derle. WebView2 yükleyici statik kitaplığı ile `version.lib`, `user32.lib`, `advapi32.lib`, `uuid.lib` ve `shlwapi.lib` dosyalarını bağla. Test canlı katalog DOM’unu, pencere ebeveynini, yeniden açılışı, boyut değişikliğini, harici adres reddini ve kapanışı doğrular.
 
 38 numaralı WebView sürümünden sonra çıkarılmış kök arşivine responsive-window.patch uygulanır. WebView çerçevesi oyun alanının %80 genişliğini ve %70 yüksekliğini kullanır. En büyük çerçeve 1280×960 pikseldir. Bu değişiklik yalnız kök arşivini yeniler.
+
+## Mevcut Win32 sürümünü derleme
+
+Native yamadan sonra win32-link.py dosyasını Source Client dizinini argüman vererek çalıştır. Resmi SDK paketinin build/native yolunu MSBuild’e WebView2SdkDirectory olarak ver ve x86 kitaplığını kullan. Oto Av, Koşu Ustalığı, eşya prototipi, pack doğrulama, kayıtlı hesap ve bağlantı yamalarını sürüm derlemesinde koru.
