@@ -1,5 +1,12 @@
 [
   {
+    "version": 70,
+    "titleTr": "Envanter birleştirme ve Depocu",
+    "descriptionTr": "Envanterde aynı nesneleri birleştirme düğmesi sonucu gösterir. Depocu’nun Üretim Malzemesi Takası menüsü Türkçe ve İngilizce güncellendi.",
+    "titleEn": "Inventory stacking and warehouse",
+    "descriptionEn": "The inventory button now stacks identical items and reports the result. The warehouse Crafting Material Exchange menu was updated in Turkish and English."
+  },
+  {
     "version": 69,
     "titleTr": "Sürgüler ve kademeli ayarlar",
     "descriptionTr": "Ses, parlaklık, görüş mesafesi, yazı boyutu ve görev metni gecikmesi artık sürgüyle ayarlanır. Gölge, kenar yumuşatma ve diğer kademeli ayarların seçenekleri adlarıyla gösterilir.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Üretim arayüzü ve ticaret camı arama metinleri Türkçe ve İngilizce düzenlendi.",
     "titleEn": "Crafting and market search",
     "descriptionEn": "Crafting UI and market-search text were revised in Turkish and English."
-  },
-  {
-    "version": 50,
-    "titleTr": "Oyun sistemlerine geri dönüş",
-    "descriptionTr": "Yeni eklenen altı entegrasyon geri alındı. İstemci önceki sistem düzenine döndü.",
-    "titleEn": "Gameplay integration rollback",
-    "descriptionEn": "Six newly added integrations were reverted. The client returned to its previous gameplay setup."
   }
 ]
