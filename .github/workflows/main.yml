@@ -18,8 +18,12 @@ concurrency:
 
 jobs:
   win:
-    name: "Windows Build"
+    name: Windows Build (${{ matrix.replica }})
     runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        replica: [a, b]
     steps:
       - name: Checkout repository
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -27,34 +31,64 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
 
+      - name: Fetch and verify locked DirectX input
+        shell: pwsh
+        run: |
+          $url = 'https://api.nuget.org/v3-flatcontainer/microsoft.dxsdk.d3dx/9.29.952.8/microsoft.dxsdk.d3dx.9.29.952.8.nupkg'
+          $package = Join-Path $env:RUNNER_TEMP 'directx.nupkg'
+          Invoke-WebRequest -Uri $url -OutFile $package
+          if ((Get-FileHash -LiteralPath $package).Hash -ne 'EAD0906AE8A26C18A7525DA7490127A2110F7C58F18293738283E30E97C6EA4B') {
+            throw 'DirectX package digest mismatch'
+          }
+
       - name: Build game and launcher
         shell: pwsh
-        run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build -UpdateOnly
+        run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build -DirectXPackage (Join-Path $env:RUNNER_TEMP 'directx.nupkg') -UpdateOnly
 
       - name: Record build outputs
         shell: pwsh
+        env:
+          EXPECTED_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
-          $runtime = 'D:/m2dev-build/game'
-          $names = @('Launcher.exe', 'Metin2_Release.exe', 'assets/PackMaker.exe')
-          $hashes = foreach ($name in $names) {
-            $file = Get-Item -LiteralPath (Join-Path $runtime $name) -ErrorAction Stop
-            [ordered]@{
-              path = $name
-              size = $file.Length
-              sha256 = (Get-FileHash -LiteralPath $file.FullName).Hash.ToLowerInvariant()
-            }
-          }
-          $packedFiles = @(Get-ChildItem -LiteralPath (Join-Path $runtime 'pack') -File)
-          if ($packedFiles.Count -eq 0) { throw 'No packed assets were built.' }
-          [ordered]@{
-            commit = (git rev-parse HEAD)
-            files = @($hashes)
-            packedFileCount = $packedFiles.Count
-          } | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath windows-build.json
+          ./scripts/Record-WindowsBuild.ps1 -BuildRoot D:/m2dev-build -Commit $env:EXPECTED_COMMIT
 
       - name: Upload build report
         uses: actions/upload-artifact@v4
         with:
-          name: windows-build-report
-          path: windows-build.json
+          name: windows-build-report-${{ matrix.replica }}
+          path: ${{ runner.temp }}/windows-build.json
+          if-no-files-found: error
+
+  compare:
+    name: Compare isolated Windows builds
+    needs: win
+    runs-on: windows-2022
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: windows-build-report-*
+          path: evidence
+      - name: Compare inputs and artifact hashes
+        shell: pwsh
+        run: |
+          $a = Get-Content 'evidence/windows-build-report-a/windows-build.json' -Raw | ConvertFrom-Json
+          $b = Get-Content 'evidence/windows-build-report-b/windows-build.json' -Raw | ConvertFrom-Json
+          if ($a.commit -ne $b.commit -or $a.tree -ne $b.tree -or
+              $a.inputs.'base-assets' -ne $b.inputs.'base-assets' -or
+              $a.inputs.'directx-sha256' -ne $b.inputs.'directx-sha256' -or
+              @(Compare-Object $a.files.path $b.files.path).Count -ne 0) {
+            throw 'Build inputs or artifact inventory differ'
+          }
+          $delta = @(Compare-Object $a.files $b.files -Property path,size,sha256 | Select-Object -ExpandProperty path -Unique)
+          [ordered]@{
+            commit = $a.commit
+            artifactCount = $a.files.Count
+            sameToolchain = (($a.inputs | ConvertTo-Json -Compress) -ceq ($b.inputs | ConvertTo-Json -Compress))
+            byteIdentical = ($delta.Count -eq 0)
+            differingPaths = $delta
+          } | ConvertTo-Json | Tee-Object -FilePath windows-repeatability.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-repeatability
+          path: windows-repeatability.json
           if-no-files-found: error
