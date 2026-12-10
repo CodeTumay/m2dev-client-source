@@ -4255,6 +4255,35 @@ bool CPythonNetworkStream::RecvViewEquipPacket()
 	return true;
 }
 
+bool CPythonNetworkStream::RecvViewEquipPacketLegacy()
+{
+	TPacketGCViewEquipLegacy kLegacy;
+	if (!Recv(sizeof(kLegacy), &kLegacy))
+		return false;
+
+	if (VIEW_EQUIP_LEGACY != kLegacy.header)
+	{
+		TraceError("RecvViewEquipPacketLegacy: invalid header %d (expected %d)", kLegacy.header, VIEW_EQUIP_LEGACY);
+		return false;
+	}
+
+	PyCallClassMemberFunc(m_apoPhaseWnd[PHASE_WINDOW_GAME], "OpenEquipmentDialog", Py_BuildValue("(i)", kLegacy.dwVID));
+
+	for (int i = 0; i < 32; ++i)
+	{
+		TEquipmentItemSetLegacy & rItemSet = kLegacy.equips[i];
+		PyCallClassMemberFunc(m_apoPhaseWnd[PHASE_WINDOW_GAME], "SetEquipmentDialogItem", Py_BuildValue("(iiii)", kLegacy.dwVID, i, rItemSet.vnum, (int)rItemSet.count));
+
+		for (int j = 0; j < ITEM_SOCKET_SLOT_MAX_NUM; ++j)
+			PyCallClassMemberFunc(m_apoPhaseWnd[PHASE_WINDOW_GAME], "SetEquipmentDialogSocket", Py_BuildValue("(iiii)", kLegacy.dwVID, i, j, rItemSet.alSockets[j]));
+
+		for (int k = 0; k < ITEM_ATTRIBUTE_SLOT_MAX_NUM; ++k)
+			PyCallClassMemberFunc(m_apoPhaseWnd[PHASE_WINDOW_GAME], "SetEquipmentDialogAttr", Py_BuildValue("(iiiii)", kLegacy.dwVID, i, k, rItemSet.aAttr[k].bType, rItemSet.aAttr[k].sValue));
+	}
+
+	return true;
+}
+
 bool CPythonNetworkStream::RecvLandPacket()
 {
 	TPacketGCLandList kLandList;

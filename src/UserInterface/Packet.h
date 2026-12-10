@@ -2417,6 +2417,26 @@ typedef struct pakcet_view_equip
 	TEquipmentItemSet equips[WEAR_MAX_NUM];
 } TPacketGCViewEquip;
 
+constexpr uint8_t VIEW_EQUIP_LEGACY = 99;
+
+typedef struct SEquipmentItemSetLegacy
+{
+    uint32_t   vnum;
+    uint32_t   count;
+    int32_t    alSockets[ITEM_SOCKET_SLOT_MAX_NUM];
+    TPlayerItemAttribute aAttr[ITEM_ATTRIBUTE_SLOT_MAX_NUM];
+} TEquipmentItemSetLegacy;
+
+typedef struct packet_view_equip_legacy
+{
+    uint8_t  header;
+    uint32_t dwVID;
+    TEquipmentItemSetLegacy equips[32];
+} TPacketGCViewEquipLegacy;
+
+static_assert(sizeof(TEquipmentItemSetLegacy) == 41, "TEquipmentItemSetLegacy size must be 41 bytes");
+static_assert(sizeof(TPacketGCViewEquipLegacy) == 1317, "TPacketGCViewEquipLegacy size must be 1317 bytes");
+
 typedef struct
 {
     uint32_t       dwID;

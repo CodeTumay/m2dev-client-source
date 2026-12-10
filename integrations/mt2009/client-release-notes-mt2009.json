@@ -1,5 +1,12 @@
 [
   {
+    "version": 72,
+    "titleTr": "GM Ekipman görünümü düzeltildi",
+    "descriptionTr": "GM oyuncu panelinden Ekipman'a basıldığında oyundan atılma sorunu düzeltildi. Hedef oyuncunun kuşanılmış eşyaları artık panelde görüntülenebiliyor.",
+    "titleEn": "GM equipment view fixed",
+    "descriptionEn": "Fixed being disconnected when opening Equipment from the GM player panel. The target player's equipped items can now be viewed in the panel."
+  },
+  {
     "version": 71,
     "titleTr": "Nesne Market açılışı düzeltildi",
     "descriptionTr": "Oyun içi Nesne Market yeniden WebView2 üzerinden açılıyor. Mevcut satın alma onayı ve market kataloğu korunuyor.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Ticaret arayüzü metinleri ile eşya ve NPC adları iki dilde düzenlendi.",
     "titleEn": "Trade, item and NPC labels",
     "descriptionEn": "Trade UI text and item and NPC names were revised in both languages."
-  },
-  {
-    "version": 52,
-    "titleTr": "Beceri etkileri ve mağaza mesajları",
-    "descriptionTr": "Beceri etkileri, eşya bilgi kutuları ve mağaza mesajlarındaki çeviriler düzeltildi.",
-    "titleEn": "Skill effects and shop messages",
-    "descriptionEn": "Skill effects, item tooltips and shop messages were corrected in both languages."
   }
 ]
