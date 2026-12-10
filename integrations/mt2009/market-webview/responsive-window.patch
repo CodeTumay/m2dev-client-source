@@ -1,0 +1,108 @@
+--- a/root/uiweb.py
++++ b/root/uiweb.py
+@@ -5,12 +5,15 @@
+ import app
+ import mouseModule
+ import constInfo
++import systemSetting
++import wndMgr
+ 
+ class WebWindow(ui.ScriptWindow):
+ 	def __init__(self):
+ 		ui.ScriptWindow.__init__(self, "TOP_MOST")
+ 
+-		self.oldPos = None
++		self.layoutMetrics = None
++		self.webBounds = None
+ 
+ 	def __del__(self):
+ 		ui.ScriptWindow.__del__(self)
+@@ -28,6 +31,7 @@
+ 
+ 		try:
+ 			GetObject=self.GetChild
++			self.board = GetObject("board")
+ 			self.titleBar = GetObject("TitleBar")
+ 
+ 		except:
+@@ -39,26 +43,53 @@
+ 	@ui.WindowDestroy
+ 	def Destroy(self):
+ 		app.HideWebPage()
++		self.webBounds = None
+ 		self.ClearDictionary()
++		self.board = None
+ 		self.titleBar = None
++
++	def __FitGameArea(self):
++		scale = max(1.0, systemSetting.GetScaleInterface())
++		screenWidth = wndMgr.GetScreenWidth()
++		screenHeight = wndMgr.GetScreenHeight()
++		metrics = (screenWidth, screenHeight, scale)
++		if metrics == self.layoutMetrics:
++			return
++		self.layoutMetrics = metrics
++
++		# The frame uses game UI coordinates, while the WebView child uses client pixels.
++		width = min(screenWidth * 80 // 100, int(1280 / scale))
++		height = min(screenHeight * 70 // 100, int(960 / scale))
++		self.SetSize(width, height)
++		self.board.SetSize(width, height)
++		self.titleBar.SetWidth(width - 10)
++		self.SetCenterPosition()
++
++	def __GetWebBounds(self):
++		x, y = self.GetGlobalPosition()
++		scale = self.layoutMetrics[2]
++		return tuple(int(round(value * scale)) for value in
++			(x + 10, y + 30, x + self.GetWidth() - 10, y + self.GetHeight() - 10))
+ 
+ 	def Open(self, url):
+ 		self.Refresh()
++		self.__FitGameArea()
++		self.SetCenterPosition()
+ 		self.Show()
+-		self.SetCenterPosition()
+ 
+-		x, y = self.GetGlobalPosition()
+-		sx, sy = x + 10, y + 30
+-		ex, ey = sx + self.GetWidth() - 20, sy + self.GetHeight() - 40
+-
+-		if not app.ShowWebPage(url, (sx, sy, ex, ey)):
++		bounds = self.__GetWebBounds()
++		if app.ShowWebPage(url, bounds):
++			self.webBounds = bounds
++			app.MoveWebPage(bounds)
++		else:
++			self.webBounds = None
+ 			import chat
+ 			chat.AppendChat(chat.CHAT_TYPE_INFO, "Nesne Market penceresi acilamadi.")
+ 			self.Hide()
+ 
+-
+ 	def Close(self):
+ 		app.HideWebPage()
++		self.webBounds = None
+ 		self.Hide()
+ 
+ 	def Clear(self):
+@@ -77,13 +108,10 @@
+ 		return True
+ 
+ 	def OnUpdate(self):
+-		newPos = self.GetGlobalPosition()
+-		if newPos == self.oldPos:
++		if self.webBounds is None:
+ 			return
+-
+-		self.oldPos = newPos
+-
+-		x, y = newPos
+-		sx, sy = x + 10, y + 30
+-		ex, ey = sx + self.GetWidth() - 20, sy + self.GetHeight() - 40
+-		app.MoveWebPage((sx, sy, ex, ey))
++		self.__FitGameArea()
++		bounds = self.__GetWebBounds()
++		if bounds != self.webBounds:
++			self.webBounds = bounds
++			app.MoveWebPage(bounds)

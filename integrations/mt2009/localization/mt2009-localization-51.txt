@@ -1,0 +1,221 @@
+[locale_game.txt]
+CRAFT_UNTRADEABLE <> Ticarete Kapalı <> Untradeable
+CRAFT_TRADEABLE <> Ticarete Açık <> Tradeable
+CRAFT_WEAPONS <> Silahlar <> Weapons
+CRAFT_ARMOR <> Zırhlar <> Armor
+CRAFT_OTHER <> Diğer <> Other
+CRAFT_SCROLLS_AND_MARBLES <> Parşömenler ve Küreler <> Scrolls and Marbles
+CRAFT_EXCHANGES <> Takaslar <> Exchanges
+ITEMSHOP_DURATION_DAYS <> %d gün <> %d days
+ITEMSHOP_DURATION_HOURS <> %d saat <> %d hours
+ITEMSHOP_PACK_OF <> %d'li paket <> Pack of %d
+SHOP_SEARCH_ATTR_ITEM_INFO <> En az bir efsunu olan eşyaları ara. <> Search for items with at least one bonus.
+SHOP_SEARCH_CATEGORY_ARMOR <> Zırh ve Kalkan <> Armor and Shields
+SHOP_SEARCH_CATEGORY_ARMOR_INFO <> Zırh, kalkan ve miğfer ara. <> Search for armor, shields, and helmets.
+SHOP_SEARCH_CATEGORY_ATTR_ITEM <> Efsunlu Eşyalar <> Items with Bonuses
+SHOP_SEARCH_CATEGORY_BOOKS <> Kitaplar <> Books
+SHOP_SEARCH_CATEGORY_DRAGON_VOCHER <> EP ve Premium Kuponları <> DR and Premium Vouchers
+SHOP_SEARCH_CATEGORY_FISHING <> Balıkçılık <> Fishing
+SHOP_SEARCH_CATEGORY_HERBALISM <> Bitkicilik <> Herbalism
+SHOP_SEARCH_CATEGORY_HORSE <> Atlar <> Horses
+SHOP_SEARCH_CATEGORY_JEWELRY <> Takılar ve Ayakkabılar <> Jewelry and Shoes
+SHOP_SEARCH_CATEGORY_JEWELRY_INFO <> Takı ve ayakkabı ara. <> Search for jewelry and shoes.
+SHOP_SEARCH_CATEGORY_MINING <> Madencilik <> Mining
+SHOP_SEARCH_CATEGORY_PASSIVE_SKILLS <> Pasif Beceri Kitapları <> Passive Skill Books
+SHOP_SEARCH_CATEGORY_POLYMARBLE <> Dönüşüm Küreleri <> Polymorph Marbles
+SHOP_SEARCH_CATEGORY_QUEST <> Görev Eşyaları <> Quest Items
+SHOP_SEARCH_CATEGORY_REFINE <> Yükseltme Malzemeleri <> Upgrade Materials
+SHOP_SEARCH_CATEGORY_REFINE_DESERT1 <> Çöl I <> Desert I
+SHOP_SEARCH_CATEGORY_REFINE_DESERT2 <> Çöl II <> Desert II
+SHOP_SEARCH_CATEGORY_REFINE_END <> Yüksek Seviye <> High Level
+SHOP_SEARCH_CATEGORY_REFINE_HWANG <> Hwang Tapınağı <> Hwang Temple
+SHOP_SEARCH_CATEGORY_REFINE_M1 <> Birinci Köy <> First Village
+SHOP_SEARCH_CATEGORY_REFINE_M2 <> İkinci Köy <> Second Village
+SHOP_SEARCH_CATEGORY_REFINE_MOUNTAIN <> Sohan Dağı <> Mount Sohan
+SHOP_SEARCH_CATEGORY_REFINE_OATH <> Beyaz Yeminliler <> White Oath
+SHOP_SEARCH_CATEGORY_REFINE_ORC <> Ork Vadisi <> Orc Valley
+SHOP_SEARCH_CATEGORY_REFINE_PEARL <> İnciler <> Pearls
+SHOP_SEARCH_CATEGORY_REFINE_SPECIAL <> Özel Malzemeler <> Special Materials
+SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_DRAGON <> Ejderha Gücü <> Dragon Force
+SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_HEALER <> İyileştirme <> Healing
+SHOP_SEARCH_CATEGORY_SOUL_STONE <> Zihin Taşları <> Spirit Stones
+SHOP_SEARCH_CATEGORY_SPECIAL_ITEMS <> Özel Eşyalar <> Special Items
+SHOP_SEARCH_CATEGORY_WEAPON <> Silahlar <> Weapons
+SHOP_SEARCH_CATEGORY_WEAPON_INFO <> Silah ara. <> Search for weapons.
+SHOP_SEARCH_CLEAR_INFO <> Arama işaretleri temizlendi. <> Search markers cleared.
+SHOP_SEARCH_NO_CATEGORY <> Bir kategori seç. <> Select a category.
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER <> Okçuluk <> Archery
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER <> Yakın Dövüş <> Close Combat
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_BM <> Kara Büyü <> Black Magic
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_WP <> Büyülü Silah <> Weaponry
+SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_BODY <> Bedensel <> Body
+SHOP_SEARCH_SUBCATEGORY_SKILL_WARRIOR_MENTAL <> Zihinsel <> Mental
+SHOP_SEARCH_SUB_CATEGORY_ARMOR1 <> Zırhlar <> Armor
+SHOP_SEARCH_SUB_CATEGORY_ARMOR2 <> Kalkanlar <> Shields
+SHOP_SEARCH_SUB_CATEGORY_ARMOR3 <> Miğferler <> Helmets
+SHOP_SEARCH_SUB_CATEGORY_AUTOPOTION <> Otomatik İksirler <> Auto Potions
+SHOP_SEARCH_SUB_CATEGORY_FISH <> Çiğ Balıklar <> Raw Fish
+SHOP_SEARCH_SUB_CATEGORY_FISH_COOK <> Izgara Balıklar <> Grilled Fish
+SHOP_SEARCH_SUB_CATEGORY_FISH_OTHER <> Diğer <> Other
+SHOP_SEARCH_SUB_CATEGORY_HERBS_PRIMARY <> Temel Bitkiler <> Basic Herbs
+SHOP_SEARCH_SUB_CATEGORY_HERBS_SPECIAL <> Özel Bitkiler <> Special Herbs
+SHOP_SEARCH_SUB_CATEGORY_HORSE_LEARN <> At Eğitimi <> Horse Training
+SHOP_SEARCH_SUB_CATEGORY_HORSE_OTHER <> Diğer <> Other
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY1 <> Küpeler <> Earrings
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY2 <> Kolyeler <> Necklaces
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY3 <> Bilezikler <> Bracelets
+SHOP_SEARCH_SUB_CATEGORY_JEWELRY4 <> Ayakkabılar <> Shoes
+SHOP_SEARCH_SUB_CATEGORY_MINING_ORE <> Cevherler <> Ores
+SHOP_SEARCH_SUB_CATEGORY_MINING_SMELT <> İşlenmiş Madenler <> Refined Minerals
+SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE1 <> Savunma Özleri <> Defense Extracts
+SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE2 <> Savunma Suları <> Defense Waters
+SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE3 <> Savunma İksirleri <> Defense Elixirs
+SHOP_SEARCH_SUB_CATEGORY_POTION_NORMAL <> Temel Karışımlar <> Basic Mixtures
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE1 <> Saldırı Özleri <> Attack Extracts
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE2 <> Saldırı Suları <> Attack Waters
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3 <> Saldırı İksirleri <> Attack Elixirs
+SHOP_SEARCH_SUB_CATEGORY_POTION_OTHER <> Diğer Karışımlar <> Other Mixtures
+SHOP_SEARCH_SUB_CATEGORY_POTION_POWER1 <> Güçlendirme Özleri <> Boost Extracts
+SHOP_SEARCH_SUB_CATEGORY_POTION_POWER2 <> Güçlendirme Suları <> Boost Waters
+SHOP_SEARCH_SUB_CATEGORY_POTION_POWER3 <> Güçlendirme İksirleri <> Boost Elixirs
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_BATTLE <> Savaş Eşyaları <> Combat Items
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_CHAR <> Karakter Eşyaları <> Character Items
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_LOOTBOX <> Sandık ve Anahtarlar <> Chests and Keys
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_OTHER <> Diğer <> Other
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_QUEST <> Görev Eşyaları <> Quest Items
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_REFINE <> Yükseltme <> Upgrading
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_TOITEM <> Eşya Güçlendirme <> Item Enhancement
+SHOP_SEARCH_SUB_CATEGORY_SPECIAL_VOUCHER <> Kuponlar <> Vouchers
+SHOP_SEARCH_SUB_CATEGORY_WEAPON1 <> Tek El Kılıçları <> One-Handed Swords
+SHOP_SEARCH_SUB_CATEGORY_WEAPON2 <> Çift El Kılıçları <> Two-Handed Swords
+SHOP_SEARCH_SUB_CATEGORY_WEAPON3 <> Hançerler <> Daggers
+SHOP_SEARCH_SUB_CATEGORY_WEAPON4 <> Yaylar <> Bows
+SHOP_SEARCH_SUB_CATEGORY_WEAPON5 <> Çanlar <> Bells
+SHOP_SEARCH_SUB_CATEGORY_WEAPON6 <> Yelpazeler <> Fans
+SHOP_SEARCH_SUB_CATEOGRY_RECIPE_DEFENSIVE <> Savunma Tarifleri <> Defense Recipes
+SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OFFENSIVE <> Saldırı Tarifleri <> Attack Recipes
+SHOP_SEARCH_SUB_CATEOGRY_RECIPE_OTHER <> Diğer Tarifler <> Other Recipes
+SHOP_SEARCH_SUB_CATEOGRY_RECIPE_POWER <> Güçlendirme Tarifleri <> Boost Recipes
+[locale_interface.txt]
+CRAFTING_WINDOW <> Eşya Üretimi <> Crafting
+SHOP_SEARCH_ATTR <> Efsunlu <> With Bonuses
+SHOP_SEARCH <> Ara <> Search
+SHOP_SEARCH_TITLE <> Ticaret Camı <> Market Search
+SHOP_SEARCH_TOOLTIP <> Ticaret Camı [F5] <> Market Search [F5]
+SHOP_SEARCH_CLEAR <> Temizle <> Clear
+[locale_game_ikashop.txt]
+IKASHOP_ACUTION_GUEST_RAISE_AUCTION_BUTTON <> Teklifi Yükselt <> Raise Bid
+IKASHOP_AUCTION_CANCEL_AUCTION_QUESTION <> Eşya pazar kasasına aktarılacak. Açık artırmayı kapatmak istiyor musun? <> The item will be moved to your shop safebox. Close the auction?
+IKASHOP_AUCTION_CANNOT_CANCEL <> Teklif verilen açık artırma iptal edilemez. <> An auction with bids cannot be canceled.
+IKASHOP_AUCTION_GUEST_MIN_RAISE_REQUIRED <> Teklifin asgari artış tutarını karşılamıyor. <> Your bid does not meet the minimum increase.
+IKASHOP_AUCTION_GUEST_NAME_FORMAT <> {} adlı oyuncunun açık artırması <> {}'s auction
+IKASHOP_AUCTION_MIN_BID <> Asgari Artış <> Minimum Increase
+IKASHOP_BUSINESS_AUCTION_OPEN_BUTTON_TEXT <> Açık Artırmalar <> Auctions
+IKASHOP_BUSINESS_BOARD_TITLE <> Pazar Yönetimi <> Shop Management
+IKASHOP_BUSINESS_CANNOT_SELL_ITEM <> Bu eşyayı satamazsın. <> You cannot sell this item.
+IKASHOP_BUSINESS_CANNOT_SELL_ITEM_EXPIRED_SHOP <> Pazar kapalıyken satışa eşya koyamazsın. <> You cannot list items while the shop is closed.
+IKASHOP_BUSINESS_CANNOT_SELL_ITEM_NO_SPACE <> Pazarda bu eşya için boş yer yok. <> There is no room for this item in the shop.
+IKASHOP_BUSINESS_DURATION_INCREASE_BUTTON_TEXT <> Süreyi Uzat <> Extend Duration
+IKASHOP_BUSINESS_EDIT_ITEM_TOOLTIP <> |Eshortcut/mleft.tga|e + |Eshortcut/shift.tga|e Fiyatı değiştir <> |Eshortcut/mleft.tga|e + |Eshortcut/shift.tga|e Edit price
+IKASHOP_BUSINESS_INCREASE_DURATION_NO_MONEY <> Bu işlem için yeterli Yang yok. <> You do not have enough Yang for this action.
+IKASHOP_BUSINESS_INCREASE_DURATION_QUESTION <> İşlem ücreti |cFFFFFF99{}|r. Devam etmek istiyor musun? <> This action costs |cFFFFFF99{}|r. Continue?
+IKASHOP_BUSINESS_INVALID_ITEM_PRICE <> Geçerli bir fiyat gir. <> Enter a valid price.
+IKASHOP_BUSINESS_NO_AUCTION_CREATE_AUCTION_QUESTION <> Açık artırman yok. Yeni bir açık artırma oluşturmak istiyor musun? <> You have no auctions. Create one?
+IKASHOP_BUSINESS_PRIVATE_OFFER_OPEN_BUTTON_TEXT <> Özel Teklifler <> Private Offers
+IKASHOP_BUSINESS_SAFEBOX_OPEN_BUTTON_TEXT <> Pazar Kasası <> Shop Safebox
+IKASHOP_BUSINESS_SEARCH_SHOP_BUTTON_TEXT <> Pazar Ara (Ctrl+S) <> Market Search (Ctrl+S)
+IKASHOP_BUSINESS_SHOP_EXPIRED_DURATION <> |cFFFF9999Uzatılmış süre|r <> |cFFFF9999Extended duration|r
+IKASHOP_GENERIC_LIST_EMPTY_HEADER <> Liste boş. <> This list is empty.
+IKASHOP_HISTORY_FILTER_LIST_BOARD_TITLE <> Arama Geçmişi <> Search History
+IKASHOP_MONEY_INPUT_DIALOG_TITLE <> Fiyat Gir <> Enter Price
+IKASHOP_MY_AUCTION_CREATION_DURATION <> |cFFFFFF88Üç gün|r <> |cFFFFFF88Three days|r
+IKASHOP_OFFER_LIST_BOARD_TITLE <> Özel Teklifler <> Private Offers
+IKASHOP_PRO_BUSINESS_MOVE_SHOP_BUTTON_TEXT <> Pazarı Taşı <> Move Shop
+IKASHOP_PRO_BUSINESS_MOVE_SHOP_QUESTION <> Pazarı bulunduğun yere taşımak istiyor musun? İşlem ücreti |cFFFFFF99{}|r. <> Move your shop to your current location for |cFFFFFF99{}|r?
+IKASHOP_PRO_BUSINESS_NOTIFICATION_OPEN_BUTTON_TEXT <> Bildirimler <> Notifications
+IKASHOP_PRO_BUSINESS_REMOVE_ALL_SIMILAR_ITEM_TOOLTIP <> |Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e Benzer eşyaları kaldır <> |Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e Remove matching items
+IKASHOP_PRO_NOTIFICATION_BOARD_TITLE <> Bildirimler <> Notifications
+IKASHOP_PRO_NOTIFICATION_BUYER_AUCTION_BUY <> |cFFFFFF99{}|r açık artırmasını |cFFFFFF99{}|r ödeyerek kazandın. <> You won the auction for |cFFFFFF99{}|r for |cFFFFFF99{}|r.
+IKASHOP_PRO_NOTIFICATION_BUYER_AUCTION_LOST <> |cFFFFFF99{}|r, |cFFFFFF99{}|r açık artırmasını |cFFFFFF99{}|r ödeyerek kazandı. <> |cFFFFFF99{}|r won the auction for |cFFFFFF99{}|r for |cFFFFFF99{}|r.
+IKASHOP_PRO_NOTIFICATION_BUYER_OFFER_ACCEPTED <> |cFFFFFF99{}|r tutarındaki |cFFFFFF99{}|r teklifin kabul edildi. <> Your offer of |cFFFFFF99{}|r for |cFFFFFF99{}|r was accepted.
+IKASHOP_PRO_NOTIFICATION_SELLER_AUCTION_EXPIRED <> |cFFFFFF99{}|r açık artırmasının süresi doldu. <> Your auction for |cFFFFFF99{}|r has expired.
+IKASHOP_PRO_NOTIFICATION_SELLER_AUCTION_NEW_OFFER <> |cFFFFFF99{}|r açık artırması için yeni bir teklif aldın. <> Your auction for |cFFFFFF99{}|r received a new bid.
+IKASHOP_PRO_NOTIFICATION_SELLER_AUCTION_SOLD <> |cFFFFFF99{}|r açık artırması sona erdi. |cFFFFFF99{}|r eşyayı |cFFFFFF99{}|r Yang karşılığında aldı. <> Your auction for |cFFFFFF99{}|r ended. |cFFFFFF99{}|r bought the item for |cFFFFFF99{}|r Yang.
+IKASHOP_PRO_NOTIFICATION_SELLER_ITEM_EXPIRED <> |cFFFFFF99{}|r eşyasının süresi doldu ve pazardan kaldırıldı. <> |cFFFFFF99{}|r expired and was removed from your shop.
+IKASHOP_PRO_NOTIFICATION_SELLER_NEW_OFFER_ON_ITEM <> |cFFFFFF99{}|r için yeni bir teklif aldın. <> You received a new offer for |cFFFFFF99{}|r.
+IKASHOP_PRO_NOTIFICATION_SELLER_SHOP_EXPIRED <> Pazarın kapandı. <> Your shop has closed.
+IKASHOP_PRO_NOTIFICATION_SELLER_SOLD_ITEM <> |cFFFFFF99{}|r eşyasını |cFFFFFF99{}|r karşılığında sattın. <> You sold |cFFFFFF99{}|r for |cFFFFFF99{}|r.
+IKASHOP_PRO_SHOP_GUEST_BUY_ALL_ITEMS_QUESTION <> |cFFFFFF99{}|r eşyalarının tamamını |cFFFFFF99{}|r karşılığında almak istiyor musun? <> Buy all |cFFFFFF99{}|r items for |cFFFFFF99{}|r?
+IKASHOP_PRO_SHOP_GUEST_BUY_ALL_ITEM_TOOLTIP <> |Eshortcut/ctrl.tga|e + |Eshortcut/mleft.tga|e Bu fiyattaki eşyaların tamamını al <> |Eshortcut/ctrl.tga|e + |Eshortcut/mleft.tga|e Buy all at this price
+IKASHOP_SAFEBOX_BOARD_TITLE <> Pazar Kasası <> Shop Safebox
+IKASHOP_SAFEBOX_CLAIM_ALL_ITEMS_QUESTION <> Kasadaki tüm eşyaları envanterine almak istiyor musun? <> Move all items from the safebox to your inventory?
+IKASHOP_SAFEBOX_CLAIM_ITEMS_BUTTON_TEXT <> Eşyaları Al <> Claim Items
+IKASHOP_SAFEBOX_CLAIM_ITEM_TOOLTIP <> |Eshortcut/mleft.tga|e Eşyayı al <> |Eshortcut/mleft.tga|e Claim item
+IKASHOP_SAFEBOX_CLAIM_MONEY_BUTTON_TEXT <> Parayı Çek <> Withdraw Money
+IKASHOP_SEARCH_SHOP_ALCHEMY_GRADE_HEADER <> Simya derecesi <> Alchemy Grade
+IKASHOP_SEARCH_SHOP_BOARD_TITLE <> Ticaret Camı <> Market Search
+IKASHOP_SEARCH_SHOP_DRAGON_SOUL_GRADE_LEGENDARY <> Efsanevi <> Legendary
+IKASHOP_SEARCH_SHOP_HISTORY_BUTTON_TEXT <> Geçmiş <> History
+IKASHOP_SEARCH_SHOP_HISTORY_INFO_BUTTON_TEXT <> Filtreleri Göster <> Show Filters
+IKASHOP_SEARCH_SHOP_HISTORY_WHAT_FORMAT <> Aranan eşya: |cFFFFFF99{}|r ({} sonuç) <> Item searched: |cFFFFFF99{}|r ({} results)
+IKASHOP_SEARCH_SHOP_ITEM_LEVEL_MAX_HEADER <> En yüksek seviye <> Max. Level
+IKASHOP_SEARCH_SHOP_ITEM_LEVEL_MIN_HEADER <> En düşük seviye <> Min. Level
+IKASHOP_SEARCH_SHOP_ITEM_PRICE_MAX_HEADER <> En yüksek fiyat <> Max. Price
+IKASHOP_SEARCH_SHOP_ITEM_PRICE_MIN_HEADER <> En düşük fiyat <> Min. Price
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_ASSASSIN <> Ninja Zırhı <> Ninja Armor
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_SHAMAN <> Şaman Zırhı <> Shaman Armor
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_SURA <> Sura Zırhı <> Sura Armor
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_WARRIOR <> Savaşçı Zırhı <> Warrior Armor
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_WOLFMAN <> Lycan Zırhı <> Lycan Armor
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_BODY <> Kostüm <> Outfit
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_HAIR <> Saç Modeli <> Hairstyle
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_WEAPON <> Silah Görünümü <> Weapon Skin
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_HEADER <> Alt Tür <> Subtype
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_EAR <> Küpe <> Earrings
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_HELM <> Miğfer <> Helmet
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_NECK <> Kolye <> Necklace
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_SHIELD <> Kalkan <> Shield
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_WRIST <> Bilezik <> Bracelet
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_PET_SEALS <> Pet Mühürleri <> Pet Seals
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_BELL <> Çan <> Bell
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_BLADE <> Pala <> Blade
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_BOW <> Yay <> Bow
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_SWORD <> Kılıç <> Sword
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_TWOHANDED <> Çift El Kılıcı <> Two-Handed Sword
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_HEADER <> Tür <> Type
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_PET <> Pet <> Pet
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_STONE <> Zihin Taşı <> Spirit Stone
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_WEAPON <> Silah <> Weapon
+IKASHOP_SEARCH_SHOP_OFFER_BUTTON_TEXT <> Teklif Ver <> Make Offer
+IKASHOP_SEARCH_SHOP_OPEN_AUCTION_BUTTON_TEXT <> Açık Artırmayı Aç <> Open Auction
+IKASHOP_SEARCH_SHOP_RESET_FILTER_BUTTON_TEXT <> Filtreleri Temizle <> Clear Filters
+IKASHOP_SEARCH_SHOP_SASH_ABSORB_HEADER <> Kuşak emiş oranı <> Sash Absorption
+IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE0 <> %10 ve üzeri <> 10% or more
+IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE1 <> %15 ve üzeri <> 15% or more
+IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE2 <> %20 ve üzeri <> 20% or more
+IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE3 <> Yalnızca %25 <> 25% only
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_CREATE_AUCTION_WRONG_PLACE <> Burada açık artırma başlatamazsın. <> You cannot start an auction here.
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_CREATE_SHOP_ON_WRONG_PLACE <> Burada pazar kuramazsın. <> You cannot open a shop here.
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_MOVE_CLOSED_SHOP <> Kapalı pazarı taşıyamazsın. <> You cannot move a closed shop.
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_RAISE_OVER_YOURSELF <> Bu açık artırmada en yüksek teklif zaten senin. <> You already have the highest bid.
+IKASHOP_SERVER_POPUP_MESSAGE_CREATE_OFFER_COOLDOWN_STILL_ACTIVED <> Teklifler arasında 10 saniye bekle. <> Wait 10 seconds between offers.
+IKASHOP_SERVER_POPUP_MESSAGE_GENERIC_ERROR <> İşlem tamamlanamadı. <> The action could not be completed.
+IKASHOP_SERVER_POPUP_MESSAGE_PENDING_PRIVATE_OFFER_LIMIT <> Bekleyen özel teklif sınırına ulaştın. <> You have reached the limit for pending private offers.
+IKASHOP_SERVER_POPUP_MESSAGE_SAFEBOX_FULL <> Pazar kasan dolu. Önce kasada yer aç. <> Your shop safebox is full. Make room first.
+IKASHOP_SERVER_POPUP_MESSAGE_SAFEBOX_RECV_ITEM <> Eşya pazar kasasına eklendi. <> The item was added to your shop safebox.
+IKASHOP_SERVER_POPUP_PRIVATE_OFFER_CREATED <> Teklif gönderildi. <> Offer sent.
+IKASHOP_SHOP_GUEST_BUY_ITEM_QUESTION <> |cFFFFFF99{}|r eşyasını |cFFFFFF99{}|r karşılığında almak istiyor musun? <> Buy |cFFFFFF99{}|r for |cFFFFFF99{}|r?
+IKASHOP_SHOP_GUEST_BUY_ITEM_TOOLTIP <> |Eshortcut/mleft.tga|e Satın al <> |Eshortcut/mleft.tga|e Buy
+IKASHOP_SHOP_GUEST_INVALID_OFFER_PRICE <> Geçerli bir teklif tutarı gir. <> Enter a valid offer amount.
+IKASHOP_SHOP_GUEST_MAKE_OFFER_ITEM_PRICE_TOO_LOW <> Fiyatı 10.000 Yang'ın altındaki eşyalara özel teklif veremezsin. <> Items priced below 10,000 Yang do not accept private offers.
+IKASHOP_SHOP_GUEST_OFFER_MUST_BE_HIGHER_THAN_PCT_OF_PRICE <> Teklif, satış fiyatının |cFFFFFF99%{}|r altında olamaz. <> Your offer must be at least |cFFFFFF99{}%|r of the sale price.
+IKASHOP_ULTIMATE_NOTIFICATION_SELLER_DECORATION_EXPIRED <> |cFFFFFF99Pazar dekorasyonunun|r süresi doldu. <> Your |cFFFFFF99shop decoration|r has expired.
+IKASHOP_ULTIMATE_PREMIUM_AFFECT_DESCRIPTION <> Premium Ticaret Camı <> Premium Market Search
+IKASHOP_ULTIMATE_PRICE_AVERAGE_EMOJI <> |Eikashop/ultimate/average.png|e |cFFFFFF99{}|r <> |Eikashop/ultimate/average.png|e |cFFFFFF99{}|r
+IKASHOP_ULTIMATE_PRICE_AVERAGE_NOT_AVAILABLE <> Ortalama Fiyat: |cFFFF9999Bilinmiyor|r <> Average Price: |cFFFF9999Unknown|r
+IKASHOP_ULTIMATE_PRICE_AVERAGE_VALUE <> Ortalama Fiyat: |cFFFFFF99{}|r <> Average Price: |cFFFFFF99{}|r
+IKASHOP_ULTIMATE_SHOP_PRIVATE_KEY_MULTIUSE_TOOLTIP <> |Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e 10 adet kullan <> |Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e Use 10
+IKASHOP_ULTIMATE_SHOP_SKIN_BOARD_TITLE <> Pazar Dekorasyonları <> Shop Decorations
+IKASHOP_ULTIMATE_SHOP_SKIN_NAME <> Pazar Dekorasyonu No. {} <> Shop Decoration No. {}
+IKASHOP_ULTIMATE_SHOP_SKIN_USAGE_QUESTION <> Bu eşya pazarının görünümünü 15 gün değiştirir. Kullanmak istiyor musun? <> This item changes your shop's appearance for 15 days. Use it?
+IKASHOP_ULTIMATE_SORT_BY_PRICE_PREMIUM_FEATURE <> Fiyata göre sıralama için Premium Ticaret Camı gerekir. <> Sorting by price requires Premium Market Search.

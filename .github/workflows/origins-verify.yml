@@ -1,0 +1,29 @@
+name: Release verification
+on:
+  pull_request:
+    branches: [mt2009-launcher]
+  push:
+    branches: [mt2009-launcher]
+permissions:
+  contents: read
+jobs:
+  release-check:
+    name: release-check
+    runs-on: windows-2022
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build launcher and validate release notes
+        shell: pwsh
+        run: |
+          $notes = Get-Content integrations/mt2009/client-release-notes-mt2009.json -Raw -Encoding UTF8 | ConvertFrom-Json
+          if ($notes.Count -ne 20) { throw "Expected 20 release notes" }
+          for ($i = 0; $i -lt 20; ++$i) {
+            $note = $notes[$i]
+            if ($note.version -ne ($notes[0].version - $i) -or -not $note.titleTr -or -not $note.titleEn -or -not $note.descriptionTr -or -not $note.descriptionEn) {
+              throw "Incomplete or out-of-order release note"
+            }
+          }
+          cmd /c integrations\mt2009\build-launcher.cmd
+          if ($LASTEXITCODE -ne 0 -or -not (Test-Path integrations/mt2009/Launcher.exe)) { throw "Launcher build failed" }
+          py -3 -m py_compile scripts/release-gate.py integrations/mt2009/market-webview/win32-link.py

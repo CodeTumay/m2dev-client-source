@@ -1,0 +1,283 @@
+--- /dev/null
++++ b/EterBase/ProtoFile.h
+@@ -0,0 +1,73 @@
++#pragma once
++
++#include <cstddef>
++#include <cstdint>
++#include <cstring>
++
++namespace ProtoFile
++{
++enum class Kind { Item, Mob };
++
++struct Layout
++{
++    std::uint32_t count = 0;
++    std::uint32_t stride = 0;
++    std::uint32_t rawSize = 0;
++    std::size_t payloadOffset = 0;
++};
++
++inline std::uint32_t ReadWord(const std::uint8_t* const bytes)
++{
++    return std::uint32_t(bytes[0]) |
++           (std::uint32_t(bytes[1]) << 8) |
++           (std::uint32_t(bytes[2]) << 16) |
++           (std::uint32_t(bytes[3]) << 24);
++}
++
++inline const char* ReadLayout(const std::uint8_t* const bytes, std::size_t length,
++                              Kind kind, Layout& layout)
++{
++    constexpr std::size_t word = 4;
++    constexpr std::size_t legacyHeader = 3 * word;
++    constexpr std::size_t extendedHeader = 5 * word;
++    constexpr std::size_t lzoHeader = 4 * word;
++    constexpr std::size_t lzoOverhead = lzoHeader + word;
++    if (!bytes || length < legacyHeader)
++        return "incomplete proto header";
++
++    const bool extended = kind == Kind::Item && std::memcmp(bytes, "MIPX", word) == 0;
++    if (!extended && std::memcmp(bytes, kind == Kind::Item ? "MIPT" : "MMPT", word) != 0)
++        return "wrong proto format";
++
++    const auto header = extended ? extendedHeader : legacyHeader;
++    if (length < header + lzoOverhead)
++        return "missing compressed proto data";
++    if (extended && ReadWord(bytes + word) != 1)
++        return "unsupported item proto version";
++
++    const auto count = ReadWord(bytes + header - 2 * word);
++    const auto encodedSize = ReadWord(bytes + header - word);
++    if (!count || encodedSize != length - header)
++        return "record count or encoded size does not match the file";
++
++    const auto* lzo = bytes + header;
++    if (std::memcmp(lzo, "MCOZ", word) != 0)
++        return "wrong compressed proto format";
++    const auto encrypted = ReadWord(lzo + word);
++    const auto compressed = ReadWord(lzo + 2 * word);
++    const auto rawSize = ReadWord(lzo + 3 * word);
++    const auto available = encodedSize - lzoOverhead;
++    if (!compressed || (encrypted ? (encrypted % 8 || encrypted != available ||
++                                     encrypted < word || compressed > encrypted - word)
++                                  : compressed != available))
++        return "compressed proto sizes do not match the file";
++    if (!rawSize || rawSize % count)
++        return "uncompressed size does not match the record count";
++
++    const auto stride = rawSize / count;
++    if (extended && ReadWord(bytes + 2 * word) != stride)
++        return "item record size does not match the header";
++    layout = {count, stride, rawSize, header};
++    return nullptr;
++}
++}
+--- a/EterBase/lzo.cpp
++++ b/EterBase/lzo.cpp
+@@ -252,7 +252,7 @@
+ 
+ bool CLZObject::Decompress(DWORD * pdwKey)
+ {
+-    UINT uiSize;
++    lzo_uint uiSize = m_pHeader->dwRealSize;
+     int r;
+ 
+     if (m_pHeader->dwEncryptSize)
+@@ -269,7 +269,7 @@
+ 			return false;
+ 		}
+ 
+-		if (LZO_E_OK != (r = lzo1x_decompress(pbDecryptedBuffer + sizeof(DWORD), m_pHeader->dwCompressedSize, m_pbBuffer, (lzo_uint*) &uiSize, NULL)))
++		if (LZO_E_OK != (r = lzo1x_decompress_safe(pbDecryptedBuffer + sizeof(DWORD), m_pHeader->dwCompressedSize, m_pbBuffer, &uiSize, NULL)))
+ 		{
+ 			TraceError("LZObject: Decompress failed(decrypt) ret %d\n", r);
+ 			return false;
+@@ -279,8 +279,7 @@
+     {
+ 		uiSize = m_pHeader->dwRealSize;
+ 
+-		//if (LZO_E_OK != (r = lzo1x_decompress_safe(m_pbIn, m_pHeader->dwCompressedSize, m_pbBuffer, (lzo_uint*) &uiSize, NULL)))
+-		if (LZO_E_OK != (r = lzo1x_decompress(m_pbIn, m_pHeader->dwCompressedSize, m_pbBuffer, (lzo_uint*) &uiSize, NULL)))
++		if (LZO_E_OK != (r = lzo1x_decompress_safe(m_pbIn, m_pHeader->dwCompressedSize, m_pbBuffer, &uiSize, NULL)))
+ 		{
+ 			TraceError("LZObject: Decompress failed : ret %d, CompressedSize %d\n", r, m_pHeader->dwCompressedSize);
+ 			return false;
+--- a/GameLib/ItemManager.cpp
++++ b/GameLib/ItemManager.cpp
+@@ -1,4 +1,5 @@
+ #include "StdAfx.h"
++#include "../EterBase/ProtoFile.h"
+ #include "../eterPack/EterPackManager.h"
+ #include "../eterLib/ResourceManager.h"
+ 
+@@ -305,57 +306,33 @@
+ 	if (!CEterPackManager::Instance().Get(file, c_szFileName, &pvData))
+ 		return false;
+ 
+-	DWORD dwFourCC, dwElements, dwDataSize;
+-	DWORD dwVersion=0;
+-	DWORD dwStride=0;
+-
+-	file.Read(&dwFourCC, sizeof(DWORD));
+-
+-	if (dwFourCC == MAKEFOURCC('M', 'I', 'P', 'X'))
+-	{
+-		file.Read(&dwVersion, sizeof(DWORD));
+-		file.Read(&dwStride, sizeof(DWORD));
+-
+-		if (dwVersion != 1)
+-		{
+-			TraceError("CPythonItem::LoadItemTable: invalid item_proto[%s] VERSION[%d]", c_szFileName, dwVersion);
+-			return false;
+-		}
+-
++	ProtoFile::Layout layout;
++	const auto* data = static_cast<const std::uint8_t*>(pvData);
++	if (const auto* error = ProtoFile::ReadLayout(data, file.Size(), ProtoFile::Kind::Item, layout))
++	{
++		TraceError("CItemManager::LoadItemTable(%s): %s", c_szFileName, error);
++		return false;
++	}
++
++	const DWORD dwElements = layout.count;
++	const DWORD dwStride = layout.stride;
+ #ifdef ENABLE_PROTOSTRUCT_AUTODETECT
+-		if (!CItemData::TItemTableAll::IsValidStruct(dwStride))
++	if (!CItemData::TItemTableAll::IsValidStruct(dwStride))
+ #else
+-		if (dwStride != sizeof(CItemData::TItemTable))
+-#endif
+-		{
+-			TraceError("CPythonItem::LoadItemTable: invalid item_proto[%s] STRIDE[%d] != sizeof(SItemTable)",
+-				c_szFileName, dwStride, sizeof(CItemData::TItemTable));
+-			return false;
+-		}
+-	}
+-	else if (dwFourCC != MAKEFOURCC('M', 'I', 'P', 'T'))
+-	{
+-		TraceError("CPythonItem::LoadItemTable: invalid item proto type %s", c_szFileName);
+-		return false;
+-	}
+-
+-	file.Read(&dwElements, sizeof(DWORD));
+-	file.Read(&dwDataSize, sizeof(DWORD));
+-
+-	BYTE * pbData = new BYTE[dwDataSize];
+-	file.Read(pbData, dwDataSize);
+-
+-	/////
++	if (dwStride != sizeof(CItemData::TItemTable))
++#endif
++	{
++		TraceError("CItemManager::LoadItemTable(%s): unsupported record size %u", c_szFileName, dwStride);
++		return false;
++	}
+ 
+ 	CLZObject zObj;
+-
+-	if (!CLZO::Instance().Decompress(zObj, pbData, s_adwItemProtoKey))
+-	{
+-		delete [] pbData;
+-		return false;
+-	}
+-
+-	/////
++	if (!CLZO::Instance().Decompress(zObj, data + layout.payloadOffset, s_adwItemProtoKey) ||
++		zObj.GetSize() != layout.rawSize)
++	{
++		TraceError("CItemManager::LoadItemTable(%s): proto decompression failed", c_szFileName);
++		return false;
++	}
+ 
+ 	char szName[64+1];
+ 	std::map<DWORD,DWORD> itemNameMap;
+@@ -415,7 +392,6 @@
+ 		}
+ 	}
+ 
+-	delete [] pbData;
+ 	return true;
+ }
+ 
+--- a/UserInterface/PythonNonPlayer.cpp
++++ b/UserInterface/PythonNonPlayer.cpp
+@@ -1,4 +1,5 @@
+ #include "stdafx.h"
++#include "../EterBase/ProtoFile.h"
+ #include "../eterPack/EterPackManager.h"
+ #include "pythonnonplayer.h"
+ #include "InstanceBase.h"
+@@ -22,40 +23,31 @@
+ 	if (!CEterPackManager::Instance().Get(file, c_szFileName, &pvData))
+ 		return false;
+ 
+-	DWORD dwFourCC, dwElements, dwDataSize;
+-
+-	file.Read(&dwFourCC, sizeof(DWORD));
+-
+-	if (dwFourCC != MAKEFOURCC('M', 'M', 'P', 'T'))
+-	{
+-		TraceError("CPythonNonPlayer::LoadNonPlayerData: invalid Mob proto type %s", c_szFileName);
+-		return false;
+-	}
+-
+-	file.Read(&dwElements, sizeof(DWORD));
+-	file.Read(&dwDataSize, sizeof(DWORD));
+-
+-	BYTE * pbData = new BYTE[dwDataSize];
+-	file.Read(pbData, dwDataSize);
+-	/////
++	ProtoFile::Layout layout;
++	const auto* data = static_cast<const std::uint8_t*>(pvData);
++	if (const auto* error = ProtoFile::ReadLayout(data, file.Size(), ProtoFile::Kind::Mob, layout))
++	{
++		TraceError("CPythonNonPlayer::LoadNonPlayerData(%s): %s", c_szFileName, error);
++		return false;
++	}
++
++	const DWORD dwElements = layout.count;
++	const DWORD structSize = layout.stride;
++#ifdef ENABLE_PROTOSTRUCT_AUTODETECT
++	if (!CPythonNonPlayer::TMobTableAll::IsValidStruct(structSize))
++#else
++	if (structSize != sizeof(TMobTable))
++#endif
++	{
++		TraceError("CPythonNonPlayer::LoadNonPlayerData(%s): unsupported record size %u", c_szFileName, structSize);
++		return false;
++	}
+ 
+ 	CLZObject zObj;
+-
+-	if (!CLZO::Instance().Decompress(zObj, pbData, s_adwMobProtoKey))
+-	{
+-		delete [] pbData;
+-		return false;
+-	}
+-
+-	DWORD structSize = zObj.GetSize() / dwElements;
+-	DWORD structDiff = zObj.GetSize() % dwElements;
+-#ifdef ENABLE_PROTOSTRUCT_AUTODETECT
+-	if (structDiff!=0 && !CPythonNonPlayer::TMobTableAll::IsValidStruct(structSize))
+-#else
+-	if ((zObj.GetSize() % sizeof(TMobTable)) != 0)
+-#endif
+-	{
+-		TraceError("CPythonNonPlayer::LoadNonPlayerData: invalid size %u check data format. structSize %u, structDiff %u", zObj.GetSize(), structSize, structDiff);
++	if (!CLZO::Instance().Decompress(zObj, data + layout.payloadOffset, s_adwMobProtoKey) ||
++		zObj.GetSize() != layout.rawSize)
++	{
++		TraceError("CPythonNonPlayer::LoadNonPlayerData(%s): proto decompression failed", c_szFileName);
+ 		return false;
+ 	}
+ 
+@@ -76,7 +68,6 @@
+ 		m_NonPlayerDataMap.insert(TNonPlayerDataMap::value_type(pNonPlayerData->dwVnum, pNonPlayerData));
+ 	}
+ 
+-	delete [] pbData;
+ 	return true;
+ }
+ 

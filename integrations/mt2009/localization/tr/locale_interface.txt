@@ -1,0 +1,609 @@
+ACCEPT	Tamam
+ATTACH_METIN_INFO	Zihin taþýný eklemek istiyor musun?
+ATTACH_METIN_TITLE	Zihin taþýný ekle
+CANCEL	iptal
+CHANGE_PASSWORD_CONFIRM	Þifreyi tekrarla
+CHANGE_PASSWORD_NEW	Yeni þifre
+CHANGE_PASSWORD_OLD	Eski þifre
+CHANGE_PASSWORD_TITLE	Þifre Deðiþtir
+CHARACTER_ACTION	Duygu
+CHARACTER_EMOTICON	Duygu
+CHARACTER_MAIN	Karakter
+CHARACTER_MUTUAL_ACTION	Ortak Hareket
+CHARACTER_NORMAL_ACTION	Normal Hareket
+CHARACTER_QUEST	Görevler
+CHARACTER_SKILL	Beceriler
+CLOSE	Kapat
+COMB_APPEARANCE	Alýcý
+COMB_ATTRIBUTE	Orijinal
+COMB_SKILLBOOK_TILE	Kitap takas et
+COMB_TITLE	
+COSTUME_TITLE	Kostümler
+COSTUME_WINDOW_TITLE	Kostümler
+CREATE_ATT_GRADE	STR
+CREATE_CREATE	Oluþtur
+CREATE_DEX_GRADE	DEX
+CREATE_HP	HP
+CREATE_LAST_POINT	Puan
+CREATE_MAN	Erkek
+CREATE_NAME	Isim
+CREATE_NEXT	Sonraki
+CREATE_PREV	Önceki
+CREATE_SEX	Cinsiyet
+CREATE_SHAPE	Biçim
+CREATE_SP	INT
+CREATE_STAT_RESET	Sýfýrla
+CREATE_WOMAN	Kadýn
+CUBE_INFO_TITLE	Arýndýrma Kýlavuzu
+CUBE_REQUIRE_MATERIAL	Gerekli malzemeler:
+CUBE_REQUIRE_MATERIAL_OR	veya
+CUBE_TITLE	Arýndýrma Paneli
+DO_REFINE	Arýndýr
+DRAGONSOUL_ACTIVATE	Etkinleþtir
+DRAGONSOUL_PAGE_BUTTON_1	Ýþlenmemiþ
+DRAGONSOUL_PAGE_BUTTON_2	Yontulmuþ
+DRAGONSOUL_PAGE_BUTTON_3	Ender
+DRAGONSOUL_PAGE_BUTTON_4	Antika
+DRAGONSOUL_PAGE_BUTTON_5	Efsanevi
+DRAGONSOUL_REFINE_WINDOW_TITLE	Arýndýrma Paneli
+DRAGONSOUL_TAP_TITLE_1	Ejderha Elmasý
+DRAGONSOUL_TAP_TITLE_2	Ejderha Yakutu
+DRAGONSOUL_TAP_TITLE_3	Ejderha Yeþimi
+DRAGONSOUL_TAP_TITLE_4	Ejderha Safiri
+DRAGONSOUL_TAP_TITLE_5	Ejderha Grenasý
+DRAGONSOUL_TAP_TITLE_6	Ejderha Oniksi
+DRAGONSOUL_TITLE	Ejderha Taþý Simyasý
+EMPIRE_EXIT	Çýkýþ
+EMPIRE_NEXT	Sonraki
+EMPIRE_PREV	Önceki
+EMPIRE_SELECT	Seçim
+EXCHANGE_ACCEPT	Kabul
+EXCHANGE_TITLE	Ticaret
+GAMEOPTION_TITLE	Oyun Seçenekleri
+GAME_EXIT_OBSERVER	Ýzlemeyi Bitir
+GAME_HELP	Yardým
+GAME_QUEST	Görevler
+GAME_SKILL_UP	Becerileri Geliþtir
+GAME_STAT_UP	Statü Geliþtir
+GRADE	Sýnýf
+GRADE_SELECT	Sýnýf
+GUILD_BASENAME	Temel isim
+GUILD_BOARD_ID	Isim
+GUILD_BOARD_REFRESH	Yenile
+GUILD_BOARD_TEXT	Mesaj
+GUILD_BUILDING_CATEGORY_TITLE	Ýnþaat Birimleri
+GUILD_BUILDING_CHANGE	Deðiþtir
+GUILD_BUILDING_DIRECTION	Yön
+GUILD_BUILDING_GRADE	Sýra
+GUILD_BUILDING_INFO	Yapýlar ve masraf bilgileri
+GUILD_BUILDING_LIST_TITLE	Bina Listesi
+GUILD_BUILDING_LOG	dilb kök
+GUILD_BUILDING_NAME	Bina ismi
+GUILD_BUILDING_OPERATE	Yönet
+GUILD_BUILDING_PLY	Kontrplak
+GUILD_BUILDING_POSITION	Pozisyon
+GUILD_BUILDING_PREVIEW	Önizleme
+GUILD_BUILDING_PRICE	Fiyat
+GUILD_BUILDING_REFRESH	Yenile
+GUILD_BUILDING_STONE	Taþ
+GUILD_BUILDING_TITLE	Lonca Meclis Binalarý
+GUILD_WAR_EXIT	 Savaþtan vazgeçin
+GUILD_CRYSTAL	Kristal
+GUILD_DEPOSIT	Depozit
+GUILD_DROP_RESOURCE1	Burada
+GUILD_DROP_RESOURCE2	Düþen Kaynak
+GUILD_GEM	Deðerli Taþ
+GUILD_GRADE_CHANGE_GRADE_NAME	Yeni rütbe ismi
+GUILD_GRADE_NUM	No.
+GUILD_GRADE_PERMISSION_DELETE	Loncadan çýkar
+GUILD_GRADE_PERMISSION_JOIN	Loncaya oyuncular alabilir
+GUILD_GRADE_PERMISSION_NOTICE	Lonca notlarýný asabilir
+GUILD_GRADE_PERMISSION_SKILL	Lonca becerileri
+GUILD_GRADE_RANK	Sýra
+GUILD_GRADE_WRITE	Yaz
+GUILD_INFO	Lonca Bilgisi
+GUILD_INFO_CUR_EXP	Tecrübe
+GUILD_INFO_DECALRE_WAR	Savaþ Ýlaný
+GUILD_INFO_ENEMY_GUILD	Düþman Lonca
+GUILD_INFO_ENEMY_GUILD_EMPTY	Yok
+GUILD_INFO_LEVEL	Lonca Seviyesi
+GUILD_INFO_MARK	Lonca Ýmzasý
+GUILD_INFO_MASTER	Lider
+GUILD_INFO_MASTER_VALUE	Lider
+GUILD_INFO_MEMBER_AVG_LEVEL	Ortalama Seviye
+GUILD_INFO_MEMBER_NUM	Üye Sayýsý
+GUILD_INFO_NAME	Lonca Ýsmi
+GUILD_INFO_NAME_VALUE	Bu bir Lonca ismi
+GUILD_INFO_OFFER_EXP	Yatýrým
+GUILD_INFO_WITHDRAW_GOLD	Para çek
+GUILD_INFO_REST_EXP	Gereken Tecrübe
+GUILD_INFO_UPLOAD_MARK	Ýmza Yükle
+GUILD_INFO_UPLOAD_SYMBOL	Bayrak Yükle
+GUILD_MARK	Lonca Ýmzasý
+GUILD_MEMBER_JOB	Sýnýf
+GUILD_MEMBER_KNIGHT	Savaþçý
+GUILD_MEMBER_LEVEL	Seviye
+GUILD_MEMBER_NAME	Isim
+GUILD_MEMBER_RANK	Sýra
+GUILD_MEMBER_SPECIFIC_GRAVITY	Yatýrým
+GUILD_METIN_STONE	Zihin Taþý
+GUILD_MINENAL	Maden
+GUILD_MONEY	Yang
+GUILD_NAME	Lonca
+GUILD_RESOURCE_INFO	Kaynak Bilgisi
+GUILD_SKILL_ACTIVE	Aktif
+GUILD_SKIlL_HEAL_GSP	Gücü tekrar kazan
+GUILD_SKILL_PASSIVE	Pasif
+GUILD_SKILL_POWER	Enerji
+GUILD_SKILL_STATE	Lonca Becerileri
+GUILD_SYMBOL	Lonca Bayraðý
+GUILD_WAR_ACCEPT	Savaþ Ýlaný Kabulü
+GUILD_WAR_BATTLE_TYPE	Savaþ Türü
+GUILD_WAR_CTF	Bayrak
+GUILD_WAR_DECLARE	Lonca Savaþý Ýlaný
+GUILD_WAR_ENEMY	Düþman
+GUILD_WAR_NORMAL	Alan
+GUILD_WAR_WARP	Arena
+GUILD_WATER	Su
+GUILD_WATER_STONE	Su Taþý
+GUILD_WITHDRAW	Geri Çek
+HELP_ATTACK_KEY	Saldýr: sol fare tuþu veya boþluk tuþu ile
+HELP_CHANGE_PK_MODE	Saldýrý modunu deðiþtir: sol fare tuþu ayarýný deðiþtir
+HELP_CHARACTER_BUTTON1	(Karakter Penceresi, Envanter Penceresi,
+HELP_CHARACTER_BUTTON2	Arkadaþ Listesi ve Seçenekler)
+HELP_CONTROL_CAMERA_BY_MIDDLEBUTTON	Kamera görüntüsü ayarlama: orta fare tuþu ile
+HELP_CONTROL_CAMERA_BY_RIGHTBUTTON	Kamera görüntüsü ayarýný deðiþtir: sað veya sol fare tuþu ile
+HELP_EXP	Tecrübe
+HELP_FURY	Oyun Nesne Marketi
+HELP_GUILD_WINDOW	Lonca Penceresini aç: Alt + G tuþlarý ile
+HELP_HELP	Yardým göster: H ile
+HELP_HP	Hayat Puaný (HP)
+HELP_MESSENGER_WINDOW	Arkadaþ listesini aç: Alt + M tuþlarý ile
+HELP_MOUSE_LEFT	Sol mouse tuþunun iþlevi
+HELP_MOUSE_RIGHT	Sað mouse tuþunun iþlevi
+HELP_MOVE_KEY	Kumanda: W, S, A, D tuþlarý ve ok tuþlarý ile
+HELP_OPEN_CHARACTER	Karakter Penceresini aç: C tuþu ile
+HELP_OPEN_CHAT	Sohbet Penceresini aç: Giriþ tuþu ile
+HELP_OPEN_INVENTORY	Envanter Penceresini aç: I tuþu ile
+HELP_OPEN_LOG	Sohbet protokolünü (Log) aç: L tuþu ile
+HELP_OPEN_MINIMAP	Küçük Haritayý aç: Shift + M tuþlarý ile
+HELP_OPEN_QUEST	Görev Penceresini aç: N tuþu ile
+HELP_OPEN_SKILL	Beceri Penceresini aç: V tuþu ile
+HELP_OPEN_WHISPER	Fýsýltý Penceresini aç: üst karakter + giriþ tuþu ile
+HELP_OPEN_ZONEMAP	Genel Görünüm Haritasý'ný aç: M tuþu ile
+HELP_PICK_ITEM	Nesneleri topla: ", Z veya sol fare tuþu ile
+HELP_QUICKSLOT	Hýzlý Eriþim Alanlarý
+HELP_SCREEN_CAPTURE	Ekran görüntüsünü kaydet: Yazdýr veya Print tuþu ile ("Metin2\screenshot" dosyasý altýnda kaydedilecek)
+HELP_SHOW_ALL_NAME	Ýsimleri göster: Alt tuþu ile
+HELP_SP	Mana Puaný (SP)
+HELP_SYSTEM_BUTTON	Sistem Tuþlarý
+HELP_STATS	Ýstatistikler Pencereyi Açýklayýn: Y
+INVENTORY_PAGE_BUTTON_TOOLTIP_1	1. Envanter
+INVENTORY_PAGE_BUTTON_TOOLTIP_2	2. Envanter
+INVENTORY_TITLE	Envanter
+ITEM_MALL	Nesne Market
+LOAD_ERROR	Dosya hasar görmüþ. Lütfen yenisini yükleyiniz. Þimdi ESC tuþuna basýnýz .
+LOGIN_CONNECT	Baðlan
+LOGIN_CONNECTING	Sunucuya baðlanýlýyor.
+LOGIN_DEFAULT_SERVERADDR	Sunucu, Kanal 1
+LOGIN_EXIT	Çýkýþ
+LOGIN_REGION_TITLE	Fatura gönderilecek yer seç.
+LOGIN_SELECT_BUTTON	Seç
+LOGIN_SELECT_EXIT	Çýkýþ
+LOGIN_SELECT_OK	Tamam
+LOGIN_SELECT_TITLE	Sunucu seç
+MALL_PASSWORD_TITLE	þifre
+MALL_TITLE	Nesne Marketi Deposu
+MARKET_TITLE	Yükle
+MARKLIST_REFRESH	Yenile
+MARKLIST_TITLE	Lonca imzasýný kaydet
+MESSAGE	Bu bir Mesaj
+MESSENGER_BLOCK	Engelle
+MESSENGER_ADD_FRIEND	Arkadaþ Ekle
+MESSENGER_DELETE_FRIEND	Sil
+MESSENGER_MOBILE	Metin Mesajý Gönder
+MESSENGER_OPEN_GUILD	Lonca Penceresini Aç
+MESSENGER_TITLE	Arkadaþlar
+MESSENGER_USE_GUILD_MOVE_SKILL	Lonca Hareket Becerisini Kullan
+MESSENGER_WHISPER	Fýsýltý
+MINIMIZE	Küçült
+MOUSEBUTTON_ATTACK	Saldýrý
+MOUSEBUTTON_AUTO_ATTACK	Otomatik Saldýrý
+MOUSEBUTTON_CAMERA	Kamera
+MOUSEBUTTON_SKILL	Beceriler
+MUSICLIST_TITLE	Müzik Seçimi
+NO	Hayýr
+OK	Tamam
+OPTION_ALWAYS_SHOW_NAME	Karakter adlarý
+OPTION_ALWAYS_SHOW_NAME_OFF	Sýnýrlý
+OPTION_ALWAYS_SHOW_NAME_GROUP	Grup
+OPTION_ALWAYS_SHOW_NAME_ON	Her zaman
+OPTION_BLOCK	Engelle
+OPTION_BLOCK_EXCHANGE	Ticaret
+OPTION_BLOCK_FRIEND	Arkadaþ
+OPTION_BLOCK_GUILD	Lonca
+OPTION_BLOCK_PARTY	Grup
+OPTION_BLOCK_PARTY_REQUEST	Ýstek
+OPTION_BLOCK_WHISPER	Fýsýltý
+OPTION_CAMERA_DISTANCE	Kamera
+OPTION_CAMERA_DISTANCE_LONG	Uzak
+OPTION_CAMERA_DISTANCE_SHORT	Yakýn
+OPTION_DELETE_MOBILE_BUTTON	Cep numarasýný sil
+OPTION_EFFECT	Hasar gösterimi
+OPTION_ENV_EFFECT	Çevre efektleri
+OPTION_ENV_EFFECT_OFF	Kapalý
+OPTION_ENV_EFFECT_ON	Açýk
+OPTION_FOG	Sis
+OPTION_FOG_DENSE	Yoðun
+OPTION_FOG_LIGHT	Hafif
+OPTION_FOG_MIDDLE	Orta
+OPTION_INPUT_MOBILE_BUTTON	Cep numarasý gir
+OPTION_MOBILE	Cep telefonu
+OPTION_MOB_INFO	Canavar bilgisi
+OPTION_MOB_INFO_AGGR	Saldýrgan
+OPTION_MOB_INFO_LEVEL	Seviye
+OPTION_MUSIC	Müzik
+OPTION_MUSIC_CHANGE	Deðiþtir
+OPTION_MUSIC_DEFAULT_THEMA	Varsayýlan müzik
+OPTION_NAME_COLOR	Ýsim renkleri
+OPTION_NAME_COLOR_EMPIRE	Bayrak
+OPTION_NAME_COLOR_NORMAL	Normal
+OPTION_NIGHT_MODE	Gece modu
+OPTION_NIGHT_MODE_OFF	Kapalý
+OPTION_NIGHT_MODE_ON	Açýk
+OPTION_PVPMODE	PvP modu
+OPTION_PVPMODE_FREE	Serbest
+OPTION_PVPMODE_FREE_TOOLTIP	Bütün oyunculara saldýrabilirsin.
+OPTION_PVPMODE_GUILD	Lonca
+OPTION_PVPMODE_GUILD_TOOLTIP	Loncanýn dýþýndaki oyunculara saldýrabilirsin.
+OPTION_PVPMODE_PEACE	Barýþ
+OPTION_PVPMODE_PEACE_TOOLTIP	Kendi bayraðýndaki oyunculara saldýramazsýn.
+OPTION_PVPMODE_REVENGE	Düþman
+OPTION_PVPMODE_REVENGE_TOOLTIP	Derecesi negatif olan oyunculara saldýrabilirsin.
+OPTION_SALESTEXT	Pazar tabelalarý
+OPTION_SALESTEXT_VIEW_OFF	Gizle
+OPTION_SALESTEXT_VIEW_ON	Göster
+OPTION_VIEW_SHOP	Pazarlar
+OPTION_VIEW_SHOP_ON	Göster
+OPTION_VIEW_SHOP_FOUND	Ara
+OPTION_SNOW_MODE	Kar yaðýþý
+OPTION_SNOW_MODE_OFF	Kapalý
+OPTION_SNOW_MODE_ON	Açýk
+OPTION_SNOW_TEXTURE_MODE	Kar dokularý
+OPTION_SNOW_TEXTURE_MODE_OFF	Kapalý
+OPTION_SNOW_TEXTURE_MODE_ON	Açýk
+OPTION_SOUND	Ses efektleri
+OPTION_TARGET_BOARD	Hedef bilgisi
+OPTION_TARGET_BOARD_NO_VIEW	Gizle
+OPTION_TARGET_BOARD_VIEW	Göster
+OPTION_TILING	Arazi iþleme
+OPTION_TILING_APPLY	Uygula
+OPTION_TILING_CPU	CPU
+OPTION_TILING_GPU	GPU
+OPTION_TITLE	Seçenekler
+OPTION_VIEW_CHAT	Sohbet
+OPTION_VIEW_CHAT_OFF	Gizle
+OPTION_VIEW_CHAT_ON	Göster
+PARTY_MEMBER_INFO_NAME	Grup Üyesinin Ýsmi
+PASSWORD_DESC_1	Depoyu açmak için,
+PASSWORD_DESC_2	þifreyi gir.
+PASSWORD_DESC_3	Þifreni deðiþtirdin mi?
+PASSWORD_DESC_4	Deðiþtirmediysen þifren þudur: "000000".
+PASSWORD_DESC_5	Þifreni depoda deðiþtir.
+PASSWORD_TITLE	Þifre Kaydetme
+PICK_MONEY_TITLE	Miktar
+PRIVATE_SHOP_CLOSE_BUTTON	Dükkaný kapat
+PRIVATE_SHOP_NAME	Dükkan ismi
+PRIVATE_SHOP_TITLE	Özel dükkan aç
+REFINE_COST	Yükseltme Ücreti: 0 Yang
+REFINE_INFO	Baþarýlý bir geliþtirme olasýlýðý: %100
+REFINE_MONEY	Arýndýrma Ücreti
+REFINE_SELECT	Arýndýrma
+REFINE_TTILE	Yükseltme
+REPORT_VIOLENT_WHISPER	
+RESTART_HERE	Burada yeniden baþla
+RESTART_TOWN	Þehirde yeniden baþla
+SAFE_CHANGE_PASSWORD	Þifre Deðiþtir
+SAFE_TITLE	Depo
+SELECT_ATT_GRADE	STR
+SELECT_CREATE	Oluþtur
+SELECT_DELETE	Sil
+SELECT_DEX_GRADE	DEX
+SELECT_EMPIRE_NAME	Krallýk Ýsmi
+SELECT_EXIT	Çýkýþ
+SELECT_HP	HP
+SELECT_LEVEL	Seviye
+SELECT_METIN_STONE_TITLE	Zihin Taþý Seç
+SELECT_NAME	Isim
+SELECT_NO_GUILD	Lonca Yok
+SELECT_PLAYTIME	Oyun Süresi
+SELECT_SELECT	Baþla
+SELECT_SP	INT
+SELECT_TITLE	Baþlýk Seç
+SHOP_BUY	Satýn Al
+SHOP_SELL	Sat
+SHOP_TITLE	Maðaza
+SKILL_SUPPORT_TITLE	Standart Beceriler
+STEP	Saflýk Derecesi
+STEP_SELECT	Saflýk Derecesi
+STRENGTH	Güçlendirme
+STRENGTH_SELECT	Seviye
+SYSTEMOPTION_TITLE	Sistem Seçenekleri
+SYSTEM_CHANGE	Karakter deðiþtir
+SYSTEM_EXIT	Oyundan çýk
+SYSTEM_HELP	Yardým
+SYSTEM_LOGOUT	Oturumu kapat
+SYSTEM_MALL	Nesne Market
+SYSTEM_OPTION	Sistem Seçenekleri
+TASKBAR_CHARACTER	Karakter
+TASKBAR_CHAT	Sohbet Penceresi [Enter]
+TASKBAR_DISABLE	Devre dýþý
+TASKBAR_DRAGON_SOUL	Ejderha Taþý Simyasý
+TASKBAR_EXPAND	Paneli geniþlet
+TASKBAR_INVENTORY	Envanter [I]
+TASKBAR_MESSENGER	Arkadaþlar [Alt+M]
+TASKBAR_NEXT_QUICKSLOT	Sonraki Hýzlý Giriþ Alaný [Shift+Number, Alt]
+TASKBAR_PREV_QUICKSLOT	Önceki Quickslot
+TASKBAR_SYSTEM	Seçenekler[ESC]
+WHISPER_BAN	Engelle
+WHISPER_NAME	Fýsýltý
+WHISPER_REPORT	
+WHISPER_SEND	Gönder
+YES	Evet
+ZONE_MAP	Genel Görünüm Haritasý
+OPTION_SALESTEXT_RANGE	Tabela mesafesi
+OPTION_SHADOW	Gölge kalitesi
+SHOP_NAME	Maðaza adý
+SHOP_TIMEOUT	Maðaza süresi
+SHOP_CREATE	Pazar kur
+SHOP_CREATE_PRICE	 Ücret: 
+SHOP_CREATE_DAY	 gün
+SHOP_CREATE_DAYS	 gün
+SHOP_CREATE_HOUR	 Saat
+SHOP_CREATE_HOURS	 saat
+SHOP_CREATE_NORMAL	Normal pazar
+SHOP_CREATE_SELECT_OFFLINE	Çevrimdýþý pazar: %d %s
+SHOP_CREATE_SELECT_OFFLINE_DAYS	%d gün (%s)
+SHOP_CREATE_SELECT_NORMAL	Normal pazar (%s)
+SHOP_CREATE_SELECT_DEFAULT	Süre seç
+SHOP_NAME_EMPTY	Maðaza adýný gir.
+SHOP_TIMEOUT_EMPTY	Maðaza süresini seç.
+SHOP_WINDOW_NAME	Pazarlarýn
+SHOP_WINDOW_CREATE	Pazar kur
+SHOP_GET_YANG	Yang çek
+SHOP_CHANGE_NAME	Adýný deðiþtir
+SHOP_ENTER_NEW_NAME	 Yeni bir isim girin
+SHOP_CLOSE	Pazarý kapat
+SHOP_CLOSE_QUEST	"%s" adlý pazarý kapatmak istiyor musun?
+SHOP_OPEN	Pazarý aç
+SHOP_MANAGE	Pazarý yönet
+SHOP_MANAGE_TITLE	Pazarý yönet
+SHOP_EDIT	Düzenle
+SHOP_REMOVE_ITEM	Eþyayý kaldýr
+SHOP_CHANGE_PRICE	Fiyatý deðiþtir
+SHOP_EDIT_SHOP_WINDOW	Pazarý düzenle
+SHOP_EDIT_SHOP_CANCEL	Deðiþiklikleri iptal et
+SHOP_SELECT	Seç
+SHOP_REMOVE_ITEM_QUEST	Bu eþyayý pazardan kaldýrmak istiyor musun?
+SHOP_NOT_EARNED_YANG	Pazar henüz Yang kazanmadý.
+SHOP_YANG_QUEST	%s Yang, "%s" adlý pazardan çekilsin mi?
+SHOP_INFORMATION	Pazar bilgileri
+SHOP_EARNED_YANG	 Kazanýlan Yang: 
+SHOP_SOLD_ITEMS	 Satýlan eþyalar: 
+SHOP_REST_ITEMS	 Kalan eþyalar: 
+SHOP_TIME_TO_CLOSE	 Kalan süre: 
+GIFT_WINDOW_NAME	Hediyeleriniz
+GIFT_PREV_PAGE	 Önceki Sayfa
+GIFT_NEXT_PAGE	 Sonraki Sayfa
+GIFT_FROM	O gönderdi
+GIFT_REASON	 Sebep
+GIFT_GET_ALL	 Hepsine göz atýn
+GIFT_GET_QUEST	 “Kitapý almak istediðinizden emin misiniz”%s"?
+GIFT_GET_QUEST_ALL	 Tüm eþyalarý almak istediðinizden emin misiniz?
+GIFT_MONEY_DESC	kazandýnýz Yangi maðazadan.
+SYSTEM_MOVE_CHANNEL	Kanal deðiþtir
+POCKET_DEPOSIT	Nesne Market Deposu
+SHOP_MANAGE_TOOLTIP_REOPEN	Pazarý yeniden aç
+SHOP_MANAGE_TOOLTIP_LOGS	Pazar geçmiþi
+SHOP_MANAGE_TOOLTIP_EDIT_SHOP	Pazarý düzenle
+SHOP_MANAGE_TOOLTIP_FIND_SHOP	 Bir Dükkan Bul
+SHOP_MANAGE_TOOLTIP_EDIT_SIGN	Pazar adýný deðiþtir
+SHOP_MANAGE_TOOLTIP_CLOSE_SHOP	 Dükkaný kapat
+SHOP_MANAGE_TOOLTIP_WITHDRAW	Yang çek
+SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	Tüm eþyalarý al
+SHOP_CLOSED	 Kapalý
+SHOP_NEAR_CLOSED	%d dakikadan az kaldý
+SHOP_PREMIUM_SLOT	Bu yuvalarý Nesne Market üzerinden açabilirsin.
+SHOP_LOCKED_SLOT	 Bu yerler oyunda aktiviteyi açacak.
+SHOP_OWNER_ONLINE	Pazar sahibi çevrimiçi. Özel mesaj gönder.
+SHOP_OWNER_OFFLINE	Pazar sahibi çevrimdýþý.
+HELP_FISHING_GAME1	Balýklarý uzay kullanarak kontrol edersiniz
+HELP_FISHING_GAME2	 Balýk alanýn ötesine geçemez
+REFRESH	 Yeni
+SEARCH_ITEM	Arama Object
+CRAFT_QUANTITY	 Sayý Sayý
+CRAFTING_WINDOW	 Nesnelerin Üretilmesi
+CRAFT	Üret
+RULES_TITLE	 Kullaným Þartlarý
+ACCEPT_RULES	Kurallarý okudum ve onlarý kabul ettim.
+CONFIG_TITLE	Ayarlar
+CONFIG_RESOLUTION	Çözünürlük
+CONFIG_SOUND	Ses
+CONFIG_WINDOW	Ekran modu
+CONFIG_CUSTOM_RESOLUTION	Özel çözünürlük
+CONFIG_FONT	Yazý tipi
+CONFIG_FONT_SMALL	Tahoma
+CONFIG_FONT_BIG	Arial
+CONFIG_WINDOW_WINDOWED	Pencere
+CONFIG_WINDOW_FULL	Tam ekran
+CONFIG_WINDOW_FULL_WINDOWED	Pencereli tam ekran
+CONFIG_SAVE	Kaydet
+CONFIG_RENDER_DISTANCE	Görüþ mesafesi
+CONFIG_RENDER_DISTANCE_LEVEL1	Çok yakýn
+CONFIG_RENDER_DISTANCE_LEVEL2	Yakýn
+CONFIG_RENDER_DISTANCE_LEVEL3	Orta
+CONFIG_RENDER_DISTANCE_LEVEL4	Uzak
+CONFIG_RENDER_DISTANCE_LEVEL5	Çok uzak
+CONFIG_RENDER_DISTANCE_LEVEL6	Ultra
+CONFIG_RENDER_DISTANCE_LEVEL7	En uzak
+CONFIG_MULTISAMPLING	Kenar yumuþatma
+CONFIG_MUTLISAMPLING_LEVEL0	Kapalý
+CONFIG_MUTLISAMPLING_LEVEL1	2x
+CONFIG_MUTLISAMPLING_LEVEL2	4x
+CONFIG_MUTLISAMPLING_LEVEL3	8x
+CONFIG_NEED_RESTART	Bazý deðiþiklikler oyunun yeniden baþlatýlmasýný gerektiriyor. Devam edilsin mi?
+CONFIG_SCALE_MODE	Arayüz ölçeði
+CONFIG_SCALE_MODE_NONE	Kapalý
+CONFIG_SCALE_MODE_YES	Açýk
+CONFIG_SHADOWS	Gölgeler
+CONFIG_SHADOW_NONE	Kapalý
+CONFIG_SHADOW_GROUND	Yalnýzca zemin
+CONFIG_SHADOW_GROUND_AND_SOLO	Zemin ve oyuncu
+CONFIG_SHADOW_GROUND_ALL	Zemin ve karakterler
+CONFIG_SHADOW_GROUND_ALL_HIGH	Düþük kalite
+CONFIG_SHADOW_GROUND_ALL_MAX	Orta kalite
+CONFIG_SHADOW_GROUND_ALL_MAX_4K	Yüksek kalite
+CONFIG_SHADOW_GROUND_ALL_MAX_8K	Ultra kalite
+CONFIG_TEXTURE	Dokular
+CONFIG_TEXTURE_0	Varsayýlan
+CONFIG_TEXTURE_1	Klasik dokular
+CONFIG_TEXTURE_2	Klasik efektler
+CONFIG_TEXTURE_3	Klasik doku ve efektler
+CONFIG_LANGUAGE	Dil
+LANGUAGE_OPTION_DEFAULT	Türkçe
+LANGUAGE_OPTION_ENGLISH	English
+CREDENTIALS_SAVE	Kaydet
+CREDENTIALS_LOAD	Giriþ yap
+CREDENTIALS_DELETE	Sil
+BUTTON_HOMEPAGE	Web sitesi
+CLASS_INFO_TITLE	Beceri Uzmanlýklarý
+CLASS_INFO_TOOLTIP	(Simgenin üzerine gel)
+GAME_OPTIONS_NIGHT_TITLE	Gece modu
+GAME_OPTIONS_NIGHT_0	Kapalý
+GAME_OPTIONS_NIGHT_1	Açýk
+GAME_OPTIONS_NIGHT_2	Otomatik
+GAME_OPTIONS_NIGHT_INFO1	Desteklenen haritalarda gece görünümünü açar.
+GAME_OPTIONS_NIGHT_INFO_AUTO1	Gece modu 22.00 ile 06.00 arasýnda açýktýr.
+GAME_OPTIONS_NIGHT_INFO_AUTO2	Bilgisayarýnýn saatini kullanýr.
+GAME_OPTIONS_QUEST_TEXT_TITLE	Görev metni hýzý
+GAME_OPTIONS_QUEST_TEXT_DELAY_0	Varsayýlan
+GAME_OPTIONS_QUEST_TEXT_DELAY_1	Hýzlý
+GAME_OPTIONS_QUEST_TEXT_DELAY_2	Anýnda
+PLAYER_STATS_TITLE	 Ýstatistik Ýstatistikler
+PLAYER_STATS_GENERAL	Genel
+PLAYER_STATS_CURRENT_SESSION	 Þimdiki oturum
+PLAYER_STATS_RESET_SESSION	Oturumu sýfýrla
+GAME_OPTIONS_FLOATING_TEXT	Hasar sayýlarý
+GAME_OPTIONS_FLOATING_TEXT_0	Sol
+GAME_OPTIONS_FLOATING_TEXT_1	Sað
+GAME_OPTIONS_FLOATING_TEXT_2	Gizle
+SHOP_HISTORY_TITLE	Pazar geçmiþi
+SHOP_HISTORY_CLEAR	Geçmiþi temizle
+SHOP_COLUMN_FIRST	Ýþlem
+SHOP_COLUMN_SECOND	Tarih
+GAMEMASTER_WHIPSER_TITLE	Bir |cffffb514Oyun Yöneticisi|r ile konuþuyorsun.
+GAMEMASTER_WHIPSER_TIP1	- Hemen sorular sorun, giriþ yok.
+GAMEMASTER_WHIPSER_TIP2	- kýsaca ve ayrýntýlý yazýn.
+GAMEMASTER_WHIPSER_TIP3	- Sabýrlý olarak cevabýnýz için bekleyin.
+ATTRIBUTE_LIST_TITLE	 Karakter bonus
+POTION_RECHARGE_TITLE	 Yükümlülükten Yükleniyor
+POTION_RECHARGE_BUTTON_TOOLTIP	 Tahtýn
+OPTION_SHOW_DAMAGE_TARGET	Hedef
+MAINTENANCE_DIALOG_TITLE	 Bakým Çalýþmasý
+MAINTENANCE_DIALOG_INFO1	Servislere eriþimde kesinti planlandý.
+MAINTENANCE_DIALOG_INFO2	Herhangi bir rahatsýzlýktan özür dileriz.
+CAPTCHA_REQUEST_NEW_IMAGE	 Yeni kod (max 2 kez)
+CAPTCHA_TIP1	|cfff58742 Dikkat!|r Güvenlik kontrolü!
+CAPTCHA_TIP2	Oyun yöneticisi doðrulama kodunu girmeni istiyor.
+CAPTCHA_TIP3	Görseldeki kodu gir.
+CAPTCHA_TIP4	Doðrulamadan sonra oyuna devam edebilirsin.
+CAPTCHA_TIP5	 Invalid kodu giriþi sonuçlanabilir
+CAPTCHA_TIP6	Kalýcý bir hesap bloðu.
+SYSTEM_ESCAPE	Sýkýþtýðýn yerden çýk
+SPRINT_ONBOARDING	 Sprint yeteneðinizi kontrol edin!
+SHOP_SEARCH_ATTR	Efsunlu
+SHOP_SEARCH	Ara
+SHOP_SEARCH_TITLE	Eþyalar için Arama
+SHOP_SEARCH_TOOLTIP	Maddeler için Arama [F5]
+SHOP_SEARCH_CLEAR	Temizle
+HORSE_INVENTORY	At Envanteri
+INVENTORY_AUTOSTACK	 Tüm öðeleri birbirine baðlayýn
+REPORT_PLAYER_TITLE	Oyuncuyu bildir
+REPORT_PLAYER_REASON	 Uygulama için neden:
+REPORT_PLAYER_SUBMIT	Rapor
+SOCKET_EXTRACT_TITLE	 Ruhlarýn Taþýný Çýkarýn
+SOCKET_EXTRACT_BUTTON	 Kaldýrýn
+OPTION_FOG_MODE	Sis
+OPTION_FOG_MODE_OFF	Kapalý
+OPTION_FOG_MODE_ON	Açýk
+OPTION_VIEW_DISTANCE	Görüþ mesafesi
+AERVYRON_SETTINGS	Ayarlar
+AERVYRON_RULES	Kurallar
+AERVYRON_VERSION	Sürüm
+AERVYRON_TIME_LEFT	Kalan süre
+AERVYRON_COUNT_LEFT	Kalan adet
+AERVYRON_CHARACTER_STATUS	Karakter durumu
+AERVYRON_CUBE_SUCCESS	Üretim baþarýlý.
+AERVYRON_FISH_NAME	Balýk adý
+AERVYRON_FISHING	Balýkçýlýk
+AERVYRON_HELP_ONE	- Rehber 01
+AERVYRON_HELP_TWO	- Rehber 02
+AERVYRON_SKILL_RESET	Beceri puanlarýný sýfýrla
+AERVYRON_SYSTEM_VERSION	Sürüm: 1.0.0
+AERVYRON_LOGIN_ACCOUNT	Hesap adý
+AERVYRON_LOGIN_PASSWORD	Þifre
+AERVYRON_SUPPORT	Destek
+AERVYRON_CHARACTER_ATTRIBUTES	Özellikler
+AERVYRON_ACTIVE_SKILLS	Aktif
+AERVYRON_SKILL_GROUP_1	Grup 1
+AERVYRON_SKILL_GROUP_2	Grup 2
+AERVYRON_MALL_BALANCE	Hesap Bakiyesi
+AERVYRON_MALL_CATEGORIES	Kategoriler
+AERVYRON_MALL_CONFIRM_PURCHASE	Satýn Alma Onayý
+AERVYRON_MALL_COINS	EP
+AERVYRON_MALL_MARKS	EM
+AERVYRON_MALL_BUY_ONE	1 Adet Al
+AERVYRON_MALL_BUY_FIVE	5 Adet Al
+AERVYRON_MALL_BUY_TEN	10 Adet Al
+AERVYRON_MALL_SOLD_OUT	Tükendi
+AERVYRON_MALL_QUANTITY	Adet: %d
+AERVYRON_MALL_LIST_QUANTITY	Adet: %d | 
+AERVYRON_MALL_PRICE	Fiyat: 
+AERVYRON_MALL_STARTS	Baþlangýca kalan: %s
+AERVYRON_MALL_ENDS	Bitiþe kalan: %s
+AERVYRON_MALL_PROMO_ENDS	Kampanyanýn bitiþine kalan: %s | 
+GM_PLAYER_PANEL	GM: Oyuncu paneli
+GM_PLAYER_NAME	Karakter: %s (No: %d)
+GM_ACCOUNT_NAME	Hesap: %s (No: %d)
+GM_VIEW_PLAYER	Ekipman
+GM_CAPTCHA	CAPTCHA
+GM_BAN	Yasakla
+GM_KICK	Çýkar
+GM_BAN_TITLE	%s yasaklama (No: %d)
+GM_BAN_WINDOW	Hesap yasaðý
+GM_BAN_PERMANENT	Kalýcý
+GM_BAN_INSTANT	Hemen uygula
+GM_BAN_DAYS	Gün
+GM_BAN_REASON	Neden
+GM_BAN_REASON_HINT	Açýklama gir
+GM_BAN_BAD_REASON	En az 3 karakterlik bir neden gir.
+GM_BAN_BAD_DAYS	1 ile 364 gün arasýnda bir süre gir.
+GM_BAN_CONFIRM_NOW	%s için yasaðý þimdi uygulamak istiyor musun?
+GM_BAN_CONFIRM_QUEUE	%s için yasaðý sýraya eklemek istiyor musun?
+GM_BAN_INSTANT_HINT	Kapalýysa yasak sýraya eklenir.
+GM_KICK_CONFIRM	%s adlý oyuncuyu oyundan çýkarmak istiyor musun?
+GM_TARGET_CHANGED	Ekipmaný görmek için ayný karakteri yeniden seç.
+GM_CAPTCHA_UNAVAILABLE	Bu sunucuda CAPTCHA devre dýþý.
+GM_CAPTCHA_TITLE	GM: CAPTCHA doðrulamasý
+GM_CAPTCHA_TIME	Kalan süre: %d sn
+GM_CAPTCHA_CODE	Kod: |cffffa826%s|r
+GM_CAPTCHA_COMPLETE	Kod doðru. Geçen süre: %d sn.
+GM_CAPTCHA_NO_ATTEMPTS	Deneme hakký kalmadý. (|cffffa826%s|r)
+GM_CAPTCHA_WRONG_CODE	Yanlýþ kod: |cffffa826%s|r
+GM_CAPTCHA_EXPIRED	Süre doldu.
+GM_CAPTCHA_CHANGED	Kod deðiþti: |cffffa826%s|r
+GM_CAPTCHA_DISCONNECTED	Oyuncunun baðlantýsý kesildi.
+GM_CAPTCHA_CHECK	%s doðrulanýyor (No: %d), kod: %s
+CAPTCHA_TITLE	CAPTCHA kodunu gir
+CAPTCHA_CODE_INPUT	Kod:
+PRIVATE_SHOP_NAME_PROMPT	Pazar adýný gir...

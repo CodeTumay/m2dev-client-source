@@ -1,0 +1,44 @@
+ACCE_REFINE_COST	 Aborpsiyon fiyatý: %d
+ACCE_ABSORB_CHANCE	 Aborpsiyon oraný: %d%%
+ACCE_ABSORB_CHANCE2	 Aborpsiyon oraný: %d%% ~ %d%%
+ACCE_DO_YOU_CLEAN	Tüm mevcut bonuslarý kaldýrmak ister misiniz?
+ACCE_FAILURE_CLEAN	Hiçbir bonus uzaklanamaz.
+UI_BOLD_FONT	Tahoma:12bb
+UI_BOLD_FONT_LARGE	Tahoma:b
+UI_BOLD_FONT_SMALL	Tahoma:9b
+UI_NORMAL_FONT	Tahoma:12
+UI_NORMAL_FONT_LARGE	Tahoma:
+UI_NORMAL_FONT_SMALL	Tahoma:9
+UI_ITALIC_FONT	Tahoma:12i
+UI_ITALIC_FONT_LARGE	Tahoma:i
+UI_ITALIC_FONT_SMALL	Tahoma:9ii
+UI_STRIKE_FONT	Tahoma:12s
+UI_STRIKE_FONT_LARGE	Tahoma:14
+UI_STRIKE_FONT_SMALL	Tahoma:9s
+UI_UNDER_FONT	Tahoma:12u
+UI_UNDER_FONT_LARGE	Tahoma:
+UI_UNDER_FONT_SMALL	Tahoma:9u
+GAME_PICK_CHEQUE	Siz aldýn %d Dýþarý çýk.
+DROP_CHEQUE_FAILURE_1000_OVER	En fazla 999 Won düþebilir.
+DO_YOU_DROP_CHEQUE	Býrakmak istiyor musun %d Dýþarý çýk?
+CHEQUE_SYSTEM_UNIT_WON	 Out
+CHEQUE_ONLY_VALUE	Sadece bir deðere girebilirsiniz.
+CHEQUE_NO_ADD_SALE_PRICE	En az bir satýþ fiyatýna girmelisiniz. Bir fiyat koymak istemiyorsanýz, sonra "0" girin.
+CHEQUE_SYSTEM_SELL_PRICE	[Satýþ fiyatý]
+CHEQUE_SYSTEM_YANG	%s
+CHEQUE_SYSTEM_WON	%s
+DO_YOU_SELL_ITEM1	satmak istiyor musun %s For %s Yang?
+DO_YOU_SELL_ITEM2	satmak istiyor musun %s (%s ( Sayýlar) için %s Yang?
+CHEQUE_SYSTEM_DO_NOT_DROP_MONEY	Parayý býrakamazsýnýz.
+CHEQUE_SYSTEM_UNIT_CHEQUE	Won
+CHEQUE_SYSTEM_UNIT_YANG	Yang
+CHEQUE_SYSTEM_CHEQUE	%s Won
+SHOP_NOT_ENOUGH_CHEQUE	Yeterli bir Won yok.
+SHOP_NOT_ENOUGH_MONEY_CHEQUE	Yeterli Won veya Yang yok.
+DO_YOU_BUY_ITEM1_CHEQUE	Satýn almak istiyor musunuz %s For %s  Kazandý ve %s Yang?
+DO_YOU_BUY_ITEM2_CHEQUE	Satýn almak istiyor musunuz %s (%s ( Sayýlar) için %s  Kazandý ve %s Yang?
+DO_YOU_BUY_ITEM1_CHEQUE1	Satýn almak istiyor musunuz %s For %s Ve 0 Yang?
+DO_YOU_BUY_ITEM2_CHEQUE1	Satýn almak istiyor musunuz %s (%s ( Sayýlar) için %s Ve 0 Yang?
+WONEXCHANGE_CONFIRM_QUESTION_1	satmak istiyor musun %d  Won for Won %s Yang.
+WONEXCHANGE_CONFIRM_QUESTION_2	Satýn almak istiyor musunuz %d  Won for Won %s Yang.
+WONEXCHANGE_CONFIRM_QUESTION_3	 Devam et?

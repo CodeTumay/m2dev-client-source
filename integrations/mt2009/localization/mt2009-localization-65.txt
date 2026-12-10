@@ -1,0 +1,2 @@
+[itemdesc.txt]
+71056:2 <> +4 Zihin Taşının üzerine sürükle. Taşı %80 başarı şansıyla +5'e yükseltir. Başarısız olursa taş +4 kalır ve Cennetin İzi harcanır. <> Drag onto a +4 Spirit Stone for an 80% chance to upgrade it to +5. On failure, the stone stays at +4 and the Tincture of Heaven is consumed.

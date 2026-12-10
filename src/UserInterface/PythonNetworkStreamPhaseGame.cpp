@@ -857,6 +857,152 @@ void CPythonNetworkStream::__ConvertEmpireText(DWORD dwEmpireID, char* szText)
 	}
 }
 
+static void __LocalizeChatText(char* buf, size_t bufSize)
+{
+	if (!buf || bufSize == 0)
+		return;
+
+	const char* szLocale = GetLocaleName();
+	if (!szLocale || strcmp(szLocale, "tr") != 0)
+		return;
+
+	struct SChatTextLocalization
+	{
+		const char* szEnglish;
+		const char* szTurkish;
+	};
+
+	static const SChatTextLocalization kLocalizations[] =
+	{
+		{ "%s challenged you to a battle!", "%s seni savaşa davet ediyor!" },
+		{ "You have challenged %s to a battle.", "%s oyuncusuna bir savaşa meydan okudun." },
+		{ "You cannot use this in the duel arena.", "Bunu düello arenasında kullanamazsın." },
+		{ "The duel has begun.", "Düello başladı." },
+		{ "The duel has been successfully started.", "Düello başarıyla başladı." },
+		{ "Duel cancelled successfully.", "Düello başarıyla iptal edildi." },
+		{ "Duel has not been successfully cancelled.", "Düello başarıyla iptal edilemedi." },
+		{ "There is a problem with initiating the duel.", "Düello başlatılırken bir sorun oluştu." },
+		{ "The duel has finished, because your combatant vanished.", "Rakibin ortadan kaybolduğu için düello sona erdi." },
+		{ "The duel has finished because of a timeout.", "Süre dolduğu için düello sona erdi." },
+		{ "The duel is being finished because there is a problem in the duel arena.", "Düello arenasında bir sorun olduğu için düello sona erdiriliyor." },
+		{ "The duel has been stopped because there is a problem in the arena.", "Arenada bir sorun olduğu için düello durduruldu." },
+		{ "Your combatant has got some problems. The duel is being cancelled.", "Rakibin bir sorun yaşadı. Düello iptal ediliyor." },
+		{ "The duel is being cancelled as there is a problem with the combatant.", "Rakiple ilgili bir sorun olduğu için düello iptal ediliyor." },
+		{ "%s has won the duel.", "%s düelloyu kazandı." },
+		{ "The combatants have been separated. The duel has been stopped.", "Savaşçılar ayrıldı. Düello durduruldu." },
+		{ "You cannot use this item during a duel.", "Bu eşyayı düello sırasında kullanamazsın." },
+		{ "You cannot use this item in a duel.", "Bu eşyayı düello sırasında kullanamazsın." },
+		{ "Duel result: %d/%d (%d%%).", "Düello sonucu: %d/%d (%d%%)." },
+	};
+
+	const size_t c_uLocalizationCount = sizeof(kLocalizations) / sizeof(kLocalizations[0]);
+
+	std::string strText(buf);
+
+	for (size_t i = 0; i < c_uLocalizationCount; ++i)
+	{
+		const char* szEnglish = kLocalizations[i].szEnglish;
+		const char* szTurkish = kLocalizations[i].szTurkish;
+		const size_t c_uEnglishLen = strlen(szEnglish);
+		const size_t c_uTurkishLen = strlen(szTurkish);
+
+		size_t uPos = 0;
+		while ((uPos = strText.find(szEnglish, uPos)) != std::string::npos)
+		{
+			strText.replace(uPos, c_uEnglishLen, szTurkish);
+			uPos += c_uTurkishLen;
+		}
+	}
+
+	for (size_t i = 0; i < c_uLocalizationCount; ++i)
+	{
+		const char* szEnglish = kLocalizations[i].szEnglish;
+		const char* szTurkish = kLocalizations[i].szTurkish;
+
+		const char* szEnglishPlaceHolder = strstr(szEnglish, "%s");
+		const char* szTurkishPlaceHolder = strstr(szTurkish, "%s");
+		if (!szEnglishPlaceHolder || !szTurkishPlaceHolder)
+			continue;
+
+		std::string strEnglishPrefix(szEnglish, szEnglishPlaceHolder - szEnglish);
+		std::string strEnglishSuffix(szEnglishPlaceHolder + 2);
+		std::string strTurkishPrefix(szTurkish, szTurkishPlaceHolder - szTurkish);
+		std::string strTurkishSuffix(szTurkishPlaceHolder + 2);
+
+		size_t uPos = 0;
+		while (true)
+		{
+			size_t uStart = strEnglishPrefix.empty() ? uPos : strText.find(strEnglishPrefix, uPos);
+			if (uStart == std::string::npos)
+				break;
+
+			size_t uCaptureStart = uStart + strEnglishPrefix.size();
+			size_t uSuffixPos = strText.find(strEnglishSuffix, uCaptureStart);
+			if (uSuffixPos == std::string::npos)
+				break;
+
+			if (uSuffixPos == uCaptureStart)
+			{
+				uPos = uCaptureStart + 1;
+				continue;
+			}
+
+			std::string strCapture = strText.substr(uCaptureStart, uSuffixPos - uCaptureStart);
+			std::string strReplacement = strTurkishPrefix + strCapture + strTurkishSuffix;
+			size_t uEnd = uSuffixPos + strEnglishSuffix.size();
+			strText.replace(uStart, uEnd - uStart, strReplacement);
+			uPos = uStart + strReplacement.size();
+		}
+	}
+
+	{
+		const char* c_szPrefix = "Duel result: ";
+		const size_t c_uPrefixLen = strlen(c_szPrefix);
+
+		size_t uPos = 0;
+		while ((uPos = strText.find(c_szPrefix, uPos)) != std::string::npos)
+		{
+			const char* szParse = strText.c_str() + uPos + c_uPrefixLen;
+			char* szEnd = NULL;
+			long lResult1 = strtol(szParse, &szEnd, 10);
+			if (szEnd == szParse || *szEnd != '/')
+			{
+				uPos += c_uPrefixLen;
+				continue;
+			}
+
+			char* szNext = NULL;
+			long lResult2 = strtol(szEnd + 1, &szNext, 10);
+			if (szNext == szEnd + 1 || strncmp(szNext, " (", 2) != 0)
+			{
+				uPos += c_uPrefixLen;
+				continue;
+			}
+
+			char* szNext2 = NULL;
+			long lPercent = strtol(szNext + 2, &szNext2, 10);
+			if (szNext2 == szNext + 2 || strncmp(szNext2, "%).", 3) != 0)
+			{
+				uPos += c_uPrefixLen;
+				continue;
+			}
+
+			size_t uMatchEnd = (size_t)(szNext2 - strText.c_str()) + 3;
+			char szReplacement[128];
+			_snprintf(szReplacement, sizeof(szReplacement), "Düello sonucu: %ld/%ld (%ld%%).", lResult1, lResult2, lPercent);
+			szReplacement[sizeof(szReplacement) - 1] = '\0';
+			strText.replace(uPos, uMatchEnd - uPos, szReplacement);
+			uPos += strlen(szReplacement);
+		}
+	}
+
+	size_t uCopyLen = strText.size();
+	if (uCopyLen >= bufSize)
+		uCopyLen = bufSize - 1;
+	memcpy(buf, strText.c_str(), uCopyLen);
+	buf[uCopyLen] = '\0';
+}
+
 void CPythonNetworkStream::__LocalizeItemLinks(char* buf, size_t bufSize)
 {
 	// Replace item names in hyperlinks with client-side localized names
@@ -980,6 +1126,7 @@ bool CPythonNetworkStream::RecvChatPacket()
 
 	// Localize item names in hyperlinks for multi-language support
 	__LocalizeItemLinks(buf, sizeof(buf));
+	__LocalizeChatText(buf, sizeof(buf));
 
 	if (kChat.type >= CHAT_TYPE_MAX_NUM)
 		return true;

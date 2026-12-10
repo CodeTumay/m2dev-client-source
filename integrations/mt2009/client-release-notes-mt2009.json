@@ -1,0 +1,142 @@
+[
+  {
+    "version": 71,
+    "titleTr": "Nesne Market açılışı düzeltildi",
+    "descriptionTr": "Oyun içi Nesne Market yeniden WebView2 üzerinden açılıyor. Mevcut satın alma onayı ve market kataloğu korunuyor.",
+    "titleEn": "In-game Item Shop fixed",
+    "descriptionEn": "The in-game Item Shop opens through WebView2 again. The catalogue and purchase confirmation remain available."
+  },
+  {
+    "version": 70,
+    "titleTr": "Envanter birleştirme ve Depocu",
+    "descriptionTr": "Envanterde aynı nesneleri birleştirme düğmesi sonucu gösterir. Depocu’nun Üretim Malzemesi Takası menüsü Türkçe ve İngilizce güncellendi.",
+    "titleEn": "Inventory stacking and warehouse",
+    "descriptionEn": "The inventory button now stacks identical items and reports the result. The warehouse Crafting Material Exchange menu was updated in Turkish and English."
+  },
+  {
+    "version": 69,
+    "titleTr": "Sürgüler ve kademeli ayarlar",
+    "descriptionTr": "Ses, parlaklık, görüş mesafesi, yazı boyutu ve görev metni gecikmesi artık sürgüyle ayarlanır. Gölge, kenar yumuşatma ve diğer kademeli ayarların seçenekleri adlarıyla gösterilir.",
+    "titleEn": "Sliders and named presets",
+    "descriptionEn": "Use sliders for volume, brightness, draw distance, font size and quest text delay. Shadows, antialiasing and other preset settings now display named options."
+  },
+  {
+    "version": 68,
+    "titleTr": "800×600 kaldırıldı",
+    "descriptionTr": "800×600 seçeneği başlatıcıdan ve oyun içi ayarlardan kaldırıldı. Önceden 800×600 kaydeden oyuncular 1024×768 çözünürlükle açılır.",
+    "titleEn": "800×600 removed",
+    "descriptionEn": "The 800×600 option was removed from launcher and in-game settings. Clients previously set to 800×600 start at 1024×768."
+  },
+  {
+    "version": 67,
+    "titleTr": "Patcher, Ayarlar ve Seyis",
+    "descriptionTr": "Patcher son 20 sürümü kaydırılabilir listede gösterir. Ayarlarda seçilen pencere çözünürlüğü oyuna uygulanır. Seyis’in at envanteri görevi Türkçe ve İngilizce yenilendi. Başarısız +5 denemesinde taş yok olur. Eski oyun içi adlar ve portal bağlantıları güncellendi.",
+    "titleEn": "Patcher, Settings and Stable Boy",
+    "descriptionEn": "The patcher lists the last 20 releases in a scrollable view. The game respects the selected window resolution. The horse inventory quest was revised in Turkish and English. A failed +5 attempt destroys the stone. Old in-game names and portal links were updated."
+  },
+  {
+    "version": 66,
+    "titleTr": "Zihin Taşı şansı ve Yang ücreti",
+    "descriptionTr": "Cennetin İzi ile +4’ten +5’e başarı şansı %30 oldu. Her denemeye 2.000.000 Yang ücreti eklendi. Eşya açıklaması iki dilde güncellendi.",
+    "titleEn": "Spirit Stone odds and Yang fee",
+    "descriptionEn": "The chance to upgrade a Spirit Stone from +4 to +5 became 30%. Each attempt costs 2,000,000 Yang. The item description was updated in both languages."
+  },
+  {
+    "version": 65,
+    "titleTr": "Cennetin İzi simgesi ve %80 oranı",
+    "descriptionTr": "Cennetin İzi’nin özgün simgesi geri geldi. Yükseltme penceresi %80 başarı şansını gösterdi.",
+    "titleEn": "Tincture icon and 80% odds",
+    "descriptionEn": "The original Tincture of Heaven icon was restored. The upgrade dialog showed the 80% success chance."
+  },
+  {
+    "version": 64,
+    "titleTr": "Cennetin İzi ve +5 Zihin Taşları",
+    "descriptionTr": "+4 Zihin Taşları Cennetin İzi ile +5’e yükseltilebilir oldu. Eşya nadir düşüşlere ve Ikarus ticaretine açıldı.",
+    "titleEn": "Tincture of Heaven and +5 Spirit Stones",
+    "descriptionEn": "The Tincture of Heaven enabled Spirit Stone upgrades from +4 to +5. It became available as a rare drop and could be listed in Ikarus."
+  },
+  {
+    "version": 63,
+    "titleTr": "Kupon, beceri ve Won metinleri",
+    "descriptionTr": "Kupon yanıtları, beceri uyarıları, Won etiketleri ve Ikarus bildirimleri düzeltildi.",
+    "titleEn": "Voucher, skill and Won text",
+    "descriptionEn": "Voucher responses, skill warnings, Won labels and Ikarus notifications were corrected."
+  },
+  {
+    "version": 62,
+    "titleTr": "Açık artırma ve eşya metinleri",
+    "descriptionTr": "Açık artırma bildirimleri, eşya açıklamaları ve canavar adları Türkçe ve İngilizce düzenlendi.",
+    "titleEn": "Auction and item text",
+    "descriptionEn": "Auction notifications, item descriptions and monster names were revised in Turkish and English."
+  },
+  {
+    "version": 61,
+    "titleTr": "Karakter ve mağaza metinleri",
+    "descriptionTr": "Karakter istatistikleri, beceri grupları ve özel mağaza şartlarının çevirileri düzeltildi.",
+    "titleEn": "Character and shop text",
+    "descriptionEn": "Character statistics, skill groups and special-shop requirements were localized."
+  },
+  {
+    "version": 60,
+    "titleTr": "Eşya kısıtları ve araç ipuçları",
+    "descriptionTr": "Kuşanma şartları ve eşya kısıtlarının yazımı ile ekipman bilgi kutuları düzeltildi.",
+    "titleEn": "Item restrictions and tooltips",
+    "descriptionEn": "Equipment tooltips and the wording of item requirements and restrictions were corrected."
+  },
+  {
+    "version": 59,
+    "titleTr": "Üretim, pazar ve doğrulama",
+    "descriptionTr": "Üretim metinleri, pazar kategorileri ve doğrulama bildirimlerinin çevirileri düzeltildi.",
+    "titleEn": "Crafting, market and verification",
+    "descriptionEn": "Crafting text, market categories and verification notices were localized."
+  },
+  {
+    "version": 58,
+    "titleTr": "Ayarlar, eşya takası ve savaş",
+    "descriptionTr": "Ayar metinleri, eşya takası ve savaş etkileri Türkçe ve İngilizce düzenlendi.",
+    "titleEn": "Settings, item exchange and combat",
+    "descriptionEn": "Settings, item exchange and combat-effect text were revised in Turkish and English."
+  },
+  {
+    "version": 57,
+    "titleTr": "Mağaza, yükseltme ve lonca",
+    "descriptionTr": "Mağaza uyarıları, yükseltme metinleri ve lonca yapısı terimleri düzeltildi.",
+    "titleEn": "Shop, refining and guilds",
+    "descriptionEn": "Shop prompts, refining text and guild building terminology were corrected."
+  },
+  {
+    "version": 56,
+    "titleTr": "Karakter oluşturma ve hesaplar",
+    "descriptionTr": "Karakter oluşturma ekranı ve kayıtlı hesap yönetimindeki çeviri hataları giderildi.",
+    "titleEn": "Character creation and accounts",
+    "descriptionEn": "Translations in character creation and saved-account management were corrected."
+  },
+  {
+    "version": 55,
+    "titleTr": "Giriş, grup ve savaş mesajları",
+    "descriptionTr": "Giriş ekranı, grup işlemleri ve savaş mesajları iki dilde düzenlendi.",
+    "titleEn": "Login, party and combat messages",
+    "descriptionEn": "Login, party and combat messages were revised in both languages."
+  },
+  {
+    "version": 54,
+    "titleTr": "Atlas, lonca ve sistem mesajları",
+    "descriptionTr": "Atlas işaretleri, lonca ekranları ve sistem bildirimleri düzeltildi.",
+    "titleEn": "Atlas, guild and system messages",
+    "descriptionEn": "Atlas markers, guild screens and system notifications were corrected."
+  },
+  {
+    "version": 53,
+    "titleTr": "Ticaret, eşya ve NPC adları",
+    "descriptionTr": "Ticaret arayüzü metinleri ile eşya ve NPC adları iki dilde düzenlendi.",
+    "titleEn": "Trade, item and NPC labels",
+    "descriptionEn": "Trade UI text and item and NPC names were revised in both languages."
+  },
+  {
+    "version": 52,
+    "titleTr": "Beceri etkileri ve mağaza mesajları",
+    "descriptionTr": "Beceri etkileri, eşya bilgi kutuları ve mağaza mesajlarındaki çeviriler düzeltildi.",
+    "titleEn": "Skill effects and shop messages",
+    "descriptionEn": "Skill effects, item tooltips and shop messages were corrected in both languages."
+  }
+]

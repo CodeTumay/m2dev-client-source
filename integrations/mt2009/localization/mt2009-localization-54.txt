@@ -1,0 +1,126 @@
+[locale_game.txt]
+UI_LEFT_TIME <> Kalan süre: %d sn. <> Time remaining: %d sec.
+UI_DENY <> Reddet <> Decline
+UI_ITEM <> Eşya <> Item
+UI_NONAME <> İsimsiz <> Unnamed
+GUILD_DEPOSIT <> Loncaya Para Yatır <> Deposit to Guild
+MINIMAP_CANNOT_SEE <> Bu bölgede mini harita kullanılamaz. <> The minimap is unavailable in this area.
+MINIMAP_CAN_NOT_SHOW_AREAMAP <> Bu bölgede bölge haritası açılamaz. <> The area map is unavailable here.
+MINIMAP_SHOW_AREAMAP <> Bölge haritasını aç <> Open area map
+REFINE_FAILURE_EQUIP_ITEM <> Takılı eşyayı yükseltemezsin. <> You cannot upgrade an equipped item.
+REFINE_FAILURE_METIN_INSEPARABLE_ITEM <> Bu eşyada çıkarılabilecek Zihin Taşı yok. <> There are no Spirit Stones to remove from this item.
+REFINE_FAILURE_NEED_BETTER_SCROLL <> Daha güçlü bir yükseltme parşömeni gerekiyor. <> You need a stronger upgrade scroll.
+REFINE_FAILURE_NO_GOLD_SOCKET <> %s takmak için boş bir altın yuva gerekiyor. <> An empty gold socket is required to attach %s.
+REFINE_FAILURE_NO_SOCKET0 <> %s takmak için boş yuva gerekiyor. <> An empty socket is required to attach %s.
+REFINE_DO_YOU_SEPARATE_METIN <> Bu eşyadaki tüm Zihin Taşları çıkarılsın mı? <> Remove all Spirit Stones from this item?
+SHOP_BUY_INFO <> Pazar penceresinden satın almak istediğin eşyayı seç. <> Select the item you want to buy from the shop.
+SHOP_CANNOT_SELL_EQUIPMENT <> Takılı eşyaları satamazsın. <> You cannot sell items you are wearing.
+SHOP_ERROR_UNKNOWN <> Pazar işlemi başarısız oldu (%s). <> The shop action failed (%s).
+SHOP_NOT_ENOUGH_MONEY <> Yeterli paran yok. <> You do not have enough money.
+SHOP_SELL_INFO <> Envanterinden satmak istediğin eşyayı seç. <> Select the item you want to sell from your inventory.
+SHOP_SOLDOUT <> Tükendi <> Sold out
+SHOP_TAX_INFO1 <> Bu krallıkta pazar satışlarından vergi kesilir. <> Sales in this empire are subject to shop tax.
+SHOP_TAX_INFO2 <> Pazardaki tüm eşyalar satılırsa %s vergi ödersin. <> If all items sell, you will pay %s in tax.
+SHOP_ERROR_SELECT_TIME <> Pazarın ne kadar süre açık kalacağını seç. <> Select how long your shop should stay open.
+SHOP_ERROR_TOO_MUCH_GOLD <> Pazarın toplam değeri Yang sınırını aşıyor. <> The shop's total value exceeds the Yang limit.
+TOO_HIGH_SHOP_VALUE <> Bu fiyat pazarın toplam değerini Yang sınırının üzerine çıkarır. <> This price would put the shop's total value over the Yang limit.
+SHOP_REMOVE_ITEM_QUESTION <> %d adet %s pazardan kaldırılsın mı? <> Remove %d x %s from the shop?
+SHOP_PLACE_ITEM_ON_LOCKED_SLOT <> Kilitli pazar yuvasına eşya koyamazsın. <> You cannot place an item in a locked shop slot.
+SHOP_NO_PREMIUM <> Bu işlem için premium pazar gerekiyor. <> This action requires a premium shop.
+SHOP_DURATION_TOOLTIP_TEXT <> %d ile %d saat arası <> Between %d and %d hours
+SHOP_DURATION_TOOLTIP_TEXT2 <> %d saatten fazla <> More than %d hours
+SHOP_DURATION_TOOLTIP_TEXT3 <> %d saatten az <> Less than %d hours
+SHOP_LOAD_CONFIG_QUESTION1_1 <> Kaydedilmiş bir pazar düzeni bulundu. <> A saved shop layout was found.
+SHOP_LOAD_CONFIG_QUESTION1_2 <> Son pazar düzenini geri yüklemek istiyor musun? <> Restore your last shop layout?
+SHOP_LOAD_CONFIG_QUESTION2_2 <> Pazara yanlış eşyalar yerleşebilir. Devam etmek istiyor musun? <> The wrong items might be listed. Continue?
+SHOP_EXPIRE_NOTIFY_GUEST <> Pazar kapandı veya süresi doldu. <> The shop has closed or expired.
+SHOP_HAS_BEEN_EDITED <> Pazardaki satış bilgileri değişti. <> The shop listings have changed.
+SHOP_EDIT_MODE_ON <> Pazar düzenleme modu açıldı. <> Shop editing mode enabled.
+SHOP_EDIT_MODE_OFF <> Pazar düzenleme modu kapatıldı. <> Shop editing mode disabled.
+SHOP_SERACH_SUB_QUEST_BIOLOGIST <> Biyolog Araştırmaları <> Biologist Research
+FISHING_GAME_TUTORIAL_QUESTION1 <> Balık tutma rehberini görmek ister misin? <> Would you like to see the fishing guide?
+FISHING_GAME_TUTORIAL_QUESTION2 <> Rehber, bir sonraki denemende ne yapacağını gösterir. <> The guide explains what to do on your next attempt.
+FISHING_CHANCE_BONUS <> Balık tutma şansı +%d%% <> Fishing Success Chance +%d%%
+FISHING_NOTIFY1 <> %s oltaya takılmış gibi görünüyor. <> It looks like %s is on the hook.
+FISHING_SUCCESS1 <> %s yakaladın! <> You caught %s!
+FISHING_SUCCESS2 <> Sudan %s çıkardın! <> You pulled %s out of the water!
+FISHING_UNKNOWN <> Oltaya bir şey takıldı ama ne olduğu belli değil. <> Something is on the hook, but you cannot tell what it is.
+STATUS_PLUS_LABEL <> |cffbc893aDağıtılabilir [|r%d|cffbc893a]|r <> |cffbc893aAvailable [|r%d|cffbc893a]|r
+ATLAS_DEST_YAYANG <> Jayang Bölgesi <> Yayang Area
+ATLAS_DEST_YONGAN <> Youngan Bölgesi <> Yongan Area
+ATLAS_DEST_BOKJUNG <> Bokjung Bölgesi <> Bokjung Area
+ATLAS_DEST_JOAN <> Joan Bölgesi <> Joan Area
+ATLAS_DEST_BAKRA <> Bakra Bölgesi <> Bakra Area
+ATLAS_DEST_PYUNGMO <> Pyungmo Bölgesi <> Pyungmoo Area
+ATLAS_DEST_HWANG <> Hwang Tapınağı <> Hwang Temple
+ATLAS_DEST_SEUNGRYONG <> Seungryong Vadisi <> Seungryong Valley
+ATLAS_DEST_YONGBI <> Yongbi Çölü <> Yongbi Desert
+ATLAS_DEST_GUMSAN <> Gumsan Kulesi <> Gumsan Tower
+ATLAS_DEST_SOHAN <> Sohan Dağı <> Mount Sohan
+ATLAS_DEST_LUNGSAM <> Lungsam Ormanı <> Lungsam Forest
+ATLAS_DEST_RED_FOREST <> Kızıl Orman <> Red Forest
+ATLAS_DEST_SNAKE <> Yılan Vadisi <> Snake Valley
+ATLAS_DEST_GIANTS <> Devler Diyarı <> Land of Giants
+ATLAS_DEST_MONKEY <> Maymun Zindanı <> Monkey Dungeon
+ATLAS_DEST_DRAGON_GATE <> Ejderha Kapısı <> Dragon Gate
+[locale_interface.txt]
+CHARACTER_ACTION <> İfadeler <> Emotes
+CHARACTER_EMOTICON <> İfade <> Emote
+CHARACTER_MUTUAL_ACTION <> Ortak İfadeler <> Partner Emotes
+CHARACTER_NORMAL_ACTION <> Tekli İfadeler <> Solo Emotes
+GUILD_BASENAME <> Lonca Bölgesi <> Guild Territory
+GUILD_BOARD_ID <> İsim <> Name
+GUILD_BUILDING_CATEGORY_TITLE <> Yapı Kategorileri <> Building Categories
+GUILD_BUILDING_INFO <> Yapılar ve Maliyetleri <> Buildings and Costs
+GUILD_BUILDING_LOG <> Kütük <> Logs
+GUILD_BUILDING_NAME <> Yapı Adı <> Building Name
+GUILD_BUILDING_OPERATE <> Yönet <> Manage
+GUILD_BUILDING_POSITION <> Konum <> Position
+GUILD_BUILDING_TITLE <> Lonca Yapıları <> Guild Buildings
+GUILD_WAR_EXIT <> Savaştan Ayrıl <> Leave War
+GUILD_DEPOSIT <> Para Yatır <> Deposit
+GUILD_GRADE_CHANGE_GRADE_NAME <> Yeni Rütbe Adı <> New Rank Name
+GUILD_GRADE_PERMISSION_NOTICE <> Duyuru Yaz <> Post Notices
+GUILD_GRADE_RANK <> Rütbe <> Rank
+GUILD_INFO_MARK <> Lonca Arması <> Guild Emblem
+GUILD_INFO_NAME <> Lonca Adı <> Guild Name
+GUILD_INFO_NAME_VALUE <> Lonca adı <> Guild name
+GUILD_INFO_OFFER_EXP <> EXP Bağışla <> Donate EXP
+GUILD_INFO_REST_EXP <> Gereken EXP <> EXP Needed
+GUILD_INFO_UPLOAD_MARK <> Arma Yükle <> Upload Emblem
+GUILD_MARK <> Lonca Arması <> Guild Emblem
+GUILD_MEMBER_KNIGHT <> General <> General
+GUILD_MEMBER_NAME <> İsim <> Name
+GUILD_MEMBER_RANK <> Rütbe <> Rank
+GUILD_MEMBER_SPECIFIC_GRAVITY <> Bağışlanan EXP <> EXP Donated
+GUILD_RESOURCE_INFO <> Kaynaklar <> Resources
+GUILD_SKIlL_HEAL_GSP <> Lonca Gücünü Yenile <> Restore Guild Power
+GUILD_SKILL_STATE <> Lonca Becerileri <> Guild Skills
+GUILD_WAR_ACCEPT <> Savaş İlanını Kabul Et <> Accept War Declaration
+GUILD_WAR_CTF <> Bayrak Kapmaca <> Capture the Flag
+GUILD_WAR_NORMAL <> Açık Alan <> Open Field
+GUILD_WATER_STONE <> Su Taşı <> Water Stone
+GUILD_WITHDRAW <> Para Çek <> Withdraw
+LOGIN_CONNECTING <> Sunucuya bağlanılıyor... <> Connecting to the server...
+LOGIN_DEFAULT_SERVERADDR <> Sunucu, Kanal 1 <> Server, Channel 1
+LOGIN_SELECT_TITLE <> Sunucu Seç <> Select Server
+[locale_game_ex.txt]
+SHOP_NOT_ENOUGH_CHEQUE <> Yeterli Won'un yok. <> You do not have enough Won.
+[atlas_aliases]
+ATLAS_DEST_YAYANG <> Jayang_Bölgesi | Yayang_Area
+ATLAS_DEST_YONGAN <> YounganBölgesi | Yongan_Area
+ATLAS_DEST_BOKJUNG <> Bokjun_Bölgesi | BokjungBölgesi | Bokjung_Area
+ATLAS_DEST_JOAN <> Joan_Bölgesi | Joan_Area
+ATLAS_DEST_BAKRA <> Bakra_Bölgesi | Bakra_Area
+ATLAS_DEST_PYUNGMO <> Pyungmo_Bölges | Pyungmoo_Area
+ATLAS_DEST_HWANG <> Hwang_Tapınağı | Hwang_Temple
+ATLAS_DEST_SEUNGRYONG <> Seungryong
+ATLAS_DEST_YONGBI <> Yongbi_Çölü | Yongbi_Desert
+ATLAS_DEST_GUMSAN <> Gunsam_Kulesi | Gumsan_Tower
+ATLAS_DEST_SOHAN <> Sohan_Dağı | Mount_Sohan
+ATLAS_DEST_LUNGSAM <> Lungsam
+ATLAS_DEST_RED_FOREST <> Kızıl_Orman | Red_Forest
+ATLAS_DEST_SNAKE <> Yılan_Vadisi | Snakefield
+ATLAS_DEST_GIANTS <> Devler_Diyarı | Land_of_Giants
+ATLAS_DEST_MONKEY <> MaymunZindanı | MonkeyDungeon
+ATLAS_DEST_DRAGON_GATE <> Ejder_Kapısı | Dragon_Gate

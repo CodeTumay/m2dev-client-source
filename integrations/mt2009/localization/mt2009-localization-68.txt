@@ -1,0 +1,2 @@
+tr	800x600 desteklenmiyor. Daha büyük bir çözünürlük seç.
+en	800x600 is unavailable. Choose a larger resolution.

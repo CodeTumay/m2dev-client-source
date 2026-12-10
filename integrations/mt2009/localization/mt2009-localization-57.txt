@@ -1,0 +1,106 @@
+[locale_game.txt]
+DO_YOU_BUY_ITEM1 <> %s için %s ödeyip satın almak ister misin? <> Buy %s for %s?
+DO_YOU_BUY_ITEM2 <> %s (%s adet) için %s ödeyip satın almak ister misin? <> Buy %s (×%s) for %s?
+DO_YOU_BUY_ITEM_ALL_SIMILAR <> Aynı türdeki tüm satışları satın al. <> Buy all listings for this item.
+DO_YOU_SELL_ITEM1 <> %s eşyasını %s karşılığında satmak ister misin? <> Sell %s for %s?
+DO_YOU_SELL_ITEM2 <> %s (%s adet) eşyasını %s karşılığında satmak ister misin? <> Sell %s (×%s) for %s?
+DO_YOU_DROP_MONEY <> %d Yang'ı yere bırakmak istiyor musun? <> Drop %d Yang on the ground?
+REFINE_COST <> Geliştirme ücreti: %s <> Upgrade cost: %s
+REFINE_DESTROY_WARNING <> Geliştirme başarısız olursa eşya yok olabilir. <> The item may be destroyed if the upgrade fails.
+REFINE_DESTROY_WARNING_WITH_BONUS_PERCENT_1 <> Bu işlem geliştirme şansını artırır. <> This improves the chance of a successful upgrade.
+REFINE_DOWN_GRADE_WARNING <> Geliştirme başarısız olursa eşyanın + seviyesi düşebilir. <> The item's upgrade level may drop if the upgrade fails.
+REFINE_FAILURE <> Geliştirme başarısız oldu. <> The upgrade failed.
+REFINE_SUCCESS <> Eşya başarıyla geliştirildi. <> The item was upgraded successfully.
+REFINE_SUCCESS_PROBALITY <> Geliştirme şansı: %d%% <> Upgrade chance: %d%%
+REFINE_WARNING2 <> Geliştirmeye devam etmek istiyor musun? <> Continue with the upgrade?
+TOOLTIP_REFINE_BONUS_ITEM_TYPE <> Eşya türü: %s <> Item type: %s
+REFINE_BONUS_ITEM_ALL <> Tüm eşya türleri <> All item types
+REFINE_BONUS_ITEM_ARMOR <> Zırh, kalkan, miğfer <> Armour, shield, helmet
+REFINE_BONUS_ITEM_JEWELRY <> Takılar <> Accessories
+REFINE_BONUS_USE_LEVEL <> Azami eşya seviyesi: %d <> Maximum item level: %d
+REFINE_BONUS_REFINE_LEVEL <> +%d seviyesinden +%d seviyesine yükseltir. <> Upgrades from +%d to +%d.
+REFINE_BONUS_NO_GOLD <> Yang ücreti yok. <> No Yang cost.
+REFINE_BONUS_NO_ITEM <> Geliştirme malzemesi gerekmez. <> No upgrade materials required.
+REFINE_BONUS_100_CHANCE <> Geliştirme başarı şansı: %100 <> Upgrade success chance: 100%
+SHOP_BUY_INFO <> Satın almak istediğin eşyayı mağazadan seç. <> Select the item you want to buy from the shop.
+TOOLTIP_APPLY_ACCEDRAIN_RATE <> Emilim oranı: %d%% <> Absorption rate: %d%%
+TOOLTIP_ABSORB <> Hasar emilimi: %d <> Damage absorption: %d
+TOOLTIP_POTION_CURE <> Olumsuz etkileri kaldırır. <> Removes harmful effects.
+TOOLTIP_POTION_GROUP_FOOD <> Yiyecek (en fazla 2) <> Food (max. 2)
+TOOLTIP_POTION_ST <> Güç Karışımı <> Strength Mixture
+TOOLTIP_POTION_HT <> Dayanıklılık Karışımı <> Constitution Mixture
+TOOLTIP_POTION_IQ <> Zekâ Karışımı <> Intelligence Mixture
+TOOLTIP_POTION_CRIT <> Kritik Vuruş Karışımı <> Critical Hit Mixture
+TOOLTIP_POTION_MAGIC_ATT_MOB <> Canavarlara Karşı Büyü Saldırısı Karışımı <> Magic Attack Against Monsters Mixture
+TOOLTIP_POTION_ATT_GRADE <> Saldırı Gücü Karışımı <> Attack Power Mixture
+TOOLTIP_POTION_HP_REGEN <> HP Yenileme İksiri <> HP Regeneration Potion
+TOOLTIP_POTION_SP_REGEN <> SP Yenileme Karışımı <> SP Regeneration Mixture
+TOOLTIP_POTION_ST_REGEN <> Dayanıklılık Yenileme Karışımı <> Stamina Regeneration Mixture
+TOOLTIP_POTION_ATTBONUS_HUMAN <> Yarı İnsanlara Karşı Güç Karışımı <> Strong Against Half Humans Mixture
+TOOLTIP_POTION_SKILL_DAMAGE_BONUS <> Beceri Hasarı Karışımı <> Skill Damage Mixture
+TOOLTIP_POTION_RESIST_HUMAN <> Yarı İnsanlara Karşı Dayanıklılık Karışımı <> Resistance Against Half Humans Mixture
+TOOLTIP_POTION_SKILL_DEFEND <> Beceri Hasarına Karşı Dayanıklılık Karışımı <> Skill Damage Resistance Mixture
+TOOLTIP_POTION_RESIST_NORMAL_DAMAGE <> Fiziksel Hasara Karşı Dayanıklılık Karışımı <> Physical Damage Resistance Mixture
+TOOLTIP_POTION_NO_FAIL_TIME <> Başarısız bir kitap okumasından sonra beklemeden tekrar deneyebilirsin. <> You can retry immediately after failing to read a skill book.
+TOOLTIP_POTION_NO_EXP <> Bu etki sürerken EXP kazanmazsın. <> You do not gain EXP while this effect is active.
+TOOLTIP_POTION_COLLECT_NO_FAIL_TIME <> Biyolog örneği reddederse beklemeden yeni bir örnek verebilirsin. <> If the biologist rejects a sample, you can submit another immediately.
+[locale_game_ikashop.txt]
+IKASHOP_BUSINESS_SHOP_EXPIRED_DURATION <> |cFFFF9999Süre doldu|r <> |cFFFF9999Expired|r
+IKASHOP_AUCTION_MIN_BID <> Asgari teklif artışı <> Minimum bid increase
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_PET <> Evcil Hayvan <> Pet
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_PET_SEALS <> Evcil Hayvan Mühürleri <> Pet Seals
+IKASHOP_SEARCH_SHOP_SASH_ABSORB_HEADER <> Kuşak emilim oranı <> Sash absorption rate
+IKASHOP_SHOP_GUEST_EXPIRED <> Bu pazar artık açık değil. <> This shop is no longer open.
+IKASHOP_SHOP_GUEST_OFFER_NOT_ENOUGH_MONEY <> Bu teklifi vermek için yeterli paran yok. <> You do not have enough money to make this offer.
+IKASHOP_AUCTION_GUEST_NOT_ENOUGH_MONEY <> Bu teklifi vermek için yeterli paran yok. <> You do not have enough money to place this bid.
+IKASHOP_SHOP_GUEST_OFFER_MUST_BE_LOWER_THAN_PRICE <> Teklif satış fiyatından düşük olmalı. <> Your offer must be lower than the sale price.
+IKASHOP_OFFER_LIST_CANCEL_OFFER_QUESTION <> Teklifini iptal etmek istiyor musun? <> Cancel your offer?
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_DO_NOW <> Bu işlemi şu anda yapamazsın. <> You cannot do that right now.
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_BUY_NOT_ENOUGH_MONEY <> Satın almak için yeterli Yang'ın yok. <> You do not have enough Yang for this purchase.
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_BUY_PRICE_CHANGED <> Fiyat değişti. Yeni fiyatı kontrol edip tekrar dene. <> The price changed. Check the new price and try again.
+[itemdesc.txt]
+11901:2 <> Düğünlerde giyilen siyah erkek takımı. <> A black tuxedo for weddings.
+11902:2 <> Düğünlerde giyilen siyah erkek takımı. <> A black tuxedo for weddings.
+39007:2 <> Yaşlı bir demircinin ruhunu taşıyan bu kitap, eşya geliştirme şansını artırır. Takas edilebilir. <> This book carries the spirit of an old blacksmith and improves item upgrade chances. Tradeable.
+39030:2 <> Sıradaki Beceri Kitabı veya Ruh Taşı okumasının başarı şansını 2,5 katına çıkarır. Takas edilebilir. <> Multiplies the success chance of your next Skill Book or Soul Stone reading by 2.5. Tradeable.
+71094:2 <> Sıradaki Beceri Kitabı veya Ruh Taşı okumasının başarı şansını 2,5 katına çıkarır. <> Multiplies the success chance of your next Skill Book or Soul Stone reading by 2.5.
+45011:1 <> Başlık (e) <> Headdress (M)
+45011:2 <> Kaliteli kumaştan yapılmış erkek başlığı. Takas edilebilir. <> A men's headdress made from fine fabric. Tradeable.
+45012:1 <> Başlık (d) <> Headdress (F)
+45012:2 <> Kaliteli kumaştan yapılmış kadın başlığı. Takas edilebilir. <> A women's headdress made from fine fabric. Tradeable.
+30357:1 <> Savaşçının Muskası <> Warrior Amulet
+30357:2 <> Taşıyanın cesaretini artırdığına inanılan bir muska. <> A charm believed to boost the wearer's courage.
+[guildbuildinglist.txt]
+14013:3 <> Silahçı Atölyesi <> Weaponsmith Workshop
+14014:3 <> Zırhçı Atölyesi <> Armourer Workshop
+14015:3 <> Kuyumcu Atölyesi <> Jeweller Workshop
+14043:3 <> Elmas İşleme Atölyesi <> Diamond Refinery
+14045:3 <> Fosil Odun İşleme Atölyesi <> Fossil Wood Refinery
+14046:3 <> Bakır İşleme Atölyesi <> Copper Refinery
+14047:3 <> Gümüş İşleme Atölyesi <> Silver Refinery
+14048:3 <> Altın İşleme Atölyesi <> Gold Refinery
+14049:3 <> Yeşim İşleme Atölyesi <> Jade Refinery
+14050:3 <> Abanoz İşleme Atölyesi <> Ebony Refinery
+14051:3 <> İnci İşleme Atölyesi <> Pearl Refinery
+14052:3 <> Beyaz Altın İşleme Atölyesi <> White Gold Refinery
+14053:3 <> Kristal İşleme Atölyesi <> Crystal Refinery
+14054:3 <> Ametist İşleme Atölyesi <> Amethyst Refinery
+14055:3 <> Cennet Gözyaşı İşleme Atölyesi <> Heaven's Tear Refinery
+14061:3 <> Güç Sunağı <> Altar of Power
+14062:3 <> Güç Sunağı <> Altar of Power
+14063:3 <> Güç Sunağı <> Altar of Power
+14100:3 <> Lonca Merkezi (1) <> Guild Headquarters (1)
+14110:3 <> Lonca Merkezi (2) <> Guild Headquarters (2)
+14120:3 <> Lonca Merkezi (3) <> Guild Headquarters (3)
+14200:3 <> Lonca Arması <> Guild Emblem
+14400:3 <> Ağaç (1) <> Tree (1)
+14401:3 <> Ağaç (2) <> Tree (2)
+14402:3 <> Ağaç (3) <> Tree (3)
+14403:3 <> Ağaç (4) <> Tree (4)
+14404:3 <> Ağaç (5) <> Tree (5)
+14405:3 <> Ağaç (6) <> Tree (6)
+14406:3 <> Ağaç (7) <> Tree (7)
+14407:3 <> Ağaç (8) <> Tree (8)
+14408:3 <> Ağaç (9) <> Tree (9)
+[add:locale_game.txt]
+SHOP_BUY_STACK_COUNT <> %d, paket başına %d <> %d, %d per stack

@@ -1,0 +1,80 @@
+[locale_game.txt]
+USE_VOUCHER_SUCCESS <> Kupon başarıyla kullanıldı. <> Voucher redeemed successfully.
+USE_VOUCHER_NO_CODE <> Kupon kodu geçersiz. <> Invalid voucher code.
+USE_VOUCHER_ALREADY_USED <> Bu kupon daha önce kullanılmış. <> This voucher has already been redeemed.
+USE_VOUCHER_TRY_AGAIN_LATER <> Kuponu şu anda kullanamazsın. Daha sonra tekrar dene. <> The voucher cannot be redeemed right now. Try again later.
+ITEM_UNEQUIP_DESTROY_WARNING <> Bu eşyayı üzerinden çıkarırsan yok olur. <> Unequipping this item will destroy it.
+CHEQUE_SYSTEM_UNIT_WON <> Won <> Won
+CANNOT_SKILL_ATTACK <> Bu hedefe saldıramazsın. <> You cannot attack this target.
+CANNOT_SKILL_EQUIP_FISHING_ROD <> Balık tutmak için olta takmalısın. <> Equip a fishing rod before fishing.
+CANNOT_SKILL_NEED_EMPTY_BOTTLE <> Boş şişen yok. <> You do not have an empty bottle.
+CANNOT_SKILL_NEED_POISON_BOTTLE <> Zehir şişen yok. <> You do not have a poison bottle.
+CANNOT_SKILL_NOT_ENOUGH_HP <> Bu beceri için yeterli HP'n yok. <> You do not have enough HP for this skill.
+CANNOT_SKILL_NOT_ENOUGH_SP <> Bu beceri için yeterli SP'n yok. <> You do not have enough SP for this skill.
+CANNOT_SKILL_NOT_HORSE_SKILL <> Bu beceriyi binek üzerindeyken kullanamazsın. <> You cannot use this skill while mounted.
+CANNOT_SKILL_NOT_MATCHABLE_WEAPON <> Bu beceriyi elindeki silahla kullanamazsın. <> You cannot use this skill with your current weapon.
+CANNOT_SKILL_NOT_YET_LEARN <> Bu beceriyi henüz öğrenmedin. <> You have not learned this skill yet.
+CANNOT_SKILL_ONLY_FOR_CORPSE <> Bu beceri yalnızca ölü hedeflerde kullanılabilir. <> This skill can only target the dead.
+CANNOT_SKILL_RED <> Çivit Kurt Ruhu etkinken Kırmızı Kurt Ruhu'nu kullanamazsın. <> You cannot use Red Wolf Soul while Indigo Wolf Soul is active.
+CANNOT_SKILL_REMOVE_FISHING_ROD <> Balık tutarken bu beceriyi kullanamazsın. <> You cannot use this skill while fishing.
+CANNOT_SKILL_SELF_IN_SAFE <> Güvenli bölgeden saldıramazsın. <> You cannot attack from a safe zone.
+CANNOT_SKILL_USE_SELF <> Bu beceriyi kendine uygulayamazsın. <> You cannot cast this skill on yourself.
+CANNOT_USE <> Bu eşyayı kullanamazsın. <> You cannot use this item.
+CANNOT_WHISPER_NOT_LOGON <> %s çevrimdışı. <> %s is offline.
+SKILL_NEED_EMPTY_BOTTLE <> Boş şişen yok. <> You do not have an empty bottle.
+SKILL_NEED_POISON_BOTTLE <> Zehir şişen yok. <> You do not have a poison bottle.
+SKILL_TOXICDIE <> Zehirlenme <> Poisoned
+SKILL_TOXICPOWER <> Zehir hasarı arttı. <> Poison damage increased.
+USE_ITEM_FAILURE_PRIVATE_SHOP <> Özel pazarın açıkken eşya kullanamazsın. <> You cannot use items while your private shop is open.
+USE_SKILL_ERROR_UNKNOWN <> Beceri kullanılamadı. Hata kodu: %s <> Could not use the skill. Error code: %s
+ITEM_ACTON_DELETE <> Sil <> Delete
+DO_YOU_BUY_ITEM_ALL_SIMILAR <> Bu eşyanın aynı adet ve fiyattaki tüm ilanlarını satın al. <> Buy all matching listings for this item.
+SHOP_SEARCH_CATEGORY_DRAGON_VOCHER <> EP ve Premium Kuponları <> DC and Premium Vouchers
+QUEST_ZEROSEC <> 0 sn. <> 0 sec.
+GUILD_ENEMY_GUILD_NAME <> Rakip Loncanın Adı <> Opposing Guild Name
+GUILD_INFO_ENEMY_GUILD_EMPTY <> Yok <> None
+GUILD_WAR_LIMIT_30MIN <> Süre sınırı: 30 dakika <> Time limit: 30 minutes
+GUILD_WAR_USE_NORMAL_MAP <> Yer: Açık Alan <> Location: Open Field
+GUILD_WAR_WIN_CHECK_SCORE <> En yüksek puanı alan lonca kazanır. <> The guild with the highest score wins.
+GUILD_WAR_WIN_TAKE_AWAY_FLAG1 <> Rakip loncanın bayrağını ele geçir. <> Capture the opposing guild's flag.
+GUILD_WAR_WIN_TAKE_AWAY_FLAG2 <> Bayrağı kendi üssüne götür. <> Bring it back to your own base.
+GUILD_WAR_WIN_WIPE_OUT_GUILD <> Kazanmak için tüm rakipleri yen. <> Defeat all opponents to win.
+CHANNEL_STATUS_OFFLINE <> Çevrimdışı <> Offline
+CHANNEL_STATUS_RECOMMENDED <> Normal <> Normal
+CHANNEL_STATUS_BUSY <> Yoğun <> Busy
+CHANNEL_STATUS_FULL <> Dolu <> Full
+[locale_game_ex.txt]
+ACCE_REFINE_COST <> Emilim ücreti: %d <> Absorption cost: %d
+ACCE_ABSORB_CHANCE <> Emilim oranı: %d%% <> Absorption rate: %d%%
+ACCE_ABSORB_CHANCE2 <> Emilim oranı: %d%% – %d%% <> Absorption rate: %d%%–%d%%
+ACCE_DO_YOU_CLEAN <> Kuşaktaki emilmiş bonusları kaldırmak istiyor musun? <> Remove the absorbed bonuses from this sash?
+ACCE_FAILURE_CLEAN <> Kuşakta kaldırılabilecek bonus yok. <> This sash has no bonuses to remove.
+GAME_PICK_CHEQUE <> %d Won kazandın. <> You received %d Won.
+DROP_CHEQUE_FAILURE_1000_OVER <> Tek seferde en fazla 999 Won bırakabilirsin. <> You can drop up to 999 Won at a time.
+DO_YOU_DROP_CHEQUE <> %d Won'u yere bırakmak istiyor musun? <> Drop %d Won on the ground?
+CHEQUE_SYSTEM_UNIT_WON <> Won <> Won
+CHEQUE_ONLY_VALUE <> Geçerli bir tutar gir. <> Enter a valid amount.
+CHEQUE_NO_ADD_SALE_PRICE <> Satış fiyatını belirt. Kullanmayacağın para birimi için 0 gir. <> Enter a sale price. Enter 0 for any currency you are not charging.
+CHEQUE_SYSTEM_DO_NOT_DROP_MONEY <> Yere para bırakamazsın. <> You cannot drop money on the ground.
+DO_YOU_SELL_ITEM1 <> %s eşyasını %s Yang karşılığında satmak ister misin? <> Sell %s for %s Yang?
+DO_YOU_SELL_ITEM2 <> %s (%s adet) eşyasını %s Yang karşılığında satmak ister misin? <> Sell %s (×%s) for %s Yang?
+SHOP_NOT_ENOUGH_CHEQUE <> Yeterli Won'un yok. <> You do not have enough Won.
+SHOP_NOT_ENOUGH_MONEY_CHEQUE <> Bu alışveriş için yeterli Won veya Yang'ın yok. <> You do not have enough Won or Yang for this purchase.
+DO_YOU_BUY_ITEM1_CHEQUE <> %s eşyasını %s Won ve %s Yang karşılığında almak ister misin? <> Buy %s for %s Won and %s Yang?
+DO_YOU_BUY_ITEM2_CHEQUE <> %s (%s adet) eşyasını %s Won ve %s Yang karşılığında almak ister misin? <> Buy %s (×%s) for %s Won and %s Yang?
+DO_YOU_BUY_ITEM1_CHEQUE1 <> %s eşyasını %s karşılığında almak ister misin? <> Buy %s for %s?
+DO_YOU_BUY_ITEM2_CHEQUE1 <> %s (%s adet) eşyasını %s karşılığında almak ister misin? <> Buy %s (×%s) for %s?
+WONEXCHANGE_CONFIRM_QUESTION_1 <> %d Won'u %s Yang karşılığında satmak ister misin? <> Sell %d Won for %s Yang?
+WONEXCHANGE_CONFIRM_QUESTION_2 <> %d Won'u %s Yang karşılığında almak ister misin? <> Buy %d Won for %s Yang?
+WONEXCHANGE_CONFIRM_QUESTION_3 <> Devam etmek istiyor musun? <> Continue?
+[locale_game_ikashop.txt]
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_ADD_USED_ITEM <> Kullanılmış eşyalar satışa konulamaz. <> Used items cannot be listed for sale.
+IKASHOP_SERVER_POPUP_MESSAGE_SEARCH_COOLDOWN_STILL_ACTIVED <> Aramalar arasında 5 saniye bekle. <> Wait 5 seconds between searches.
+IKASHOP_SERVER_POPUP_MESSAGE_SAFEBOX_CANNOT_GET_ITEM <> Bu eşyayı almak için envanterinde yeterli yer yok. <> There is not enough room in your inventory for this item.
+IKASHOP_SERVER_POPUP_MESSAGE_PLEASE_SLOW_DOWN <> Kısa sürede çok fazla işlem yaptın. Biraz sonra tekrar dene. <> Too many actions in a short time. Try again shortly.
+IKASHOP_SERVER_POPUP_MESSAGE_PENDING_PRIVATE_OFFER_LIMIT <> Bekleyen teklif sayısı sınırına ulaştın. <> You have reached the limit for pending offers.
+IKASHOP_SERVER_POPUP_MESSAGE_PENDING_PRIVATE_OFFER_ALREADY_EXIST <> Bu eşya için zaten bekleyen bir teklifin var. <> You already have a pending offer for this item.
+IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_RAISE_OVER_YOURSELF <> En yüksek teklif zaten senin. <> You already have the highest bid.
+[locale_interface.txt]
+ATTACH_METIN_INFO <> Zihin Taşı'nı bu eşyaya takmak istiyor musun? <> Attach the Spirit Stone to this item?
+ATTACH_METIN_TITLE <> Zihin Taşı Tak <> Attach Spirit Stone

@@ -1,0 +1,95 @@
+[locale_game.txt]
+EXCHANGE_TITLE <> %s ile Ticaret <> Trade with %s
+EXCHANGE_TITLE_LEVEL <> %s ile Ticaret (%d) <> Trade with %s (%d)
+SKILL_SHOOTING_DRAGON <> Ejderha Darbesi <> Shooting Dragon
+SKILL_DRAGON_ROAR_DESC <> Alan saldırısı yapar. Ejderha Öfkesi'ni etkinleştirir. <> Deals area damage and activates Dragon's Rage.
+SKILL_DRAGON_HELP <> Ejderha Yardımı <> Dragon's Aid
+SKILL_FAST_ATTACK <> Hızlı Saldırı <> Fast Attack
+SKILL_STRONG_BODY <> Güçlü Beden <> Strong Body
+AFFECT_HEAVEN_PROTECTION <> Göksel Kalkan <> Celestial Shield
+AFFECT_DEBUFF_HEAVEN_PROTECTION <> Göksel Kalkan bu hedefe uygulanamaz. <> Celestial Shield cannot be applied to this target.
+MYSHOP_BUY <> Pazarından |cffd9ca75%d adet %s|r, |cffd9ca75%s|r karşılığında satıldı. <> Sold |cffd9ca75%d x %s|r from your shop for |cffd9ca75%s|r.
+REFINE_BONUS_ITEM_WEAPON <> Silahlar <> Weapons
+TOOLTIP_ARROW_MAX_RADIUS <> %.1f m ve üzerindeki mesafede atışın etkisi azalır. <> Shots are less effective at distances of %.1f m or more.
+TOOLTIP_AFFECT_TEMPLE <> Tapınak Laneti;Zihnin bulanır;Savaş yeteneklerin önemli ölçüde zayıflar. <> Temple Curse;Your mind is clouded;Your combat abilities are greatly reduced.
+TOOLTIP_AFFECT_MONKEY_CURSE_EASY <> Maymun Laneti'ne karşı korur;Kolay Maymun Zindanı'nda geçerlidir. <> Protects against the Monkey Curse;Applies in the Easy Monkey Dungeon.
+TOOLTIP_POTION_DEF_GRADE <> Savunma İksiri <> Defense Potion
+TOOLTIP_POTION_HP_REGEN <> Yaşam Yenileme İksiri <> Life Regeneration Potion
+SKILL_SHAMAN_HEAVEN_PROTECTION <> Göksel Kalkan <> Celestial Shield
+SKILL_SHAMAN_HEAVEN_PROTECTION_DESC <> Şifa becerisiyle etkinleşir. Canavarlardan alınan hasarın bir kısmını emer. <> Activates when you cast Cure. Absorbs a portion of damage dealt by monsters.
+SKILL_SHAMAN_FIRE_RAGE_DESC <> Ejderha Kükremesi ile etkinleşir. Fiziksel saldırı gücünü artırır. <> Activates when you use Dragon's Roar. Increases physical attack power.
+PLAYER_STATS_REFINE_FAIL_SMITH <> Demircide yok olan eşyalar <> Items destroyed at the Blacksmith
+MYSHOP_REOPEN_INPUT_PLACEHOLDER <> Pazar adı <> Shop name
+REPUTATION_RANK2 <> Saygıdeğer <> Respected
+POTION_RECHARGE_FIRST_AUTOPOTION <> Önce doldurmak istediğin otomatik iksiri ekle. <> Add the auto potion you want to refill first.
+FISHING_POOL_BONUS <> Balık havuzu bonusu +%d <> Fishing Pool Bonus +%d
+[locale_interface.txt]
+CRAFT_QUANTITY <> Miktar <> Quantity
+[mob_names.txt]
+20388.1 <> Ejderha Kapısı <> Dragon Gate
+33009.1 <> Ruh Kristali Simyacısı <> Soul Crystal Alchemist
+7071.1 <> Kaplan Hizmetkârı <> Tiger Servant
+7076.1 <> Kaplan Hizmetkârı <> Tiger Servant
+7081.1 <> Kaplan Hizmetkârı <> Tiger Servant
+7074.1 <> Alev Yaratığı <> Flame Creature
+7079.1 <> Alev Yaratığı <> Flame Creature
+7084.1 <> Alev Yaratığı <> Flame Creature
+[itemdesc.txt]
+25043.1 <> Demircinin El Kitabı <> Blacksmith's Handbook
+25043.2 <> Yükseltme başarı şansını %15 artırır. Başarısızlıkta eşya yok olmaz, yükseltme kademesi bir azalır. <> Increases the upgrade success chance by 15%. If the upgrade fails, the item survives and loses one upgrade level.
+25051.1 <> Zanaat Güvencesi (Zırh) <> Craftsman's Guarantee (Armor)
+25051.2 <> Bir zırhı yükseltmek için kullanılır. <> Use to upgrade a piece of armor.
+25054.1 <> Zanaat Güvencesi (Silah) <> Craftsman's Guarantee (Weapon)
+25054.2 <> Silah yükseltmek için kullanılır. 30. seviye silahlarda kullanılamaz. Başarısızlıkta silah yok olabilir. <> Use to upgrade a weapon. Cannot be used on level 30 weapons. A failed upgrade may destroy the weapon.
+30356.1 <> Yiğit Ruh <> Valiant Soul
+30356.2 <> Güçle donatılmış bir savaşçının ruhu. <> The soul of a warrior endowed with power.
+30367.1 <> Ejderha Pulları <> Dragon Scales
+30367.2 <> Ateş muhafızını koruyan, delinmesi zor pullar. <> The fire guard is protected by these tough scales.
+30378.1 <> Üretim Malzemeleri <> Crafting Materials
+30378.2 <> Özel eşyaları üretmek ve yükseltmek için gereken hammaddeler. <> Raw materials used to craft and upgrade special items.
+31010.2 <> Karanlığın Köleleri'nin Kızılhırsız Çetesi'ne gönderdiği mektubun bir parçası. <> A fragment of a letter from the Servants of Darkness to the Red Thief Gang.
+41507.1 <> Mavi Paskalya Elbisesi <> Blue Easter Dress
+41507.2 <> Paskalya desenleriyle süslenmiş mavi bir elbise. <> A blue dress decorated with Easter patterns.
+45037.1 <> Olimpik Boksör Saçı (Kadın) <> Olympic Boxer Hair (Female)
+45037.2 <> Kadın boksörler için renkli saç bantlı, sportif bir model. <> A sporty hairstyle with a colorful headband for female boxers.
+45053.2 <> Üç Silahşörler tarzında kısa, bakımlı sarı saç. <> Short, neatly styled blond hair inspired by the Three Musketeers.
+45065.2 <> Üç Silahşörler tarzında kısa, sarı saç. En az bir rastgele efsun verir ve ticarete açıktır. <> Short blond hair inspired by the Three Musketeers. Grants at least one random bonus and can be traded.
+50421.1 <> Kılıç Çemberi Kılavuzu <> Sword Circle Manual
+50421.2 <> Kılıç Çemberi becerisini geliştirmek için okunur. Okunduktan sonra kaybolur. <> Read to improve Sword Circle. The manual disappears after use.
+50937.1 <> Ejderha Pulu İksiri Tarifi <> Dragon Scale Potion Recipe
+50937.2 <> Ejderha Pulu İksiri'nin tarifini öğrenmek için kullanılır. <> Use to learn the Dragon Scale Potion recipe.
+51780.1 <> Hasar Bağışıklığı İksiri <> Invulnerability Potion
+51780.2 <> Yaşam, Büyü ve Ejderha Kutsamalarıyla aynı bekleme süresini paylaşır. <> Shares a cooldown with the Blessings of Life, Magic, and the Dragon.
+51781.1 <> Bağışıklık İksiri <> Immunity Potion
+51781.2 <> Yaşam, Büyü ve Ejderha Kutsamalarıyla aynı bekleme süresini paylaşır. <> Shares a cooldown with the Blessings of Life, Magic, and the Dragon.
+51783.1 <> Kararlılık İksiri <> Determination Potion
+51783.2 <> Başarısız bir denemeden sonra sonraki beceri kitabını okumana izin verir. <> Allows you to read the next skill book after a failed attempt.
+52007.1 <> Vahşi Yaban Domuzu Mührü <> Wild Boar Seal
+52007.2 <> Vahşi Yaban Domuzu'nu çağırır. Bineğin üzerindeyken %3 ek EXP kazanırsın. <> Summons a Wild Boar and grants 3% bonus EXP while mounted.
+70027.2 <> Demircinin, silahları nasıl yükselteceğini anlattığı not. <> A note from the Blacksmith explaining how to upgrade weapons.
+70065.1 <> Efsun Aktarımı <> Bonus Transfer
+70065.2 <> Efsunları bir kostümden diğerine aktarır. Aktarımda kostümlerden biri yok olur. <> Transfers bonuses between two costumes. One costume is destroyed in the process.
+71095.2 <> Örümcek Zindanı'ndaki geçit için muhafıza göster. <> Show it to the guard at the Spider Dungeon passage.
+71101.1 <> Soğutma İksiri <> Potion of Haste
+71101.2 <> Beceri bekleme sürelerini 30 dakika boyunca %20 azaltır. <> Reduces skill cooldowns by 20% for 30 minutes.
+71130.2 <> Örümcek Zindanı'ndaki geçit için muhafıza göster. Ticarete açıktır. <> Show it to the guard at the Spider Dungeon passage. Tradeable.
+76003.1 <> Soğutma İksiri <> Potion of Haste
+76003.2 <> Beceri bekleme sürelerini 30 dakika boyunca %20 azaltır. Ticarete kapalıdır. <> Reduces skill cooldowns by 20% for 30 minutes. Untradeable.
+76019.2 <> Örümcek Zindanı veya Kızıl Ejderha Kalesi geçidinde muhafıza göster. Ticarete kapalıdır. <> Show it to the guard at the Spider Dungeon or Red Dragon Fortress passage. Untradeable.
+80018.1 <> Ejderha Parası Kuponu (250 EP) <> Dragon Coin Voucher (250 DC)
+80018.2 <> Kullanıldığında 250 Ejderha Parası verir. Ticarete açıktır. <> Redeem for 250 Dragon Coins. Tradeable.
+90991.1 <> Beta: M1 Destek Büyüsü <> Beta: M1 Support Spell
+90991.2 <> 90 Zekâ ile M1 seviyesinde Ejderha Gücü desteği verir. Süre 10 dakika. <> Grants M1 Dragon Force support with 90 Intelligence for 10 minutes.
+90992.1 <> Beta: G1 Destek Büyüsü <> Beta: G1 Support Spell
+90992.2 <> 90 Zekâ ile G1 seviyesinde Ejderha Gücü desteği verir. Süre 10 dakika. <> Grants G1 Dragon Force support with 90 Intelligence for 10 minutes.
+90993.1 <> Beta: P Destek Büyüsü <> Beta: Perfect Support Spell
+90993.2 <> 90 Zekâ ile P seviyesinde Ejderha Gücü desteği verir. Süre 10 dakika. <> Grants Perfect Dragon Force support with 90 Intelligence for 10 minutes.
+74509-74511.2 <> Uzun örgülü, gösterişli bir saç modeli. <> An ornate hairstyle with a long braid.
+74544.2 <> Uzun saçlı, klasik bir kadın saç modeli. <> A classic long hairstyle for women.
+74759-74762.2 <> Kadınlar için uzun, katlı bir saç modeli. <> A long, layered hairstyle for women.
+71180-71189.1 <> Paskalya Yüzüğü <> Easter Ring
+71180.2 <> Paskalya büyüsüyle güç kazandırır. Demircide yükseltme başarısız olursa yüzük yok olmaz. Süre 7 gün. <> Grants power through Easter magic. The ring survives failed upgrades at the Blacksmith. Lasts 7 days.
+71181-71189.2 <> Paskalya büyüsüyle güç kazandırır. Demircide yükseltme başarısız olursa yüzük yok olmaz. <> Grants power through Easter magic. The ring survives failed upgrades at the Blacksmith.
+71190-71199.1 <> Yaz Yüzüğü <> Summer Ring
+71190.2 <> Yaz büyüsüyle güç kazandırır. Demircide yükseltme başarısız olursa yüzük yok olmaz. Süre 7 gün, azami 60 gün. <> Grants power through summer magic. The ring survives failed upgrades at the Blacksmith. Lasts 7 days, up to a maximum of 60 days.
+71191-71199.2 <> Yaz büyüsüyle güç kazandırır. Demircide yükseltme başarısız olursa yüzük yok olmaz. Azami süre 60 gün. <> Grants power through summer magic. The ring survives failed upgrades at the Blacksmith. Maximum duration is 60 days.

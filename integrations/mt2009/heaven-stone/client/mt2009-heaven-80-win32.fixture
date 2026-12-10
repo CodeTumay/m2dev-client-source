@@ -1,0 +1,76 @@
+_heaven_80_update = GameWindow.OnUpdate
+def _heaven_80_probe(self):
+    _heaven_80_update(self)
+    if not self.interface or not player.GetMainCharacterIndex() or getattr(self, '_heaven_80_done', False):
+        return
+    try:
+        import item
+        import pack
+        import localeInfo
+        now = app.GetTime()
+        phase = getattr(self, '_heaven_phase', None)
+        if phase is None:
+            if player.GetItemIndex(30) != 71056:
+                return
+            assert app.GetLocalePath().rstrip('/').endswith(QA_LANGUAGE)
+            assert item.IsRefineScroll(71056)
+            item.SelectItem(71056)
+            icon = item.GetIconImageFileName().replace('\\','/').lower()
+            assert icon.rsplit('/',1)[-1] == '71056.tga', icon
+            assert pack.Exist(icon), icon
+            expected = '%80' if QA_LANGUAGE == 'tr' else '80%'
+            assert expected in item.GetItemDescription()
+            assert player.GetItemCount(30) == 30
+            self._heaven_slot = 31
+            self._heaven_success = 0
+            self._heaven_failure = 0
+            self._heaven_left = 30
+            self._heaven_phase = 'send'
+            self._heaven_when = now + 8.0
+            self._heaven_deadline = now + 110
+            return
+        if now < self._heaven_when:
+            return
+        assert now <= self._heaven_deadline, ('timeout', phase, self._heaven_left)
+        slot = self._heaven_slot
+        dialog = self.interface.dlgRefineNew
+        if phase == 'send':
+            assert self._heaven_left > 0 and slot < 61
+            assert player.GetItemIndex(slot) == 28430
+            assert player.CanRefine(71056, slot) == player.REFINE_OK
+            self.interface.wndInventory.RefineItem(30, slot)
+            self._heaven_phase = 'dialog'
+        elif phase == 'dialog':
+            if not dialog.IsShow() or dialog.vnum != 28530:
+                return
+            assert dialog.percentage == 80 and dialog.cost == 0
+            assert dialog.probText.IsShow()
+            assert dialog.probText.GetText() == localeInfo.REFINE_SUCCESS_PROBALITY % 80
+            dialog.OpenQuestionDialog()
+            self._heaven_phase = 'result'
+            self._heaven_when = now + 0.8
+        else:
+            if player.GetItemCount(30) != self._heaven_left - 1:
+                return
+            self._heaven_left -= 1
+            code = player.GetItemIndex(slot)
+            assert code in (28430,28530), code
+            if code == 28530:
+                self._heaven_success += 1
+                self._heaven_slot += 1
+            else:
+                self._heaven_failure += 1
+            if self._heaven_success and self._heaven_failure:
+                self._heaven_80_done = True
+                with open('ikarus-native-proof.txt', 'w') as proof:
+                    proof.write('live Heaven 80: %s, original 71056 icon, visible 80%%, success %d, failure %d with +4 preserved, one consumed per attempt' %
+                                (QA_LANGUAGE, self._heaven_success, self._heaven_failure))
+                return
+            self._heaven_phase = 'send'
+            self._heaven_when = now + 1.2
+    except Exception as error:
+        self._heaven_80_done = True
+        import traceback
+        with open('ikarus-native-proof.txt', 'w') as proof:
+            proof.write('FAIL: '+repr(error)+' '+traceback.format_exc())
+GameWindow.OnUpdate = _heaven_80_probe

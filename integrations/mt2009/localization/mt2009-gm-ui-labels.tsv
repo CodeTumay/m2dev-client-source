@@ -1,0 +1,32 @@
+GM_PLAYER_PANEL	GM: Player panel	GM: Oyuncu paneli
+GM_PLAYER_NAME	Character: %s (ID: %d)	Karakter: %s (No: %d)
+GM_ACCOUNT_NAME	Account: %s (ID: %d)	Hesap: %s (No: %d)
+GM_VIEW_PLAYER	Equipment	Ekipman
+GM_CAPTCHA	CAPTCHA	CAPTCHA
+GM_BAN	Ban	Yasakla
+GM_KICK	Kick	Çıkar
+GM_BAN_TITLE	Ban %s (ID: %d)	%s yasaklama (No: %d)
+GM_BAN_WINDOW	Account ban	Hesap yasağı
+GM_BAN_PERMANENT	Permanent	Kalıcı
+GM_BAN_INSTANT	Apply now	Hemen uygula
+GM_BAN_DAYS	Days	Gün
+GM_BAN_REASON	Reason	Neden
+GM_BAN_REASON_HINT	Enter a reason	Açıklama gir
+GM_BAN_BAD_REASON	Enter a reason with at least 3 characters.	En az 3 karakterlik bir neden gir.
+GM_BAN_BAD_DAYS	Enter a duration between 1 and 364 days.	1 ile 364 gün arasında bir süre gir.
+GM_BAN_CONFIRM_NOW	Apply the ban to %s now?	%s için yasağı şimdi uygulamak istiyor musun?
+GM_BAN_CONFIRM_QUEUE	Queue the ban for %s?	%s için yasağı sıraya eklemek istiyor musun?
+GM_BAN_INSTANT_HINT	When off, the ban is queued.	Kapalıysa yasak sıraya eklenir.
+GM_KICK_CONFIRM	Disconnect %s from the game?	%s adlı oyuncuyu oyundan çıkarmak istiyor musun?
+GM_TARGET_CHANGED	Select the same character again to view equipment.	Ekipmanı görmek için aynı karakteri yeniden seç.
+GM_CAPTCHA_UNAVAILABLE	CAPTCHA is disabled on this server.	Bu sunucuda CAPTCHA devre dışı.
+GM_CAPTCHA_TITLE	GM: CAPTCHA check	GM: CAPTCHA doğrulaması
+GM_CAPTCHA_TIME	Time left: %d s	Kalan süre: %d sn
+GM_CAPTCHA_CODE	Code: |cffffa826%s|r	Kod: |cffffa826%s|r
+GM_CAPTCHA_COMPLETE	Code correct. Time elapsed: %d s.	Kod doğru. Geçen süre: %d sn.
+GM_CAPTCHA_NO_ATTEMPTS	No attempts left. (|cffffa826%s|r)	Deneme hakkı kalmadı. (|cffffa826%s|r)
+GM_CAPTCHA_WRONG_CODE	Incorrect code: |cffffa826%s|r	Yanlış kod: |cffffa826%s|r
+GM_CAPTCHA_EXPIRED	Time expired.	Süre doldu.
+GM_CAPTCHA_CHANGED	Code changed: |cffffa826%s|r	Kod değişti: |cffffa826%s|r
+GM_CAPTCHA_DISCONNECTED	The player disconnected.	Oyuncunun bağlantısı kesildi.
+GM_CAPTCHA_CHECK	Checking %s (ID: %d), code: %s	%s doğrulanıyor (No: %d), kod: %s

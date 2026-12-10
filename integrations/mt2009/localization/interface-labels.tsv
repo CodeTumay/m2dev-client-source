@@ -1,0 +1,430 @@
+CONFIG_TITLE	Settings	Ayarlar
+CONFIG_CUSTOM_RESOLUTION	Custom resolution	Özel çözünürlük
+CONFIG_FONT	Font	Yazı tipi
+CONFIG_FONT_BIG	Arial	Arial
+CONFIG_FONT_SMALL	Tahoma	Tahoma
+CONFIG_LANGUAGE	Language	Dil
+CONFIG_MULTISAMPLING	Anti-aliasing	Kenar yumuşatma
+CONFIG_MUTLISAMPLING_LEVEL0	Off	Kapalı
+CONFIG_MUTLISAMPLING_LEVEL1	2x	2x
+CONFIG_MUTLISAMPLING_LEVEL2	4x	4x
+CONFIG_MUTLISAMPLING_LEVEL3	8x	8x
+CONFIG_NEED_RESTART	Some changes require restarting the game. Continue?	Bazı değişiklikler oyunun yeniden başlatılmasını gerektiriyor. Devam edilsin mi?
+CONFIG_RENDER_DISTANCE	View distance	Görüş mesafesi
+CONFIG_RENDER_DISTANCE_LEVEL1	Very near	Çok yakın
+CONFIG_RENDER_DISTANCE_LEVEL2	Near	Yakın
+CONFIG_RENDER_DISTANCE_LEVEL3	Medium	Orta
+CONFIG_RENDER_DISTANCE_LEVEL4	Far	Uzak
+CONFIG_RENDER_DISTANCE_LEVEL5	Very far	Çok uzak
+CONFIG_RENDER_DISTANCE_LEVEL6	Ultra	Ultra
+CONFIG_RENDER_DISTANCE_LEVEL7	Maximum	En uzak
+CONFIG_RESOLUTION	Resolution	Çözünürlük
+CONFIG_SAVE	Save	Kaydet
+CONFIG_SCALE_MODE	Interface scaling	Arayüz ölçeği
+CONFIG_SCALE_MODE_NONE	Off	Kapalı
+CONFIG_SCALE_MODE_YES	On	Açık
+CONFIG_SHADOWS	Shadows	Gölgeler
+CONFIG_SHADOW_NONE	Off	Kapalı
+CONFIG_SHADOW_GROUND	Ground only	Yalnızca zemin
+CONFIG_SHADOW_GROUND_AND_SOLO	Ground and player	Zemin ve oyuncu
+CONFIG_SHADOW_GROUND_ALL	Ground and all characters	Zemin ve karakterler
+CONFIG_SHADOW_GROUND_ALL_HIGH	Low quality	Düşük kalite
+CONFIG_SHADOW_GROUND_ALL_MAX	Medium quality	Orta kalite
+CONFIG_SHADOW_GROUND_ALL_MAX_4K	High quality	Yüksek kalite
+CONFIG_SHADOW_GROUND_ALL_MAX_8K	Ultra quality	Ultra kalite
+CONFIG_SOUND	Sound	Ses
+CONFIG_TEXTURE	Textures	Dokular
+CONFIG_TEXTURE_0	Default	Varsayılan
+CONFIG_TEXTURE_1	Classic textures	Klasik dokular
+CONFIG_TEXTURE_2	Classic effects	Klasik efektler
+CONFIG_TEXTURE_3	Classic textures and effects	Klasik doku ve efektler
+CONFIG_WINDOW	Display mode	Ekran modu
+CONFIG_WINDOW_FULL	Fullscreen	Tam ekran
+CONFIG_WINDOW_FULL_WINDOWED	Borderless	Pencereli tam ekran
+CONFIG_WINDOW_WINDOWED	Windowed	Pencere
+CONFIG_FONT_OPTION1	Small	Küçük
+CONFIG_FONT_OPTION2	Medium	Orta
+CONFIG_FONT_OPTION3	Large	Büyük
+GAMEOPTION_TITLE	Game Options	Oyun Seçenekleri
+GAME_OPTIONS_FLOATING_TEXT	Damage numbers	Hasar sayıları
+GAME_OPTIONS_FLOATING_TEXT_0	Left	Sol
+GAME_OPTIONS_FLOATING_TEXT_1	Right	Sağ
+GAME_OPTIONS_FLOATING_TEXT_2	Hidden	Gizle
+GAME_OPTIONS_NIGHT_TITLE	Night mode	Gece modu
+GAME_OPTIONS_NIGHT_0	Off	Kapalı
+GAME_OPTIONS_NIGHT_1	On	Açık
+GAME_OPTIONS_NIGHT_2	Auto	Otomatik
+GAME_OPTIONS_NIGHT_INFO1	Enables night mode on supported maps.	Desteklenen haritalarda gece görünümünü açar.
+GAME_OPTIONS_NIGHT_INFO_AUTO1	Night mode is active from 22:00 to 06:00.	Gece modu 22.00 ile 06.00 arasında açıktır.
+GAME_OPTIONS_NIGHT_INFO_AUTO2	Uses your system clock.	Bilgisayarının saatini kullanır.
+GAME_OPTIONS_QUEST_TEXT_TITLE	Quest text speed	Görev metni hızı
+GAME_OPTIONS_QUEST_TEXT_DELAY_0	Default	Varsayılan
+GAME_OPTIONS_QUEST_TEXT_DELAY_1	Fast	Hızlı
+GAME_OPTIONS_QUEST_TEXT_DELAY_2	Instant	Anında
+OPTION_ALWAYS_SHOW_NAME	Character names	Karakter adları
+OPTION_ALWAYS_SHOW_NAME_OFF	Limited	Sınırlı
+OPTION_ALWAYS_SHOW_NAME_GROUP	Party	Grup
+OPTION_ALWAYS_SHOW_NAME_ON	Always	Her zaman
+OPTION_BLOCK	Block	Engelle
+OPTION_BLOCK_EXCHANGE	Trade	Ticaret
+OPTION_BLOCK_FRIEND	Friend	Arkadaş
+OPTION_BLOCK_GUILD	Guild	Lonca
+OPTION_BLOCK_PARTY	Party	Grup
+OPTION_BLOCK_PARTY_REQUEST	Request	İstek
+OPTION_BLOCK_WHISPER	Whisper	Fısıltı
+OPTION_CAMERA_DISTANCE	Camera	Kamera
+OPTION_CAMERA_DISTANCE_LONG	Far	Uzak
+OPTION_CAMERA_DISTANCE_SHORT	Near	Yakın
+OPTION_DELETE_MOBILE_BUTTON	Remove mobile number	Cep numarasını sil
+OPTION_EFFECT	Damage display	Hasar gösterimi
+OPTION_ENV_EFFECT	Environment effects	Çevre efektleri
+OPTION_ENV_EFFECT_OFF	Off	Kapalı
+OPTION_ENV_EFFECT_ON	On	Açık
+OPTION_FOG	Fog	Sis
+OPTION_FOG_DENSE	Dense	Yoğun
+OPTION_FOG_LIGHT	Light	Hafif
+OPTION_FOG_MIDDLE	Medium	Orta
+OPTION_FOG_MODE	Fog	Sis
+OPTION_FOG_MODE_OFF	Off	Kapalı
+OPTION_FOG_MODE_ON	On	Açık
+OPTION_INPUT_MOBILE_BUTTON	Enter mobile number	Cep numarası gir
+OPTION_MOBILE	Mobile phone	Cep telefonu
+OPTION_MOB_INFO	Monster information	Canavar bilgisi
+OPTION_MOB_INFO_AGGR	Aggressive	Saldırgan
+OPTION_MOB_INFO_LEVEL	Level	Seviye
+OPTION_MUSIC	Music	Müzik
+OPTION_MUSIC_CHANGE	Change	Değiştir
+OPTION_MUSIC_DEFAULT_THEMA	Default music	Varsayılan müzik
+OPTION_NAME_COLOR	Name colors	İsim renkleri
+OPTION_NAME_COLOR_EMPIRE	Empire	Bayrak
+OPTION_NAME_COLOR_NORMAL	Normal	Normal
+OPTION_NIGHT_MODE	Night mode	Gece modu
+OPTION_NIGHT_MODE_OFF	Off	Kapalı
+OPTION_NIGHT_MODE_ON	On	Açık
+OPTION_PVPMODE	PvP mode	PvP modu
+OPTION_PVPMODE_FREE	Free	Serbest
+OPTION_PVPMODE_FREE_TOOLTIP	You can attack all players.	Bütün oyunculara saldırabilirsin.
+OPTION_PVPMODE_GUILD	Guild	Lonca
+OPTION_PVPMODE_GUILD_TOOLTIP	You can attack players outside your guild.	Loncanın dışındaki oyunculara saldırabilirsin.
+OPTION_PVPMODE_PEACE	Peace	Barış
+OPTION_PVPMODE_PEACE_TOOLTIP	You cannot attack players from your own empire.	Kendi bayrağındaki oyunculara saldıramazsın.
+OPTION_PVPMODE_REVENGE	Hostile	Düşman
+OPTION_PVPMODE_REVENGE_TOOLTIP	You can attack players with a negative rank.	Derecesi negatif olan oyunculara saldırabilirsin.
+OPTION_SALESTEXT	Shop signs	Pazar tabelaları
+OPTION_SALESTEXT_RANGE	Shop sign range	Tabela mesafesi
+OPTION_SALESTEXT_VIEW_OFF	Hide	Gizle
+OPTION_SALESTEXT_VIEW_ON	Show	Göster
+OPTION_SHADOW	Shadow quality	Gölge kalitesi
+OPTION_SHOW_DAMAGE_TARGET	Target	Hedef
+OPTION_SNOW_MODE	Snowfall	Kar yağışı
+OPTION_SNOW_MODE_OFF	Off	Kapalı
+OPTION_SNOW_MODE_ON	On	Açık
+OPTION_SNOW_TEXTURE_MODE	Snow textures	Kar dokuları
+OPTION_SNOW_TEXTURE_MODE_OFF	Off	Kapalı
+OPTION_SNOW_TEXTURE_MODE_ON	On	Açık
+OPTION_SOUND	Sound effects	Ses efektleri
+OPTION_TARGET_BOARD	Target information	Hedef bilgisi
+OPTION_TARGET_BOARD_NO_VIEW	Hide	Gizle
+OPTION_TARGET_BOARD_VIEW	Show	Göster
+OPTION_TILING	Terrain rendering	Arazi işleme
+OPTION_TILING_APPLY	Apply	Uygula
+OPTION_TILING_CPU	CPU	CPU
+OPTION_TILING_GPU	GPU	GPU
+OPTION_TITLE	Options	Seçenekler
+OPTION_VIEW_CHAT	Chat	Sohbet
+OPTION_VIEW_CHAT_OFF	Hide	Gizle
+OPTION_VIEW_CHAT_ON	Show	Göster
+OPTION_VIEW_DISTANCE	View distance	Görüş mesafesi
+OPTION_VIEW_SHOP	Shops	Pazarlar
+OPTION_VIEW_SHOP_FOUND	Search	Ara
+OPTION_VIEW_SHOP_ON	Show	Göster
+SYSTEMOPTION_TITLE	System Options	Sistem Seçenekleri
+SYSTEM_OPTION	System Options	Sistem Seçenekleri
+SYSTEM_CHANGE	Change character	Karakter değiştir
+SYSTEM_ESCAPE	Unstuck	Sıkıştığın yerden çık
+SYSTEM_EXIT	Exit game	Oyundan çık
+SYSTEM_HELP	Help	Yardım
+SYSTEM_LOGOUT	Log out	Oturumu kapat
+SYSTEM_MALL	Item Shop	Nesne Market
+SYSTEM_MOVE_CHANNEL	Change channel	Kanal değiştir
+SYSTEM_OPTION_CPU_TILING_1	CPU rendering may improve performance on some computers.	CPU işleme bazı bilgisayarlarda performansı iyileştirebilir.
+SYSTEM_OPTION_CPU_TILING_2	If you experience graphics problems, open System Options.	Görüntü sorunları yaşarsan Sistem Seçenekleri'ni aç.
+SYSTEM_OPTION_CPU_TILING_3	Select GPU rendering to try the other mode.	Diğer modu denemek için GPU işleme seçeneğini seç.
+SYSTEM_OPTION_GPU_TILING_1	GPU rendering performance depends on your graphics card.	GPU işleme performansı ekran kartına bağlıdır.
+SYSTEM_OPTION_GPU_TILING_2	If you experience graphics problems, open System Options.	Görüntü sorunları yaşarsan Sistem Seçenekleri'ni aç.
+SYSTEM_OPTION_GPU_TILING_3	Select CPU rendering to try the other mode.	Diğer modu denemek için CPU işleme seçeneğini seç.
+SYSTEM_OPTION_TILING_EXIT	Restart the game to change the terrain rendering mode.	Arazi işleme modunu değiştirmek için oyunu yeniden başlat.
+GAME_PICK_MONEY	You received %s.	%s kazandın.
+PICK_MONEY_TITLE	Amount	Miktar
+SUBSCRIPTION_BENEFIT_PICKUP	Automatically collects Yang.	Yangı otomatik toplar.
+TOOLTIP_FAST_PICKUP	Collect items from the ground 500% faster.	Yerdeki eşyaları %500 daha hızlı topla.
+PLAYER_STATS_DUNGEON	Dungeons completed	Tamamlanan zindanlar
+PLAYER_STATS_QUESTBOOK	Quest books completed	Tamamlanan görev kitapları
+SAVE_ACCOUNT_LOAD_SHORTCUT_TOOLTIP	Quick login (|cfff0b324F%d|r)	Hızlı giriş (|cfff0b324F%d|r)
+CREDENTIALS_FILL	Enter your account name and password before saving.	Kaydetmeden önce hesap adını ve şifreni gir.
+CREDENTIALS_LOAD	Log in	Giriş yap
+LOGIN_SELECT_OK	OK	Tamam
+ITEM_ROD_BAIT	Bait: %s	Yem: %s
+PARTY_BONUS_EXP	Bonus EXP: %d%%	Ek EXP: %d%%
+PARTY_BONUS_TANKER	Max. HP: +%d	Maks. HP: +%d
+PRIVATE_SHOP_INPUT_EDIT_PRICE_DIALOG_TITLE	Edit price	Fiyatı değiştir
+PRIVATE_SHOP_INPUT_EDIT_ALL_PRICE_DIALOG_TITLE	Edit all prices	Tüm fiyatları değiştir
+SKILL_DRAGON_ROAR	Dragon's Roar	Ejderha Kükremesi
+SKILL_SUMMON_LIGHTNING	Summon Lightning	Şimşek Çağırma
+SKILL_LIGHTNING_CLAW	Lightning Claw	Şimşek Pençesi
+SKILL_DRAGON_SWIRL	Dragon Swirl	Ejderha Girdabı
+SKILL_AMBUSH	Ambush	Suikast
+SKILL_ARROW_SHOWER	Arrow Shower	Ok Yağmuru
+AFFECT_FIRE_RAGE	Dragon's Rage	Ejderha Öfkesi
+SKILL_SHAMAN_FIRE_RAGE	Dragon's Rage	Ejderha Öfkesi
+SKILL_BERSERK	Berserk	Öfke
+SKILL_THREEWAY_CUT	Three-Way Cut	Üç Yönlü Kesme
+SKILL_GRADE_NAME_GRAND_MASTER	%s Grand Master	%s Büyük Usta
+SKILL_GRADE_NAME_MASTER	%s Master	%s Usta
+SKILL_GRADE_NAME_PERFECT_MASTER	%s Perfect Master	%s Mükemmel Usta
+SKILL_ROOT	Root	Kökleme
+TOOLTIP_APPLY_HIT_HP_RECOVERY	HP recovery on hit +%d%%	Vuruşta HP yenileme +%d%%
+TOOLTIP_MAGIC_BONUS_SP	Bonus EP: %d	Ek EP: %d
+TOOLTIP_MALL_SHOP_PREMIUM	Premium Shop	Premium Market
+TOOLTIP_MEMORIZED_POSITION_ERROR	Invalid saved location (%d, %d)	Kayıtlı konum geçersiz (%d, %d)
+TOOLTIP_PARTY_TITLE_MEMBER_BONUS_EXP	[Bonus EXP]	[Ek EXP]
+TOOLTIP_POTION_GROUP_OFFENSIVE	Offensive (max. 3)	Saldırı (en çok 3)
+TOOLTIP_POTION_GROUP_DEFENSIVE	Defensive (max. 2)	Savunma (en çok 2)
+TOOLTIP_POTION_COOLDOWN	Reuse in %s	Tekrar kullanım: %s
+DURATION4	Long	Uzun
+TOOLTIP_POLYMORPH	Polymorph	Dönüşüm
+ITEMSHOP_CATEGORY_BOOSTERS	Boosters	Güçlendiriciler
+ITEMSHOP_CHECK	Check	Kontrol et
+SUBSCRIPTION_BENEFIT_EXP	50% more EXP	%50 daha fazla EXP
+REFINE_BONUS_ITEM_ARMOR	Armor, shield, helmet	Zırh, kalkan, kask
+HERB_CRAFT_CATEGORY_BOOST	Boosters	Güçlendiriciler
+HERB_CRAFT_CATEGORY_OFFENSIVE	Offensive	Saldırı
+HERB_CRAFT_CATEGORY_DEFENSIVE	Defensive	Savunma
+TOOLTIP_POTION_RESIST_MAGIC	Magic Defense Mixture	Büyü Savunması Karışımı
+TOOLTIP_POTION_MAX_HP	Vitality Mixture	Can Karışımı
+TOOLTIP_POTION_CAST_SPEED	Casting Speed Mixture	Büyü Hızı Karışımı
+TOOLTIP_POTION_SKILL_DURATION	Skill Duration Mixture	Beceri Süresi Karışımı
+TOOLTIP_POTION_RESIST_HUMAN	Human Resistance Mixture	İnsanlara Karşı Dayanıklılık Karışımı
+TOOLTIP_POTION_NORMAL_HIT_DEFEND	Normal Hit Defense Mixture	Normal Vuruş Savunması Karışımı
+TOOLTIP_POTION_LEARN	Learning Mixture	Öğrenme Karışımı
+PLAYER_STATS_BOSS	Bosses defeated	Yenilen boss sayısı
+PLAYER_STATS_MINIBOSS	Minibosses defeated	Yenilen mini boss sayısı
+MINIMAP_STRECH	Zoom in	Yakınlaştır
+MINIMAP_SHRINK	Zoom out	Uzaklaştır
+CHEQUE_SYSTEM_UNIT_CHEQUE	Won	Won
+CHEQUE_SYSTEM_CHEQUE	%s Won	%s Won
+ATTRIBUTE_LIST_OFFENSIVE	Offense	Saldırı
+ATTRIBUTE_LIST_OFFENSIVE_MONSTER	Offense against monsters	Canavarlara karşı saldırı
+ATTRIBUTE_LIST_DEFENSIVE	Defense	Savunma
+ATTRIBUTE_LIST_DEFENSIVE_MONSTER	Defense against monsters	Canavarlara karşı savunma
+REPUTATION_RANK0	Neutral	Tarafsız
+WHISPER_BAN	Block	Engelle
+WHISPER_UNBAN	Unblock	Engeli kaldır
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_DAGGER	Dagger Ninja	Bıçakçı Ninja
+SHOP_SEARCH_SUBCATEGORY_SKILL_ASSASSIN_ARCHER	Archery Ninja	Okçu Ninja
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_WP	Weapon Sura	Büyülü Silah Sura
+SHOP_SEARCH_SUBCATEGORY_SKILL_SURA_BM	Black Magic Sura	Kara Büyü Sura
+SHOP_SEARCH_CATEGORY_SKILL_SHAMAN_DRAGON	Dragon Shaman	Ejderha Gücü Şamanı
+SHOP_SEARCH_CATEGORY_SOUL_STONE	Soul Stones	Ruh Taşları
+SHOP_SEARCH_CATEGORY_REFINE_ORC	Orc Valley	Ork Vadisi
+SHOP_SEARCH_CATEGORY_REFINE_DESERT2	Desert II	Çöl II
+SHOP_SEARCH_CATEGORY_REFINE_PEARL	Pearls	İnciler
+SHOP_SEARCH_CATEGORY_HERBALISM	Herbalism	Bitki Bilimi
+SHOP_SEARCH_SUB_CATEGORY_POTION_OFFENSIVE3	Offensive elixirs	Saldırı iksirleri
+SHOP_SEARCH_SUB_CATEGORY_POTION_DEFENSIVE3	Defensive elixirs	Savunma iksirleri
+SHOP_SEARCH_SUB_CATEGORY_POTION_POWER3	Boosting elixirs	Güçlendirme iksirleri
+SHOP_SEARCH_SUB_CATEGORY_AUTOPOTION	Auto potions	Otomatik iksirler
+SHOP_SEARCH_SUB_CATEGORY_MINING_ORE	Ores	Cevherler
+SHOP_SEARCH_SUB_CATEGORY_MINING_SMELT	Refined ores	İşlenmiş cevherler
+SHOP_SEARCH_SUB_CATEGORY_ARMOR1	Armor	Zırhlar
+SHOP_SEARCH_SUB_CATEGORY_ARMOR2	Shields	Kalkanlar
+SHOP_SEARCH_SUB_CATEGORY_ARMOR3	Helmets	Kasklar
+SHOP_SEARCH_SUB_CATEGORY_WEAPON3	Two-handed weapons	Çift el silahları
+SHOP_SEARCH_SUB_CATEGORY_WEAPON4	Bows	Yaylar
+SHOP_SEARCH_SUB_CATEGORY_WEAPON5	Bells	Çanlar
+ITEMSHOP_USE_VOUCHER	Use	Kullan
+REPORT_PLAYER_REASON_BOT	Bot	Bot
+REPORT_PLAYER_REASON_FISHBOT	Fishing bot	Balık botu
+REPORT_PLAYER_TITLE	Report player	Oyuncuyu bildir
+GUILD_INFO_WITHDRAW_GOLD	Withdraw	Para çek
+GUILD_MINENAL	Mineral	Maden
+TASKBAR_INVENTORY	Inventory [I]	Envanter [I]
+SHOP_CREATE	Create shop	Pazar kur
+SHOP_CHANGE_NAME	Rename	Adını değiştir
+SHOP_OPEN	Open shop	Pazarı aç
+SHOP_MANAGE	Manage shop	Pazarı yönet
+SHOP_EDIT_SHOP_WINDOW	Edit shop	Pazarı düzenle
+SHOP_INFORMATION	Shop information	Pazar bilgileri
+SHOP_MANAGE_TOOLTIP_EDIT_SHOP	Edit shop	Pazarı düzenle
+CRAFT	Craft	Üret
+SHOP_SEARCH_CLEAR	Clear	Temizle
+IKASHOP_BUSINESS_CANCEL_SHOP_BUTTON_TEXT	Close shop	Pazarı kapat
+IKASHOP_AUCTION_BOARD_TITLE	Auction	Açık artırma
+IKASHOP_ACUTION_CREATE_CREATE_BUTTON	Create	Oluştur
+IKASHOP_SEARCH_SHOP_AUCTION_LIST_BUTTON_TEXT	Auctions	Açık artırmalar
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_HEADER	Subtype	Alt tür
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_JEWEL	Jewelry	Takı
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_MOUNT	Mount	Binek
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_ALCHEMY	Alchemy	Simya
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_BOOK	Book	Kitap
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_STONE	Stone	Taş
+IKASHOP_SEARCH_SHOP_ITEM_TYPE_MINERALS	Mineral	Maden
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_DAGGER	Dagger	Hançer
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_FAN	Fan	Yelpaze
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_CLAW	Claw	Pençe
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_HELM	Helmet	Kask
+IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_SASH	Sash	Kuşak
+IKASHOP_SEARCH_SHOP_ITEM_LEVEL_MIN_HEADER	Min. level:	En düşük sv.:
+IKASHOP_SEARCH_SHOP_ITEM_LEVEL_MAX_HEADER	Max. level:	En yüksek sv.:
+IKASHOP_SEARCH_SHOP_SASH_ABSORB_HEADER	Sash absorption:	Kuşak emişi:
+IKASHOP_SEARCH_SHOP_ALCHEMY_GRADE_HEADER	Alchemy grade:	Simya derecesi:
+IKASHOP_SEARCH_SHOP_DRAGON_SOUL_GRADE_BRILLIANT	Brilliant	Parlak
+IKASHOP_SEARCH_SHOP_OPEN_SHOP_BUTTON_TEXT	Open shop	Pazarı aç
+IKASHOP_SEARCH_SHOP_ITEM_NAME_AUCTION	(Auction)	(Açık artırma)
+IKASHOP_SHOP_NAME_FORMAT	{}'s shop	{} adlı oyuncunun pazarı
+IKASHOP_AUCTION_LIST_BOARD_TITLE	Auctions	Açık artırmalar
+IKASHOP_OFFER_LIST_DENY_OFFER_BUTTON_TEXT	Decline	Reddet
+IKASHOP_PRO_SHOP_RANGE_VIEW_HEADER	Shop visibility	Pazar görünümü
+IKASHOP_ULTIMATE_SORT_BY_PRICE_CHECKBOX	Sort by price	Fiyata göre sırala
+TOOLTIP_DELETE_AFFECT	|Eshortcut/mright|e Remove effect	|Eshortcut/mright|e Etkiyi kaldır
+TOOLTIP_FAST_STAT_ADD	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Add stat points quickly	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Hızlı stat puanı ekle
+QUICK_ADD_TO_MYSHOP	|Eshortcut/mright|e Add to shop	|Eshortcut/mright|e Pazara ekle
+QUICK_REMOVE_FROM_MYSHOP	|Eshortcut/mleft|e Remove from shop	|Eshortcut/mleft|e Pazardan kaldır
+QUICK_EDIT_MYSHOP	|Eshortcut/mright|e Edit price	|Eshortcut/mright|e Fiyatı değiştir
+QUICK_EDIT_MYSHOP_SIMILAR	|Eshortcut/ctrl|e + |Eshortcut/mright|e Change prices of matching items	|Eshortcut/ctrl|e + |Eshortcut/mright|e Aynı eşyaların fiyatını değiştir
+QUICK_BUY_SHOP	|Eshortcut/mleft|e or |Eshortcut/mright|e Buy item	|Eshortcut/mleft|e veya |Eshortcut/mright|e Eşyayı satın al
+QUICK_BUY_ALL_SIMILAR	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Buy all matching items	|Eshortcut/ctrl|e + |Eshortcut/mleft|e Aynı eşyaların tümünü satın al
+TOOLTIP_SPRINT	|Eshortcut/shift|e Sprint	|Eshortcut/shift|e Hızlı koş
+FIRST_SHOUT_TIP	Shout is visible to players in your kingdom.[ENTER]Use |cffffd000@|r followed by your message for the global trade chat.[ENTER] [ENTER]Trade chat is for trade offers only.[ENTER]Other messages may result in a temporary chat restriction.	Bağırma mesajlarını kendi krallığındaki oyuncular görür.[ENTER]Genel ticaret sohbeti için mesajının başına |cffffd000@|r yaz.[ENTER] [ENTER]Ticaret sohbeti yalnızca ticaret teklifleri içindir.[ENTER]Diğer mesajlar geçici sohbet kısıtlamasına yol açabilir.
+PLAYER_STATS_EMPIRE	Players defeated from other kingdoms	Yenilen rakip krallık oyuncuları
+SHOP_CREATE_SELECT_OFFLINE	Offline shop: %d %s	Çevrimdışı pazar: %d %s
+SHOP_CREATE_SELECT_OFFLINE_DAYS	%d days (%s)	%d gün (%s)
+SHOP_CREATE_SELECT_NORMAL	Standard shop (%s)	Normal pazar (%s)
+SAVE_ACCOUNT_CONNECT2	|cffff0000F{}|r Connect as {}	|cffff0000F{}|r {} ile giriş yap
+IKASHOP_BUSINESS_SEARCH_SHOP_BUTTON_TEXT	Search shops (Ctrl+S)	Pazarları ara (Ctrl+S)
+IKASHOP_SHOP_GUEST_OFFER_ITEM_TOOLTIP	|Eshortcut/shift.tga|e + |Eshortcut/mleft.tga|e Make an offer	|Eshortcut/shift.tga|e + |Eshortcut/mleft.tga|e Teklif ver
+IKASHOP_PRO_BUSINESS_EDIT_ALL_SIMILAR_ITEM_TOOLTIP	|Eshortcut/ctrl.tga|e + |Eshortcut/mleft.tga|e Change prices of matching items	|Eshortcut/ctrl.tga|e + |Eshortcut/mleft.tga|e Aynı eşyaların fiyatını değiştir
+IKASHOP_ULTIMATE_PRICE_AVERAGE_REQUESTING	Average price: |cFF99FF99Looking up...|r	Ortalama fiyat: |cFF99FF99Aranıyor...|r
+IKASHOP_ULTIMATE_PRICE_AVERAGE_NOT_AVAILABLE_EMOJI	|Eikashop/ultimate/average.png|e |cFFFF9999Unknown|r	|Eikashop/ultimate/average.png|e |cFFFF9999Bilinmiyor|r
+IKASHOP_PRO_NOTIFICATION_SELLER_OFFER_CANCELLED	The buyer canceled the offer for |cFFFFFF99{}|r.	Alıcı |cFFFFFF99{}|r için teklifini geri çekti.
+IKASHOP_PRO_NOTIFICATION_BUYER_OFFER_DENIED	The seller declined your offer of |cFFFFFF99{}|r for |cFFFFFF99{}|r.	Satıcı |cFFFFFF99{}|r tutarındaki |cFFFFFF99{}|r teklifini reddetti.
+IKASHOP_PRO_NOTIFICATION_BUYER_OFFER_EXPIRED	Your offer of |cFFFFFF99{}|r for |cFFFFFF99{}|r expired.	|cFFFFFF99{}|r tutarındaki |cFFFFFF99{}|r teklifinin süresi doldu.
+IKASHOP_PRO_NOTIFICATION_BUYER_AUCTION_RAISE	|cFFFFFF99{}|r outbid you with |cFFFFFF99{}|r.	|cFFFFFF99{}|r, |cFFFFFF99{}|r vererek teklifini geçti.
+CREDENTIALS_SAVE	Save	Kaydet
+CREDENTIALS_DELETE	Delete	Sil
+LOGIN_FAILURE_BLOCK_LOGIN	This server is closed. Select another server.	Bu sunucu girişe kapalı. Başka bir sunucu seç.
+PARTY_ROLE_SKILL_MASTER	Skill master's role:	Beceri ustasının rolü:
+PARTY_SET_SKILL_MASTER	Assign as skill master	Beceri ustası olarak ata
+REFINE_FAILURE_CAN_NOT_ATTACH	%s cannot be attached to this item.	%s bu eşyaya takılamaz.
+TOOLTIP_MAGIC_ATTBONUS_PER	Magic Attack +%d%%	Büyü Saldırısı +%d%%
+TOOLTIP_SKILL_LEVEL_MASTER	Current level: %d (Master)	Mevcut seviye: %d (Usta)
+MALL_ATT_BONUS_NAME	Dragon God	Ejderha Tanrısı
+TOOLTIP_POTION_DX	Dexterity Mixture	Çeviklik Karışımı
+TOOLTIP_DEF_GRADE_CHARACTER_WINDOW	Base defense: %d (+%d%% boost)	Temel savunma: %d (+%d%% güçlendirme)
+GAMEMASTER_WHIPSER_TITLE	You are speaking with a |cffffb514Game Master|r.	Bir |cffffb514Oyun Yöneticisi|r ile konuşuyorsun.
+CAPTCHA_TIP2	A Game Master has requested a verification code.	Oyun yöneticisi doğrulama kodunu girmeni istiyor.
+IKASHOP_BUSINESS_SELL_ITEM_TOOLTIP	|Eshortcut/mright.tga|e Sell item	|Eshortcut/mright.tga|e Eşyayı satışa çıkar
+IKASHOP_BUSINESS_REMOVE_ITEM_TOOLTIP	|Eshortcut/mright.tga|e Remove item	|Eshortcut/mright.tga|e Eşyayı kaldır
+IKASHOP_AUCTION_CREATE_BOARD_TITLE	Select item	Eşya seç
+IKASHOP_AUCTION_CREATE_REMOVE_ITEM	|Eshortcut/mleft.tga|e Remove item	|Eshortcut/mleft.tga|e Eşyayı kaldır
+POCKET_DEPOSIT	Item Shop Storage	Nesne Market Deposu
+HORSE_INVENTORY	Horse Inventory	At Envanteri
+HORSE_INVENTORY_UNLOCK_INFO	Meet these requirements to unlock more slots.	Yeni yuvaları açmak için bu koşulları tamamla.
+HORSE_INVENTORY_UNLOCK_LEVEL_REQ	Required horse level: %d	Gerekli at seviyesi: %d
+HORSE_INVENTORY_LOCKED	Reach riding level 1[ENTER]then talk to the Stable Boy.	Binicilik seviyeni 1'e çıkar[ENTER]ve Seyis'le konuş.
+ITEMSHOP_TASKBAR_TOOLTIP	Item Shop	Nesne Market
+ITEMSHOP_SEARCH_PLACEHOLDER	Search the Item Shop	Nesne markette ara
+ITEMSHOP_NO_DESCRIPTION	Hover over an item to read its description.	Açıklamasını görmek için eşyanın üzerine gel.
+ITEMSHOP_CATEGORY_TIMED	Limited-Time Offers	Süreli Teklifler
+ITEMSHOP_CATEGORY_HAIR	Hairstyles	Saç Modelleri
+ITEMSHOP_CATEGORY_SCROLLS_AND_BOOKS	Scrolls and Books	Parşömenler ve Kitaplar
+ITEMSHOP_CATEGORY_EQUIPMENT	Equipment	Ekipman
+ITEMSHOP_CATEGORY_MARRIAGE	Marriage	Evlilik
+ITEMSHOP_CATEGORY_VIP	VIP	VIP
+ITEMSHOP_CATEGORY_DRAGON_MARK	Dragon Marks	Ejderha Markası
+ITEMSHOP_CATEGORY_REFINE	Upgrading	Eşya Geliştirme
+ITEMSHOP_CATEGORY_DRAGON_VOUCHERS	Voucher Coupons	Kuponlar
+ITEMSHOP_EVENT_HAPPYHOUR	Happy Hour	Mutlu Saatler
+ITEMSHOP_TIME_ITEM_EVENT_END	Offer ended	Teklif sona erdi
+ITEMSHOP_NO_AUCTIONS	There are no limited-time offers right now.	Şu anda süreli teklif yok.
+ITEMSHOP_BUY_BUTTON	Buy %d (%s)	Satın al %d (%s)
+ITEMSHOP_CONFIM_BUY	Buy %s ×%d for %s?	%s eşyasından %d adet, %s karşılığında alınsın mı?
+ITEMSHOP_TIME_AUCTION_START	Starts in %s	Başlangıca kalan: %s
+ITEMSHOP_TIME_AUCTION_END	Ends in %s	Bitişe kalan: %s
+ITEMSHOP_MIN_LEVEL	Required level: %d	Gerekli seviye: %d
+ITEMSHOP_CATEGORY_USE_VOUCHER	Redeem Voucher	Kupon Kullan
+NOT_YET_SUPPORT	Not supported yet	Henüz desteklenmiyor
+CHARACTER_SKILL	Skills	Beceriler
+CHARACTER_QUEST	Quests	Görevler
+ITEMSHOP_CATEGORY_ADD_COINS	Get Dragon Coins	Ejderha Parası Al
+ITEMSHOP_CATEGORY_FEATURED	Featured	Öne Çıkanlar
+ITEMSHOP_SUBSCRIPTION_ITEM_DESCRIPTION	Explore the benefits of the |cffffb62ePremium Account|r.	|cffffb62ePremium Hesabın|r avantajlarını incele.
+ITEMSHOP_TIME_EVENT_ITEM_DESCRIPTION	Explore |cff2b80fflimited-time offers|r.[ENTER]Available until |cff2b80ff%s|r[ENTER]or while supplies last.	|cff2b80ffSüreli teklifleri|r incele.[ENTER]Teklifler |cff2b80ff%s|r tarihine[ENTER]veya stoklar tükenene kadar geçerli.
+ITEMSHOP_HAPPYHOUR_ITEM_DESCRIPTION	|cffe093f5Happy Hour|r is live.[ENTER]Get |cffe093f5+%d%%|r extra DC when you add funds.[ENTER]The event ends at |cffe093f5%s|r.	|cffe093f5Mutlu Saatler|r başladı.[ENTER]Bakiye yüklerken |cffe093f5+%d%%|r ek EP kazan.[ENTER]Etkinlik |cffe093f5%s|r tarihinde sona erer.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_DESC	Search player shops for available Dragon Coin vouchers.	Satıştaki EP kuponlarını oyuncu pazarlarında ara.
+ITEMSHOP_SEARCH_DRAGON_VOUCHER_TITLE	Find Dragon Coin Vouchers	EP Kuponu Bul
+ITEMSHOP_TIME_ACCOUNT_LIMIT	|cff0084ffPurchase limit per account: %d.|r	|cff0084ffHesap başına satın alma sınırı: %d.|r
+ITEMSHOP_TIME_PROGRESS_TOOLTIP	%d%% of stock remaining	Stokta %%%d kaldı
+SHOP_SEARCH_CATEGORY_DRAGON_VOCHER	DC and premium vouchers	EP ve Premium kuponları
+SUBSCRIPTION_PRES_TITLE1	What is Premium?	Premium Hesap Nedir?
+SUBSCRIPTION_PRES_TITLE2	What benefits do I get?	Avantajları Neler?
+SUBSCRIPTION_PRES_DESC1	A Premium Account includes the benefits below and helps support the game.	Premium Hesap, aşağıdaki avantajları sunar ve oyunu desteklemeni sağlar.
+SUBSCRIPTION_PRES_DESC2	Main benefits:	Başlıca avantajlar:
+SUBSCRIPTION_PRES_DESC3	Get %d additional benefits.[ENTER]Hover over an icon for details.	%d ek avantaj kazan.[ENTER]Ayrıntılar için simgenin üzerine gel.
+SUBSCRIPTION_PRES_DESC4	50 PLN per month.	Aylık 50 PLN.
+SUBSCRIPTION_BENEFIT_DROP	Double the chance of item drops.	Eşya düşme şansı iki katına çıkar.
+SUBSCRIPTION_BENEFIT_GOLD	Double the chance of Yang drops.	Yang düşme şansı iki katına çıkar.
+SUBSCRIPTION_BENEFIT_CHANNEL	Access the Premium channel.[ENTER]You can teleport your spouse to this channel.	Premium kanala erişim sağlar.[ENTER]Eşini de bu kanala ışınlayabilirsin.
+SUBSCRIPTION_BENEFIT_PASSAGE	Free access to Spider Dungeon Floor 2.	Örümcek Zindanı 2. kata ücretsiz giriş.
+SUBSCRIPTION_BENEFIT_DEPOSIT	45 extra storage slots.	Depoda 45 ek yuva.
+SUBSCRIPTION_BENEFIT_FISH	Improves your chance of catching fish.	Balık yakalama şansını artırır.
+SUBSCRIPTION_BENEFIT_LOVE	Love Points regenerate twice as fast.	Aşk Puanı iki kat hızlı yenilenir.
+SUBSCRIPTION_BENEFIT_EMOTION	Unlocks additional emotes.	Ek ifadeleri kullanmanı sağlar.
+SUBSCRIPTION_BENEFIT_SHOP	20 extra shop slots.[ENTER]List items for up to 48 hours.[ENTER]Rename your open shop.[ENTER]Exemption from the channel limit for free shops.	Pazarda 20 ek yuva.[ENTER]48 saate kadar pazar açabilirsin.[ENTER]Açık pazarının adını değiştirebilirsin.[ENTER]Ücretsiz pazarların kanal sınırından muaf olursun.
+SUBSCRIPTION_BENEFIT_ITEM_VIEW	Share item previews in chat.	Eşya önizlemelerini sohbette paylaşabilirsin.
+SUBSCRIPTION_BENEFIT_ONLY_SUB	Available with Premium only.	Yalnızca Premium Hesapta kullanılabilir.
+SUBSCRIPTION_BUTTON	Buy Premium	Premium Satın Al
+CLASS_INFO_TITLE	Skill Specializations	Beceri Uzmanlıkları
+CLASS_INFO_TOOLTIP	(Hover over an icon)	(Simgenin üzerine gel)
+SHOP_TITLE	Shop	Mağaza
+SHOP_NAME	Shop name	Mağaza adı
+SHOP_TIMEOUT	Shop duration	Mağaza süresi
+SHOP_CREATE_PRICE	 Cost: 	 Ücret: 
+SHOP_CREATE_DAYS	 days	 gün
+SHOP_CREATE_HOURS	 hours	 saat
+SHOP_CREATE_NORMAL	Standard shop	Normal pazar
+SHOP_CREATE_SELECT_DEFAULT	Select duration	Süre seç
+SHOP_NAME_EMPTY	Enter a shop name.	Mağaza adını gir.
+SHOP_TIMEOUT_EMPTY	Select a shop duration.	Mağaza süresini seç.
+SHOP_WINDOW_NAME	Your shops	Pazarların
+SHOP_WINDOW_CREATE	Create a shop	Pazar kur
+SHOP_GET_YANG	Withdraw Yang	Yang çek
+SHOP_CLOSE	Close shop	Pazarı kapat
+SHOP_CLOSE_QUEST	Close the shop "%s"?	"%s" adlı pazarı kapatmak istiyor musun?
+SHOP_MANAGE_TITLE	Manage shop	Pazarı yönet
+SHOP_EDIT	Edit	Düzenle
+SHOP_REMOVE_ITEM	Remove item	Eşyayı kaldır
+SHOP_CHANGE_PRICE	Change price	Fiyatı değiştir
+SHOP_EDIT_SHOP_CANCEL	Cancel changes	Değişiklikleri iptal et
+SHOP_REMOVE_ITEM_QUEST	Remove this item from the shop?	Bu eşyayı pazardan kaldırmak istiyor musun?
+SHOP_NOT_EARNED_YANG	The shop has not earned any Yang yet.	Pazar henüz Yang kazanmadı.
+SHOP_YANG_QUEST	Withdraw %s from the shop "%s"?	%s Yang, "%s" adlı pazardan çekilsin mi?
+SHOP_EARNED_YANG	 Yang earned: 	 Kazanılan Yang: 
+SHOP_SOLD_ITEMS	 Items sold: 	 Satılan eşyalar: 
+SHOP_REST_ITEMS	 Remaining items: 	 Kalan eşyalar: 
+SHOP_TIME_TO_CLOSE	 Time remaining: 	 Kalan süre: 
+SHOP_MANAGE_TOOLTIP_REOPEN	Reopen shop	Pazarı yeniden aç
+SHOP_MANAGE_TOOLTIP_LOGS	Shop history	Pazar geçmişi
+SHOP_MANAGE_TOOLTIP_EDIT_SIGN	Rename shop	Pazar adını değiştir
+SHOP_MANAGE_TOOLTIP_WITHDRAW	Withdraw Yang	Yang çek
+SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS	Collect all items	Tüm eşyaları al
+SHOP_NEAR_CLOSED	Less than %d minutes left	%d dakikadan az kaldı
+SHOP_PREMIUM_SLOT	Unlock these slots through the Item Shop.	Bu yuvaları Nesne Market üzerinden açabilirsin.
+SHOP_OWNER_ONLINE	The shop owner is online. Send a whisper.	Pazar sahibi çevrimiçi. Özel mesaj gönder.
+SHOP_OWNER_OFFLINE	The shop owner is offline.	Pazar sahibi çevrimdışı.
+SHOP_HISTORY_TITLE	Shop history	Pazar geçmişi
+SHOP_HISTORY_CLEAR	Clear history	Geçmişi temizle
+SHOP_COLUMN_FIRST	Action	İşlem
+SHOP_COLUMN_SECOND	Date	Tarih
+SHOP_SEARCH_ATTR	With bonuses	Efsunlu
+PLAYER_STATS_RESET_SESSION	Reset session	Oturumu sıfırla
