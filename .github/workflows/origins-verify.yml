@@ -1,9 +1,9 @@
 name: Release verification
 on:
   pull_request:
-    branches: [mt2009-launcher]
+    branches: [main]
   push:
-    branches: [mt2009-launcher]
+    branches: [main]
 permissions:
   contents: read
 jobs:
@@ -13,6 +13,9 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
       - name: Build launcher and validate release notes
         shell: pwsh
         run: |

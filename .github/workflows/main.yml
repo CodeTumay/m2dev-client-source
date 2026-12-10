@@ -1,18 +1,20 @@
 name: Windows client build
 
 on:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - main
-      - mt2009-launcher
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: m2dev-client-release
-  cancel-in-progress: false
+  group: windows-client-build-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   win:
@@ -20,15 +22,39 @@ jobs:
     runs-on: windows-2022
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
-        
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+
       - name: Build game and launcher
         shell: pwsh
         run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build -UpdateOnly
 
-      - name: Publish client update files
+      - name: Record build outputs
         shell: pwsh
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          ./Publish-Client.ps1 -Runtime D:/m2dev-build/game -Repository '${{ github.repository }}' -Commit '${{ github.sha }}'
+          $runtime = 'D:/m2dev-build/game'
+          $names = @('Launcher.exe', 'Metin2_Release.exe', 'assets/PackMaker.exe')
+          $hashes = foreach ($name in $names) {
+            $file = Get-Item -LiteralPath (Join-Path $runtime $name) -ErrorAction Stop
+            [ordered]@{
+              path = $name
+              size = $file.Length
+              sha256 = (Get-FileHash -LiteralPath $file.FullName).Hash.ToLowerInvariant()
+            }
+          }
+          $packedFiles = @(Get-ChildItem -LiteralPath (Join-Path $runtime 'pack') -File)
+          if ($packedFiles.Count -eq 0) { throw 'No packed assets were built.' }
+          [ordered]@{
+            commit = (git rev-parse HEAD)
+            files = @($hashes)
+            packedFileCount = $packedFiles.Count
+          } | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath windows-build.json
+
+      - name: Upload build report
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-build-report
+          path: windows-build.json
+          if-no-files-found: error
