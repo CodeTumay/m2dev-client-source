@@ -14,4 +14,4 @@ Görünen sorun ve beklenen davranış.
 
 Bileşen, sürüm veya commit, tekrar adımları ve kişisel bilgi içermeyen hata çıktısı.
 
-Güvenlik bulgularını [güvenlik rehberine](../../docs/SECURITY.md) göre özel kanaldan bildir.
+Güvenlik bulgularını [güvenlik rehberine](https://github.com/CodeTumay/m2dev-client-source/blob/main/docs/SECURITY.md) göre özel kanaldan bildir.
