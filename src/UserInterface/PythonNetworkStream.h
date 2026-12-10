@@ -498,6 +498,7 @@ class CPythonNetworkStream : public CNetworkStream, public CSingleton<CPythonNet
 		// Target
 		bool RecvTargetPacket();
 		bool RecvViewEquipPacket();
+		bool RecvViewEquipPacketLegacy();
 		bool RecvDamageInfoPacket();
 
 		// Mount

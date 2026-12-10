@@ -328,6 +328,18 @@ bool CPythonNetworkStream::DispatchPacket(const PacketHandlerMap& handlers)
 	if (!Peek(sizeof(TPacketHeader), &header))
 		return false;
 
+	uint8_t firstByte;
+	if (Peek(1, &firstByte) && VIEW_EQUIP_LEGACY == firstByte)
+	{
+		if (!Peek(sizeof(TPacketGCViewEquipLegacy)))
+			return false;
+
+		LogRecvPacket(VIEW_EQUIP_LEGACY, sizeof(TPacketGCViewEquipLegacy));
+
+		bool ret = RecvViewEquipPacketLegacy();
+		return ret;
+	}
+
 	// Skip zero-padding (can occur from encryption alignment)
 	while (0 == header)
 	{

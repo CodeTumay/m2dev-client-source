@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - mt2009-launcher
   workflow_dispatch:
 
 permissions:
@@ -30,4 +31,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ./Publish-Client.ps1 -Runtime D:/m2dev-build/game -Repository '${{ github.repository }}' -Commit '${{ github.sha }}' -RequireCurrentMain
+          ./Publish-Client.ps1 -Runtime D:/m2dev-build/game -Repository '${{ github.repository }}' -Commit '${{ github.sha }}'
