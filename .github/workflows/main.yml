@@ -29,7 +29,7 @@ jobs:
 
       - name: Build game and launcher
         shell: pwsh
-        run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build -UpdateOnly
+        run: ./Build-Client.ps1 -BuildDirectory D:/m2dev-build -UpdateOnly -ReproducibleExecutables
 
       - name: Record build outputs
         shell: pwsh

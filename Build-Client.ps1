@@ -6,6 +6,8 @@ param(
     [string]$AssetRepository = 'https://github.com/d1str4ught/m2dev-client.git',
     [string]$DirectXPackage,
     [switch]$UpdateOnly,
+    [switch]$BinariesOnly,
+    [switch]$ReproducibleExecutables,
     [ValidateRange(1,16)][int]$Jobs = 4
 )
 
@@ -22,11 +24,47 @@ function Invoke-Checked {
     if ($LASTEXITCODE -ne 0) { throw "$Program exited with code $LASTEXITCODE." }
 }
 
+function Build-Launcher {
+    $compiler = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
+    $references = @('System.Web.Extensions.dll', 'System.Windows.Forms.dll', 'System.Drawing.dll', 'System.Net.Http.dll')
+    $options = @('/nologo', '/target:winexe', '/codepage:65001')
+    if ($ReproducibleExecutables) {
+        $installation = $VisualStudioInstance
+        if (!$installation) {
+            $vswhere = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Microsoft Visual Studio/Installer/vswhere.exe'
+            $installation = & $vswhere -latest -products '*' -version '[17.0,18.0)' -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+            if ($LASTEXITCODE -ne 0 -or !$installation) { throw 'Visual Studio 2022 C++ tools were not found.' }
+        }
+        $compiler = Join-Path $installation 'MSBuild/Current/Bin/Roslyn/csc.exe'
+        $framework = Join-Path ([Environment]::GetFolderPath('ProgramFilesX86')) 'Reference Assemblies/Microsoft/Framework/.NETFramework/v4.8'
+        $references = @('mscorlib.dll', 'System.dll', 'System.Core.dll') + $references |
+            ForEach-Object { Join-Path $framework $_ }
+        $options += @('/noconfig', '/nostdlib+', '/deterministic+', '/langversion:5', ("/pathmap:$PSScriptRoot=/_/source"))
+    }
+    $options += @($references | ForEach-Object { "/reference:$_" })
+    $options += @(
+        ('/win32icon:' + (Join-Path $PSScriptRoot 'src/UserInterface/metin2.ico')),
+        ('/out:' + (Join-Path $runtime 'Launcher.exe')),
+        (Join-Path $PSScriptRoot 'launcher/Launcher.cs'),
+        (Join-Path $PSScriptRoot 'launcher/ClientUpdater.cs')
+    )
+    Invoke-Checked $compiler $options
+}
+
 New-Item -ItemType Directory -Force $buildRoot | Out-Null
 $configure = @('-S', $PSScriptRoot, '-B', $native, '-G', 'Visual Studio 17 2022', '-A', 'x64')
 if ($VisualStudioInstance) { $configure += '-DCMAKE_GENERATOR_INSTANCE=' + $VisualStudioInstance }
+if ($ReproducibleExecutables) { $configure += '-DORIGINS_REPRODUCIBLE_EXES=ON' }
 Invoke-Checked $CMake $configure
 Invoke-Checked $CMake @('--build',$native,'--config','Release','--target','UserInterface','PackMaker','--parallel',"$Jobs")
+
+if ($BinariesOnly) {
+    New-Item -ItemType Directory -Force $runtime | Out-Null
+    $release = Join-Path $native 'bin/Release'
+    Copy-Item -LiteralPath (Join-Path $release 'Metin2_Release.exe'), (Join-Path $release 'PackMaker.exe') -Destination $runtime -Force
+    Build-Launcher
+    return
+}
 
 if (!(Test-Path -LiteralPath (Join-Path $runtime '.git'))) {
     Invoke-Checked 'git' @('init',$runtime)
@@ -109,12 +147,7 @@ $notices = Join-Path $runtime 'licenses/DirectX'
 New-Item -ItemType Directory -Force $notices | Out-Null
 Copy-Item -LiteralPath (Join-Path $directX 'LICENSE.txt'),(Join-Path $directX 'NOTICE.md') -Destination $notices -Force
 
-$csc = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
-Invoke-Checked $csc @('/nologo','/target:winexe','/codepage:65001','/reference:System.Web.Extensions.dll',
-    '/reference:System.Windows.Forms.dll','/reference:System.Drawing.dll','/reference:System.Net.Http.dll',
-    ('/win32icon:' + (Join-Path $PSScriptRoot 'src/UserInterface/metin2.ico')),
-    ('/out:' + (Join-Path $runtime 'Launcher.exe')),(Join-Path $PSScriptRoot 'launcher/Launcher.cs'),
-    (Join-Path $PSScriptRoot 'launcher/ClientUpdater.cs'))
+Build-Launcher
 
 $packDirectory = Join-Path $runtime 'pack'
 New-Item -ItemType Directory -Force $packDirectory | Out-Null

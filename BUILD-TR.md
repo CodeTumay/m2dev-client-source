@@ -19,7 +19,7 @@ Yeniden derlemeden önce oyunu kapat. Sonraki derlemeler `.build/game` içerisin
 
 İstemcin kuruluysa [Metin2 Origins launcher dosyasını](https://github.com/CodeTumay/m2dev-client-source/releases/download/client-mt2009-stable/Metin2-Origins-Golden-Age-Launcher.exe) bir kez mevcut oyun klasöründeki dosyanın yerine kopyala. Sonraki açılışlarda launcher eksik veya değişmiş oyun dosyalarını kendi indirir. Dil, çözünürlük ve yerel oyun ayarları korunur.
 
-`main` dalına gönderilen değişiklikler GitHub Actions tarafından derlenir. Derleme ve dosya yükleme tamamlandığında yeni sürüm yayımlanır. Güncellemeleri oyuncuya ulaştırmak için kaynak koddan yeniden derleme gerekmez. Yayın, başlatıcıyı, oyun yürütülebilir dosyasını, DirectX DLL'lerini ve `client-overlay/assets` altındaki güncellenen paketleri yönetir. İlk tam kurulum için temel M2Dev oyun dosyaları gereklidir.
+`main` dalına gönderilen değişiklikler GitHub Actions tarafından derlenir. Oyuncu sürümü ayrı yayın adımıyla dağıtılır. Güncellemeleri oyuncuya ulaştırmak için kaynak koddan yeniden derleme gerekmez. Yayın, başlatıcıyı, oyun yürütülebilir dosyasını, DirectX DLL'lerini ve `client-overlay/assets` altındaki güncellenen paketleri yönetir. İlk tam kurulum için temel M2Dev oyun dosyaları gereklidir.
 
 ## Kullanılan kaynaklar
 
@@ -27,3 +27,9 @@ Yeniden derlemeden önce oyunu kapat. Sonraki derlemeler `.build/game` içerisin
 - Temel varlıklar sabitlenmiş [M2Dev Client](https://github.com/d1str4ught/m2dev-client/tree/ecef2dcdb89f5d0344677b2902ad175809b70f52) revizyonundan derlenir. `client-overlay` sunucuya uyumlu komut dosyalarını, arayüzü ve proto verilerini içerir.
 - Arayüz bileşenlerinin bir kısmı [Anka2Project](https://github.com/ybeststudio/Anka2Project/tree/0a556822fc08192320a42920040d7755b0190537) kaynaklarından gelir.
 - DirectX x64 çalışma zamanı [Microsoft.DXSDK.D3DX 9.29.952.8](https://www.nuget.org/packages/Microsoft.DXSDK.D3DX/9.29.952.8) paketinden alınır. Lisans ve bildirimler oyun klasörüne kopyalanır.
+
+## Tekrarlanabilir EXE derlemesi
+
+Windows CI, Release EXE’leri için `-ReproducibleExecutables` kullanır. Aynı Windows görüntüsünü, Visual Studio 2022 C++ ve Roslyn araçlarını, .NET Framework 4.8 referans derlemelerini ve aynı derleme yollarını kullan. Bu mod native Release PDB üretimini kapatır. Standart derleme komutu önceki hata ayıklama seçeneğini korur.
+
+Yalnız üç EXE’yi doğrulamak için PowerShell’de `./Build-Client.ps1 -BinariesOnly -ReproducibleExecutables` çalıştır. Paket üretimi ve oyuncu dağıtımı bu komutun kapsamına girmez.
