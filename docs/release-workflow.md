@@ -8,3 +8,7 @@
     python scripts/release-gate.py --repo CodeTumay/m2dev-client-source --branch main --receipt TEST-RECEIPT.json -- YAYIN_KOMUTU
 
 Yayın komutu test edilmiş dosyaları kullanmalıdır. Yayın öncesi yedek, gerekli SQL geçişleri ve önceki sürüme dönüş yolunu hazırlayın. Yönetici parolaları, SSH anahtarları, oyuncu verileri ve canlı yapılandırma repoya eklenmez. Üretim anahtarları ve dağıtım yetkisi üretim sorumlusunda kalır.
+
+## Geliştirici rehberi
+
+Otopack, istemci pack’i, oyun sunucusu ve portal için [Selman yayın rehberini](selman-yayin-rehberi.md) kullanın.
