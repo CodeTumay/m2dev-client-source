@@ -138,12 +138,5 @@
     "descriptionTr": "Mağaza uyarıları, yükseltme metinleri ve lonca yapısı terimleri düzeltildi.",
     "titleEn": "Shop, refining and guilds",
     "descriptionEn": "Shop prompts, refining text and guild building terminology were corrected."
-  },
-  {
-    "version": 56,
-    "titleTr": "Karakter oluşturma ve hesaplar",
-    "descriptionTr": "Karakter oluşturma ekranı ve kayıtlı hesap yönetimindeki çeviri hataları giderildi.",
-    "titleEn": "Character creation and accounts",
-    "descriptionEn": "Translations in character creation and saved-account management were corrected."
   }
 ]
