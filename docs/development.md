@@ -1,8 +1,7 @@
-# Metin2 Origins istemci geliştirme rehberi
+# İstemci geliştirme
 
-1. Çalışma ağacını kontrol et, `main` dalına geç ve `git pull --ff-only origin main` çalıştır. Kendi çalışma dalını bu uçtan aç.
-2. Değişiklikleri istemci deposuna PR olarak gönder. Değişen işlevi, test edilen commit’i, Windows derlemesi ve `release-check` bağlantılarını ekle. Launcher ve ağ değişikliklerinde izole test kapsamını yaz.
-3. Başka bir yetkili geliştirici değişikliği inceler. Yeni commit geldiğinde etkilenmiş kontrolleri tekrar çalıştır ve incelemeyi yenile.
-4. Kaynak PR’ı ile oyuncu yayını ayrı işlemlerdir. Yayın adımı için test edilmiş sürüm ve geri dönüş noktası [yayın rehberinde](release-workflow.md) belirtilir.
+Windows x64 istemci, launcher, arayüz ve paket farkları bu depoda geliştirilir. C++ istemci için [src](../src), oyuna eklenen varlıklar için [client-overlay](../client-overlay), Golden Age launcher için [integrations/mt2009](../integrations/mt2009) kullanılır.
 
-Çalışma ağacı temiz değilse veya `--ff-only` başarısız olursa çalışmayı koru. Ortak dal geçmişini zorla değiştirme. Hesap parolaları, erişim anahtarları ve canlı yapılandırma bilgileri PR’a eklenmez.
+Launcher değişikliğinde izole TR/EN ayarlarını ve güncelleme davranışını test et. Ağ veya paket biçimi değişikliğinde temiz kurulumla önceki sürümden yükseltmeyi ayrı ayrı doğrula. Giriş ve oyun protokolü değişiklikleri, uygun izole Game/DB sürümüyle test edilir. Derleme için [BUILD](BUILD.md), ortak dal için [AGENTS](../AGENTS.md).
+
+Başka bir yetkili geliştirici farkı inceler. Yeni commit geldiğinde etkilenen testleri yeniden çalıştır ve inceleme kanıtını güncelle. Kaynak ve oyuncu yayını için [yayın rehberini](DEPLOYMENT.md) kullan.
