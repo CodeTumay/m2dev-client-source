@@ -11,12 +11,13 @@
  	if (m_isTextTail)
 --- a/UserInterface/InstanceBase.cpp
 +++ b/UserInterface/InstanceBase.cpp
-@@ -968,7 +968,7 @@
+@@ -968,7 +968,8 @@
      const bool isVillageVendor = race >= 9001 && race <= 9013;
      const bool isVillageGuard = (race >= 11000 && race <= 11005) ||
          (race >= 11100 && race <= 11105);
 -    const bool shouldLocalize = IsEnemy() || IsStone() ||
-+    const bool shouldLocalize = IsEnemy() || IsStone() || IsChest() ||
++    const bool isLootChest = race >= 20701 && race <= 20710;
++    const bool shouldLocalize = IsEnemy() || IsStone() || isLootChest ||
          (IsNPC() && (usesPrototypeName || isVillageVendor || isVillageGuard));
      if (shouldLocalize)
          nonPlayer.GetName(c_rkCreateData.m_dwRace, &localizedName);
