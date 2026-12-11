@@ -1,6 +1,6 @@
 # Golden Age yayın akışı
 
-1. Güncel `origin/main` üzerinden bir çalışma dalı açın. Değişikliği PR ile gönderin. Diğer geliştirici farkı, Windows derlemesini ve `release-check` sonucunu inceler.
+1. Yerel `main` dalını `git pull --ff-only origin main` ile güncelle. İlgili testleri çalıştır, normal push ile doğrudan `main` dalına gönder ve CI sonucunu doğrula.
 2. Birleştirme sonrası GitHub Actions üzerindeki Release verification akışının aynı commit için başarılı olmasını bekleyin. Test ortamına gönderilen paketi veya ikiliyi kaynağından derleyin.
 3. Oyun istemcisinde otomatik güncelleme, giriş ve etkilenen işlevi kontrol edin. Game/DB için FreeBSD derlemesi ve ayrı test servisi, web için oturum ve değişen işlev testi gerekir. GitHub kontrolü bu testlerin yerine geçmez.
 4. Yayın işini başarıyla test edilen dosyaları gösteren bir JSON belgesiyle çalıştırın. Örnek alanlar commit, smoke ve artifacts. artifacts anahtarları dosya yolları, değerleri SHA-256 özetleridir.
