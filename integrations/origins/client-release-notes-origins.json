@@ -1,5 +1,12 @@
 [
   {
+    "version": 76,
+    "titleTr": "Ganimet Sandıklarının adı geri geldi",
+    "titleEn": "Loot Chest names restored",
+    "descriptionTr": "Ganimet Sandıkları Türkçe ve İngilizce doğru adla görünür. İlk sandık tıklaması ve Sarhoş’un Maymuncuklar diyaloğu, Maymuncuğu nereden alacağını ve sandığın nasıl açıldığını anlatır.",
+    "descriptionEn": "Loot Chest nameplates now appear in Turkish and English. The first chest interaction and the Drunkard’s Lockpicks dialogue explain where to make a lockpick and how to open the chest."
+  },
+  {
     "version": 75,
     "titleTr": "İndirme paketleri aynı sürümde",
     "titleEn": "Download packages stay in sync",
