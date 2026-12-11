@@ -1,211 +1,269 @@
 #!/usr/bin/env python3
-"""Publish an Metin2 Origins client update to the client-origins-stable release.
-
-Usage:
-  python publish-origins.py --exe Metin2_Release.exe --launcher Metin2-Origins-Golden-Age-Launcher.exe
-                           --runtime-pack-dir <dizin>   # pack/ klasörü (Index, *.data, *.index içerir)
-                           --repo CodeTumay/m2dev-client-source
-                           --dry-run   (opsiyonel: sadece manifesti yazdır, yükleme yapma)
-"""
+"""Publish the Origins patch and its two website downloads together."""
 
 import argparse
-import hashlib
 import json
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
-import urllib.error
-import urllib.request
+import uuid
 from pathlib import Path
+from urllib.request import Request, urlopen
+
+from origins_package import (
+    BASE_CATALOG, LAUNCHER_PATH, MANIFEST_NAME, RUNTIME_REQUIRED, SITE_LAUNCHER, SITE_ZIP,
+    build_zip, matches, sha256_of,
+)
+
 
 TAG = 'client-origins-stable'
-MANIFEST_NAME = 'client-update-origins.json'
 NOTES_NAME = 'client-release-notes-origins.json'
 EXE_PATH = 'Metin2_Release.exe'
-LAUNCHER_PATH = 'Launcher.exe'
-PACK_PREFIX = 'pack/'
+LOCK = 'origins-publish.lock'
+CONFIG_NAMES = ('config-tr.exe-2c93120fdc524877', 'config-en.exe-825a5e0a2df66d9a')
+VALID_PATH = re.compile(r'(?:Launcher\.exe|Metin2_Release\.exe|D3DCompiler_43\.dll|D3DX9_43\.dll|pack/Index|pack/[a-z0-9_-]{1,80}\.(?:index|data))', re.IGNORECASE)
+VALID_TAG = re.compile(r'client-origins-[a-z0-9-]{1,68}')
 
 
-def fail(message):
-    print(f'Error: {message}', file=sys.stderr)
-    sys.exit(1)
+def version_number(version):
+    match = re.fullmatch(r'client-origins-(\d+)', version)
+    if not match:
+        raise ValueError(f'Invalid Origins version: {version!r}')
+    return int(match[1])
 
 
-def sha256_of(path):
-    digest = hashlib.sha256()
-    with open(path, 'rb') as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b''):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
-def download_manifest(repo):
-    url = f'https://github.com/{repo}/releases/download/{TAG}/{MANIFEST_NAME}'
-    request = urllib.request.Request(url, headers={'User-Agent': 'publish-origins'})
-    try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            raw = response.read()
-    except urllib.error.HTTPError as exc:
-        fail(f'Failed to download the previous manifest ({url}): HTTP {exc.code} {exc.reason}')
-    except urllib.error.URLError as exc:
-        fail(f'Failed to download the previous manifest ({url}): {exc.reason}')
-    try:
-        manifest = json.loads(raw.decode('utf-8'))
-    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-        fail(f'The downloaded manifest is not valid JSON: {exc}')
-    if not isinstance(manifest, dict) or not isinstance(manifest.get('files'), list):
-        fail('The downloaded manifest has an unexpected format (missing "files" list)')
-    return manifest
-
-
-def find_notes_file():
-    script_dir = Path(__file__).resolve().parent
-    candidates = (
-        script_dir / NOTES_NAME,
-        Path.cwd() / 'integrations' / 'origins' / NOTES_NAME,
-        Path.cwd() / NOTES_NAME,
-    )
-    for candidate in candidates:
-        if candidate.is_file():
-            return candidate
-    fail(f'Release notes file not found: {NOTES_NAME}')
-
-
-def include_notes(manifest, notes):
-    number = re.fullmatch(r'client-origins-(\d+)', manifest.get('version', ''))
-    if number is None:
-        fail('Release notes require a numbered client manifest')
-    version = int(number[1])
+def load_notes(version):
+    paths = (Path(__file__).with_name(NOTES_NAME), Path.cwd() / 'integrations' / 'origins' / NOTES_NAME, Path.cwd() / NOTES_NAME)
+    path = next((candidate for candidate in paths if candidate.is_file()), None)
+    if path is None:
+        raise ValueError(f'Release notes file not found: {NOTES_NAME}')
+    notes = json.loads(path.read_text(encoding='utf-8'))
     if not isinstance(notes, list) or not notes:
-        fail('The release notes file is empty or invalid')
-    try:
-        newest = max(note['version'] for note in notes)
-    except (KeyError, TypeError):
-        fail('The release notes file is invalid (missing "version" fields)')
-    if newest != version:
-        fail(f'The newest release note (version {newest}) does not match the new manifest version ({version})')
+        raise ValueError('Expected a nonempty list of release notes')
     notes = sorted(notes, key=lambda note: note['version'], reverse=True)[:20]
-    numbers = [note['version'] for note in notes]
-    if numbers != list(range(version, max(0, version - 20), -1)):
-        fail('The notes must cover the latest 20 consecutive releases')
+    if [note['version'] for note in notes] != list(range(version, max(0, version - 20), -1)):
+        raise ValueError(f'Release notes must start at v{version} and cover the latest 20 consecutive releases')
     for note in notes:
-        for field, limit in (('titleTr', 95), ('titleEn', 95), ('descriptionTr', 1800), ('descriptionEn', 1800)):
+        for field, maximum in (('titleTr', 95), ('titleEn', 95), ('descriptionTr', 1800), ('descriptionEn', 1800)):
             value = note.get(field)
-            if not isinstance(value, str) or not value.strip() or len(value) > limit:
-                fail(f'Invalid note {note["version"]}: {field}')
-    manifest['releaseNotes'] = notes
+            if not isinstance(value, str) or not value.strip() or len(value) > maximum:
+                raise ValueError(f'Invalid note {note["version"]}: {field}')
     return notes
 
 
-def update_entry(entry, local_file):
-    if not local_file.is_file():
-        fail(f'File not found for {entry.get("path")}: {local_file}')
-    sha256 = sha256_of(local_file)
-    entry['sha256'] = sha256
-    entry['size'] = local_file.stat().st_size
-    entry['asset'] = f"{entry['path'].replace('/', '-')}-{sha256[:16]}"
-    return {
-        'path': entry['path'],
-        'local': local_file,
-        'asset': entry['asset'],
-        'sha256': sha256,
-        'size': entry['size'],
-    }
+def asset_name(path, digest):
+    return f"{path.replace('/', '-')}-{digest[:16]}"
 
 
-def run_upload(repo, local_file):
-    command = ['gh', 'release', 'upload', TAG, str(local_file), '--repo', repo, '--clobber']
-    print('+ ' + ' '.join(command))
-    try:
-        result = subprocess.run(command, capture_output=True, text=True)
-    except FileNotFoundError:
-        fail('The "gh" CLI was not found in PATH; install the GitHub CLI and run "gh auth login" first')
-    if result.returncode != 0:
-        fail(f'Upload failed (stopped): {" ".join(command)}\n{result.stderr.strip()}')
+def runtime_files(manifest, args, release, cache):
+    paths = [entry['path'] for entry in manifest['files']]
+    if (manifest.get('schema') != 1 or len(paths) > 120
+            or len({path.casefold() for path in paths}) != len(paths) or not RUNTIME_REQUIRED.issubset(paths)):
+        raise ValueError('Incomplete or duplicate entries in the patch manifest')
+    runtime, uploads = {}, {}
+    for entry in manifest['files']:
+        path = entry['path']
+        if not VALID_PATH.fullmatch(path) or not VALID_TAG.fullmatch(entry['tag']):
+            raise ValueError(f'Invalid patch path or tag: {path}')
+        if not re.fullmatch(r'[a-f0-9]{64}', entry['sha256']) or entry['asset'] != asset_name(path, entry['sha256']):
+            raise ValueError(f'Invalid patch checksum or asset: {path}')
+        local = None
+        if path == LAUNCHER_PATH:
+            local = args.launcher
+        elif path == EXE_PATH:
+            local = args.exe
+        elif args.runtime_pack_dir and path.startswith('pack/'):
+            local = args.runtime_pack_dir / path.split('/', 1)[1]
+        if local is None:
+            local = release.download(cache, entry['tag'], entry['asset'], entry['size'], entry['sha256'])
+        else:
+            digest = sha256_of(local)
+            size = local.stat().st_size
+            if (size, digest) != (entry['size'], entry['sha256']):
+                name = asset_name(path, digest)
+                entry.update(sha256=digest, size=size, tag=TAG, asset=name)
+                uploads[name] = local
+        if not 0 < entry['size'] <= 200 * 1024 * 1024:
+            raise ValueError(f'Patch file outside launcher limits: {path}')
+        runtime[path] = local
+    return runtime, uploads
 
 
-def print_summary(new_version, changed, manifest_path, dry_run, stream):
-    print(f'New version: {new_version}', file=stream)
-    print(f'Manifest written: {manifest_path}', file=stream)
-    if changed:
-        print('Files that would be uploaded:' if dry_run else 'Changed files:', file=stream)
-        for item in changed:
-            print(f"  {item['path']} -> {item['asset']} sha256[:12]={item['sha256'][:12]} size={item['size']}", file=stream)
-    else:
-        print('Changed files: none', file=stream)
+class GitHubRelease:
+    def __init__(self, repo):
+        if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
+            raise ValueError('Invalid GitHub repository name')
+        self.repo = repo
+        self.endpoint = f'repos/{repo}/releases'
+        self.release_id = self.gh('api', f'{self.endpoint}/tags/{TAG}')['id']
+
+    def gh(self, *args, json_output=True):
+        response = subprocess.run(['gh', *args], capture_output=True, encoding='utf-8', timeout=1800)
+        if response.returncode:
+            raise RuntimeError(f'GitHub operation failed: {response.stderr.strip()}')
+        return json.loads(response.stdout) if json_output else response.stdout
+
+    def list_assets(self):
+        pages = self.gh('api', f'{self.endpoint}/{self.release_id}/assets?per_page=100', '--paginate', '--slurp')
+        return {asset['name']: asset for page in pages for asset in page}
+
+    @staticmethod
+    def verify_asset(asset, size, digest, name):
+        if not asset or (asset['size'], asset.get('digest'), asset.get('state')) != (size, 'sha256:' + digest, 'uploaded'):
+            raise ValueError(f'GitHub asset did not match the expected bytes: {name}')
+        return asset
+
+    def download(self, cache, tag, name, size, digest):
+        if not VALID_TAG.fullmatch(tag) or not re.fullmatch(r'[A-Za-z0-9_.-]+', name) or not re.fullmatch(r'[a-f0-9]{64}', digest):
+            raise ValueError('Invalid GitHub asset identifier')
+        if not isinstance(size, int) or not 0 < size <= 1024 * 1024 * 1024:
+            raise ValueError(f'Invalid size for {name}')
+        path = cache / name
+        if matches(path, size, digest):
+            return path
+        request = Request(f'https://github.com/{self.repo}/releases/download/{tag}/{name}', headers={'User-Agent': 'publish-origins'})
+        with tempfile.NamedTemporaryFile(dir=cache, delete=False) as temporary:
+            pending = Path(temporary.name)
+        try:
+            with urlopen(request, timeout=120) as response, pending.open('wb') as output:
+                for chunk in iter(lambda: response.read(1024 * 1024), b''):
+                    if output.tell() + len(chunk) > size:
+                        raise ValueError(f'Download exceeded expected size: {name}')
+                    output.write(chunk)
+            if not matches(pending, size, digest):
+                raise ValueError(f'Download checksum mismatch: {name}')
+            pending.replace(path)
+        finally:
+            pending.unlink(missing_ok=True)
+        return path
+
+    def release_file(self, assets, cache, name):
+        asset = assets[name]
+        return self.download(cache, TAG, name, asset['size'], asset['digest'].removeprefix('sha256:'))
+
+    def upload(self, source, name, *, reuse=True):
+        size, digest = source.stat().st_size, sha256_of(source)
+        present = self.list_assets().get(name)
+        if present and reuse:
+            return self.verify_asset(present, size, digest, name)
+        if present:
+            raise RuntimeError('Another publication holds the release lock')
+        with tempfile.TemporaryDirectory(dir=source.parent, prefix='upload-') as staging:
+            candidate = Path(staging) / name
+            shutil.copyfile(source, candidate)
+            self.gh('release', 'upload', TAG, str(candidate), '--repo', self.repo, json_output=False)
+        return self.verify_asset(self.list_assets().get(name), size, digest, name)
+
+    def rename(self, asset_id, name):
+        return self.gh('api', '--method', 'PATCH', f'{self.endpoint}/assets/{asset_id}', '-f', f'name={name}')
+
+    def delete_lock(self, asset_id):
+        self.gh('api', '--method', 'DELETE', f'{self.endpoint}/assets/{asset_id}', json_output=False)
+
+
+def publish(release, original, candidates, uploads, version, output):
+    for name, source in uploads.items():
+        release.upload(source, name)
+
+    staged = {}
+    for name, source in candidates.items():
+        old = original[name]
+        digest = sha256_of(source)
+        if old.get('digest') != 'sha256:' + digest:
+            name_for_upload = f'pending-v{version}-{digest[:16]}-{name}'
+            staged[name] = release.upload(source, name_for_upload)
+
+    with tempfile.TemporaryDirectory(dir=output, prefix='lock-') as scratch:
+        path = Path(scratch) / LOCK
+        path.write_text(f'{version} {uuid.uuid4().hex}\n', encoding='ascii')
+        lock = release.upload(path, LOCK, reuse=False)
+        moved = []
+        try:
+            current = release.list_assets()
+            for name in candidates:
+                old = original[name]
+                now = current.get(name)
+                if not now or (now['id'], now.get('digest')) != (old['id'], old.get('digest')):
+                    raise RuntimeError(f'Concurrent publication changed {name}; rerun with the current manifest')
+            # The patch manifest switches last, after both public downloads are ready.
+            for name, ready in staged.items():
+                old = original[name]
+                moved.append((old['id'], name))
+                release.rename(old['id'], f'previous-{old["id"]}-{name}')
+                moved.append((ready['id'], ready['name']))
+                release.rename(ready['id'], name)
+            current = release.list_assets()
+            for name, source in candidates.items():
+                release.verify_asset(current.get(name), source.stat().st_size, sha256_of(source), name)
+        except Exception:
+            failures = []
+            for asset_id, name in reversed(moved):
+                try:
+                    current = release.list_assets().get(name)
+                    if not current or current['id'] != asset_id:
+                        release.rename(asset_id, name)
+                except Exception as error:
+                    failures.append(f'{asset_id} -> {name}: {error}')
+            if failures:
+                raise RuntimeError('Rollback needs attention: ' + '; '.join(failures))
+            raise
+        finally:
+            release.delete_lock(lock['id'])
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Publish an Metin2 Origins client update to the client-origins-stable release.')
+    parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--exe', type=Path, help='New Metin2_Release.exe')
-    parser.add_argument('--launcher', type=Path, help='New Launcher.exe (previous entry is kept when omitted)')
-    parser.add_argument('--runtime-pack-dir', type=Path, help='pack/ folder containing Index, *.data and *.index')
-    parser.add_argument('--repo', default='CodeTumay/m2dev-client-source', help='GitHub repository (owner/name)')
-    parser.add_argument('--dry-run', action='store_true', help='Only print/write the new manifest, do not upload')
+    parser.add_argument('--launcher', type=Path, help='New launcher EXE')
+    parser.add_argument('--runtime-pack-dir', type=Path, help='Complete updated patch pack directory')
+    parser.add_argument('--repo', default='CodeTumay/m2dev-client-source')
+    parser.add_argument('--output-dir', type=Path, default=Path.cwd())
+    parser.add_argument('--cache-dir', type=Path, help='Directory for SHA-256-verified downloaded inputs')
+    parser.add_argument('--dry-run', action='store_true', help='Build and verify all files without uploading')
     args = parser.parse_args()
+    output = args.output_dir.resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    cache = (args.cache_dir or output / '.asset-cache').resolve()
+    cache.mkdir(parents=True, exist_ok=True)
 
-    manifest = download_manifest(args.repo)
-    previous_version = manifest.get('version')
-    match = re.fullmatch(r'client-origins-(\d+)', previous_version) if isinstance(previous_version, str) else None
-    if match is None:
-        fail(f'Unexpected previous manifest version: {previous_version!r} (expected client-origins-<number>)')
-    new_version = f'client-origins-{int(match[1]) + 1}'
-    manifest['version'] = new_version
+    release = GitHubRelease(args.repo)
+    assets = release.list_assets()
+    manifest = json.loads(release.release_file(assets, cache, MANIFEST_NAME).read_text(encoding='utf-8'))
+    version = version_number(manifest['version']) + 1
+    manifest['version'] = f'client-origins-{version}'
+    manifest['releaseNotes'] = load_notes(version)
+    runtime, uploads = runtime_files(manifest, args, release, cache)
+    manifest_path = output / MANIFEST_NAME
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    notes = output / NOTES_NAME
+    notes.write_text(json.dumps(manifest['releaseNotes'], ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
-    if args.runtime_pack_dir is not None and not args.runtime_pack_dir.is_dir():
-        fail(f'Runtime pack directory not found: {args.runtime_pack_dir}')
-
-    changed = []
-    seen = set()
-    for entry in manifest['files']:
-        path = entry.get('path')
-        local_file = None
-        if path == EXE_PATH and args.exe is not None:
-            local_file = args.exe
-        elif path == LAUNCHER_PATH and args.launcher is not None:
-            local_file = args.launcher
-        elif isinstance(path, str) and path.startswith(PACK_PREFIX) and args.runtime_pack_dir is not None:
-            local_file = args.runtime_pack_dir / path[len(PACK_PREFIX):]
-        if local_file is not None:
-            changed.append(update_entry(entry, local_file))
-            seen.add(path)
-
-    if args.exe is not None and EXE_PATH not in seen:
-        fail(f'The previous manifest has no {EXE_PATH} entry to update')
-    if args.launcher is not None and LAUNCHER_PATH not in seen:
-        fail(f'The previous manifest has no {LAUNCHER_PATH} entry to update')
-
-    notes_path = find_notes_file()
-    try:
-        notes = json.loads(notes_path.read_text(encoding='utf-8'))
-    except (OSError, json.JSONDecodeError) as exc:
-        fail(f'Could not read the release notes file ({notes_path}): {exc}')
-    include_notes(manifest, notes)
-
-    manifest_path = Path.cwd() / MANIFEST_NAME
-    text = json.dumps(manifest, indent=2, ensure_ascii=False) + '\n'
-    try:
-        manifest_path.write_text(text, encoding='utf-8')
-    except (OSError, UnicodeEncodeError) as exc:
-        fail(f'Could not write {manifest_path}: {exc}')
-
+    catalog = json.loads(release.release_file(assets, cache, BASE_CATALOG).read_text(encoding='utf-8'))
+    if catalog['schema'] != 1 or catalog['version'] != 'origins-base-2-5' or not 1 <= len(catalog['bundles']) <= 12:
+        raise ValueError('Unsupported clean-install catalog')
+    bundles = [release.download(cache, TAG, entry['asset'], entry['size'], entry['sha256']) for entry in catalog['bundles']]
+    extra = {name + '.exe': release.release_file(assets, cache, name) for name in CONFIG_NAMES}
+    launcher = output / SITE_LAUNCHER
+    if runtime[LAUNCHER_PATH].resolve() != launcher:
+        shutil.copyfile(runtime[LAUNCHER_PATH], launcher)
+    zip_path = output / SITE_ZIP
+    build_zip(zip_path, bundles, runtime, launcher, manifest_path, extra)
+    candidates = {SITE_LAUNCHER: launcher, SITE_ZIP: zip_path, NOTES_NAME: notes, MANIFEST_NAME: manifest_path}
+    for name, path in candidates.items():
+        print(f'{name}: {path.stat().st_size} bytes, SHA-256 {sha256_of(path)}', flush=True)
     if args.dry_run:
-        print(text, end='')
-        print_summary(new_version, changed, manifest_path, True, sys.stderr)
+        print(f'v{version} dry run verified; no assets uploaded.')
         return
-
-    with tempfile.TemporaryDirectory(prefix='publish-origins-') as staging:
-        staging_dir = Path(staging)
-        for item in changed:
-            staged = staging_dir / item['asset']
-            shutil.copyfile(item['local'], staged)
-            run_upload(args.repo, staged)
-    run_upload(args.repo, manifest_path)
-
-    print_summary(new_version, changed, manifest_path, False, sys.stdout)
+    publish(release, assets, candidates, uploads, version, output)
+    release.gh('release', 'edit', TAG, '--repo', args.repo, '--title', f'Metin2 Origins · Golden Age · v{version}', json_output=False)
+    print(f'Published Metin2 Origins v{version} and synchronized the website downloads.')
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.SubprocessError) as error:
+        print(f'Publication stopped: {error}', file=sys.stderr)
+        sys.exit(1)

@@ -33,3 +33,10 @@ Yeniden derlemeden önce oyunu kapat. Sonraki derlemeler `.build/game` içerisin
 Windows CI, Release EXE’leri için `-ReproducibleExecutables` kullanır. Aynı Windows görüntüsünü, Visual Studio 2022 C++ ve Roslyn araçlarını, .NET Framework 4.8 referans derlemelerini ve aynı derleme yollarını kullan. Bu mod native Release PDB üretimini kapatır. Standart derleme komutu önceki hata ayıklama seçeneğini korur.
 
 Yalnız üç EXE’yi doğrulamak için PowerShell’de `./Build-Client.ps1 -BinariesOnly -ReproducibleExecutables` çalıştır. Paket üretimi ve oyuncu dağıtımı bu komutun kapsamına girmez.
+## Oyuncu patch’i ve web indirmeleri
+
+Sıradaki TR ve EN sürüm notunu `integrations/origins/client-release-notes-origins.json` dosyasına ekle. Ayrı bir yayın klasöründe `python <istemci-deposu>/integrations/origins/publish-origins.py --dry-run` komutuyla dört çıktıyı hazırla ve doğrula. Değişen oyun EXE’si, launcher veya pack dizini için `--exe`, `--launcher` ve `--runtime-pack-dir` seçeneklerini kullan. Değişmeyen dosyalar canlı Origins manifestindeki SHA-256 değerlerinden alınır.
+
+Aynı komutu `--dry-run` olmadan çalıştırınca launcher, tam oyun ZIP’i ve sürüm notları mevcut site adreslerinde güncellenir. Patch manifesti en son değiştirilir. Betik hazırlanan dosyaları önce yükler ve GitHub özetlerini doğrular. Önceki geçerli dosyalar aynı yayın içinde `previous-<id>-<dosya>` adıyla geri dönüş için kalır. Eski launcher köprüsü ayrı yayın kanalını kullanır.
+
+`--output-dir` ve `--cache-dir` ile yayın çıktıları ve doğrulanmış indirmeler için yeterli boş alana sahip bir disk seçebilirsin.

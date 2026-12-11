@@ -1,5 +1,12 @@
 [
   {
+    "version": 75,
+    "titleTr": "İndirme paketleri aynı sürümde",
+    "titleEn": "Download packages stay in sync",
+    "descriptionTr": "Yeni patch yayımlandığında oyuncu sitesindeki launcher ve tam oyun ZIP dosyası aynı sürümü sunar. Mevcut launcher kurulumları otomatik güncelleme almaya devam eder.",
+    "descriptionEn": "When a patch is published, the website launcher and full game ZIP serve the same version. Existing launcher installations continue to update automatically."
+  },
+  {
     "version": 74,
     "titleTr": "Golden Age bağlantı adresleri",
     "descriptionTr": "Başlatıcı Golden Age bağlantılarını yeni Metin2 Origins yollarından açar. Önceki başlatıcılar otomatik güncellenir.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Karakter oluşturma ekranı ve kayıtlı hesap yönetimindeki çeviri hataları giderildi.",
     "titleEn": "Character creation and accounts",
     "descriptionEn": "Translations in character creation and saved-account management were corrected."
-  },
-  {
-    "version": 55,
-    "titleTr": "Giriş, grup ve savaş mesajları",
-    "descriptionTr": "Giriş ekranı, grup işlemleri ve savaş mesajları iki dilde düzenlendi.",
-    "titleEn": "Login, party and combat messages",
-    "descriptionEn": "Login, party and combat messages were revised in both languages."
   }
 ]
