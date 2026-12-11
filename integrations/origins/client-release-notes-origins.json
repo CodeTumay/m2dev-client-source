@@ -1,5 +1,12 @@
 [
   {
+    "version": 74,
+    "titleTr": "Golden Age bağlantı adresleri",
+    "descriptionTr": "Başlatıcı Golden Age bağlantılarını yeni Metin2 Origins yollarından açar. Önceki başlatıcılar otomatik güncellenir.",
+    "titleEn": "Golden Age connection routes",
+    "descriptionEn": "The launcher connects to Golden Age through the new Metin2 Origins routes. Older launchers update automatically."
+  },
+  {
     "version": 73,
     "titleTr": "Metin2 Origins güncelleme kanalı",
     "descriptionTr": "Başlatıcı yeni Metin2 Origins yayın kanalına otomatik geçer. Mevcut kısayol ve oyun dosyaları kullanılmaya devam eder.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Giriş ekranı, grup işlemleri ve savaş mesajları iki dilde düzenlendi.",
     "titleEn": "Login, party and combat messages",
     "descriptionEn": "Login, party and combat messages were revised in both languages."
-  },
-  {
-    "version": 54,
-    "titleTr": "Atlas, lonca ve sistem mesajları",
-    "descriptionTr": "Atlas işaretleri, lonca ekranları ve sistem bildirimleri düzeltildi.",
-    "titleEn": "Atlas, guild and system messages",
-    "descriptionEn": "Atlas markers, guild screens and system notifications were corrected."
   }
 ]

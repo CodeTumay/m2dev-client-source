@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Collections.Concurrent;
 using System.Diagnostics;
@@ -34,7 +34,7 @@ sealed class GameBridge : IDisposable
     const string Endpoint = "wss://oyun.droopshipping.com.tr";
     const string Protocol = "m2dev-tcp-v1";
     readonly int[] ports = {17105,13088,13098,13099,28000,28001,28002,28100,28101,28102,28200,28201,28202,28300,28301,28302};
-    readonly string[] paths = {"/v1/mt2009/17105","/v1/mt2009/13088","/v1/mt2009/13098","/v1/mt2009/13099","/v1/mt2009/28000","/v1/mt2009/28001","/v1/mt2009/28002","/v1/mt2009/28100","/v1/mt2009/28101","/v1/mt2009/28102","/v1/mt2009/28200","/v1/mt2009/28201","/v1/mt2009/28202","/v1/mt2009/28300","/v1/mt2009/28301","/v1/mt2009/28302"};
+    readonly string[] paths = {"/v1/origins/17105","/v1/origins/13088","/v1/origins/13098","/v1/origins/13099","/v1/origins/28000","/v1/origins/28001","/v1/origins/28002","/v1/origins/28100","/v1/origins/28101","/v1/origins/28102","/v1/origins/28200","/v1/origins/28201","/v1/origins/28202","/v1/origins/28300","/v1/origins/28301","/v1/origins/28302"};
     readonly List<TcpListener> listeners = new List<TcpListener>();
     readonly Dictionary<int,int> localPorts = new Dictionary<int,int>();
     readonly ConcurrentDictionary<TcpClient,byte> clients = new ConcurrentDictionary<TcpClient,byte>();
