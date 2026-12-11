@@ -1,5 +1,12 @@
 [
   {
+    "version": 73,
+    "titleTr": "Metin2 Origins güncelleme kanalı",
+    "descriptionTr": "Başlatıcı yeni Metin2 Origins yayın kanalına otomatik geçer. Mevcut kısayol ve oyun dosyaları kullanılmaya devam eder.",
+    "titleEn": "Metin2 Origins update channel",
+    "descriptionEn": "The launcher automatically moves to the Metin2 Origins release channel. Existing shortcuts and game files continue to work."
+  },
+  {
     "version": 72,
     "titleTr": "GM Ekipman görünümü düzeltildi",
     "descriptionTr": "GM oyuncu panelinden Ekipman'a basıldığında oyundan atılma sorunu düzeltildi. Hedef oyuncunun kuşanılmış eşyaları artık panelde görüntülenebiliyor.",
@@ -131,12 +138,5 @@
     "descriptionTr": "Atlas işaretleri, lonca ekranları ve sistem bildirimleri düzeltildi.",
     "titleEn": "Atlas, guild and system messages",
     "descriptionEn": "Atlas markers, guild screens and system notifications were corrected."
-  },
-  {
-    "version": 53,
-    "titleTr": "Ticaret, eşya ve NPC adları",
-    "descriptionTr": "Ticaret arayüzü metinleri ile eşya ve NPC adları iki dilde düzenlendi.",
-    "titleEn": "Trade, item and NPC labels",
-    "descriptionEn": "Trade UI text and item and NPC names were revised in both languages."
   }
 ]

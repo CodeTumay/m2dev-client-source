@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Publish an MT2009 client update to the client-mt2009-stable release.
+"""Publish an Metin2 Origins client update to the client-origins-stable release.
 
 Usage:
-  python publish-mt2009.py --exe Metin2_Release.exe --launcher Aervyron-Mt2009-Launcher.exe
+  python publish-origins.py --exe Metin2_Release.exe --launcher Metin2-Origins-Golden-Age-Launcher.exe
                            --runtime-pack-dir <dizin>   # pack/ klasörü (Index, *.data, *.index içerir)
                            --repo CodeTumay/m2dev-client-source
                            --dry-run   (opsiyonel: sadece manifesti yazdır, yükleme yapma)
@@ -20,9 +20,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-TAG = 'client-mt2009-stable'
-MANIFEST_NAME = 'client-update-mt2009.json'
-NOTES_NAME = 'client-release-notes-mt2009.json'
+TAG = 'client-origins-stable'
+MANIFEST_NAME = 'client-update-origins.json'
+NOTES_NAME = 'client-release-notes-origins.json'
 EXE_PATH = 'Metin2_Release.exe'
 LAUNCHER_PATH = 'Launcher.exe'
 PACK_PREFIX = 'pack/'
@@ -43,7 +43,7 @@ def sha256_of(path):
 
 def download_manifest(repo):
     url = f'https://github.com/{repo}/releases/download/{TAG}/{MANIFEST_NAME}'
-    request = urllib.request.Request(url, headers={'User-Agent': 'publish-mt2009'})
+    request = urllib.request.Request(url, headers={'User-Agent': 'publish-origins'})
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
             raw = response.read()
@@ -74,7 +74,7 @@ def find_notes_file():
 
 
 def include_notes(manifest, notes):
-    number = re.fullmatch(r'client-mt2009-(\d+)', manifest.get('version', ''))
+    number = re.fullmatch(r'client-origins-(\d+)', manifest.get('version', ''))
     if number is None:
         fail('Release notes require a numbered client manifest')
     version = int(number[1])
@@ -138,7 +138,7 @@ def print_summary(new_version, changed, manifest_path, dry_run, stream):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Publish an MT2009 client update to the client-mt2009-stable release.')
+    parser = argparse.ArgumentParser(description='Publish an Metin2 Origins client update to the client-origins-stable release.')
     parser.add_argument('--exe', type=Path, help='New Metin2_Release.exe')
     parser.add_argument('--launcher', type=Path, help='New Launcher.exe (previous entry is kept when omitted)')
     parser.add_argument('--runtime-pack-dir', type=Path, help='pack/ folder containing Index, *.data and *.index')
@@ -148,10 +148,10 @@ def main():
 
     manifest = download_manifest(args.repo)
     previous_version = manifest.get('version')
-    match = re.fullmatch(r'client-mt2009-(\d+)', previous_version) if isinstance(previous_version, str) else None
+    match = re.fullmatch(r'client-origins-(\d+)', previous_version) if isinstance(previous_version, str) else None
     if match is None:
-        fail(f'Unexpected previous manifest version: {previous_version!r} (expected client-mt2009-<number>)')
-    new_version = f'client-mt2009-{int(match[1]) + 1}'
+        fail(f'Unexpected previous manifest version: {previous_version!r} (expected client-origins-<number>)')
+    new_version = f'client-origins-{int(match[1]) + 1}'
     manifest['version'] = new_version
 
     if args.runtime_pack_dir is not None and not args.runtime_pack_dir.is_dir():
@@ -196,7 +196,7 @@ def main():
         print_summary(new_version, changed, manifest_path, True, sys.stderr)
         return
 
-    with tempfile.TemporaryDirectory(prefix='publish-mt2009-') as staging:
+    with tempfile.TemporaryDirectory(prefix='publish-origins-') as staging:
         staging_dir = Path(staging)
         for item in changed:
             staged = staging_dir / item['asset']

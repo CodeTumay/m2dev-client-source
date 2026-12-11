@@ -27,7 +27,7 @@ def main():
     parser.add_argument('--receipt',required=True,type=Path)
     parser.add_argument('command',nargs=argparse.REMAINDER)
     args=parser.parse_args()
-    matching={'CodeTumay/m2dev-client-source':'mt2009-launcher',
+    matching={'CodeTumay/m2dev-client-source':'main',
               'CodeTumay/metin2-origins-server':'main','CodeTumay/metin2-origins-web':'main'}
     if matching.get(args.repo)!=args.branch:
         parser.error('The specified repository or production branch is not recognized.')

@@ -17,7 +17,7 @@ Yeniden derlemeden önce oyunu kapat. Sonraki derlemeler `.build/game` içerisin
 
 ## Otomatik güncelleme
 
-İstemcin kuruluysa [Metin2 Origins launcher dosyasını](https://github.com/CodeTumay/m2dev-client-source/releases/download/client-mt2009-stable/Metin2-Origins-Golden-Age-Launcher.exe) bir kez mevcut oyun klasöründeki dosyanın yerine kopyala. Sonraki açılışlarda launcher eksik veya değişmiş oyun dosyalarını kendi indirir. Dil, çözünürlük ve yerel oyun ayarları korunur.
+İstemcin kuruluysa [Metin2 Origins launcher dosyasını](https://github.com/CodeTumay/m2dev-client-source/releases/download/client-origins-stable/Metin2-Origins-Golden-Age-Launcher.exe) bir kez mevcut oyun klasöründeki dosyanın yerine kopyala. Sonraki açılışlarda launcher eksik veya değişmiş oyun dosyalarını kendi indirir. Dil, çözünürlük ve yerel oyun ayarları korunur.
 
 `main` dalına gönderilen değişiklikler GitHub Actions tarafından derlenir. Oyuncu sürümü ayrı yayın adımıyla dağıtılır. Güncellemeleri oyuncuya ulaştırmak için kaynak koddan yeniden derleme gerekmez. Yayın, başlatıcıyı, oyun yürütülebilir dosyasını, DirectX DLL'lerini ve `client-overlay/assets` altındaki güncellenen paketleri yönetir. İlk tam kurulum için temel M2Dev oyun dosyaları gereklidir.
 

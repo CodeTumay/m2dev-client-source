@@ -29,7 +29,7 @@ def include_notes(manifest, notes, entry=None):
 if __name__=='__main__':
     cli=ArgumentParser(description='Add the current release note and embed the latest 20 notes in the patcher manifest.')
     cli.add_argument('manifest',type=Path,help='Versioned patcher manifest')
-    cli.add_argument('--catalog',type=Path,default=Path(__file__).with_name('client-release-notes-mt2009.json'))
+    cli.add_argument('--catalog',type=Path,default=Path(__file__).with_name('client-release-notes-origins.json'))
     cli.add_argument('--entry',type=Path,help='JSON object with version, titleTr, titleEn, descriptionTr and descriptionEn')
     args=cli.parse_args()
     manifest=json.loads(args.manifest.read_bytes())

@@ -1,4 +1,4 @@
-﻿using System.IO.Compression;
+using System.IO.Compression;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -29,7 +29,7 @@ sealed class PatchWindow : IDisposable
 static class ClientUpdater
 {
     const string Releases = "https://github.com/CodeTumay/m2dev-client-source/releases/";
-    const string WorkName = ".mt2009-patch";
+    const string WorkName = ".origins-patch";
     const long MaxFileBytes = 200L * 1024 * 1024;
     const long MaxManifestBytes = 256 * 1024;
     const RegexOptions IgnoreCase = RegexOptions.IgnoreCase | RegexOptions.CultureInvariant;
@@ -87,7 +87,7 @@ static class ClientUpdater
 
     static string ReleaseLabel(string version)
     {
-        var match=Regex.Match(version,@"\Aclient-mt2009-(\d+)\z");
+        var match=Regex.Match(version,@"\Aclient-origins-(\d+)\z");
         return match.Success ? "Sürüm "+match.Groups[1].Value : "Metin2 Origins | Golden Age";
     }
 
@@ -105,7 +105,7 @@ static class ClientUpdater
 
     static bool ValidTag(string tag)
     {
-        return tag != null && Regex.IsMatch(tag, @"\Aclient-mt2009-[a-z0-9-]{1,68}\z", RegexOptions.CultureInvariant);
+        return tag != null && Regex.IsMatch(tag, @"\Aclient-origins-[a-z0-9-]{1,68}\z", RegexOptions.CultureInvariant);
     }
 
     static string AssetName(string path, string hash)
@@ -262,7 +262,7 @@ static class ClientUpdater
     {
         var http = new HttpClient(handler);
         http.Timeout = TimeSpan.FromSeconds(30);
-        http.DefaultRequestHeaders.UserAgent.ParseAdd("AervyronLauncher/2.0");
+        http.DefaultRequestHeaders.UserAgent.ParseAdd("Metin2OriginsLauncher/2.1");
         http.DefaultRequestHeaders.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
         return http;
     }
@@ -272,7 +272,7 @@ static class ClientUpdater
         using (var deadline = CancellationTokenSource.CreateLinkedTokenSource(stop))
         {
             deadline.CancelAfter(TimeSpan.FromSeconds(30));
-            using (var response = await Download(http, new Uri(Releases + "download/client-mt2009-stable/client-update-mt2009.json?rollout="+Guid.NewGuid().ToString("N")), deadline.Token))
+            using (var response = await Download(http, new Uri(Releases + "download/client-origins-stable/client-update-origins.json?rollout="+Guid.NewGuid().ToString("N")), deadline.Token))
             using (var buffer = new MemoryStream())
             {
                 await CopyDownload(response.Content, buffer, MaxManifestBytes, null, deadline.Token);
@@ -324,7 +324,7 @@ static class ClientUpdater
             :"2c93120fdc524877fb2144edf80ca2b9737a1e0099b8af65541161976766025d";
         var entry=new Entry {
             path=path,
-            tag="client-mt2009-stable",
+            tag="client-origins-stable",
             asset=AssetName(path,hash),
             size=3805696,
             sha256=hash
@@ -357,26 +357,26 @@ static class ClientUpdater
         if (File.Exists(SafePath(root, "pack/locale.data")) && File.Exists(SafePath(root, "pack/item.data"))
             && File.Exists(SafePath(root, "granny2.dll")) && Directory.Exists(SafePath(root, "lib"))) return;
         window.Say("İlk kurulum için oyun dosyaları indiriliyor…");
-        var release = Releases + "download/client-mt2009-stable/";
+        var release = Releases + "download/client-origins-stable/";
         BaseCatalog catalog;
-        using (var response = await Download(http, new Uri(release + "client-base-mt2009.json"), stop))
+        using (var response = await Download(http, new Uri(release + "client-base-origins.json"), stop))
         using (var buffer = new MemoryStream())
         {
             await CopyDownload(response.Content, buffer, MaxManifestBytes, null, stop);
             catalog = Json.Deserialize<BaseCatalog>(System.Text.Encoding.UTF8.GetString(buffer.ToArray()));
         }
-        if (catalog == null || catalog.schema != 1 || catalog.version != "mt2009-base-2-5"
+        if (catalog == null || catalog.schema != 1 || catalog.version != "origins-base-2-5"
             || catalog.bundles == null || catalog.bundles.Length < 1 || catalog.bundles.Length > 12)
             throw new IOException("İlk kurulum listesi geçersiz.");
         var names = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var bundle in catalog.bundles)
         {
-            if (bundle == null || bundle.asset == null || !Regex.IsMatch(bundle.asset, @"\Aaervyron-mt2009-base-[0-9]{2}\.zip\z")
+            if (bundle == null || bundle.asset == null || !Regex.IsMatch(bundle.asset, @"\AMetin2-Origins-base-[0-9]{2}\.zip\z")
                 || !names.Add(bundle.asset) || bundle.size < 1 || bundle.size > 1024L * 1024 * 1024
                 || bundle.sha256 == null || !Regex.IsMatch(bundle.sha256, @"\A[a-f0-9]{64}\z"))
                 throw new IOException("İlk kurulum arşiv tanımı geçersiz.");
         }
-        var staging = SafePath(work, "base-mt2009");
+        var staging = SafePath(work, "base-origins");
         Directory.CreateDirectory(staging);
         foreach (var bundle in catalog.bundles)
         {
@@ -454,7 +454,7 @@ static class ClientUpdater
             {
                 if (!(error is HttpRequestException) && (!(error is IOException) || error.Message != "GitHub yanıtı: HTTP 404")) throw;
                 stop.ThrowIfCancellationRequested();
-                var localManifest = SafePath(root, "client-update-mt2009.json");
+                var localManifest = SafePath(root, "client-update-origins.json");
                 if (!File.Exists(localManifest))
                     throw new IOException("GitHub sürümü alınamadı. İlk kurulum için bağlantıyı kontrol edip tekrar dene.", error);
                 manifest = Parse(File.ReadAllText(localManifest));
@@ -500,6 +500,10 @@ static class ClientUpdater
                 return true;
             }
             if (changed.Length != 0) Apply(root, work, changed);
+            var savedManifest = SafePath(root, "client-update-origins.json");
+            try { WriteJson(savedManifest, manifest); }
+            catch (IOException) { /* A read-only cache must not block a verified installation. */ }
+            catch (UnauthorizedAccessException) { /* Same behavior for a non-writable game directory. */ }
             if (ready != null) ready(manifest);
             return false;
         }
