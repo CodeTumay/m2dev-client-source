@@ -52,6 +52,15 @@ class ReleaseFixture:
 
 
 class PublishOriginsTest(unittest.TestCase):
+    def test_rejects_incompatible_native_game_executable(self):
+        verify = PUBLISHER['verify_game_executable']
+        binary = self.folder / 'game.exe'
+        binary.write_bytes(b'M2O_LOOPBACK_%u\0')
+        with self.assertRaisesRegex(ValueError, 'UnprotectSavedAccount.*ShowAutoHuntRange'):
+            verify(binary)
+        binary.write_bytes(b'M2O_LOOPBACK_%u\0ProtectSavedAccount\0UnprotectSavedAccount\0ShowAutoHuntRange\0')
+        verify(binary)
+
     def setUp(self):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)

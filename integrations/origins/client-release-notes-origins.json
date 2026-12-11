@@ -1,5 +1,12 @@
 [
   {
+    "version": 77,
+    "titleTr": "Karakter yükleme ekranı düzeltildi",
+    "titleEn": "Character loading fixed",
+    "descriptionTr": "Golden Age istemcisi yeniden uyumlu oyun dosyasını kullanır. Karakter seçimi, kayıtlı hesaplar ve Oto Av arayüzü tekrar çalışır.",
+    "descriptionEn": "Golden Age uses the compatible game executable again. Character loading, saved accounts and the Auto Hunt interface work again."
+  },
+  {
     "version": 76,
     "titleTr": "Ganimet Sandıklarının adı geri geldi",
     "titleEn": "Loot Chest names restored",
@@ -131,12 +138,5 @@
     "descriptionTr": "Ayar metinleri, eşya takası ve savaş etkileri Türkçe ve İngilizce düzenlendi.",
     "titleEn": "Settings, item exchange and combat",
     "descriptionEn": "Settings, item exchange and combat-effect text were revised in Turkish and English."
-  },
-  {
-    "version": 57,
-    "titleTr": "Mağaza, yükseltme ve lonca",
-    "descriptionTr": "Mağaza uyarıları, yükseltme metinleri ve lonca yapısı terimleri düzeltildi.",
-    "titleEn": "Shop, refining and guilds",
-    "descriptionEn": "Shop prompts, refining text and guild building terminology were corrected."
   }
 ]

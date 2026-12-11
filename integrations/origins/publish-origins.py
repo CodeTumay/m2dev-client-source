@@ -57,6 +57,14 @@ def asset_name(path, digest):
     return f"{path.replace('/', '-')}-{digest[:16]}"
 
 
+def verify_game_executable(path):
+    raw = path.read_bytes()
+    required = (b'ProtectSavedAccount', b'UnprotectSavedAccount', b'ShowAutoHuntRange', b'M2O_LOOPBACK_%u')
+    missing = [name.decode('ascii') for name in required if name + b'\0' not in raw]
+    if missing:
+        raise ValueError(f'Golden Age game executable is missing: {", ".join(missing)}')
+
+
 def runtime_files(manifest, args, release, cache):
     paths = [entry['path'] for entry in manifest['files']]
     if (manifest.get('schema') != 1 or len(paths) > 120
@@ -74,6 +82,8 @@ def runtime_files(manifest, args, release, cache):
             local = args.launcher
         elif path == EXE_PATH:
             local = args.exe
+            if local is not None:
+                verify_game_executable(local)
         elif args.runtime_pack_dir and path.startswith('pack/'):
             local = args.runtime_pack_dir / path.split('/', 1)[1]
         if local is None:
