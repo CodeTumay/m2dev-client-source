@@ -1,5 +1,12 @@
 [
   {
+    "version": 78,
+    "titleTr": "Karakter yükleme ve sandık adları",
+    "titleEn": "Character loading and Loot Chest names",
+    "descriptionTr": "Karakter seçimi, kayıtlı hesaplar ve Oto Av arayüzü çalışırken Ganimet Sandığı adları Türkçe ve İngilizce görünür.",
+    "descriptionEn": "Character loading, saved accounts and the Auto Hunt interface work with localized Loot Chest nameplates in Turkish and English."
+  },
+  {
     "version": 77,
     "titleTr": "Karakter yükleme ekranı düzeltildi",
     "titleEn": "Character loading fixed",
@@ -131,12 +138,5 @@
     "descriptionTr": "Üretim metinleri, pazar kategorileri ve doğrulama bildirimlerinin çevirileri düzeltildi.",
     "titleEn": "Crafting, market and verification",
     "descriptionEn": "Crafting text, market categories and verification notices were localized."
-  },
-  {
-    "version": 58,
-    "titleTr": "Ayarlar, eşya takası ve savaş",
-    "descriptionTr": "Ayar metinleri, eşya takası ve savaş etkileri Türkçe ve İngilizce düzenlendi.",
-    "titleEn": "Settings, item exchange and combat",
-    "descriptionEn": "Settings, item exchange and combat-effect text were revised in Turkish and English."
   }
 ]
