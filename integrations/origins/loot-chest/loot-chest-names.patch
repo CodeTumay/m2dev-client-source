@@ -1,0 +1,22 @@
+--- a/UserInterface/InstanceBaseEffect.cpp
++++ b/UserInterface/InstanceBaseEffect.cpp
+@@ -697,8 +697,6 @@
+ 
+ void CInstanceBase::AttachTextTail()
+ {
+-	if (IsChest())
+-		return;
+ 	if (IsAOE())
+ 		return;
+ 	if (m_isTextTail)
+--- a/UserInterface/InstanceBase.cpp
++++ b/UserInterface/InstanceBase.cpp
+@@ -968,7 +968,7 @@
+     const bool isVillageVendor = race >= 9001 && race <= 9013;
+     const bool isVillageGuard = (race >= 11000 && race <= 11005) ||
+         (race >= 11100 && race <= 11105);
+-    const bool shouldLocalize = IsEnemy() || IsStone() ||
++    const bool shouldLocalize = IsEnemy() || IsStone() || IsChest() ||
+         (IsNPC() && (usesPrototypeName || isVillageVendor || isVillageGuard));
+     if (shouldLocalize)
+         nonPlayer.GetName(c_rkCreateData.m_dwRace, &localizedName);
