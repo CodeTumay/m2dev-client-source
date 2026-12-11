@@ -64,7 +64,7 @@ def find_notes_file():
     script_dir = Path(__file__).resolve().parent
     candidates = (
         script_dir / NOTES_NAME,
-        Path.cwd() / 'integrations' / 'mt2009' / NOTES_NAME,
+        Path.cwd() / 'integrations' / 'origins' / NOTES_NAME,
         Path.cwd() / NOTES_NAME,
     )
     for candidate in candidates:

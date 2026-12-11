@@ -5,7 +5,7 @@ import re
 
 
 def include_notes(manifest, notes, entry=None):
-    number = re.fullmatch(r'client-mt2009-(\d+)',manifest['version'])
+    number = re.fullmatch(r'client-origins-(\d+)',manifest['version'])
     if number is None:
         raise ValueError('Release notes require a numbered client manifest')
     version = int(number[1])
