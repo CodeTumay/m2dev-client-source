@@ -161,6 +161,28 @@ def make_button(parent, caption, action, size='small'):
     return button
 
 
+def pointer_inside(window):
+    mouse_x, mouse_y = wndMgr.GetMousePosition()
+    left, top = window.GetGlobalPosition()
+    return (left <= mouse_x < left + window.GetWidth() and
+            top <= mouse_y < top + window.GetHeight())
+
+
+class HoverBar(ui.Bar):
+    def __init__(self):
+        ui.Bar.__init__(self)
+        self.hover_in = None
+        self.hover_out = None
+
+    def OnMouseOverIn(self):
+        if self.hover_in is not None:
+            self.hover_in()
+
+    def OnMouseOverOut(self):
+        if self.hover_out is not None:
+            self.hover_out()
+
+
 def toggle(row):
     global active
     index, title, counter, remaining, _ = row
@@ -262,6 +284,7 @@ class Page(ui.Window):
         self.last_offset = 0
         self.visible = []
         self.next_clock = 0
+        self.hovered = -1
         backdrop = ui.Bar()
         backdrop.SetParent(self)
         backdrop.SetPosition(8, 4)
@@ -279,9 +302,11 @@ class Page(ui.Window):
         self.frame = (backdrop, frame)
         self.slots = []
         for i in xrange(self.HEIGHT // 22):
-            band = ui.Bar()
+            band = HoverBar()
             band.SetParent(self)
             band.SetEvent("MOUSE_LEFT_BUTTON_UP", lambda i=i: self.activate(i))
+            band.hover_in = lambda i=i: self.hover(i, True)
+            band.hover_out = lambda i=i: self.hover(i, False)
             decoration = JournalDecoration(band)
             icon = ui.ExpandedImageBox()
             icon.SetParent(band)
@@ -295,7 +320,11 @@ class Page(ui.Window):
             detail.SetLimitWidth(145)
             track_button = make_button(band, '', lambda i=i: self.toggle_tracking(i))
             track_button.SetPosition(167, 16)
-            self.slots.append((band, decoration, icon, name, detail, track_button))
+            go_button = make_button(band, label('Go to Quest', 'G\xf6reve Git'),
+                                    lambda i=i: self.go_to(i), 'middle')
+            go_button.SetPosition(147, 16)
+            go_button.Hide()
+            self.slots.append((band, decoration, icon, name, detail, track_button, go_button))
         self.scroll = ui.ScrollBar()
         self.scroll.SetParent(self)
         self.scroll.SetPosition(225, 6)
@@ -345,9 +374,9 @@ class Page(ui.Window):
     def draw(self):
         self.visible = []
         y = 6
-        for band, _, _, _, _, _ in self.slots:
+        for band, _, _, _, _, _, _ in self.slots:
             band.Hide()
-        for (height, data), (band, decoration, icon, name, detail, track_button) in zip(self.entries[self.offset:], self.slots):
+        for (height, data), (band, decoration, icon, name, detail, track_button, _) in zip(self.entries[self.offset:], self.slots):
             if y + height > self.HEIGHT + 6:
                 break
             self.visible.append(data)
@@ -385,6 +414,28 @@ class Page(ui.Window):
                     track_button.Hide()
             decoration.Show()
             y += height
+        self.apply_hover()
+
+    def apply_hover(self):
+        for i, (_, _, _, _, _, track_button, go_button) in enumerate(self.slots):
+            if (i < len(self.visible) and self.hovered == i and
+                    len(self.visible[i]) == 5 and walk_destination(self.visible[i])):
+                go_button.Show()
+                track_button.Hide()
+            else:
+                go_button.Hide()
+
+    def hover(self, slot, entered):
+        if entered:
+            self.hovered = slot
+            self.draw()
+        elif self.hovered == slot and slot < len(self.slots) and not pointer_inside(self.slots[slot][0]):
+            self.hovered = -1
+            self.draw()
+
+    def go_to(self, slot):
+        if slot < len(self.visible) and len(self.visible[slot]) == 5:
+            walk_to_quest(self.visible[slot])
 
     def details(self, title, counter, remaining, slot):
         if slot < 0:
@@ -426,6 +477,7 @@ class Compact(ui.Bar):
         self.letters = []
         self.rows = []
         self.next_update = 0
+        self.hovered = -1
         self.outline = ui.Box()
         self.outline.SetParent(self)
         self.outline.SetPosition(0, 0)
@@ -451,11 +503,13 @@ class Compact(ui.Bar):
         self.more.SetPosition(222, 2)
         self.widgets = []
         for i in xrange(4):
-            stripe = ui.Bar()
+            stripe = HoverBar()
             stripe.SetParent(self)
             stripe.SetPosition(4, 23 + i * 20)
             stripe.SetSize(258, 19)
             stripe.SetEvent("MOUSE_LEFT_BUTTON_UP", lambda i=i: self.activate(i))
+            stripe.hover_in = lambda i=i: self.hover(i, True)
+            stripe.hover_out = lambda i=i: self.hover(i, False)
             caption = line(stripe, 13, 3)
             caption.SetLimitWidth(102)
             count = line(stripe, 119, 3, 0xffeac883)
@@ -510,10 +564,7 @@ class Compact(ui.Bar):
             stripe.Show()
             caption.SetText(row[1])
             caption.Show()
-            if walk_destination(row):
-                go.Show()
-            else:
-                go.Hide()
+            go.Hide()
             if objective:
                 count.SetText(progress_text(objective))
                 count.Show()
@@ -522,6 +573,23 @@ class Compact(ui.Bar):
             else:
                 count.Hide()
                 action.Hide()
+        self.apply_hover()
+
+    def apply_hover(self):
+        for i, (stripe, _, _, _, go, _) in enumerate(self.widgets):
+            if (i < len(self.rows) and self.hovered == i and
+                    walk_destination(self.rows[i][0])):
+                go.Show()
+            else:
+                go.Hide()
+
+    def hover(self, slot, entered):
+        if entered:
+            self.hovered = slot
+            self.apply_hover()
+        elif self.hovered == slot and slot < len(self.widgets) and not pointer_inside(self.widgets[slot][0]):
+            self.hovered = -1
+            self.apply_hover()
 
     def OnUpdate(self):
         now = app.GetTime()
@@ -568,6 +636,7 @@ class Compact(ui.Bar):
         self.Hide()
         self.rows = []
         self.letters = []
+        self.hovered = -1
         self.open_letter = None
         self.journal = None
         self.more.ClearEvent()

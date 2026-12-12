@@ -1,6 +1,6 @@
 # Golden Age görev takibi
 
-Karakter penceresindeki Görevler sekmesinde kategori başlığına tıklayarak bölümü açın veya kapatın. Görev satırı mevcut diyaloğu açar. Takip Et, yakındaki uygun yaratıkları işaretler ve ilerlemeyi gösterir. Ctrl+Q, en fazla dört satır gösteren kısa listeyi açıp kapatır. Göreve Git, aynı haritada görünen uygun av hedefi veya Şehir Muhafızı yakınındaki bir noktaya Atlas rotası başlatır. Listedeki Liste düğmesi tüm görevleri açar.
+Karakter penceresindeki Görevler sekmesinde kategori başlığına tıklayarak bölümü açın veya kapatın. Görev satırı mevcut diyaloğu açar. Takip Et, yakındaki uygun yaratıkları işaretler ve ilerlemeyi gösterir. Ctrl+Q, en fazla dört satır gösteren kısa listeyi açıp kapatır. Görev satırının üzerine gelince beliren Göreve Git düğmesi, aynı haritada görünen uygun av hedefi veya Şehir Muhafızı yakınındaki bir noktaya Atlas rotası başlatır. Listedeki Liste düğmesi tüm görevleri açar.
 
 İstemci, normal Av Görevi serisini sunucunun bildirdiği yaratık kodu ve kalan adet üzerinden takip eder. İlk Görev, Gri Alfa Kurt görevi ve tek tür hedefi doğrulanabilen Görev Kitabı görevleri de takip edilebilir. Birden fazla yaratık türü isteyen kitaplar için sunucu toplam kalan adedi bildirir. Tür başına ilerleme sağlanana kadar bu görevlerde takip düğmesi gizlenir.
 
