@@ -1,27 +1,23 @@
 namespace
 {
-PyObject* chrGetQuestMobMarkers(PyObject*, PyObject* args)
+auto FindQuestActors(unsigned int race, bool npc, float limit)
 {
-	unsigned int race;
-	if (!PyArg_ParseTuple(args, "I", &race))
-		return nullptr;
-
+	std::vector<std::pair<float, CInstanceBase*>> nearby;
 	auto& characters = CPythonCharacterManager::Instance();
 	auto* player = characters.GetMainInstancePtr();
-	PyObject* markers = PyList_New(0);
-	if (!markers || !player || player->IsDead() || !race)
-		return markers;
+	if (!player || player->IsDead() || !race)
+		return nearby;
 
 	TPixelPosition origin;
 	player->NEW_GetPixelPosition(&origin);
-	std::vector<std::pair<float, CInstanceBase*>> nearby;
 	for (auto it = characters.CharacterInstanceBegin(); it != characters.CharacterInstanceEnd(); ++it)
 	{
 		auto* actor = *it;
-		if ((!actor->IsEnemy() && !actor->IsStone()) || actor->IsDead() || actor->GetRace() != race)
+		const bool matchingType = npc ? actor->IsNPC() : (actor->IsEnemy() || actor->IsStone());
+		if (!matchingType || actor->IsDead() || actor->GetRace() != race)
 			continue;
 		const float distance = actor->CalculateDistanceSq3d(origin);
-		if (distance <= 1800.0f * 1800.0f)
+		if (distance <= limit * limit)
 			nearby.emplace_back(distance, actor);
 	}
 	std::sort(nearby.begin(), nearby.end(), [](const auto& a, const auto& b) {
@@ -29,8 +25,18 @@ PyObject* chrGetQuestMobMarkers(PyObject*, PyObject* args)
 			return a.first < b.first;
 		return a.second->GetVirtualID() < b.second->GetVirtualID();
 	});
+	return nearby;
+}
 
-	for (const auto& candidate : nearby)
+PyObject* chrGetQuestMobMarkers(PyObject*, PyObject* args)
+{
+	unsigned int race;
+	if (!PyArg_ParseTuple(args, "I", &race))
+		return nullptr;
+	PyObject* markers = PyList_New(0);
+	if (!markers)
+		return nullptr;
+	for (const auto& candidate : FindQuestActors(race, false, 1800.0f))
 	{
 		auto* actor = candidate.second;
 		TPixelPosition position;
@@ -54,5 +60,31 @@ PyObject* chrGetQuestMobMarkers(PyObject*, PyObject* args)
 			break;
 	}
 	return markers;
+}
+
+PyObject* chrGetQuestWalkTargets(PyObject*, PyObject* args)
+{
+	unsigned int race;
+	int npc;
+	if (!PyArg_ParseTuple(args, "Ii", &race, &npc))
+		return nullptr;
+	auto nearby = FindQuestActors(race, npc != 0, 6000.0f);
+	const auto count = (std::min)(nearby.size(), std::size_t{6});
+	PyObject* targets = PyList_New(count);
+	if (!targets)
+		return nullptr;
+	for (std::size_t i = 0; i < count; ++i)
+	{
+		TPixelPosition position;
+		nearby[i].second->NEW_GetPixelPosition(&position);
+		PyObject* point = Py_BuildValue("(ii)", static_cast<int>(position.x), static_cast<int>(position.y));
+		if (!point)
+		{
+			Py_DECREF(targets);
+			return nullptr;
+		}
+		PyList_SET_ITEM(targets, i, point);
+	}
+	return targets;
 }
 }

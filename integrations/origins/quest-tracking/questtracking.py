@@ -1,15 +1,19 @@
 import re
 
 import app
+import atlasnavigation
 import chr
 import event
 import grp
 import localeInfo
+import miniMap
 import nonplayer
 import quest
 import quest_titles
+import player
 import systemSetting
 import ui
+import wndMgr
 
 from questtrackingdata import BOOK_OBJECTIVES, BOOK_TITLES, HUNT_TOTALS, MAIN_TITLES
 
@@ -24,6 +28,10 @@ CATEGORIES = (
     (7, 'Mission Books', 'G\xf6rev Kitaplar\xfd'),
     (8, 'Daily Quests', 'G\xfcnl\xfck G\xf6revler'),
 )
+CATEGORY_ACCENTS = {
+    1: 0xffc78655, 5: 0xffd2aa67, 2: 0xffb5c978, 4: 0xff82b2b0,
+    3: 0xffbb8fc0, 6: 0xffd6b986, 7: 0xff8eafcd, 8: 0xff85b7dc,
+}
 HUNT_TITLE = re.compile(r"^(?:Hunting Mission|Av G\xf6revi)\s+(\d+)$", re.I)
 MOB_TOKEN = re.compile(r"^\{m(\d+)\}$")
 MAIN_OBJECTIVES = {
@@ -34,7 +42,12 @@ MAIN_OBJECTIVES = {
     '10 Grey Alfa Kurtlar \xd6ld\xaar': (107, 10),
     '10 Gri Alfa Kurt Yen': (107, 10),
 }
+NPC_DESTINATIONS = {
+    'Find the City Guard': 20354,
+    '\xdeehir Muhaf\xfdz\xfdn\xfd Bul': 20354,
+}
 active = None
+notifications = []
 
 
 def label(en, tr):
@@ -44,6 +57,10 @@ def label(en, tr):
 def reset():
     global active
     active = None
+
+
+def set_notifications(buttons):
+    notifications[:] = [(button.index, quest_titles.Translate(button.name).strip()) for button in buttons]
 
 
 def get_objective(title, counter, remaining):
@@ -76,6 +93,18 @@ def read_quests():
             title, _, counter, remaining = quest.GetQuestData(slot)
             rows.append((quest.GetQuestIndex(slot), quest_titles.Translate(title).strip(), counter, remaining, slot))
     return rows
+
+
+def journal_rows():
+    rows = read_quests()
+    titles = {row[1] for row in rows}
+    rows.extend((index, title, '', 0, -1) for index, title in notifications if title not in titles)
+    return rows
+
+
+def open_entry(row):
+    index, _, _, _, slot = row
+    event.QuestButtonClick(index if slot < 0 else -2147483648 + index)
 
 
 def classify(title, main_titles):
@@ -120,10 +149,10 @@ def line(parent, x, y, color=0xffead8ad):
     return text
 
 
-def make_button(parent, caption, action):
+def make_button(parent, caption, action, size='small'):
     button = ui.Button()
     button.SetParent(parent)
-    image = 'd:/ymir work/ui/public/small_button_0'
+    image = 'd:/ymir work/ui/public/%s_button_0' % size
     button.SetUpVisual(image + '1.sub')
     button.SetOverVisual(image + '2.sub')
     button.SetDownVisual(image + '3.sub')
@@ -143,6 +172,80 @@ def track_caption(row):
     return label('Untrack', 'B\xfdrak') if active == row[:2] else label('Track', 'Takip Et')
 
 
+def walk_destination(row):
+    if row[1] in NPC_DESTINATIONS:
+        return NPC_DESTINATIONS[row[1]], True
+    if row[4] >= 0:
+        objective = get_objective(row[1], row[2], row[3])
+        if objective:
+            return objective[0], False
+    return None
+
+
+def walk_to_quest(row):
+    global active
+    destination = walk_destination(row)
+    if not destination:
+        return
+    if player.IsAutoHuntRunning():
+        atlasnavigation.notify("Y\xfcr\xfcy\xfc\xfe i\xe7in Oto Av\xfd durdurun.", "Stop Auto Hunt before walking.")
+        return
+    race, npc = destination
+    targets = chr.GetQuestWalkTargets(race, npc)
+    if not targets:
+        atlasnavigation.notify("Bu hedef yak\xfdnlarda g\xf6r\xfcnm\xfcyor.", "This target is not nearby.")
+        return
+    px, py, _ = player.GetMainCharacterPosition()
+    for mx, my in targets:
+        dx, dy = px - mx, py - my
+        distance = (dx * dx + dy * dy) ** 0.5
+        if distance <= 220:
+            if not npc:
+                active = row[:2]
+            atlasnavigation.notify("G\xf6rev hedefine zaten yak\xfdns\xfdn.", "You are already near the quest target.")
+            return
+        forward_x, forward_y = dx / distance, dy / distance
+        for side in (0, 160, -160):
+            x = int(mx + 200 * forward_x + side * forward_y)
+            y = int(my + 200 * forward_y - side * forward_x)
+            points = miniMap.FindAtlasRoute(x, y)
+            if points and (mx - points[-1][0]) ** 2 + (my - points[-1][1]) ** 2 <= 360 ** 2:
+                if not npc:
+                    active = row[:2]
+                atlasnavigation.walk.start_route(points)
+                return
+    atlasnavigation.notify("G\xf6rev hedefine y\xfcr\xfcy\xfc\xfe rotas\xfd bulunamad\xfd.", "No walking route to the quest target.")
+
+
+class JournalDecoration(ui.Window):
+    def __init__(self, parent):
+        ui.Window.__init__(self)
+        self.SetParent(parent)
+        self.SetPosition(0, 0)
+        self.SetSize(209, 36)
+        self.AddFlag('not_pick')
+
+    def OnRender(self):
+        x, y = self.GetGlobalPosition()
+        if self.category:
+            grp.SetColor(0xff725840)
+            grp.RenderLine(x + 3, y + 1, 201, 0)
+            grp.SetColor(0xff20160f)
+            grp.RenderLine(x + 2, y + 20, 203, 0)
+            grp.SetColor(CATEGORY_ACCENTS[self.category])
+            if self.expanded:
+                grp.RenderLine(x + 191, y + 9, 4, 4)
+                grp.RenderLine(x + 195, y + 13, 4, -4)
+            else:
+                grp.RenderLine(x + 193, y + 7, 4, 4)
+                grp.RenderLine(x + 197, y + 11, -4, 4)
+        else:
+            grp.SetColor(0xff9bbd75 if self.pending else 0xff947650)
+            grp.RenderBar(x + 9, y + 8, 3, 3)
+            grp.SetColor(0x8a625140)
+            grp.RenderLine(x + 7, y + 35, 195, 0)
+
+
 class Page(ui.Window):
     HEIGHT = 292
 
@@ -150,26 +253,49 @@ class Page(ui.Window):
         ui.Window.__init__(self)
         self.SetParent(parent)
         self.SetSize(250, 304)
+        self.SetPosition(0, 0)
         self.main_titles = {quest_titles.Translate(title).strip() for title in MAIN_TITLES}
-        self.expanded = {1, 2}
+        self.expanded = {1, 2, 5}
         self.offset = 0
         self.rows = []
         self.entries = []
         self.last_offset = 0
         self.visible = []
         self.next_clock = 0
+        backdrop = ui.Bar()
+        backdrop.SetParent(self)
+        backdrop.SetPosition(8, 4)
+        backdrop.SetSize(232, 296)
+        backdrop.SetColor(0x9e110e0c)
+        backdrop.AddFlag('not_pick')
+        backdrop.Show()
+        frame = ui.Box()
+        frame.SetParent(self)
+        frame.SetPosition(7, 3)
+        frame.SetSize(234, 298)
+        frame.SetColor(0xff514332)
+        frame.AddFlag('not_pick')
+        frame.Show()
+        self.frame = (backdrop, frame)
         self.slots = []
         for i in xrange(self.HEIGHT // 22):
             band = ui.Bar()
             band.SetParent(self)
             band.SetEvent("MOUSE_LEFT_BUTTON_UP", lambda i=i: self.activate(i))
-            name = line(band, 8, 4)
-            name.SetLimitWidth(195)
-            detail = line(band, 12, 19, 0xffbfa880)
+            decoration = JournalDecoration(band)
+            icon = ui.ExpandedImageBox()
+            icon.SetParent(band)
+            icon.AddFlag('not_pick')
+            icon.LoadImage('d:/ymir work/ui/game/quest/questicon/scroll_close.tga')
+            icon.SetScale(0.55, 0.55)
+            icon.SetPosition(5, 3)
+            name = line(band, 23, 4)
+            name.SetLimitWidth(163)
+            detail = line(band, 19, 19, 0xffc9b9a2)
             detail.SetLimitWidth(145)
             track_button = make_button(band, '', lambda i=i: self.toggle_tracking(i))
             track_button.SetPosition(167, 16)
-            self.slots.append((band, name, detail, track_button))
+            self.slots.append((band, decoration, icon, name, detail, track_button))
         self.scroll = ui.ScrollBar()
         self.scroll.SetParent(self)
         self.scroll.SetPosition(225, 6)
@@ -179,7 +305,7 @@ class Page(ui.Window):
         self.Show()
 
     def refresh(self):
-        self.rows = read_quests()
+        self.rows = journal_rows()
         grouped = {category: [] for category, _, _ in CATEGORIES}
         for row in self.rows:
             grouped[classify(row[1], self.main_titles)].append(row)
@@ -219,9 +345,9 @@ class Page(ui.Window):
     def draw(self):
         self.visible = []
         y = 6
-        for band, _, _, _ in self.slots:
+        for band, _, _, _, _, _ in self.slots:
             band.Hide()
-        for (height, data), (band, name, detail, track_button) in zip(self.entries[self.offset:], self.slots):
+        for (height, data), (band, decoration, icon, name, detail, track_button) in zip(self.entries[self.offset:], self.slots):
             if y + height > self.HEIGHT + 6:
                 break
             self.visible.append(data)
@@ -232,26 +358,37 @@ class Page(ui.Window):
             if height == 22:
                 category, title, count = data
                 expanded = category in self.expanded
-                name.SetText('%s  %s  (%d)' % ('-' if expanded else '+', title, count))
-                name.SetPackedFontColor(0xffffd889 if count else 0xffc6b69b)
-                band.SetColor(0xff4d3220 if expanded else 0xff36271c)
+                name.SetText('%s  (%d)' % (title, count))
+                name.SetPosition(23, 4)
+                name.SetPackedFontColor(0xfff0dbb7 if count else 0xffb9a48c)
+                band.SetColor(0xff503627 if expanded else 0xff38281e)
+                decoration.category = category
+                decoration.expanded = expanded
+                icon.Show()
                 detail.Hide()
                 track_button.Hide()
             else:
                 index, title, counter, remaining, slot = data
-                band.SetColor(0xff291e15 if active == (index, title) else 0x6530261d)
-                name.SetText('  ' + title)
+                band.SetColor(0xca36291c if active == (index, title) else 0x601c1915)
+                name.SetText(title)
+                name.SetPosition(19, 4)
                 name.SetPackedFontColor(0xffffe2a9 if active == (index, title) else 0xffead8ad)
-                detail.SetText(self.details(title, counter, remaining, slot) or label('No time limit', 'S\xfcre s\xfdn\xfdr\xfd yok'))
+                decoration.category = 0
+                decoration.pending = slot < 0
+                icon.Hide()
+                detail.SetText(self.details(title, counter, remaining, slot))
                 detail.Show()
-                if get_objective(title, counter, remaining):
+                if slot >= 0 and get_objective(title, counter, remaining):
                     track_button.SetText(track_caption(data))
                     track_button.Show()
                 else:
                     track_button.Hide()
+            decoration.Show()
             y += height
 
     def details(self, title, counter, remaining, slot):
+        if slot < 0:
+            return label('New quest', 'Yeni g\xf6rev')
         objective = get_objective(title, counter, remaining)
         if objective:
             return '%s %s' % (nonplayer.GetMonsterName(objective[0]), progress_text(objective))
@@ -261,7 +398,7 @@ class Page(ui.Window):
         target = MOB_TOKEN.match(counter.strip())
         if target:
             counter = nonplayer.GetMonsterName(int(target.group(1)))
-        return '%s: %d' % (counter, remaining) if counter else ''
+        return '%s: %d' % (counter, remaining) if counter else label('No time limit', 'S\xfcre s\xfdn\xfdr\xfd yok')
 
     def activate(self, slot):
         if slot >= len(self.visible):
@@ -271,39 +408,75 @@ class Page(ui.Window):
             self.expanded.symmetric_difference_update((row[0],))
             self.refresh()
         else:
-            event.QuestButtonClick(-2147483648 + row[0])
+            open_entry(row)
 
     def toggle_tracking(self, slot):
-        if slot < len(self.visible) and len(self.visible[slot]) == 5:
+        if slot < len(self.visible) and len(self.visible[slot]) == 5 and self.visible[slot][4] >= 0:
             toggle(self.visible[slot])
             self.draw()
 
 
 class Compact(ui.Bar):
-    def __init__(self, open_page, open_letter):
+    def __init__(self, open_page, open_letter, journal):
         ui.Bar.__init__(self)
-        self.SetColor(0xd52c2119)
+        self.SetColor(0xe51b1713)
         self.open_letter = open_letter
+        self.journal = journal
+        self.base_x = 20
         self.letters = []
         self.rows = []
         self.next_update = 0
-        self.title = line(self, 7, 4)
+        self.outline = ui.Box()
+        self.outline.SetParent(self)
+        self.outline.SetPosition(0, 0)
+        self.outline.SetColor(0xff796046)
+        self.outline.AddFlag('not_pick')
+        self.outline.Show()
+        self.heading = ui.Bar()
+        self.heading.SetParent(self)
+        self.heading.SetPosition(2, 2)
+        self.heading.SetSize(262, 20)
+        self.heading.SetColor(0xff4c3326)
+        self.heading.AddFlag('not_pick')
+        self.heading.Show()
+        self.icon = ui.ExpandedImageBox()
+        self.icon.SetParent(self.heading)
+        self.icon.AddFlag('not_pick')
+        self.icon.LoadImage('d:/ymir work/ui/game/quest/questicon/scroll_close.tga')
+        self.icon.SetScale(0.50, 0.50)
+        self.icon.SetPosition(5, 3)
+        self.icon.Show()
+        self.title = line(self.heading, 21, 4, 0xffeedaba)
         self.more = make_button(self, label('List', 'Liste'), open_page)
-        self.more.SetPosition(160, 2)
+        self.more.SetPosition(222, 2)
         self.widgets = []
         for i in xrange(4):
             stripe = ui.Bar()
             stripe.SetParent(self)
             stripe.SetPosition(4, 23 + i * 20)
-            stripe.SetSize(196, 19)
-            stripe.SetColor(0xa33b2b1e)
+            stripe.SetSize(258, 19)
             stripe.SetEvent("MOUSE_LEFT_BUTTON_UP", lambda i=i: self.activate(i))
-            caption = line(stripe, 5, 3)
-            caption.SetLimitWidth(112)
-            count = line(stripe, 118, 3)
+            caption = line(stripe, 13, 3)
+            caption.SetLimitWidth(102)
+            count = line(stripe, 119, 3, 0xffeac883)
             action = make_button(stripe, '', lambda i=i: self.track(i))
-            action.SetPosition(151, 0)
-            self.widgets.append((stripe, caption, count, action))
+            action.SetPosition(213, 0)
+            go = make_button(stripe, label('Go to Quest', 'G\xf6reve Git'), lambda i=i: self.go(i), 'middle')
+            go.SetPosition(147, 0)
+            dot = ui.Bar()
+            dot.SetParent(stripe)
+            dot.SetPosition(5, 7)
+            dot.SetSize(3, 3)
+            dot.AddFlag('not_pick')
+            dot.Show()
+            divider = ui.Line()
+            divider.SetParent(stripe)
+            divider.SetPosition(4, 19)
+            divider.SetSize(249, 0)
+            divider.SetColor(0x8066533e)
+            divider.AddFlag('not_pick')
+            divider.Show()
+            self.widgets.append((stripe, caption, count, (dot, divider), go, action))
         self.Hide()
 
     def update_letters(self, buttons):
@@ -320,19 +493,27 @@ class Compact(ui.Bar):
             if title not in known:
                 active_titles.append(((None, title, '', 0, -1), button))
         self.rows = active_titles[:len(self.widgets)]
-        self.SetSize(204, 27 + 20 * len(self.rows))
+        height = 27 + 20 * len(self.rows)
+        self.SetSize(266, height)
+        self.outline.SetSize(266, height)
         self.title.SetText('%s (%d)' % (label('Quests', 'G\xf6revler'), len(active_titles)))
         self.title.Show()
         self.more.Show()
-        for i, (stripe, caption, count, action) in enumerate(self.widgets):
+        for i, (stripe, caption, count, (dot, divider), go, action) in enumerate(self.widgets):
             if i >= len(self.rows):
                 stripe.Hide()
                 continue
-            row, _ = self.rows[i]
+            row, letter = self.rows[i]
             objective = get_objective(row[1], row[2], row[3]) if row[0] is not None else None
+            stripe.SetColor(0xff433122 if active == row[:2] else 0x631b1713)
+            dot.SetColor(0xffa7c980 if letter else 0xffedc67a if active == row[:2] else 0xffa08257)
             stripe.Show()
             caption.SetText(row[1])
             caption.Show()
+            if walk_destination(row):
+                go.Show()
+            else:
+                go.Hide()
             if objective:
                 count.SetText(progress_text(objective))
                 count.Show()
@@ -347,6 +528,21 @@ class Compact(ui.Bar):
         if now >= self.next_update:
             self.next_update = now + 0.5
             self.refresh()
+            self.align()
+
+    def align(self):
+        x = self.base_x
+        y = wndMgr.GetScreenHeight() * 170 // 600
+        if self.journal and self.journal.IsShow() and self.journal.GetState() == "QUEST":
+            left, top = self.journal.GetGlobalPosition()
+            right = left + self.journal.GetWidth()
+            bottom = top + self.journal.GetHeight()
+            overlap = x < right and x + self.GetWidth() > left and y < bottom and y + self.GetHeight() > top
+            if overlap and right + 8 + self.GetWidth() <= wndMgr.GetScreenWidth():
+                x = right + 8
+            elif overlap and left - 8 >= self.GetWidth():
+                x = left - 8 - self.GetWidth()
+        self.SetPosition(x, y)
 
     def activate(self, slot):
         if slot < len(self.rows):
@@ -363,11 +559,17 @@ class Compact(ui.Bar):
                 toggle(row)
                 self.refresh()
 
+    def go(self, slot):
+        if slot < len(self.rows):
+            walk_to_quest(self.rows[slot][0])
+            self.refresh()
+
     def clear(self):
         self.Hide()
         self.rows = []
         self.letters = []
         self.open_letter = None
+        self.journal = None
         self.more.ClearEvent()
 
 

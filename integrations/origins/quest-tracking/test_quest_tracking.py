@@ -6,7 +6,7 @@ from types import ModuleType, SimpleNamespace
 
 folder = Path(__file__).resolve().parent
 sys.path.insert(0, str(folder))
-for name in ("app", "chr", "event", "grp", "localeInfo", "nonplayer", "quest", "quest_titles", "systemSetting"):
+for name in ("app", "atlasnavigation", "chr", "event", "grp", "localeInfo", "miniMap", "nonplayer", "player", "quest", "quest_titles", "systemSetting", "wndMgr"):
     sys.modules[name] = ModuleType(name)
 sys.modules["ui"] = SimpleNamespace(Window=object, Bar=object)
 module = runpy.run_path(str(folder / "questtracking.py"))

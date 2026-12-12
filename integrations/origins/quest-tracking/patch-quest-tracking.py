@@ -29,7 +29,10 @@ def native(source):
         text = once(text, '#include "PythonCharacterManager.h"\n',
                     '#include "PythonCharacterManager.h"\n#include "PythonApplication.h"\n#include "QuestMobMarkers.inc"\n')
         start = text.index('\t\t{ "GetProjectPosition"')
-        return text[:start] + '\t\t{ "GetQuestMobMarkers", chrGetQuestMobMarkers, METH_VARARGS },\n' + text[start:]
+        return text[:start] + (
+            '\t\t{ "GetQuestMobMarkers", chrGetQuestMobMarkers, METH_VARARGS },\n'
+            '\t\t{ "GetQuestWalkTargets", chrGetQuestWalkTargets, METH_VARARGS },\n'
+        ) + text[start:]
     edit(interface / "PythonCharacterModule.cpp", update)
 
 
@@ -114,11 +117,11 @@ def compact(root):
             "\t\t\t\tself.compactQuests.Hide()\n"
             "\t\t\treturn\n"
             "\t\tif not self.compactQuests:\n"
-            "\t\t\tself.compactQuests = questtracking.Compact(self.OpenCharacterWindowQuestPage, self.__StartQuest)\n"
+            "\t\t\tself.compactQuests = questtracking.Compact(self.OpenCharacterWindowQuestPage, self.__StartQuest, self.wndCharacter)\n"
             "\t\tself.compactQuests.update_letters(self.questButtonList)\n"
             "\t\tif self.compactQuests.rows:\n"
-            "\t\t\tx = 130 if self.wndParty and self.wndParty.IsShow() else 20\n"
-            "\t\t\tself.compactQuests.SetPosition(x, wndMgr.GetScreenHeight() * 170 // 600)\n"
+            "\t\t\tself.compactQuests.base_x = 130 if self.wndParty and self.wndParty.IsShow() else 20\n"
+            "\t\t\tself.compactQuests.align()\n"
             "\t\t\tself.compactQuests.Show()\n"
             "\t\telse:\n"
             "\t\t\tself.compactQuests.Hide()\n\n"
@@ -133,6 +136,28 @@ def compact(root):
             "\t\tself.compactQuestsAllowed = True\n"
             "\t\tself.__ArrangeQuestButton()\n"
         ) + text[end:]
+    edit(root / "interfacemodule.py", interface)
+
+
+def journal_notifications(root):
+    def interface(text):
+        text = once(text, "\tdef RefreshQuest(self):\n\t\tself.wndCharacter.RefreshQuest()\n\t\tself.__ArrangeQuestButton()\n",
+                    "\tdef RefreshQuest(self):\n\t\tself.__ArrangeQuestButton()\n")
+        text = once(text, "\tdef __ArrangeQuestButton(self):\n\t\tfor button in self.questButtonList:",
+                    "\tdef __ArrangeQuestButton(self):\n"
+                    "\t\tquesttracking.set_notifications(self.questButtonList)\n"
+                    "\t\tif self.wndCharacter:\n\t\t\tself.wndCharacter.RefreshQuest()\n"
+                    "\t\tfor button in self.questButtonList:")
+        old_ctor = "\t\t\tself.compactQuests = questtracking.Compact(self.OpenCharacterWindowQuestPage, self.__StartQuest)\n"
+        if old_ctor in text:
+            text = once(text, old_ctor, old_ctor.rstrip("\n").rstrip(")") + ", self.wndCharacter)\n")
+            text = once(text, "\t\t\tx = 130 if self.wndParty and self.wndParty.IsShow() else 20\n"
+                        "\t\t\tself.compactQuests.SetPosition(x, wndMgr.GetScreenHeight() * 170 // 600)\n",
+                        "\t\t\tself.compactQuests.base_x = 130 if self.wndParty and self.wndParty.IsShow() else 20\n"
+                        "\t\t\tself.compactQuests.align()\n")
+        return once(text, "\t\tself.wndChatLog.Destroy()\n\t\tif self.compactQuests:\n",
+                    "\t\tself.wndChatLog.Destroy()\n\t\tquesttracking.set_notifications([])\n"
+                    "\t\tif self.compactQuests:\n")
     edit(root / "interfacemodule.py", interface)
 
 
@@ -192,6 +217,7 @@ def pack(root, hunting_data=None):
         return text[:start] + once(text[start:end], '"width" : 282', '"width" : 250') + text[end:]
     edit(root / "uiscript/characterwindow.py", window)
     compact(root)
+    journal_notifications(root)
 
 
 if __name__ == "__main__":

@@ -1296,6 +1296,7 @@ void initchr()
 		{ "GetNameByVID",				chrGetNameByVID,					METH_VARARGS },
 		{ "GetGuildID",					chrGetGuildID,						METH_VARARGS },
 		{ "GetQuestMobMarkers", chrGetQuestMobMarkers, METH_VARARGS },
+		{ "GetQuestWalkTargets", chrGetQuestWalkTargets, METH_VARARGS },
 		{ "GetProjectPosition",			chrGetProjectPosition,				METH_VARARGS },
 
 		{ "GetVirtualNumber",			chrGetVirtualNumber,				METH_VARARGS },

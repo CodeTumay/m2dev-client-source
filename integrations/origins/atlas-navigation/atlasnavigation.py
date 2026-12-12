@@ -48,6 +48,10 @@ class AtlasWalk(object):
         if not points:
             notify("Bu konuma y\xfcr\xfcyerek ula\xfe\xfdlam\xfdyor.", "No walking route to that location.")
             return False
+        self.start_route(points)
+        return True
+
+    def start_route(self, points):
         self.cancel(True)
         self.map_name = background.GetCurrentMapName()
         self.character = player.GetMainCharacterIndex()
@@ -55,7 +59,6 @@ class AtlasWalk(object):
         self.retries = 2
         self.set_route(points)
         self.deadline = app.GetTime() + 6.0
-        return True
 
     def set_route(self, points):
         miniMap.SetAtlasWaypoints(points)
