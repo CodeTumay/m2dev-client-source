@@ -64,4 +64,16 @@ assert go.shown
 compact.hovered = -1
 compact.apply_hover()
 assert not go.shown
-print("PASS quest categories, walk destinations, hover actions and supported server counters")
+
+walk = module["walk_to_quest"]
+sys.modules["player"].IsAutoHuntRunning = lambda: False
+sys.modules["player"].GetMainCharacterPosition = lambda: (800, 1000, 0)
+sys.modules["chr"].GetQuestWalkTargets = (
+    lambda race, npc: [(1600, 1000)] if (race, npc) == (171, 0) else [])
+sys.modules["miniMap"].FindAtlasRoute = lambda x, y: [(800, 1000), (1400, 1000)]
+started = []
+sys.modules["atlasnavigation"].walk = SimpleNamespace(start_route=started.append)
+sys.modules["atlasnavigation"].notify = lambda tr, en: None
+walk((0, "Av G\xf6revi 2", "{m171}", 7, 3))
+assert started and started[0][-1] == (1400, 1000)
+print("PASS quest categories, walk destinations, hover actions, routes and supported server counters")
