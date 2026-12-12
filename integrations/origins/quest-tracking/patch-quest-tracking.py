@@ -1,0 +1,144 @@
+from pathlib import Path
+import re
+import shutil
+import sys
+
+
+folder = Path(__file__).resolve().parent
+
+
+def edit(path, change):
+    raw = path.read_bytes()
+    source = raw.decode("latin1").replace("\r\n", "\n")
+    output = change(source)
+    assert output != source, path
+    path.write_bytes(output.replace("\n", "\r\n" if b"\r\n" in raw else "\n").encode("latin1"))
+
+
+def once(source, old, new):
+    assert source.count(old) == 1, old
+    return source.replace(old, new)
+
+
+def native(source):
+    interface = source / "UserInterface"
+    header = folder.parents[2] / "src/UserInterface/QuestMobMarkers.inc"
+    if header.resolve() != (interface / header.name).resolve():
+        shutil.copyfile(header, interface / header.name)
+    def update(text):
+        text = once(text, '#include "PythonCharacterManager.h"\n',
+                    '#include "PythonCharacterManager.h"\n#include "PythonApplication.h"\n#include "QuestMobMarkers.inc"\n')
+        start = text.index('\t\t{ "GetProjectPosition"')
+        return text[:start] + '\t\t{ "GetQuestMobMarkers", chrGetQuestMobMarkers, METH_VARARGS },\n' + text[start:]
+    edit(interface / "PythonCharacterModule.cpp", update)
+
+
+def generate_catalog(lua, destination, translations):
+    def lua_text(raw):
+        return re.sub(r"\\(\d{1,3})", lambda match: chr(int(match.group(1))), raw)
+
+    body = lua.read_text(encoding="latin1").split("HUNTING_QUEST_DATA = {", 1)[1]
+    entry = re.compile(r"^\s*\{reqLvl\s*=\s*(\d+),\s*mobData\s*=\s*\{(\{[^\n]+?)\}\s*,\s*gold=")
+    lines = []
+    for row in body.splitlines():
+        match = entry.match(row)
+        if not match:
+            continue
+        level = int(match.group(1))
+        options = re.findall(r"\{(\d+),\s*(\d+)\}", match.group(2))
+        assert options, row
+        lines.extend("    (%d, %s): %s,\n" % (level, race, count) for race, count in options)
+    assert len(lines) >= 100 and len(set(lines)) == len(lines), len(lines)
+    scripts = translations.read_text(encoding="latin1")
+    quest_root = lua.parents[2]
+    main_sources = quest_root / "quest/story/mainstory"
+    letter_keys = {
+        key for path in main_sources.glob("*.quest")
+        for key in re.findall(r'\bsend_letter\s*\(\s*(gameforge\.main_quest_\w+\.\w+)',
+                              path.read_text(encoding="latin1"))
+    }
+    titles = set()
+    for line in scripts.splitlines():
+        match = re.match(r'^\s*(?:\["(gameforge\.main_quest_\w+\.\w+)"\]|(gameforge\.main_quest_\w+\.\w+))\s*=\s*"([^"]+)"', line)
+        if match:
+            key = match.group(1) or match.group(2)
+            if key in letter_keys or key.endswith("_sendLetter"):
+                titles.add(ascii(lua_text(match.group(3))))
+    assert len(titles) > 100, len(titles)
+    books = (quest_root / "libs/quest_book/quest_book_data.lua").read_text(encoding="latin1")
+    book_translations = (quest_root / "libs/translate/translate.lua").read_text(encoding="latin1")
+    objectives = {}
+    for key, targets in re.findall(r'title_key\s*=\s*"(\w+)"[^}]*?mobs\s*=\s*\{([\d,\s]+)\}', books):
+        values = tuple(map(int, re.findall(r"\d+", targets)))
+        for title in re.findall(r'^\s*translate\.quest_book\.' + key + r'\s*=\s*"([^"]+)"', book_translations, re.M):
+            objectives.setdefault(lua_text(title), set()).add(values)
+    book_titles = []
+    for title, matches in sorted(objectives.items()):
+        if len(matches) == 1:
+            values, = matches
+            if len(values) == 2:
+                book_titles.append("    %s: %r,\n" % (ascii(title), values))
+    assert len(book_titles) >= 20, len(book_titles)
+    destination.write_text("# Generated from Golden Age hunting_data.lua and translate.lua.\nHUNT_TOTALS = {\n" +
+                           "".join(lines) + "}\n\nMAIN_TITLES = (\n" +
+                           "".join("    " + title + ",\n" for title in sorted(titles)) +
+                           ")\n\nBOOK_OBJECTIVES = {\n" + "".join(book_titles) + "}\n", encoding="ascii")
+
+
+def pack(root, hunting_data=None):
+    shutil.copyfile(folder / "questtracking.py", root / "questtracking.py")
+    if hunting_data:
+        generate_catalog(hunting_data, root / "questtrackingdata.py", hunting_data.parents[3] / "translate.lua")
+    else:
+        shutil.copyfile(folder / "questtrackingdata.py", root / "questtrackingdata.py")
+
+    def character(text):
+        text = once(text, "import quest\n", "import quest\nimport questtracking\n")
+        start = text.index("\t\tself.questShowingStartIndex = 0", text.index("\t\tself.__SetEmotionSlot()"))
+        end = text.index("\t\tself.__HideSprintOnboarding()", start)
+        text = text[:start] + (
+            '\t\tself.GetChild("Quest_Slot").Hide()\n'
+            '\t\tself.GetChild("Quest_ScrollBar").Hide()\n'
+            '\t\tself.questPage = questtracking.Page(self.pageDict["QUEST"])\n\n'
+        ) + text[end:]
+        text = once(text, "\t\tself.questSlot.SetSelectItemSlotEvent(ui.__mem_func__(self.__SelectQuest))\n", "")
+        start = text.index("\t## Quest\n\tdef __SelectQuest")
+        end = text.index("\tdef __GetStatMinusPoint", start)
+        text = text[:start] + (
+            "\tdef RefreshQuest(self):\n"
+            "\t\tif self.isLoaded and self.questPage:\n"
+            "\t\t\tself.questPage.refresh()\n\n"
+        ) + text[end:]
+        text = once(text, "\tdef OnUpdate(self):\n\t\tself.__UpdateQuestClock()\n",
+                    "\tdef OnUpdate(self):\n\t\tif self.state == \"QUEST\" and self.questPage:\n"
+                    "\t\t\tself.questPage.refresh_clock()\n")
+        text = once(text, "\t\tself.pageDict[stateKey].Show()\n",
+                    "\t\tself.pageDict[stateKey].Show()\n\t\tif stateKey == 'QUEST':\n\t\t\tself.RefreshQuest()\n")
+        start = text.index("\tdef OnQuestScroll(")
+        end = text.index("\tdef __HideSprintOnboarding", start)
+        text = text[:start] + text[end:]
+        start = text.index("\t\tself.questShowingStartIndex = 0")
+        end = text.index("\n\n", start)
+        return text[:start] + "\t\tself.questPage = None" + text[end:]
+
+    def game(text):
+        text = once(text, "import quest\n", "import quest\nimport questtracking\n")
+        text = once(text, "\t\tself.__ServerCommand_Build()\n",
+                    "\t\tself.__ServerCommand_Build()\n\t\tself.questMarkers = questtracking.WorldMarkers(self)\n")
+        text = once(text, "\t\tquest.Clear()\n",
+                    "\t\tquest.Clear()\n\t\tquesttracking.reset()\n\t\tself.questMarkers.hide()\n")
+        text = once(text, "\t\tgrp.PopState()\n\t\tgrp.SetInterfaceRenderState()\n\n\t\ttextTail.Render()",
+                    "\t\tquestMarkers = self.questMarkers.project()\n"
+                    "\t\tgrp.PopState()\n\t\tgrp.SetInterfaceRenderState()\n\n\t\ttextTail.Render()")
+        return once(text, "\t\ttextTail.HideAllTextTail()\n",
+                    "\t\ttextTail.HideAllTextTail()\n\t\tself.questMarkers.draw(*questMarkers)\n")
+
+    edit(root / "uicharacter.py", character)
+    edit(root / "game.py", game)
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "native":
+        native(Path(sys.argv[2]))
+    else:
+        pack(Path(sys.argv[2]), Path(sys.argv[3]) if len(sys.argv) > 3 else None)

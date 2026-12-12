@@ -1,5 +1,12 @@
 [
   {
+    "version": 82,
+    "titleTr": "Görev kategorileri ve av takibi",
+    "titleEn": "Quest categories and hunt tracking",
+    "descriptionTr": "Karakter penceresinde görevleri kategoriye göre gösterin. Takip Et, desteklenen av hedeflerinin üzerinde ok ve ilerleme sayacı gösterir.",
+    "descriptionEn": "Filter quests by category in the character window. Track shows arrows and progress above targets for supported hunting objectives."
+  },
+  {
     "version": 81,
     "titleTr": "At üstünde Atlas yürüyüşü",
     "titleEn": "Mounted atlas navigation",
@@ -131,12 +138,5 @@
     "descriptionTr": "Kupon yanıtları, beceri uyarıları, Won etiketleri ve Ikarus bildirimleri düzeltildi.",
     "titleEn": "Voucher, skill and Won text",
     "descriptionEn": "Voucher responses, skill warnings, Won labels and Ikarus notifications were corrected."
-  },
-  {
-    "version": 62,
-    "titleTr": "Açık artırma ve eşya metinleri",
-    "descriptionTr": "Açık artırma bildirimleri, eşya açıklamaları ve canavar adları Türkçe ve İngilizce düzenlendi.",
-    "titleEn": "Auction and item text",
-    "descriptionEn": "Auction notifications, item descriptions and monster names were revised in Turkish and English."
   }
 ]

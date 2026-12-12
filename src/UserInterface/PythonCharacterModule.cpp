@@ -1,5 +1,7 @@
 #include "StdAfx.h"
 #include "PythonCharacterManager.h"
+#include "PythonApplication.h"
+#include "QuestMobMarkers.inc"
 #include "PythonNonPlayer.h"
 #include "BiologistPreview.inc"
 
@@ -1293,6 +1295,7 @@ void initchr()
 		{ "GetName",					chrGetName,							METH_VARARGS },
 		{ "GetNameByVID",				chrGetNameByVID,					METH_VARARGS },
 		{ "GetGuildID",					chrGetGuildID,						METH_VARARGS },
+		{ "GetQuestMobMarkers", chrGetQuestMobMarkers, METH_VARARGS },
 		{ "GetProjectPosition",			chrGetProjectPosition,				METH_VARARGS },
 
 		{ "GetVirtualNumber",			chrGetVirtualNumber,				METH_VARARGS },
