@@ -1,5 +1,12 @@
 [
   {
+    "version": 80,
+    "titleTr": "Atlas rotası ve yaratık geçişi",
+    "titleEn": "Atlas route markers and monster pass-through",
+    "descriptionTr": "Atlas yürüyüşü sırasında yaratıkların içinden geçebilirsiniz. Kalan rota büyük haritada altın renkli çizgi, oyun zemininde yön oklarıyla gösterilir.",
+    "descriptionEn": "You can pass through monsters during Atlas navigation. The remaining route appears as a gold line on the atlas and as arrows on the ground."
+  },
+  {
     "version": 79,
     "titleTr": "Büyük haritadan otomatik yürüme",
     "titleEn": "Walk to a point on the atlas",
@@ -131,12 +138,5 @@
     "descriptionTr": "Karakter istatistikleri, beceri grupları ve özel mağaza şartlarının çevirileri düzeltildi.",
     "titleEn": "Character and shop text",
     "descriptionEn": "Character statistics, skill groups and special-shop requirements were localized."
-  },
-  {
-    "version": 60,
-    "titleTr": "Eşya kısıtları ve araç ipuçları",
-    "descriptionTr": "Kuşanma şartları ve eşya kısıtlarının yazımı ile ekipman bilgi kutuları düzeltildi.",
-    "titleEn": "Item restrictions and tooltips",
-    "descriptionEn": "Equipment tooltips and the wording of item requirements and restrictions were corrected."
   }
 ]

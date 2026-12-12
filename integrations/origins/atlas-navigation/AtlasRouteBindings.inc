@@ -1,4 +1,5 @@
 #include "AtlasRoute.h"
+#include "AtlasRoutePresentation.h"
 #include "InstanceBase.h"
 #include "PythonBackground.h"
 #include "PythonPlayer.h"
@@ -114,7 +115,50 @@ PyObject* miniMapMoveAtlasWaypoint(PyObject*, PyObject* args)
 	if (!grid || x < 0 || y < 0 || !grid->Walkable({x / AtlasCellSize, y / AtlasCellSize}))
 		Py_RETURN_FALSE;
 	player.NEW_CancelFishing();
-	return PyBool_FromLong(actor->NEW_MoveToDestPixelPositionDirection(TPixelPosition(x, y, 0)));
+	const bool moving = actor->NEW_MoveToDestPixelPositionDirection(TPixelPosition(x, y, 0));
+	if (moving && atlas_presentation::next < atlas_presentation::waypoints.size())
+		atlas_presentation::walkingActor = actor;
+	return PyBool_FromLong(moving);
+}
+
+PyObject* miniMapSetAtlasWaypoints(PyObject*, PyObject* args)
+{
+	PyObject* list;
+	if (!PyArg_ParseTuple(args, "O!", &PyList_Type, &list))
+		return nullptr;
+	std::vector<atlas_route::Point> points;
+	const auto count = PyList_GET_SIZE(list);
+	points.reserve(count);
+	for (Py_ssize_t i = 0; i < count; ++i)
+	{
+		int x, y;
+		if (!PyArg_ParseTuple(PyList_GET_ITEM(list, i), "ii", &x, &y))
+			return nullptr;
+		points.push_back({x, y});
+	}
+	atlas_presentation::Clear();
+	atlas_presentation::waypoints.swap(points);
+	return Py_BuildNone();
+}
+
+PyObject* miniMapSetAtlasWaypointIndex(PyObject*, PyObject* args)
+{
+	int index;
+	if (!PyArg_ParseTuple(args, "i", &index))
+		return nullptr;
+	if (index < 0 || static_cast<std::size_t>(index) >= atlas_presentation::waypoints.size())
+	{
+		PyErr_SetString(PyExc_ValueError, "Invalid atlas waypoint index");
+		return nullptr;
+	}
+	atlas_presentation::next = index;
+	return Py_BuildNone();
+}
+
+PyObject* miniMapClearAtlasWaypoints(PyObject*, PyObject*)
+{
+	atlas_presentation::Clear();
+	return Py_BuildNone();
 }
 
 PyObject* miniMapStopAtlasWalk(PyObject*, PyObject*)

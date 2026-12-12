@@ -20,7 +20,8 @@ def replace(path, edits):
 
 def apply_native(source):
     interface = source / "UserInterface"
-    for filename in ("AtlasRoute.h", "AtlasRouteBindings.inc"):
+    for filename in ("AtlasRoute.h", "AtlasRouteBindings.inc",
+                     "AtlasRoutePresentation.h", "AtlasRouteWorld.inc"):
         shutil.copyfile(FILES / filename, interface / filename)
     replace(interface / "PythonMiniMapModule.cpp", [
         ('#include "PythonMiniMap.h"\n', '#include "PythonMiniMap.h"\n#include "AtlasRouteBindings.inc"\n'),
@@ -28,9 +29,29 @@ def apply_native(source):
 \t{
 \t\t{ "FindAtlasRoute", miniMapFindAtlasRoute, METH_VARARGS },
 \t\t{ "MoveAtlasWaypoint", miniMapMoveAtlasWaypoint, METH_VARARGS },
+\t\t{ "SetAtlasWaypoints", miniMapSetAtlasWaypoints, METH_VARARGS },
+\t\t{ "SetAtlasWaypointIndex", miniMapSetAtlasWaypointIndex, METH_VARARGS },
+\t\t{ "ClearAtlasWaypoints", miniMapClearAtlasWaypoints, METH_VARARGS },
 \t\t{ "StopAtlasWalk", miniMapStopAtlasWalk, METH_VARARGS },
 \t\t{ "GetAtlasTerrainPreview", miniMapAtlasTerrainPreview, METH_VARARGS },
 '''),
+    ])
+    replace(interface / "InstanceBaseBattle.cpp", [
+        ('#include "StdAfx.h"\n', '#include "StdAfx.h"\n#include "AtlasRoutePresentation.h"\n'),
+        ("\tBOOL bUsingSkill = m_GraphicThingInstance.IsUsingSkill();\n",
+         "\tBOOL bUsingSkill = m_GraphicThingInstance.IsUsingSkill();\n"
+         "\tconst bool passAtlasMonsters = atlas_presentation::IsWalking(this) && IsWalking() && !bUsingSkill;\n"),
+        ("\t\tif( bUsingSkill && !rkActorEach.IsDoor() )\n",
+         "\t\tif (passAtlasMonsters && pkInstEach->IsEnemy() && !pkInstEach->IsDoor() && !pkInstEach->IsStone())\n"
+         "\t\t\tcontinue;\n\n\t\tif( bUsingSkill && !rkActorEach.IsDoor() )\n"),
+    ])
+    replace(interface / "PythonApplication.cpp", [
+        ("bool PERF_CHECKER_RENDER_GAME = false;\n",
+         '#include "AtlasRouteWorld.inc"\n\nbool PERF_CHECKER_RENDER_GAME = false;\n'),
+        ("\t\tm_pyBackground.RenderEffect();\n\n\t\tm_pyBackground.EndEnvironment();",
+         "\t\tm_pyBackground.RenderEffect();\n\n\t\tm_pyBackground.EndEnvironment();\n\t\tRenderAtlasRouteWorld();"),
+        ("\tDWORD t13=ELTimer_GetMSec();\n\tm_pyBackground.EndEnvironment();",
+         "\tDWORD t13=ELTimer_GetMSec();\n\tm_pyBackground.EndEnvironment();\n\tRenderAtlasRouteWorld();"),
     ])
 
 
@@ -50,6 +71,11 @@ def apply_pack(root):
         ("\t\t\tminiMap.UpdateAtlas()\n", "\t\t\tif not self.terrain:\n\t\t\t\tminiMap.UpdateAtlas()\n"),
         ("\t\t\tminiMap.RenderAtlas(fx, fy)\n", '''\t\t\tif not self.terrain:
 \t\t\t\tminiMap.RenderAtlas(fx, fy)
+\t\t\t\tready, width, height = miniMap.GetAtlasSize()
+\t\t\t\tif ready:
+\t\t\t\t\tready, worldX, worldY = miniMap.GetAtlasMaxSize()
+\t\t\t\t\tif ready:
+\t\t\t\t\t\tatlasnavigation.walk.draw_atlas(x, y, width, height, worldX, worldY)
 \t\t\t\treturn
 \t\t\tcolumns, rows, worldX, worldY, spans = self.terrain
 \t\t\twidth, height = self.GetWidth(), self.GetHeight()
@@ -66,6 +92,7 @@ def apply_pack(root):
 \t\t\t\tgrp.SetColor(grp.GenerateColor(1.0, 0.88, 0.35, 1.0))
 \t\t\t\tgrp.RenderBar(x + int(px * width / worldX) - 2,
 \t\t\t\t              y + int(py * height / worldY) - 2, 5, 5)
+\t\t\tatlasnavigation.walk.draw_atlas(x, y, width, height, worldX, worldY)
 '''),
         ('self.board.SAFE_SetEvent("MOUSE_LEFT_BUTTON", self.__WarpForGM)',
          'self.board.SAFE_SetEvent("MOUSE_LEFT_BUTTON", self.__WalkToClick)'),
