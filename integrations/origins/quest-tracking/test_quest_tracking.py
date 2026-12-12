@@ -40,6 +40,16 @@ assert destination((0, "A\xe7 Yabani K\xf6pek", "{m171}", 7, 3)) == (171, False)
 assert destination((0, "A\xe7 Yabani K\xf6pek", "{m171}", 0, 3)) is None
 assert destination((0, "Av G\xf6revi 2", "{m171}", 7, -1)) is None
 assert destination((0, "Unknown quest", "", 0, 3)) is None
+compact_title = module["compact_title"]
+sys.modules["systemSetting"].GetLanguage = lambda: "tr"
+sys.modules["nonplayer"].GetMonsterName = lambda race: "A\xe7 Yabani K\xf6pek" if race == 171 else ""
+assert compact_title((0, "Av G\xf6revi 2", "{m171}", 10, 3)) == "A\xe7 Yabani K\xf6pek \xf6ld\xfcr"
+sys.modules["systemSetting"].GetLanguage = lambda: "en"
+sys.modules["nonplayer"].GetMonsterName = lambda race: "Hungry Wild Dog" if race == 171 else ""
+assert compact_title((0, "Hunting Mission 2", "{m171}", 10, 3)) == "Kill Hungry Wild Dog"
+assert compact_title((0, "Hunting Mission 2", "{m171}", 0, 3)) == "Kill Hungry Wild Dog"
+assert compact_title((0, "Hunting Mission 2", "{m172}", 5, 3)) == "Hunting Mission 2"
+assert compact_title((0, "Find the City Guard", "", 0, 3)) == "Find the City Guard"
 
 HoverBar = module["HoverBar"]
 events = []

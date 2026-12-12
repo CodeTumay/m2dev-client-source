@@ -219,6 +219,17 @@ def walk_destination(row):
     return None
 
 
+def compact_title(row):
+    _, title, counter, remaining, slot = row
+    objective = get_objective(title, counter, remaining, include_completed=True) if slot >= 0 else None
+    destination = (objective[0], False) if objective else walk_destination(row)
+    if destination and not destination[1]:
+        name = nonplayer.GetMonsterName(destination[0])
+        if name:
+            return label('Kill %s', '%s \xf6ld\xfcr') % name
+    return row[1]
+
+
 def walk_to_quest(row):
     global active
     destination = walk_destination(row)
@@ -567,7 +578,7 @@ class Compact(ui.Bar):
             row, _ = self.rows[i]
             stripe.SetColor(0xb0483725 if active == row[:2] else 0xa323211b)
             stripe.Show()
-            caption.SetText(row[1])
+            caption.SetText(compact_title(row))
             caption.Show()
             progress = compact_progress_text(row)
             count.SetText(progress)

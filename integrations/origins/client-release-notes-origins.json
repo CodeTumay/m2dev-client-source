@@ -1,5 +1,12 @@
 [
   {
+    "version": 85,
+    "titleTr": "Görev hedefleri ve Atlas yürüyüşü",
+    "titleEn": "Quest targets and Atlas navigation",
+    "descriptionTr": "Ctrl+Q listesi av hedefinin adını ve toplam/öldürülen sayısını gösterir. Göreve Git ile aynı haritadaki yakındaki hedefe yürüyebilirsiniz.",
+    "descriptionEn": "Ctrl+Q now shows the creature's name and the required/defeated count. Use Go to Quest to walk to a nearby target on the current map."
+  },
+  {
     "version": 84,
     "titleTr": "Açılır görev kategorileri ve kısa takip listesi",
     "titleEn": "Expandable quest categories and compact tracker",
@@ -131,12 +138,5 @@
     "descriptionTr": "Cennetin İzi ile +4’ten +5’e başarı şansı %30 oldu. Her denemeye 2.000.000 Yang ücreti eklendi. Eşya açıklaması iki dilde güncellendi.",
     "titleEn": "Spirit Stone odds and Yang fee",
     "descriptionEn": "The chance to upgrade a Spirit Stone from +4 to +5 became 30%. Each attempt costs 2,000,000 Yang. The item description was updated in both languages."
-  },
-  {
-    "version": 65,
-    "titleTr": "Cennetin İzi simgesi ve %80 oranı",
-    "descriptionTr": "Cennetin İzi’nin özgün simgesi geri geldi. Yükseltme penceresi %80 başarı şansını gösterdi.",
-    "titleEn": "Tincture icon and 80% odds",
-    "descriptionEn": "The original Tincture of Heaven icon was restored. The upgrade dialog showed the 80% success chance."
   }
 ]
