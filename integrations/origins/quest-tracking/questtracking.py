@@ -118,42 +118,42 @@ class Page(ui.Window):
     def __init__(self, parent):
         ui.Window.__init__(self)
         self.SetParent(parent)
-        self.SetSize(280, 306)
+        self.SetSize(250, 304)
         self.main_titles = {quest_titles.Translate(title).strip() for title in MAIN_TITLES}
         self.filter = 0
         self.offset = 0
         self.rows = []
         self.next_clock = 0
         self.filters = [
-            self.make_button(10 + i % 3 * 88, 7 + i // 3 * 24, label(en, tr),
-                             lambda i=i: self.change_filter(i), 'middle')
+            self.make_button(12 + i % 3 * 76, 5 + i // 3 * 21, label(en, tr),
+                             lambda i=i: self.change_filter(i))
             for i, (en, tr) in enumerate(FILTERS)
         ]
         self.slots = []
         for i in xrange(self.PAGE_SIZE):
-            y = 60 + 43 * i
+            y = 52 + 49 * i
             band = ui.Bar()
             band.SetParent(self)
             band.AddFlag('not_pick')
-            band.SetPosition(10, y)
-            band.SetSize(240, 40)
+            band.SetPosition(12, y)
+            band.SetSize(210, 47)
             band.SetColor(0x79352b1e if i % 2 == 0 else 0x7932291e)
             name = line(band, 5, 3)
-            name.SetLimitWidth(225)
-            detail = line(band, 5, 20, 0xffc1aa82)
-            detail.SetLimitWidth(124)
-            open_button = self.make_button(137, y + 20, label('Open', 'A\xe7'),
+            name.SetLimitWidth(198)
+            detail = line(band, 5, 17, 0xffc1aa82)
+            detail.SetLimitWidth(198)
+            open_button = self.make_button(80, y + 29, label('Open', 'A\xe7'),
                                            lambda i=i: self.open_quest(i))
-            track_button = self.make_button(190, y + 20, '',
+            track_button = self.make_button(150, y + 29, '',
                                             lambda i=i: self.toggle_tracking(i))
             self.slots.append((band, name, detail, open_button, track_button))
         self.scroll = ui.ScrollBar()
         self.scroll.SetParent(self)
-        self.scroll.SetPosition(253, 60)
-        self.scroll.SetScrollBarSize(212)
+        self.scroll.SetPosition(225, 52)
+        self.scroll.SetScrollBarSize(243)
         self.scroll.SetScrollEvent(ui.__mem_func__(self.on_scroll))
         self.scroll.SAFE_SetOnWheelEvent(self)
-        self.empty = line(self, 13, 69)
+        self.empty = line(self, 15, 63)
         self.empty.SetText(label('No quests in this category.', 'Bu kategoride g\xf6rev yok.'))
         self.Show()
 

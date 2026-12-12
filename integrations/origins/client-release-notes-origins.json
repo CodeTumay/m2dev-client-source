@@ -1,5 +1,12 @@
 [
   {
+    "version": 83,
+    "titleTr": "Görevler penceresi yerleşimi",
+    "titleEn": "Quest window layout",
+    "descriptionTr": "Görev filtreleri, takip düğmeleri ve kaydırma çubuğu karakter penceresine sığacak şekilde düzenlendi.",
+    "descriptionEn": "Quest filters, tracking buttons and scrollbar now fit inside the character window."
+  },
+  {
     "version": 82,
     "titleTr": "Görev kategorileri ve av takibi",
     "titleEn": "Quest categories and hunt tracking",
@@ -131,12 +138,5 @@
     "descriptionTr": "+4 Zihin Taşları Cennetin İzi ile +5’e yükseltilebilir oldu. Eşya nadir düşüşlere ve Ikarus ticaretine açıldı.",
     "titleEn": "Tincture of Heaven and +5 Spirit Stones",
     "descriptionEn": "The Tincture of Heaven enabled Spirit Stone upgrades from +4 to +5. It became available as a rare drop and could be listed in Ikarus."
-  },
-  {
-    "version": 63,
-    "titleTr": "Kupon, beceri ve Won metinleri",
-    "descriptionTr": "Kupon yanıtları, beceri uyarıları, Won etiketleri ve Ikarus bildirimleri düzeltildi.",
-    "titleEn": "Voucher, skill and Won text",
-    "descriptionEn": "Voucher responses, skill warnings, Won labels and Ikarus notifications were corrected."
   }
 ]

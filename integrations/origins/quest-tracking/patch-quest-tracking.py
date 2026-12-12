@@ -135,6 +135,11 @@ def pack(root, hunting_data=None):
 
     edit(root / "uicharacter.py", character)
     edit(root / "game.py", game)
+    def window(text):
+        start = text.index('"name" : "Quest_Page"')
+        end = text.index('"children"', start)
+        return text[:start] + once(text[start:end], '"width" : 282', '"width" : 250') + text[end:]
+    edit(root / "uiscript/characterwindow.py", window)
 
 
 if __name__ == "__main__":
