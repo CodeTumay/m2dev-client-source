@@ -1,5 +1,12 @@
 [
   {
+    "version": 86,
+    "titleTr": "Uzak görev hedefleri ve geniş takip menzili",
+    "titleEn": "Distant quest targets and extended marker range",
+    "descriptionTr": "Göreve Git, NPC ve yaratık alanlarına Atlas rotası çizer ve bağlantılı haritalarda rotayı sürdürebilir. Takip okları ekrana yansıyan yüklü hedefleri daha uzaktan gösterir.",
+    "descriptionEn": "Go to Quest can route to NPCs and creature spawn areas and continue across linked maps. Tracking arrows now appear over loaded targets visible farther away."
+  },
+  {
     "version": 85,
     "titleTr": "Görev hedefleri ve Atlas yürüyüşü",
     "titleEn": "Quest targets and Atlas navigation",
@@ -131,12 +138,5 @@
     "descriptionTr": "Patcher son 20 sürümü kaydırılabilir listede gösterir. Ayarlarda seçilen pencere çözünürlüğü oyuna uygulanır. Seyis’in at envanteri görevi Türkçe ve İngilizce yenilendi. Başarısız +5 denemesinde taş yok olur. Eski oyun içi adlar ve portal bağlantıları güncellendi.",
     "titleEn": "Patcher, Settings and Stable Boy",
     "descriptionEn": "The patcher lists the last 20 releases in a scrollable view. The game respects the selected window resolution. The horse inventory quest was revised in Turkish and English. A failed +5 attempt destroys the stone. Old in-game names and portal links were updated."
-  },
-  {
-    "version": 66,
-    "titleTr": "Zihin Taşı şansı ve Yang ücreti",
-    "descriptionTr": "Cennetin İzi ile +4’ten +5’e başarı şansı %30 oldu. Her denemeye 2.000.000 Yang ücreti eklendi. Eşya açıklaması iki dilde güncellendi.",
-    "titleEn": "Spirit Stone odds and Yang fee",
-    "descriptionEn": "The chance to upgrade a Spirit Stone from +4 to +5 became 30%. Each attempt costs 2,000,000 Yang. The item description was updated in both languages."
   }
 ]
