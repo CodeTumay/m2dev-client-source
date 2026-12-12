@@ -477,7 +477,7 @@ class Page(ui.Window):
 class Compact(ui.Bar):
     def __init__(self, open_page, open_letter, journal):
         ui.Bar.__init__(self)
-        self.SetColor(0xe51b1713)
+        self.SetColor(0x001b1713)
         self.open_letter = open_letter
         self.journal = journal
         self.base_x = 20
@@ -485,17 +485,11 @@ class Compact(ui.Bar):
         self.rows = []
         self.next_update = 0
         self.hovered = -1
-        self.outline = ui.Box()
-        self.outline.SetParent(self)
-        self.outline.SetPosition(0, 0)
-        self.outline.SetColor(0xff796046)
-        self.outline.AddFlag('not_pick')
-        self.outline.Show()
         self.heading = ui.Bar()
         self.heading.SetParent(self)
         self.heading.SetPosition(2, 2)
-        self.heading.SetSize(262, 20)
-        self.heading.SetColor(0xff4c3326)
+        self.heading.SetSize(286, 20)
+        self.heading.SetColor(0x48332a20)
         self.heading.AddFlag('not_pick')
         self.heading.Show()
         self.icon = ui.ExpandedImageBox()
@@ -507,37 +501,31 @@ class Compact(ui.Bar):
         self.icon.Show()
         self.title = line(self.heading, 21, 4, 0xffeedaba)
         self.more = make_button(self, label('List', 'Liste'), open_page)
-        self.more.SetPosition(222, 2)
+        self.more.SetPosition(246, 2)
         self.widgets = []
         for i in xrange(4):
             stripe = HoverBar()
             stripe.SetParent(self)
-            stripe.SetPosition(4, 23 + i * 20)
-            stripe.SetSize(258, 19)
+            stripe.SetPosition(2, 25 + i * 23)
+            stripe.SetSize(286, 20)
             stripe.SetEvent("MOUSE_LEFT_BUTTON_UP", lambda i=i: self.activate(i))
             stripe.hover_in = lambda i=i: self.hover(i, True)
             stripe.hover_out = lambda i=i: self.hover(i, False)
-            caption = line(stripe, 13, 3)
-            caption.SetLimitWidth(102)
-            count = line(stripe, 119, 3, 0xffeac883)
+            caption = line(stripe, 25, 4, 0xfff4e6d4)
+            caption.SetLimitWidth(218)
+            count = line(stripe, 248, 4, 0xffeac883)
             action = make_button(stripe, '', lambda i=i: self.track(i))
-            action.SetPosition(213, 0)
+            action.SetPosition(172, 1)
             go = make_button(stripe, label('Go to Quest', 'G\xf6reve Git'), lambda i=i: self.go(i), 'middle')
-            go.SetPosition(147, 0)
-            dot = ui.Bar()
-            dot.SetParent(stripe)
-            dot.SetPosition(5, 7)
-            dot.SetSize(3, 3)
-            dot.AddFlag('not_pick')
-            dot.Show()
-            divider = ui.Line()
-            divider.SetParent(stripe)
-            divider.SetPosition(4, 19)
-            divider.SetSize(249, 0)
-            divider.SetColor(0x8066533e)
-            divider.AddFlag('not_pick')
-            divider.Show()
-            self.widgets.append((stripe, caption, count, (dot, divider), go, action))
+            go.SetPosition(220, 1)
+            icon = ui.ExpandedImageBox()
+            icon.SetParent(stripe)
+            icon.AddFlag('not_pick')
+            icon.LoadImage('d:/ymir work/ui/game/quest/questicon/scroll_close.tga')
+            icon.SetScale(0.52, 0.52)
+            icon.SetPosition(6, 3)
+            icon.Show()
+            self.widgets.append((stripe, caption, count, icon, go, action))
         self.Hide()
 
     def update_letters(self, buttons):
@@ -554,41 +542,47 @@ class Compact(ui.Bar):
             if title not in known:
                 active_titles.append(((None, title, '', 0, -1), button))
         self.rows = active_titles[:len(self.widgets)]
-        height = 27 + 20 * len(self.rows)
-        self.SetSize(266, height)
-        self.outline.SetSize(266, height)
+        height = 25 + 23 * len(self.rows)
+        self.SetSize(288, height)
         self.title.SetText('%s (%d)' % (label('Quests', 'G\xf6revler'), len(active_titles)))
         self.title.Show()
         self.more.Show()
-        for i, (stripe, caption, count, (dot, divider), go, action) in enumerate(self.widgets):
+        for i, (stripe, caption, count, _, go, action) in enumerate(self.widgets):
             if i >= len(self.rows):
                 stripe.Hide()
                 continue
-            row, letter = self.rows[i]
+            row, _ = self.rows[i]
             objective = get_objective(row[1], row[2], row[3]) if row[0] is not None else None
-            stripe.SetColor(0xff433122 if active == row[:2] else 0x631b1713)
-            dot.SetColor(0xffa7c980 if letter else 0xffedc67a if active == row[:2] else 0xffa08257)
+            stripe.SetColor(0xb0483725 if active == row[:2] else 0xa323211b)
             stripe.Show()
             caption.SetText(row[1])
             caption.Show()
-            go.Hide()
-            if objective:
-                count.SetText(progress_text(objective))
-                count.Show()
-                action.SetText(track_caption(row))
-                action.Show()
-            else:
-                count.Hide()
-                action.Hide()
+            count.SetText(progress_text(objective) if objective else '')
+            action.SetText(track_caption(row))
         self.apply_hover()
 
     def apply_hover(self):
-        for i, (stripe, _, _, _, go, _) in enumerate(self.widgets):
-            if (i < len(self.rows) and self.hovered == i and
-                    walk_destination(self.rows[i][0])):
+        for i, (_, caption, count, _, go, action) in enumerate(self.widgets):
+            if i >= len(self.rows):
+                continue
+            row, _ = self.rows[i]
+            hovered = self.hovered == i
+            walkable = hovered and walk_destination(row)
+            trackable = bool(get_objective(row[1], row[2], row[3])) if row[0] is not None else False
+            caption.SetLimitWidth(144 if hovered and trackable else 187 if walkable else 218)
+            if walkable:
                 go.Show()
             else:
                 go.Hide()
+            if hovered and trackable:
+                action.Show()
+                count.Hide()
+            else:
+                action.Hide()
+                if trackable:
+                    count.Show()
+                else:
+                    count.Hide()
 
     def hover(self, slot, entered):
         if entered:

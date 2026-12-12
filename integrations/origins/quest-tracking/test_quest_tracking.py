@@ -59,13 +59,15 @@ class FakeButton(object):
 compact = object.__new__(module["Compact"])
 go = FakeButton()
 compact.rows = [((0, "Av G\xf6revi 2", "{m171}", 7, 3), None)]
-compact.widgets = [(None, None, None, (None, None), go, None)]
+caption = SimpleNamespace(SetLimitWidth=lambda width: None)
+count, action = FakeButton(), FakeButton()
+compact.widgets = [(None, caption, count, None, go, action)]
 compact.hovered = 0
 compact.apply_hover()
-assert go.shown
+assert go.shown and action.shown and not count.shown
 compact.hovered = -1
 compact.apply_hover()
-assert not go.shown
+assert not go.shown and not action.shown and count.shown
 
 journal = object.__new__(module["Page"])
 track = FakeButton()
@@ -90,4 +92,14 @@ sys.modules["atlasnavigation"].walk = SimpleNamespace(start_route=started.append
 sys.modules["atlasnavigation"].notify = lambda tr, en: None
 walk((0, "Av G\xf6revi 2", "{m171}", 7, 3))
 assert started and started[0][-1] == (1400, 1000)
+calls = []
+def find_visible_npc(race, npc):
+    calls.append((race, npc))
+    return [(1600, 1000)] if (race, npc) == (20354, True) else []
+sys.modules["chr"].GetQuestWalkTargets = find_visible_npc
+compact.rows = [((1, "Find the City Guard", "", 0, 4), None)]
+compact.refresh = lambda: None
+compact.go(0)
+assert calls == [(20354, True)] and len(started) == 2
+assert started[-1][-1] == (1400, 1000)
 print("PASS quest categories, walk destinations, hover actions, routes and supported server counters")
