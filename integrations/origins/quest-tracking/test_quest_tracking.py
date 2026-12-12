@@ -67,6 +67,18 @@ compact.hovered = -1
 compact.apply_hover()
 assert not go.shown
 
+journal = object.__new__(module["Page"])
+track = FakeButton()
+go = FakeButton()
+journal.visible = [(0, "Av G\xf6revi 2", "{m171}", 7, 3)]
+journal.slots = [(None, None, None, None, None, track, go)]
+journal.hovered = 0
+journal.apply_hover()
+assert go.shown and not track.shown
+journal.hovered = -1
+journal.apply_hover()
+assert not go.shown and track.shown
+
 walk = module["walk_to_quest"]
 sys.modules["player"].IsAutoHuntRunning = lambda: False
 sys.modules["player"].GetMainCharacterPosition = lambda: (800, 1000, 0)

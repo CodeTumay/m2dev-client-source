@@ -425,8 +425,12 @@ class Page(ui.Window):
                     len(self.visible[i]) == 5 and walk_destination(self.visible[i])):
                 go_button.Show()
                 track_button.Hide()
-            else:
-                go_button.Hide()
+                continue
+            go_button.Hide()
+            if i < len(self.visible) and len(self.visible[i]) == 5:
+                _, title, counter, remaining, slot = self.visible[i]
+                if slot >= 0 and get_objective(title, counter, remaining):
+                    track_button.Show()
 
     def hover(self, slot, entered):
         if entered:
