@@ -1,5 +1,12 @@
 [
   {
+    "version": 79,
+    "titleTr": "Büyük haritadan otomatik yürüme",
+    "titleEn": "Walk to a point on the atlas",
+    "descriptionTr": "M ile haritayı açıp yürünebilir bir noktaya tıklayın. Karakter engellerin çevresinden yürür. Hazır Atlas görseli olmayan haritalarda yürünebilir alanın önizlemesi açılır.",
+    "descriptionEn": "Open the atlas with M and click a walkable location. Your character walks around obstacles. Maps without an atlas image show a preview of walkable terrain."
+  },
+  {
     "version": 78,
     "titleTr": "Karakter yükleme ve sandık adları",
     "titleEn": "Character loading and Loot Chest names",
@@ -131,12 +138,5 @@
     "descriptionTr": "Kuşanma şartları ve eşya kısıtlarının yazımı ile ekipman bilgi kutuları düzeltildi.",
     "titleEn": "Item restrictions and tooltips",
     "descriptionEn": "Equipment tooltips and the wording of item requirements and restrictions were corrected."
-  },
-  {
-    "version": 59,
-    "titleTr": "Üretim, pazar ve doğrulama",
-    "descriptionTr": "Üretim metinleri, pazar kategorileri ve doğrulama bildirimlerinin çevirileri düzeltildi.",
-    "titleEn": "Crafting, market and verification",
-    "descriptionEn": "Crafting text, market categories and verification notices were localized."
   }
 ]
