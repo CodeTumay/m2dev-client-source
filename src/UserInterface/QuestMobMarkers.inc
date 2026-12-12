@@ -1,6 +1,6 @@
 namespace
 {
-auto FindQuestActors(unsigned int race, bool npc, float limit)
+auto FindQuestActors(unsigned int race, bool npc)
 {
 	std::vector<std::pair<float, CInstanceBase*>> nearby;
 	auto& characters = CPythonCharacterManager::Instance();
@@ -17,8 +17,7 @@ auto FindQuestActors(unsigned int race, bool npc, float limit)
 		if (!matchingType || actor->IsDead() || actor->GetRace() != race)
 			continue;
 		const float distance = actor->CalculateDistanceSq3d(origin);
-		if (distance <= limit * limit)
-			nearby.emplace_back(distance, actor);
+		nearby.emplace_back(distance, actor);
 	}
 	std::sort(nearby.begin(), nearby.end(), [](const auto& a, const auto& b) {
 		if (a.first != b.first)
@@ -36,7 +35,7 @@ PyObject* chrGetQuestMobMarkers(PyObject*, PyObject* args)
 	PyObject* markers = PyList_New(0);
 	if (!markers)
 		return nullptr;
-	for (const auto& candidate : FindQuestActors(race, false, 1800.0f))
+	for (const auto& candidate : FindQuestActors(race, false))
 	{
 		auto* actor = candidate.second;
 		TPixelPosition position;
@@ -56,7 +55,7 @@ PyObject* chrGetQuestMobMarkers(PyObject*, PyObject* args)
 			Py_DECREF(markers);
 			return nullptr;
 		}
-		if (PyList_GET_SIZE(markers) == 8)
+		if (PyList_GET_SIZE(markers) == 32)
 			break;
 	}
 	return markers;
@@ -68,7 +67,7 @@ PyObject* chrGetQuestWalkTargets(PyObject*, PyObject* args)
 	int npc;
 	if (!PyArg_ParseTuple(args, "Ii", &race, &npc))
 		return nullptr;
-	auto nearby = FindQuestActors(race, npc != 0, 6000.0f);
+	auto nearby = FindQuestActors(race, npc != 0);
 	const auto count = (std::min)(nearby.size(), std::size_t{6});
 	PyObject* targets = PyList_New(count);
 	if (!targets)

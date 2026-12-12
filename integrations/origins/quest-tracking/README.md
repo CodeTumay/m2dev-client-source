@@ -14,3 +14,11 @@ Karakter penceresindeki Görevler sekmesinde kategori başlığına tıklayarak 
 ## v84 oyuncu paketinden görev deneme paketi
 
 v84 kök arşivini ayrı dizine açın. `python patch-quest-tracking.py update-v84 <root>` komutu karşılaştırması doğrulanan görev ve Atlas betiklerini uygular. Kök arşivinin iki çıktısını aynı Golden Age test kopyasına koyun. Göreve Git için ilgili Golden Age Win32 EXE derlemesini de aynı test kopyasına ekleyin.
+
+## Uzak hedefler ve takip menzili
+
+Quest hedeflerinin konumu varsa o konum önceliklidir. Aksi durumda Atlas, sunucunun gönderdiği görev aşaması ve aynı haritanın spawn kataloğunu kullanır. Fiziksel geçitle bağlı haritalarda rota sonraki haritada sürer. Hedefi henüz belirlenmemiş görevlerde düğme görev ayrıntısını açar. Görevle açılan özel geçitlerde önce görevde belirtilen giriş koşulu tamamlanır.
+
+`generate-spawn-catalogue.py` sunucu locale dizinini, Atlas harita indeksini ve İngilizce mob adları tablosunu girdi olarak alır. Warp satırlarında koordinatlar bulunur. Çıkış `questnavigationdata.py` dosyasıdır. Açık harita listesi değiştiğinde kataloğu yeniden üretin.
+
+Takip okları ekrana yansıtılabilen, sunucunun istemciye yüklediği hedefler üzerinde gösterilir. Sunucu görüş mesafesini ve oyun trafiğini değiştirmek gerekmez. Test istemcisi için aynı derlemeden EXE ve root pack çiftini kullanın.

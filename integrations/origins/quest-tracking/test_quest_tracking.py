@@ -6,7 +6,7 @@ from types import ModuleType, SimpleNamespace
 
 folder = Path(__file__).resolve().parent
 sys.path.insert(0, str(folder))
-for name in ("app", "atlasnavigation", "chr", "event", "grp", "localeInfo", "miniMap", "nonplayer", "player", "quest", "quest_titles", "systemSetting", "wndMgr"):
+for name in ("app", "atlasnavigation", "background", "chr", "event", "grp", "localeInfo", "miniMap", "nonplayer", "player", "quest", "quest_titles", "systemSetting", "wndMgr"):
     sys.modules[name] = ModuleType(name)
 sys.modules["ui"] = SimpleNamespace(Window=object, Bar=object)
 module = runpy.run_path(str(folder / "questtracking.py"))
@@ -120,3 +120,41 @@ compact.go(0)
 assert calls == [(20354, True)] and len(started) == 2
 assert started[-1][-1] == (1400, 1000)
 print("PASS quest categories, walk destinations, hover actions, routes and supported server counters")
+
+navigation = module["questnavigation"]
+assert module["track_objective"]((0, "Mob objective", "{m171}", 7, 0)) == (171, 7, None)
+assert module["progress_text"]((171, 7, None)) == "(7)"
+
+# A distant target remains routable when no entity has been replicated.
+sys.modules["player"].GetName = lambda: "QueueTest"
+sys.modules["app"].GetTime = lambda: 0.5
+sys.modules["background"].GetCurrentMapName = lambda: navigation.MAPS[41][0]
+sys.modules["chr"].GetQuestWalkTargets = lambda *_: []
+sys.modules["miniMap"].FindAtlasRoute = lambda x, y: [(x, y)]
+started[:] = []
+row = (0, "Hunting Mission 2", "{m171}", 7, 0)
+assert walk(row) and started
+assert started[-1][-1] in navigation.SPAWNS[41][171]
+
+# A server quest stage can identify an NPC even without an instance or title lookup.
+started[:] = []
+navigation.register_stage("32", "20354", "-")
+assert walk((32, "NPC selection", "", 0, 0)) and started
+assert started[-1][-1] in navigation.SPAWNS[41][20354]
+
+# An authored objective can route through an actual map portal and then resume.
+from_map = next(key for key, links in navigation.PORTALS.items() if links)
+to_map, portal_x, portal_y = navigation.PORTALS[from_map][0]
+_, base_x, base_y = navigation.MAPS[to_map]
+sys.modules["background"].GetCurrentMapName = lambda: navigation.MAPS[from_map][0]
+row = (37, "Visit the named place", "", 0, 0)
+navigation.register_position("37", "99", to_map, base_x + 8000, base_y + 10000)
+assert walk(row)
+assert started[-1][-1] in {(x, y) for dest, x, y in navigation.PORTALS[from_map] if dest == to_map}
+sys.modules["background"].GetCurrentMapName = lambda: navigation.MAPS[to_map][0]
+navigation.continue_after_portal(lambda: [row], walk)
+assert started[-1][-1] == (8000, 10000)
+assert navigation.pending is None
+navigation.remove_position("99")
+assert not navigation.has_position(37)
+print("PASS distant spawn fallback, stage NPC, physical portal and resumed destination")

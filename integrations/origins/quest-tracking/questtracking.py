@@ -10,6 +10,7 @@ import miniMap
 import nonplayer
 import quest
 import quest_titles
+import questnavigation
 import player
 import systemSetting
 import ui
@@ -57,6 +58,7 @@ def label(en, tr):
 def reset():
     global active
     active = None
+    questnavigation.reset_stage()
 
 
 def set_notifications(buttons):
@@ -127,7 +129,7 @@ def classify(title, main_titles):
 
 
 def progress_text(objective):
-    return '%d/%d' % (objective[1], objective[2])
+    return '(%d)' % objective[1] if objective[2] is None else '%d/%d' % (objective[1], objective[2])
 
 
 def compact_progress_text(row):
@@ -142,12 +144,25 @@ def compact_progress_text(row):
     return ''
 
 
+def track_objective(row):
+    _, title, counter, remaining, slot = row
+    if slot < 0:
+        return None
+    known = get_objective(title, counter, remaining)
+    if known:
+        return known
+    target = MOB_TOKEN.match(counter.strip())
+    if target and remaining > 0:
+        return int(target.group(1)), remaining, None
+    return None
+
+
 def current_objective(rows):
     if active is None:
         return None
-    for index, title, counter, remaining, _ in rows:
-        if (index, title) == active:
-            return get_objective(title, counter, remaining)
+    for row in rows:
+        if row[:2] == active:
+            return track_objective(row)
     return None
 
 
@@ -197,8 +212,8 @@ class HoverBar(ui.Bar):
 
 def toggle(row):
     global active
-    index, title, counter, remaining, _ = row
-    if get_objective(title, counter, remaining):
+    index, title = row[:2]
+    if track_objective(row):
         active = None if active == (index, title) else (index, title)
 
 
@@ -232,37 +247,41 @@ def compact_title(row):
 
 def walk_to_quest(row):
     global active
-    destination = walk_destination(row)
-    if not destination:
-        return
+    questnavigation.cancel_pending()
     if player.IsAutoHuntRunning():
         atlasnavigation.notify("Y\xfcr\xfcy\xfc\xfe i\xe7in Oto Av\xfd durdurun.", "Stop Auto Hunt before walking.")
-        return
-    race, npc = destination
-    targets = chr.GetQuestWalkTargets(race, npc)
-    if not targets:
-        atlasnavigation.notify("Bu hedef yak\xfdnlarda g\xf6r\xfcnm\xfcyor.", "This target is not nearby.")
-        return
-    px, py, _ = player.GetMainCharacterPosition()
-    for mx, my in targets:
-        dx, dy = px - mx, py - my
-        distance = (dx * dx + dy * dy) ** 0.5
-        if distance <= 220:
-            if not npc:
-                active = row[:2]
-            atlasnavigation.notify("G\xf6rev hedefine zaten yak\xfdns\xfdn.", "You are already near the quest target.")
-            return
-        forward_x, forward_y = dx / distance, dy / distance
-        for side in (0, 160, -160):
-            x = int(mx + 200 * forward_x + side * forward_y)
-            y = int(my + 200 * forward_y - side * forward_x)
-            points = miniMap.FindAtlasRoute(x, y)
-            if points and (mx - points[-1][0]) ** 2 + (my - points[-1][1]) ** 2 <= 360 ** 2:
+        return True
+    destination = walk_destination(row)
+    if questnavigation.has_position(row[0]) and questnavigation.walk_to_catalogue(row, destination):
+        if track_objective(row):
+            active = row[:2]
+        return True
+    targets = (destination,) if destination else questnavigation.stage_targets(row[0])
+    for race, npc in targets:
+        px, py, _ = player.GetMainCharacterPosition()
+        for mx, my in chr.GetQuestWalkTargets(race, npc):
+            dx, dy = px - mx, py - my
+            length = (dx * dx + dy * dy) ** 0.5
+            if length <= 220:
                 if not npc:
                     active = row[:2]
-                atlasnavigation.walk.start_route(points)
-                return
-    atlasnavigation.notify("G\xf6rev hedefine y\xfcr\xfcy\xfc\xfe rotas\xfd bulunamad\xfd.", "No walking route to the quest target.")
+                atlasnavigation.notify("G\xf6rev hedefine zaten yak\xfdns\xfdn.", "You are already near the quest target.")
+                return True
+            forward_x, forward_y = dx / length, dy / length
+            for side in (0, 160, -160):
+                x = int(mx + 200 * forward_x + side * forward_y)
+                y = int(my + 200 * forward_y - side * forward_x)
+                points = miniMap.FindAtlasRoute(x, y)
+                if points and questnavigation.distance(points[-1], mx, my) <= 360 ** 2:
+                    if not npc:
+                        active = row[:2]
+                    atlasnavigation.walk.start_route(points)
+                    return True
+    if questnavigation.walk_to_catalogue(row, destination):
+        if track_objective(row):
+            active = row[:2]
+        return True
+    return False
 
 
 class JournalDecoration(ui.Window):
@@ -433,7 +452,7 @@ class Page(ui.Window):
                 icon.Hide()
                 detail.SetText(self.details(title, counter, remaining, slot))
                 detail.Show()
-                if slot >= 0 and get_objective(title, counter, remaining):
+                if track_objective(data):
                     track_button.SetText(track_caption(data))
                     track_button.Show()
                 else:
@@ -445,14 +464,13 @@ class Page(ui.Window):
     def apply_hover(self):
         for i, (_, _, _, _, _, track_button, go_button) in enumerate(self.slots):
             if (i < len(self.visible) and self.hovered == i and
-                    len(self.visible[i]) == 5 and walk_destination(self.visible[i])):
+                    len(self.visible[i]) == 5):
                 go_button.Show()
                 track_button.Hide()
                 continue
             go_button.Hide()
             if i < len(self.visible) and len(self.visible[i]) == 5:
-                _, title, counter, remaining, slot = self.visible[i]
-                if slot >= 0 and get_objective(title, counter, remaining):
+                if track_objective(self.visible[i]):
                     track_button.Show()
 
     def hover(self, slot, entered):
@@ -465,7 +483,9 @@ class Page(ui.Window):
 
     def go_to(self, slot):
         if slot < len(self.visible) and len(self.visible[slot]) == 5:
-            walk_to_quest(self.visible[slot])
+            row = self.visible[slot]
+            if not walk_to_quest(row):
+                open_entry(row)
 
     def details(self, title, counter, remaining, slot):
         if slot < 0:
@@ -564,7 +584,7 @@ class Compact(ui.Bar):
         for button in self.letters:
             title = quest_titles.Translate(button.name).strip()
             if title not in known:
-                active_titles.append(((None, title, '', 0, -1), button))
+                active_titles.append(((button.index, title, '', 0, -1), button))
         self.rows = active_titles[:len(self.widgets)]
         height = 25 + 23 * len(self.rows)
         self.SetSize(288, height)
@@ -595,8 +615,8 @@ class Compact(ui.Bar):
                 continue
             row, _ = self.rows[i]
             hovered = self.hovered == i
-            walkable = hovered and walk_destination(row)
-            trackable = bool(get_objective(row[1], row[2], row[3])) if row[0] is not None else False
+            walkable = hovered
+            trackable = bool(track_objective(row))
             caption.SetLimitWidth(114 if hovered and trackable else 162 if walkable else 218)
             if walkable:
                 go.Show()
@@ -653,7 +673,12 @@ class Compact(ui.Bar):
 
     def go(self, slot):
         if slot < len(self.rows):
-            walk_to_quest(self.rows[slot][0])
+            row, letter = self.rows[slot]
+            if not walk_to_quest(row):
+                if letter is not None:
+                    self.open_letter(letter)
+                else:
+                    open_entry(row)
             self.refresh()
 
     def clear(self):
@@ -671,7 +696,7 @@ class WorldMarkers(object):
         self.selection = None
         self.objective = None
         self.next_update = 0
-        self.captions = [line(parent, 0, 0, 0xffffd684) for _ in xrange(8)]
+        self.captions = [line(parent, 0, 0, 0xffffd684) for _ in xrange(32)]
         for caption in self.captions:
             caption.SetHorizontalAlignCenter()
             caption.Hide()
@@ -681,6 +706,7 @@ class WorldMarkers(object):
             caption.Hide()
 
     def project(self):
+        questnavigation.continue_after_portal(read_quests, walk_to_quest)
         if active is None:
             return (), ''
         now = app.GetTime()

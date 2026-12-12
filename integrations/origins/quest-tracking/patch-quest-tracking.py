@@ -161,8 +161,34 @@ def journal_notifications(root):
     edit(root / "interfacemodule.py", interface)
 
 
+def navigation(root):
+    for name in ("questnavigation.py", "questnavigationdata.py"):
+        shutil.copyfile(folder / name, root / name)
+
+    def game(text):
+        text = once(text, "import questtracking\n", "import questtracking\nimport questnavigation\n")
+        text = once(text, "\t\tserverCommandList={\n", (
+            "\t\tserverCommandList={\n"
+            '\t\t\t"OriginsQuestStage": self.__OriginsQuestStage,\n'
+            '\t\t\t"OriginsQuestTarget": self.__OriginsQuestTarget,\n'
+            '\t\t\t"OriginsQuestTargetRemove": self.__OriginsQuestTargetRemove,\n'
+        ))
+        return once(text, "\tdef __ToggleOriginsHunt(self):\n", (
+            "\tdef __OriginsQuestStage(self, questId, npcs, mobs):\n"
+            "\t\tquestnavigation.register_stage(questId, npcs, mobs)\n\n"
+            "\tdef __OriginsQuestTarget(self, questId, targetId, mapId, x, y):\n"
+            "\t\tquestnavigation.register_position(questId, targetId, mapId, x, y)\n\n"
+            "\tdef __OriginsQuestTargetRemove(self, targetId):\n"
+            "\t\tquestnavigation.remove_position(targetId)\n\n"
+            "\tdef __ToggleOriginsHunt(self):\n"
+        ))
+
+    edit(root / "game.py", game)
+
+
 def update_v84(root):
     journal_notifications(root)
+    navigation(root)
     shutil.copyfile(folder / "questtracking.py", root / "questtracking.py")
     shutil.copyfile(folder.parent / "atlas-navigation/atlasnavigation.py", root / "atlasnavigation.py")
 
@@ -224,6 +250,7 @@ def pack(root, hunting_data=None):
     edit(root / "uiscript/characterwindow.py", window)
     compact(root)
     journal_notifications(root)
+    navigation(root)
 
 
 if __name__ == "__main__":
