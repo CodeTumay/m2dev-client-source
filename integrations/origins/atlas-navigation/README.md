@@ -8,6 +8,8 @@ Hedefler etkin harita içinde çözülür. Atlas yürüyüşü portal kullanmaz.
 
 Atlas çizimi mevcut olmayan haritalarda önizleme, yüklü haritanın `attr.atr` parçalarından üretilir. Harita 90 (`metin_icedungeon`) mevcut Windows istemcisinde `MapProperty.txt` bulunmadığı için yüklenmez. İstemciye bu haritanın özgün dosyaları eklendiğinde Atlas yürüyüşü de aynı veri kaynağını kullanır.
 
+At üstünde Atlas her rota parçasında bineği hedefe çevirir. Hızlı adımda geçilen dönüş noktasından sonra rota yeniden hesaplanır. İlerleme durursa aynı hedef için en fazla iki kez yeni rota denenir.
+
 ## İstemci derlemesi
 
 1. Golden Age uyumlu istemci kaynaklarını ve mevcut kök arşivini kullanın.

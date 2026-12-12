@@ -1,5 +1,12 @@
 [
   {
+    "version": 81,
+    "titleTr": "At üstünde Atlas yürüyüşü",
+    "titleEn": "Mounted atlas navigation",
+    "descriptionTr": "At üstünde Atlas rotası dönüşlerde ve ara noktalarda takıldığında yürüyüş otomatik olarak yeniden denenir.",
+    "descriptionEn": "Mounted Atlas navigation follows waypoint turns more reliably and retries automatically if movement stalls."
+  },
+  {
     "version": 80,
     "titleTr": "Atlas rotası ve yaratık geçişi",
     "titleEn": "Atlas route markers and monster pass-through",
@@ -131,12 +138,5 @@
     "descriptionTr": "Açık artırma bildirimleri, eşya açıklamaları ve canavar adları Türkçe ve İngilizce düzenlendi.",
     "titleEn": "Auction and item text",
     "descriptionEn": "Auction notifications, item descriptions and monster names were revised in Turkish and English."
-  },
-  {
-    "version": 61,
-    "titleTr": "Karakter ve mağaza metinleri",
-    "descriptionTr": "Karakter istatistikleri, beceri grupları ve özel mağaza şartlarının çevirileri düzeltildi.",
-    "titleEn": "Character and shop text",
-    "descriptionEn": "Character statistics, skill groups and special-shop requirements were localized."
   }
 ]

@@ -115,7 +115,21 @@ PyObject* miniMapMoveAtlasWaypoint(PyObject*, PyObject* args)
 	if (!grid || x < 0 || y < 0 || !grid->Walkable({x / AtlasCellSize, y / AtlasCellSize}))
 		Py_RETURN_FALSE;
 	player.NEW_CancelFishing();
-	const bool moving = actor->NEW_MoveToDestPixelPositionDirection(TPixelPosition(x, y, 0));
+	const TPixelPosition destination(x, y, 0);
+	const bool moving = actor->NEW_MoveToDestPixelPositionDirection(destination);
+	if (moving && actor->IsMountingHorse())
+	{
+		// Prevent mounted root motion from carrying the actor along the old
+		// heading while it turns onto the new atlas segment.
+		TPixelPosition current;
+		actor->NEW_GetPixelPosition(&current);
+		if (current.x != destination.x || current.y != destination.y)
+		{
+			const float rotation = actor->NEW_GetAdvancingRotationFromDestPixelPosition(destination);
+			actor->SetRotation(rotation);
+			actor->SetAdvancingRotation(rotation);
+		}
+	}
 	if (moving && atlas_presentation::next < atlas_presentation::waypoints.size())
 		atlas_presentation::walkingActor = actor;
 	return PyBool_FromLong(moving);

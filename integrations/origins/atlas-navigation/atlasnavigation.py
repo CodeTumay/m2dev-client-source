@@ -14,6 +14,20 @@ def notify(tr, en):
     chat.AppendChat(chat.CHAT_TYPE_INFO, text(tr, en))
 
 
+def passed_waypoint(previous, x, y, goal_x, goal_y):
+    if previous is None:
+        return False
+    dx, dy = x - previous[0], y - previous[1]
+    step_squared = dx * dx + dy * dy
+    if not 0 < step_squared <= 200 ** 2:
+        return False
+    sx, sy = goal_x - previous[0], goal_y - previous[1]
+    along = float(sx * dx + sy * dy) / step_squared
+    if not 0 < along < 1:
+        return False
+    return (sx - along * dx) ** 2 + (sy - along * dy) ** 2 <= 25 ** 2
+
+
 class AtlasWalk(object):
     def __init__(self):
         self.waypoints = None
@@ -37,12 +51,18 @@ class AtlasWalk(object):
         self.cancel(True)
         self.map_name = background.GetCurrentMapName()
         self.character = player.GetMainCharacterIndex()
+        self.destination = points[-1]
+        self.retries = 2
+        self.set_route(points)
+        self.deadline = app.GetTime() + 6.0
+        return True
+
+    def set_route(self, points):
         miniMap.SetAtlasWaypoints(points)
         self.waypoints = points
         self.index = 0
         self.sent = False
-        self.deadline = app.GetTime() + 6.0
-        return True
+        self.previous = None
 
     def update(self):
         if self.waypoints is None:
@@ -58,6 +78,19 @@ class AtlasWalk(object):
         x, y, _ = player.GetMainCharacterPosition()
         goal_x, goal_y = self.waypoints[self.index]
         distance = (x - goal_x) ** 2 + (y - goal_y) ** 2
+        mounted = player.IsMountingHorse()
+        crossed = (mounted and distance <= 65 ** 2 and
+                   passed_waypoint(self.previous, x, y, goal_x, goal_y))
+        self.previous = (x, y)
+        if crossed:
+            if self.index + 1 == len(self.waypoints):
+                self.cancel(True)
+                return
+            points = miniMap.FindAtlasRoute(*self.destination)
+            if points:
+                self.set_route(points)
+                self.deadline = now + 6.0
+                return
         if distance <= 25 ** 2:
             self.index += 1
             if self.index == len(self.waypoints):
@@ -72,9 +105,18 @@ class AtlasWalk(object):
         if not self.sent and miniMap.MoveAtlasWaypoint(goal_x, goal_y):
             self.sent = True
             self.closest = remaining
+            self.last_progress = now
         if self.sent and remaining + 12.0 < self.closest:
             self.closest = remaining
+            self.last_progress = now
             self.deadline = now + 6.0
+        if mounted and self.sent and self.retries and now - self.last_progress >= 1.5:
+            self.retries -= 1
+            self.last_progress = now
+            points = miniMap.FindAtlasRoute(*self.destination)
+            if points:
+                self.set_route(points)
+                return
         if now >= self.deadline:
             self.cancel(True)
             notify("Y\xfcr\xfcy\xfc\xfe durdu. Haritadan ba\xfeka bir hedef se\xe7in.",
