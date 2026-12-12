@@ -12,6 +12,10 @@ powershell -ExecutionPolicy Bypass -File .\Build-Client.ps1
 
 Bu komutlar genel kaynak derlemesini üretir. GitHub Actions aynı kaynak çizgisini derleyip özetleri kaydeder. Golden Age oyuncu paketinin temeli ve sürüme özel entegrasyonları ayrıca hazırlanır.
 
+## Golden Age Win32 derlemesi
+
+Golden Age’in oynanabilir Win32 EXE’sini ve eşleşen pack dosyalarını üretmek için [ortak Win32 derleme rehberini](integrations/origins/win32/README.md) izle. Bu akış kilitli girdileri doğrular ve başka bir bilgisayarda karşılaştırabileceğin SHA-256 kaydı oluşturur.
+
 ## Golden Age deneme kopyası
 
 1. [Yayımlanan tam Golden Age ZIP'ini](https://github.com/CodeTumay/m2dev-client-source/releases/download/client-origins-stable/Metin2-Origins-Golden-Age.zip) ayrı bir klasöre aç. Örnek dizin D:/Origins/test. Test kopyasında değişiklik yaptığın EXE ya da ilgili iki pack dosyasını değiştir.

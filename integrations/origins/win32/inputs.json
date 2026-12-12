@@ -1,0 +1,30 @@
+{
+  "inputs_sha256": "532df833f8bc317bccd317fda26930948d83b02637d2fd49166442e9f8a68a76",
+  "msvc": "14.44.35207",
+  "sdk": "10.0.22621.0",
+  "webview": "Microsoft.Web.WebView2.1.0.4370.26.nupkg",
+  "compiler_sha256": {
+    "cl.exe": "64189b6c0a95f1a7933aafcde9a6a156691ee2bab36f3e02dd1bc7950af2816a",
+    "c1xx.dll": "8ea066873c1893539a3b4f0e5065bdc75adbfa9df65bdd1c2a944e160ac89617",
+    "c2.dll": "4e0f0d345c17345a47a0c0a249cbea9efc3f78239292b335f3196c9dc476ae6b",
+    "link.exe": "cac5c5e8f4154434a63a7c083ec9856dd65fa5870b539bf8cb3c37321959e457",
+    "lib.exe": "3b1122bd6db99d540a96a31ec4dac03b7bc27f58629d6c72312066653cefc42c"
+  },
+  "base_pack_sha256": {
+    "Index": "f03bbd3517c2355f7e6b8f5a2773685dc775e7cac39846c34949156d107b6ede",
+    "root.index": "69bfad67ae6f0045cb600a1add974a2534b49cf6691f219c759ee3152a945339",
+    "root.data": "bceb7d8d1b05a15c5b71248d10c205d63667bb846c9efbf297b6bba19f5491b4",
+    "locale.index": "2cea02881ee60a9212c77b4b74751de2e25dcced1692813199c55e7ad1d633fa",
+    "locale.data": "8de1349595928a59bf345ca4d1009b2521aeb9227304ff7b3ba6e8984a001b99",
+    "icon.index": "7f1a439e94f640cc4d37acbd212b732eaa0e36861d79ff79dccbc69c0efaad33",
+    "icon.data": "47d03feab3a6b38358a2033989f54eba058dfbc4354191df30bbe610847591ef",
+    "gamedata.index": "3790e2bd88332cc8ac5330d94422c6ed061a4a4e9b6e01981f235e35b1439f1e",
+    "gamedata.data": "40a9b3bc9d0ba8ce1e9d8ba34e84e8d3c2206603a81e99cc1688ab762987e75c",
+    "war_maps.index": "26f798bfb76bea2d67359fe0cdb1d61cbf224891c324eaa4b0a89fe1b42096e7",
+    "war_maps.data": "8df003622502a9ee71cd515d122802f805ae5f4d939fecc113aa4fb33c61739f",
+    "origins_yari_insan.index": "32ef7f75dc064ad89b110e0c6eb7b1b4570e105795158ba6012afadca709f31d",
+    "origins_yari_insan.data": "ec10b08d320db900d94f9412f75064f9dc39fa1eaff74826f5cfea94b3335a8e"
+  },
+  "root_index_sha256": "55d8ea0b0309aca55cf2bcdfd98f3e8f7c46b5e592e24a0234e2d5c78e3f4dfa",
+  "root_data_sha256": "95e009ce33c58c84445ebb14d6a7b13839e725d38539b264b5a7558096f1bac0"
+}
