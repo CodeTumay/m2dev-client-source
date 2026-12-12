@@ -30,6 +30,8 @@ assert category("Destroy the Metin of Combat", ()) == 7
 assert category("Daily Quests", ()) == 8
 assert destination((0, "Av G\xf6revi 2", "{m171}", 7, 3)) == (171, False)
 assert destination((0, "Find the City Guard", "", 0, 3)) == (20354, True)
+assert destination((0, "A\xe7 Yabani K\xf6pek", "{m171}", 7, 3)) == (171, False)
+assert destination((0, "A\xe7 Yabani K\xf6pek", "{m171}", 0, 3)) is None
 assert destination((0, "Av G\xf6revi 2", "{m171}", 7, -1)) is None
 assert destination((0, "Unknown quest", "", 0, 3)) is None
 

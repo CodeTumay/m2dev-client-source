@@ -201,6 +201,9 @@ def walk_destination(row):
         objective = get_objective(row[1], row[2], row[3])
         if objective:
             return objective[0], False
+        target = MOB_TOKEN.match(row[2].strip())
+        if target and row[3] > 0:
+            return int(target.group(1)), False
     return None
 
 
