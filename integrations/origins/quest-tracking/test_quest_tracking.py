@@ -8,7 +8,7 @@ folder = Path(__file__).resolve().parent
 sys.path.insert(0, str(folder))
 for name in ("app", "chr", "event", "grp", "localeInfo", "nonplayer", "quest", "quest_titles", "systemSetting"):
     sys.modules[name] = ModuleType(name)
-sys.modules["ui"] = SimpleNamespace(Window=object)
+sys.modules["ui"] = SimpleNamespace(Window=object, Bar=object)
 module = runpy.run_path(str(folder / "questtracking.py"))
 objective = module["get_objective"]
 category = module["classify"]
@@ -25,4 +25,6 @@ assert category("Biologist's Research", ()) == 3
 assert category("Biyolo\xf0un \xddste\xf0i", ()) == 3
 assert category("Event: Harvest Festival", ()) == 4
 assert category("Find the City Guard", module["MAIN_TITLES"]) == 1
+assert category("Destroy the Metin of Combat", ()) == 7
+assert category("Daily Quests", ()) == 8
 print("PASS quest categories and supported server counters")

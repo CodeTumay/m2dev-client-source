@@ -11,16 +11,18 @@ import quest_titles
 import systemSetting
 import ui
 
-from questtrackingdata import BOOK_OBJECTIVES, HUNT_TOTALS, MAIN_TITLES
+from questtrackingdata import BOOK_OBJECTIVES, BOOK_TITLES, HUNT_TOTALS, MAIN_TITLES
 
 
-FILTERS = (
-    ('All', 'T\xfcm\xfc'),
-    ('Main', 'Ana'),
-    ('Hunting', 'Av'),
-    ('Biologist', 'Biyolog'),
-    ('Events', 'Etkinlik'),
-    ('Other', 'Di\xf0er'),
+CATEGORIES = (
+    (1, 'Main Quests', 'Ana G\xf6revler'),
+    (5, 'Side Quests', 'Yan G\xf6revler'),
+    (2, 'Hunting Missions', 'Av G\xf6revleri'),
+    (4, 'Events', 'Etkinlikler'),
+    (3, 'Biologist', 'Biyolog'),
+    (6, 'Game Missions', 'Oyun G\xf6revleri'),
+    (7, 'Mission Books', 'G\xf6rev Kitaplar\xfd'),
+    (8, 'Daily Quests', 'G\xfcnl\xfck G\xf6revler'),
 )
 HUNT_TITLE = re.compile(r"^(?:Hunting Mission|Av G\xf6revi)\s+(\d+)$", re.I)
 MOB_TOKEN = re.compile(r"^\{m(\d+)\}$")
@@ -77,15 +79,21 @@ def read_quests():
 
 
 def classify(title, main_titles):
-    if HUNT_TITLE.match(title) or title in BOOK_OBJECTIVES:
+    if HUNT_TITLE.match(title):
         return 2
+    if title in BOOK_TITLES:
+        return 7
     words = title.lower().replace('\xdd', 'i').replace('\xfd', 'i')
+    if words.startswith(('daily', 'g\xfcnl\xfck')):
+        return 8
     if any(word in words for word in ('biolog', 'biyolog', 'biyolo\xf0', 'seon-pyeong')):
         return 3
     if any(word in words for word in ('event', 'etkinlik', 'festival', 'ramazan', 'easter', 'halloween')):
         return 4
     if title in main_titles or title in MAIN_OBJECTIVES or words.startswith(('main quest', 'ana g\xf6rev')):
         return 1
+    if words.startswith(('game mission', 'oyun g\xf6revi', 'horse training', 'at e\xf0itimi')):
+        return 6
     return 5
 
 
@@ -112,78 +120,88 @@ def line(parent, x, y, color=0xffead8ad):
     return text
 
 
+def make_button(parent, caption, action):
+    button = ui.Button()
+    button.SetParent(parent)
+    image = 'd:/ymir work/ui/public/small_button_0'
+    button.SetUpVisual(image + '1.sub')
+    button.SetOverVisual(image + '2.sub')
+    button.SetDownVisual(image + '3.sub')
+    button.SetText(caption)
+    button.SetEvent(action)
+    return button
+
+
+def toggle(row):
+    global active
+    index, title, counter, remaining, _ = row
+    if get_objective(title, counter, remaining):
+        active = None if active == (index, title) else (index, title)
+
+
+def track_caption(row):
+    return label('Untrack', 'B\xfdrak') if active == row[:2] else label('Track', 'Takip Et')
+
+
 class Page(ui.Window):
-    PAGE_SIZE = 5
+    HEIGHT = 292
 
     def __init__(self, parent):
         ui.Window.__init__(self)
         self.SetParent(parent)
         self.SetSize(250, 304)
         self.main_titles = {quest_titles.Translate(title).strip() for title in MAIN_TITLES}
-        self.filter = 0
+        self.expanded = {1, 2}
         self.offset = 0
         self.rows = []
+        self.entries = []
+        self.last_offset = 0
+        self.visible = []
         self.next_clock = 0
-        self.filters = [
-            self.make_button(12 + i % 3 * 76, 5 + i // 3 * 21, label(en, tr),
-                             lambda i=i: self.change_filter(i))
-            for i, (en, tr) in enumerate(FILTERS)
-        ]
         self.slots = []
-        for i in xrange(self.PAGE_SIZE):
-            y = 52 + 49 * i
+        for i in xrange(self.HEIGHT // 22):
             band = ui.Bar()
             band.SetParent(self)
-            band.AddFlag('not_pick')
-            band.SetPosition(12, y)
-            band.SetSize(210, 47)
-            band.SetColor(0x79352b1e if i % 2 == 0 else 0x7932291e)
-            name = line(band, 5, 3)
-            name.SetLimitWidth(198)
-            detail = line(band, 5, 17, 0xffc1aa82)
-            detail.SetLimitWidth(198)
-            open_button = self.make_button(80, y + 29, label('Open', 'A\xe7'),
-                                           lambda i=i: self.open_quest(i))
-            track_button = self.make_button(150, y + 29, '',
-                                            lambda i=i: self.toggle_tracking(i))
-            self.slots.append((band, name, detail, open_button, track_button))
+            band.SetEvent("MOUSE_LEFT_BUTTON_UP", lambda i=i: self.activate(i))
+            name = line(band, 8, 4)
+            name.SetLimitWidth(195)
+            detail = line(band, 12, 19, 0xffbfa880)
+            detail.SetLimitWidth(145)
+            track_button = make_button(band, '', lambda i=i: self.toggle_tracking(i))
+            track_button.SetPosition(167, 16)
+            self.slots.append((band, name, detail, track_button))
         self.scroll = ui.ScrollBar()
         self.scroll.SetParent(self)
-        self.scroll.SetPosition(225, 52)
-        self.scroll.SetScrollBarSize(243)
+        self.scroll.SetPosition(225, 6)
+        self.scroll.SetScrollBarSize(self.HEIGHT)
         self.scroll.SetScrollEvent(ui.__mem_func__(self.on_scroll))
         self.scroll.SAFE_SetOnWheelEvent(self)
-        self.empty = line(self, 15, 63)
-        self.empty.SetText(label('No quests in this category.', 'Bu kategoride g\xf6rev yok.'))
         self.Show()
 
-    def make_button(self, x, y, caption, action, size='small'):
-        button = ui.Button()
-        button.SetParent(self)
-        button.SetPosition(x, y)
-        image = 'd:/ymir work/ui/public/%s_button_0' % size
-        button.SetUpVisual(image + '1.sub')
-        button.SetOverVisual(image + '2.sub')
-        button.SetDownVisual(image + '3.sub')
-        button.SetText(caption)
-        button.SetEvent(action)
-        button.Show()
-        return button
-
-    def change_filter(self, category):
-        self.filter = category
-        self.offset = 0
-        self.refresh()
-        self.scroll.SetPos(0.0)
-
     def refresh(self):
-        self.rows = [row for row in read_quests() if not self.filter or classify(row[1], self.main_titles) == self.filter]
-        self.offset = min(self.offset, max(0, len(self.rows) - self.PAGE_SIZE))
-        for i, button in enumerate(self.filters):
-            button.SetTextColor(0xffffd684 if self.filter == i else 0xffffffff)
-        if len(self.rows) > self.PAGE_SIZE:
-            self.scroll.SetMiddleBarSize(float(self.PAGE_SIZE) / len(self.rows))
+        self.rows = read_quests()
+        grouped = {category: [] for category, _, _ in CATEGORIES}
+        for row in self.rows:
+            grouped[classify(row[1], self.main_titles)].append(row)
+        self.entries = []
+        for category, en, tr in CATEGORIES:
+            children = grouped[category]
+            self.entries.append((22, (category, label(en, tr), len(children))))
+            if category in self.expanded:
+                self.entries.extend((36, row) for row in children)
+        height = 0
+        self.last_offset = 0
+        for position in xrange(len(self.entries) - 1, -1, -1):
+            height += self.entries[position][0]
+            if height > self.HEIGHT:
+                self.last_offset = position + 1
+                break
+        self.offset = min(self.offset, self.last_offset)
+        if self.last_offset:
+            content_height = sum(height for height, _ in self.entries)
+            self.scroll.SetMiddleBarSize(float(self.HEIGHT) / content_height)
             self.scroll.Show()
+            self.scroll.SetPos(float(self.offset) / self.last_offset)
         else:
             self.scroll.Hide()
         self.draw()
@@ -195,33 +213,43 @@ class Page(ui.Window):
             self.draw()
 
     def on_scroll(self):
-        self.offset = int(round(self.scroll.GetPos() * max(0, len(self.rows) - self.PAGE_SIZE)))
+        self.offset = int(round(self.scroll.GetPos() * self.last_offset))
         self.draw()
 
     def draw(self):
-        if self.rows:
-            self.empty.Hide()
-        else:
-            self.empty.Show()
-        for i, (band, name, detail, open_button, track_button) in enumerate(self.slots):
-            if self.offset + i >= len(self.rows):
-                band.Hide()
-                open_button.Hide()
-                track_button.Hide()
-                continue
-            index, title, counter, remaining, slot = self.rows[self.offset + i]
+        self.visible = []
+        y = 6
+        for band, _, _, _ in self.slots:
+            band.Hide()
+        for (height, data), (band, name, detail, track_button) in zip(self.entries[self.offset:], self.slots):
+            if y + height > self.HEIGHT + 6:
+                break
+            self.visible.append(data)
+            band.SetPosition(11, y)
+            band.SetSize(209, height - 1)
             band.Show()
-            name.SetText(title)
             name.Show()
-            detail.SetText(self.details(title, counter, remaining, slot))
-            detail.Show()
-            open_button.Show()
-            if get_objective(title, counter, remaining):
-                track_button.SetText(label('Untrack', 'B\xfdrak') if active == (index, title)
-                                     else label('Track', 'Takip Et'))
-                track_button.Show()
-            else:
+            if height == 22:
+                category, title, count = data
+                expanded = category in self.expanded
+                name.SetText('%s  %s  (%d)' % ('-' if expanded else '+', title, count))
+                name.SetPackedFontColor(0xffffd889 if count else 0xffc6b69b)
+                band.SetColor(0xff4d3220 if expanded else 0xff36271c)
+                detail.Hide()
                 track_button.Hide()
+            else:
+                index, title, counter, remaining, slot = data
+                band.SetColor(0xff291e15 if active == (index, title) else 0x6530261d)
+                name.SetText('  ' + title)
+                name.SetPackedFontColor(0xffffe2a9 if active == (index, title) else 0xffead8ad)
+                detail.SetText(self.details(title, counter, remaining, slot) or label('No time limit', 'S\xfcre s\xfdn\xfdr\xfd yok'))
+                detail.Show()
+                if get_objective(title, counter, remaining):
+                    track_button.SetText(track_caption(data))
+                    track_button.Show()
+                else:
+                    track_button.Hide()
+            y += height
 
     def details(self, title, counter, remaining, slot):
         objective = get_objective(title, counter, remaining)
@@ -235,17 +263,112 @@ class Page(ui.Window):
             counter = nonplayer.GetMonsterName(int(target.group(1)))
         return '%s: %d' % (counter, remaining) if counter else ''
 
-    def open_quest(self, row):
-        if self.offset + row < len(self.rows):
-            event.QuestButtonClick(-2147483648 + self.rows[self.offset + row][0])
+    def activate(self, slot):
+        if slot >= len(self.visible):
+            return
+        row = self.visible[slot]
+        if len(row) == 3:
+            self.expanded.symmetric_difference_update((row[0],))
+            self.refresh()
+        else:
+            event.QuestButtonClick(-2147483648 + row[0])
 
-    def toggle_tracking(self, row):
-        global active
-        if self.offset + row < len(self.rows):
-            index, title, counter, remaining, _ = self.rows[self.offset + row]
-            if get_objective(title, counter, remaining):
-                active = None if active == (index, title) else (index, title)
-        self.draw()
+    def toggle_tracking(self, slot):
+        if slot < len(self.visible) and len(self.visible[slot]) == 5:
+            toggle(self.visible[slot])
+            self.draw()
+
+
+class Compact(ui.Bar):
+    def __init__(self, open_page, open_letter):
+        ui.Bar.__init__(self)
+        self.SetColor(0xd52c2119)
+        self.open_letter = open_letter
+        self.letters = []
+        self.rows = []
+        self.next_update = 0
+        self.title = line(self, 7, 4)
+        self.more = make_button(self, label('List', 'Liste'), open_page)
+        self.more.SetPosition(160, 2)
+        self.widgets = []
+        for i in xrange(4):
+            stripe = ui.Bar()
+            stripe.SetParent(self)
+            stripe.SetPosition(4, 23 + i * 20)
+            stripe.SetSize(196, 19)
+            stripe.SetColor(0xa33b2b1e)
+            stripe.SetEvent("MOUSE_LEFT_BUTTON_UP", lambda i=i: self.activate(i))
+            caption = line(stripe, 5, 3)
+            caption.SetLimitWidth(112)
+            count = line(stripe, 118, 3)
+            action = make_button(stripe, '', lambda i=i: self.track(i))
+            action.SetPosition(151, 0)
+            self.widgets.append((stripe, caption, count, action))
+        self.Hide()
+
+    def update_letters(self, buttons):
+        self.letters = list(buttons)
+        self.refresh()
+
+    def refresh(self):
+        rows = read_quests()
+        known = {row[1] for row in rows}
+        active_titles = [(row, None) for row in rows]
+        active_titles.sort(key=lambda entry: entry[0][:2] != active)
+        for button in self.letters:
+            title = quest_titles.Translate(button.name).strip()
+            if title not in known:
+                active_titles.append(((None, title, '', 0, -1), button))
+        self.rows = active_titles[:len(self.widgets)]
+        self.SetSize(204, 27 + 20 * len(self.rows))
+        self.title.SetText('%s (%d)' % (label('Quests', 'G\xf6revler'), len(active_titles)))
+        self.title.Show()
+        self.more.Show()
+        for i, (stripe, caption, count, action) in enumerate(self.widgets):
+            if i >= len(self.rows):
+                stripe.Hide()
+                continue
+            row, _ = self.rows[i]
+            objective = get_objective(row[1], row[2], row[3]) if row[0] is not None else None
+            stripe.Show()
+            caption.SetText(row[1])
+            caption.Show()
+            if objective:
+                count.SetText(progress_text(objective))
+                count.Show()
+                action.SetText(track_caption(row))
+                action.Show()
+            else:
+                count.Hide()
+                action.Hide()
+
+    def OnUpdate(self):
+        now = app.GetTime()
+        if now >= self.next_update:
+            self.next_update = now + 0.5
+            self.refresh()
+
+    def activate(self, slot):
+        if slot < len(self.rows):
+            row, letter = self.rows[slot]
+            if letter is not None:
+                self.open_letter(letter)
+            else:
+                event.QuestButtonClick(-2147483648 + row[0])
+
+    def track(self, slot):
+        if slot < len(self.rows):
+            row, _ = self.rows[slot]
+            if row[0] is not None:
+                toggle(row)
+                self.refresh()
+
+    def clear(self):
+        self.Hide()
+        self.rows = []
+        self.letters = []
+        self.open_letter = None
+        self.more.ClearEvent()
 
 
 class WorldMarkers(object):

@@ -1,5 +1,12 @@
 [
   {
+    "version": 84,
+    "titleTr": "Açılır görev kategorileri ve kısa takip listesi",
+    "titleEn": "Expandable quest categories and compact tracker",
+    "descriptionTr": "Görevler sekmesindeki kategoriler açılıp kapanır. Ctrl+Q ile açılan kısa listeden görevleri görebilir ve av hedeflerini takip edebilirsiniz.",
+    "descriptionEn": "Expand quest categories in the character window. Open the compact quest list with Ctrl+Q to view quests and track hunting objectives."
+  },
+  {
     "version": 83,
     "titleTr": "Görevler penceresi yerleşimi",
     "titleEn": "Quest window layout",
@@ -131,12 +138,5 @@
     "descriptionTr": "Cennetin İzi’nin özgün simgesi geri geldi. Yükseltme penceresi %80 başarı şansını gösterdi.",
     "titleEn": "Tincture icon and 80% odds",
     "descriptionEn": "The original Tincture of Heaven icon was restored. The upgrade dialog showed the 80% success chance."
-  },
-  {
-    "version": 64,
-    "titleTr": "Cennetin İzi ve +5 Zihin Taşları",
-    "descriptionTr": "+4 Zihin Taşları Cennetin İzi ile +5’e yükseltilebilir oldu. Eşya nadir düşüşlere ve Ikarus ticaretine açıldı.",
-    "titleEn": "Tincture of Heaven and +5 Spirit Stones",
-    "descriptionEn": "The Tincture of Heaven enabled Spirit Stone upgrades from +4 to +5. It became available as a rare drop and could be listed in Ikarus."
   }
 ]

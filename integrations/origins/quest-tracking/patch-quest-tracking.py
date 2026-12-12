@@ -82,7 +82,58 @@ def generate_catalog(lua, destination, translations):
     destination.write_text("# Generated from Golden Age hunting_data.lua and translate.lua.\nHUNT_TOTALS = {\n" +
                            "".join(lines) + "}\n\nMAIN_TITLES = (\n" +
                            "".join("    " + title + ",\n" for title in sorted(titles)) +
-                           ")\n\nBOOK_OBJECTIVES = {\n" + "".join(book_titles) + "}\n", encoding="ascii")
+                           ")\n\nBOOK_OBJECTIVES = {\n" + "".join(book_titles) +
+                           "}\n\nBOOK_TITLES = {\n" +
+                           "".join("    " + ascii(title) + ",\n" for title in sorted(objectives)) + "}\n",
+                           encoding="ascii")
+
+
+def compact(root):
+    def interface(text):
+        text = once(text, "import quest_titles\n", "import quest_titles\nimport questtracking\n")
+        marker = "\t\tself.questButtonList = []\n\t\tself.whisperButtonList = []\n"
+        start = text.index(marker)
+        text = text[:start] + text[start:].replace(marker, marker + (
+            "\t\tself.compactQuests = None\n\t\tself.compactQuestsAllowed = True\n"
+        ), 1)
+        text = once(text, "\t\tself.wndChatLog.Destroy()\n\t\tfor btn in self.questButtonList:",
+                    "\t\tself.wndChatLog.Destroy()\n\t\tif self.compactQuests:\n"
+                    "\t\t\tself.compactQuests.clear()\n\t\t\tself.compactQuests = None\n"
+                    "\t\tfor btn in self.questButtonList:")
+        text = once(text, "\tdef RefreshQuest(self):\n\t\tself.wndCharacter.RefreshQuest()\n",
+                    "\tdef RefreshQuest(self):\n\t\tself.wndCharacter.RefreshQuest()\n"
+                    "\t\tself.__ArrangeQuestButton()\n")
+        start = text.index("\tdef __ArrangeQuestButton(self):")
+        end = text.index("\tdef __StartQuest(", start)
+        text = text[:start] + (
+            "\tdef __ArrangeQuestButton(self):\n"
+            "\t\tfor button in self.questButtonList:\n"
+            "\t\t\tbutton.Hide()\n"
+            "\t\tif not self.compactQuestsAllowed or IsQBHide:\n"
+            "\t\t\tif self.compactQuests:\n"
+            "\t\t\t\tself.compactQuests.Hide()\n"
+            "\t\t\treturn\n"
+            "\t\tif not self.compactQuests:\n"
+            "\t\t\tself.compactQuests = questtracking.Compact(self.OpenCharacterWindowQuestPage, self.__StartQuest)\n"
+            "\t\tself.compactQuests.update_letters(self.questButtonList)\n"
+            "\t\tif self.compactQuests.rows:\n"
+            "\t\t\tx = 130 if self.wndParty and self.wndParty.IsShow() else 20\n"
+            "\t\t\tself.compactQuests.SetPosition(x, wndMgr.GetScreenHeight() * 170 // 600)\n"
+            "\t\t\tself.compactQuests.Show()\n"
+            "\t\telse:\n"
+            "\t\t\tself.compactQuests.Hide()\n\n"
+        ) + text[end:]
+        start = text.index("\tdef HideAllQuestButton(self):")
+        end = text.index("\t####", start)
+        return text[:start] + (
+            "\tdef HideAllQuestButton(self):\n"
+            "\t\tself.compactQuestsAllowed = False\n"
+            "\t\tself.__ArrangeQuestButton()\n\n"
+            "\tdef ShowAllQuestButton(self):\n"
+            "\t\tself.compactQuestsAllowed = True\n"
+            "\t\tself.__ArrangeQuestButton()\n"
+        ) + text[end:]
+    edit(root / "interfacemodule.py", interface)
 
 
 def pack(root, hunting_data=None):
@@ -140,6 +191,7 @@ def pack(root, hunting_data=None):
         end = text.index('"children"', start)
         return text[:start] + once(text[start:end], '"width" : 282', '"width" : 250') + text[end:]
     edit(root / "uiscript/characterwindow.py", window)
+    compact(root)
 
 
 if __name__ == "__main__":
