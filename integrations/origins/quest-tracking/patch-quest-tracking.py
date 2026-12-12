@@ -161,6 +161,12 @@ def journal_notifications(root):
     edit(root / "interfacemodule.py", interface)
 
 
+def update_v84(root):
+    journal_notifications(root)
+    shutil.copyfile(folder / "questtracking.py", root / "questtracking.py")
+    shutil.copyfile(folder.parent / "atlas-navigation/atlasnavigation.py", root / "atlasnavigation.py")
+
+
 def pack(root, hunting_data=None):
     shutil.copyfile(folder / "questtracking.py", root / "questtracking.py")
     if hunting_data:
@@ -223,5 +229,7 @@ def pack(root, hunting_data=None):
 if __name__ == "__main__":
     if sys.argv[1] == "native":
         native(Path(sys.argv[2]))
+    elif sys.argv[1] == "update-v84":
+        update_v84(Path(sys.argv[2]))
     else:
         pack(Path(sys.argv[2]), Path(sys.argv[3]) if len(sys.argv) > 3 else None)

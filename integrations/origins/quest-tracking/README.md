@@ -10,3 +10,7 @@ Karakter penceresindeki Görevler sekmesinde kategori başlığına tıklayarak 
 2. Kök arşivi boş bir dizine açın. **python patch-quest-tracking.py pack <root>** komutuyla görev penceresini ve metinleri uygulayın. Sunucudaki av tablosu, çeviri veya görev kitabı verisi değişirse komuta güncel hunting_data.lua yolunu da vererek kataloğu yenileyin.
 3. Türkçe ve İngilizce istemcide görev kategorisini, görev diyalog düğmesini, 3/10 sayacını ve son hedefin ardından işaretin kaybolmasını kontrol edin.
 4. Patcher yayınına istemci EXE’si ile iki kök arşiv dosyasını birlikte ekleyin. Geri dönüşte önceki sürümün EXE’sini ve kök arşivlerini birlikte geri yükleyin.
+
+## v84 oyuncu paketinden görev deneme paketi
+
+v84 kök arşivini ayrı dizine açın. `python patch-quest-tracking.py update-v84 <root>` komutu karşılaştırması doğrulanan görev ve Atlas betiklerini uygular. Kök arşivinin iki çıktısını aynı Golden Age test kopyasına koyun. Göreve Git için ilgili Golden Age Win32 EXE derlemesini de aynı test kopyasına ekleyin.
