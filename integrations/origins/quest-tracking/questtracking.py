@@ -539,9 +539,9 @@ class Compact(ui.Bar):
             count = line(stripe, 279, 4, 0xfff4e6d4)
             count.SetHorizontalAlignRight()
             action = make_button(stripe, '', lambda i=i: self.track(i))
-            action.SetPosition(130, 1)
+            action.SetPosition(143, 1)
             go = make_button(stripe, label('Go to Quest', 'G\xf6reve Git'), lambda i=i: self.go(i), 'middle')
-            go.SetPosition(178, 1)
+            go.SetPosition(191, 1)
             icon = ui.ExpandedImageBox()
             icon.SetParent(stripe)
             icon.AddFlag('not_pick')
@@ -597,7 +597,7 @@ class Compact(ui.Bar):
             hovered = self.hovered == i
             walkable = hovered and walk_destination(row)
             trackable = bool(get_objective(row[1], row[2], row[3])) if row[0] is not None else False
-            caption.SetLimitWidth(101 if hovered and trackable else 149 if walkable else 218)
+            caption.SetLimitWidth(114 if hovered and trackable else 162 if walkable else 218)
             if walkable:
                 go.Show()
             else:
