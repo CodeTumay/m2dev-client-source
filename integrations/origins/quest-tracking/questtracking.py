@@ -63,25 +63,25 @@ def set_notifications(buttons):
     notifications[:] = [(button.index, quest_titles.Translate(button.name).strip()) for button in buttons]
 
 
-def get_objective(title, counter, remaining):
+def get_objective(title, counter, remaining, include_completed=False):
     hunt = HUNT_TITLE.match(title)
     target = MOB_TOKEN.match(counter.strip())
     if hunt and target:
         race = int(target.group(1))
         total = HUNT_TOTALS.get((int(hunt.group(1)), race), 0)
-        if 0 < remaining <= total:
+        if total and 0 <= remaining <= total and (remaining or include_completed):
             return race, total - remaining, total
     main = MAIN_OBJECTIVES.get(title)
     if main:
         race, total = main
         if not counter:
             return race, 0, total
-        if 0 < remaining <= total:
+        if total and 0 <= remaining <= total and (remaining or include_completed):
             return race, total - remaining, total
     book = BOOK_OBJECTIVES.get(title)
     if book and counter:
         race, total = book
-        if 0 < remaining <= total:
+        if total and 0 <= remaining <= total and (remaining or include_completed):
             return race, total - remaining, total
     return None
 
@@ -128,6 +128,18 @@ def classify(title, main_titles):
 
 def progress_text(objective):
     return '%d/%d' % (objective[1], objective[2])
+
+
+def compact_progress_text(row):
+    _, title, counter, remaining, slot = row
+    if slot < 0:
+        return ''
+    objective = get_objective(title, counter, remaining, include_completed=True)
+    if objective:
+        return '%d/%d' % (objective[2], objective[1])
+    if remaining > 0 and MOB_TOKEN.match(counter.strip()):
+        return '(%d)' % remaining
+    return ''
 
 
 def current_objective(rows):
@@ -513,11 +525,12 @@ class Compact(ui.Bar):
             stripe.hover_out = lambda i=i: self.hover(i, False)
             caption = line(stripe, 25, 4, 0xfff4e6d4)
             caption.SetLimitWidth(218)
-            count = line(stripe, 248, 4, 0xffeac883)
+            count = line(stripe, 279, 4, 0xfff4e6d4)
+            count.SetHorizontalAlignRight()
             action = make_button(stripe, '', lambda i=i: self.track(i))
-            action.SetPosition(172, 1)
+            action.SetPosition(130, 1)
             go = make_button(stripe, label('Go to Quest', 'G\xf6reve Git'), lambda i=i: self.go(i), 'middle')
-            go.SetPosition(220, 1)
+            go.SetPosition(178, 1)
             icon = ui.ExpandedImageBox()
             icon.SetParent(stripe)
             icon.AddFlag('not_pick')
@@ -552,37 +565,36 @@ class Compact(ui.Bar):
                 stripe.Hide()
                 continue
             row, _ = self.rows[i]
-            objective = get_objective(row[1], row[2], row[3]) if row[0] is not None else None
             stripe.SetColor(0xb0483725 if active == row[:2] else 0xa323211b)
             stripe.Show()
             caption.SetText(row[1])
             caption.Show()
-            count.SetText(progress_text(objective) if objective else '')
+            progress = compact_progress_text(row)
+            count.SetText(progress)
+            if progress:
+                count.Show()
+            else:
+                count.Hide()
             action.SetText(track_caption(row))
         self.apply_hover()
 
     def apply_hover(self):
-        for i, (_, caption, count, _, go, action) in enumerate(self.widgets):
+        for i, (_, caption, _, _, go, action) in enumerate(self.widgets):
             if i >= len(self.rows):
                 continue
             row, _ = self.rows[i]
             hovered = self.hovered == i
             walkable = hovered and walk_destination(row)
             trackable = bool(get_objective(row[1], row[2], row[3])) if row[0] is not None else False
-            caption.SetLimitWidth(144 if hovered and trackable else 187 if walkable else 218)
+            caption.SetLimitWidth(101 if hovered and trackable else 149 if walkable else 218)
             if walkable:
                 go.Show()
             else:
                 go.Hide()
             if hovered and trackable:
                 action.Show()
-                count.Hide()
             else:
                 action.Hide()
-                if trackable:
-                    count.Show()
-                else:
-                    count.Hide()
 
     def hover(self, slot, entered):
         if entered:

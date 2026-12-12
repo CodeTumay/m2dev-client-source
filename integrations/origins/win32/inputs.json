@@ -1,5 +1,5 @@
 {
-  "inputs_sha256": "18d9810c81082de221a59a2e637b9fd8f895cce7835b0f53a32b2d0c713ff526",
+  "inputs_sha256": "10ccd234b8052c3224095ffe8427544bfd1b8f41e6c812de1635b2dfe3e03398",
   "msvc": "14.44.35207",
   "sdk": "10.0.22621.0",
   "webview": "Microsoft.Web.WebView2.1.0.4370.26.nupkg",
@@ -25,6 +25,6 @@
     "origins_yari_insan.index": "32ef7f75dc064ad89b110e0c6eb7b1b4570e105795158ba6012afadca709f31d",
     "origins_yari_insan.data": "ec10b08d320db900d94f9412f75064f9dc39fa1eaff74826f5cfea94b3335a8e"
   },
-  "root_index_sha256": "0d20d61c867b9294f50909ac97e666209c732acd4ba87b807361e2169353a0e2",
-  "root_data_sha256": "7d89c28d41dc708a6c2533f2b2efae561a1acea4fdc66c69260daa8b121ed5de"
+  "root_index_sha256": "d19a88a7add183b5d4d0ed3051d99046d23d31172b31e77a965f9bb7b505fec0",
+  "root_data_sha256": "16308b983ec6d4e5f262f984e4fda4f54376ca8fcad9c5d908ed3ee9483babac"
 }

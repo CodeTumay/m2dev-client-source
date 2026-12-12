@@ -13,6 +13,12 @@ module = runpy.run_path(str(folder / "questtracking.py"))
 objective = module["get_objective"]
 category = module["classify"]
 destination = module["walk_destination"]
+compact_progress = module["compact_progress_text"]
+for title in ("Hunting Mission 2", "Av G\xf6revi 2"):
+    for defeated in (0, 1, 2, 3, 10):
+        assert compact_progress((0, title, "{m171}", 10 - defeated, 1)) == "10/%d" % defeated
+assert compact_progress((0, "A\xe7 Yabani K\xf6pek", "{m171}", 7, 1)) == "(7)"
+assert compact_progress((0, "Find the City Guard", "", 0, 1)) == ""
 assert objective("Hunting Mission 2", "{m171}", 7) == (171, 3, 10)
 assert objective("Av G\xf6revi 2", "{m172}", 2) == (172, 3, 5)
 assert objective("Av G\xf6revi 2", "{m172}", 0) is None
@@ -61,10 +67,11 @@ go = FakeButton()
 compact.rows = [((0, "Av G\xf6revi 2", "{m171}", 7, 3), None)]
 caption = SimpleNamespace(SetLimitWidth=lambda width: None)
 count, action = FakeButton(), FakeButton()
+count.Show()
 compact.widgets = [(None, caption, count, None, go, action)]
 compact.hovered = 0
 compact.apply_hover()
-assert go.shown and action.shown and not count.shown
+assert go.shown and action.shown and count.shown
 compact.hovered = -1
 compact.apply_hover()
 assert not go.shown and not action.shown and count.shown
