@@ -1,5 +1,12 @@
 [
   {
+    "version": 87,
+    "titleTr": "Ortak Origins logosu",
+    "titleEn": "Unified Origins wordmark",
+    "descriptionTr": "Türkçe ve İngilizce giriş ekranı, başlatıcı ve Windows simgeleri aynı altın Origins logosunu kullanıyor.",
+    "descriptionEn": "The Turkish and English login screens, launcher and Windows icons now use the same gold Origins wordmark."
+  },
+  {
     "version": 86,
     "titleTr": "Uzak görev hedefleri ve geniş takip menzili",
     "titleEn": "Distant quest targets and extended marker range",

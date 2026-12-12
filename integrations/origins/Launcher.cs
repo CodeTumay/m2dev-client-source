@@ -18,13 +18,13 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Web.Script.Serialization;
 
-[assembly: AssemblyTitle("Metin2 Origins Launcher")]
-[assembly: AssemblyProduct("Metin2 Origins")]
-[assembly: AssemblyDescription("Metin2 Origins — Golden Age oyun başlatıcısı")]
+[assembly: AssemblyTitle("Origins Launcher")]
+[assembly: AssemblyProduct("Origins")]
+[assembly: AssemblyDescription("Origins — Golden Age oyun başlatıcısı")]
 
 static class GameBrand
 {
-    public const string Name = "Metin2 Origins";
+    public const string Name = "Origins";
     public const string Server = "Golden Age";
     public const string Website = "https://metin2origins.online/";
 }
@@ -209,9 +209,7 @@ sealed class LauncherForm : Form
             if(e.Button==MouseButtons.Left)RestoreLauncher();
         };
         var hero=new Panel {Bounds=new Rectangle(0,0,559,402),BackColor=Color.FromArgb(38,30,25)};
-        Image banner=null;
-        using(var stream=typeof(LauncherForm).Assembly.GetManifestResourceStream("Aervyron.PatcherHero"))
-            if(stream!=null)using(var picture=Image.FromStream(stream))banner=new Bitmap(picture);
+        Image banner=LoadHeroImage("Aervyron.PatcherHero");
         hero.Paint+=delegate(object sender,PaintEventArgs paint) {
             if(banner==null)return;
             float scale=Math.Max((float)hero.Width/banner.Width,(float)hero.Height/banner.Height);
@@ -221,8 +219,10 @@ sealed class LauncherForm : Form
             using(var shade=new System.Drawing.Drawing2D.LinearGradientBrush(hero.ClientRectangle,Color.FromArgb(195,20,15,13),Color.FromArgb(0,20,15,13),0f))
                 paint.Graphics.FillRectangle(shade,hero.ClientRectangle);
         };
-        hero.Disposed+=delegate { if(banner!=null)banner.Dispose(); };
-        var title=HeroText(GameBrand.Name.ToUpperInvariant(),"Georgia",31,27,197,Color.FromArgb(255,241,215));
+        Image wordmark=LoadHeroImage("Origins.Wordmark");
+        var title=new PictureBox {Bounds=new Rectangle(17,159,282,94),BackColor=Color.Transparent,
+            Image=wordmark,SizeMode=PictureBoxSizeMode.Zoom,AccessibleName="Origins"};
+        hero.Disposed+=delegate { if(banner!=null)banner.Dispose(); if(wordmark!=null)wordmark.Dispose(); };
         var server=HeroText(GameBrand.Server.ToUpperInvariant(),"Georgia",24,30,254,Color.FromArgb(234,190,126));
         var era=HeroText("2009","Georgia",15,31,298,Color.FromArgb(255,241,215));
         var levels=HeroText("LEVEL 1 — 99","Segoe UI",10,32,329,Color.FromArgb(244,224,192));
@@ -310,6 +310,15 @@ sealed class LauncherForm : Form
             trayMenu.Dispose();
         };
         for(int i=0;i<args.Length-1;i++)if(args[i]=="--ready-file")readyFile=Path.GetFullPath(args[i+1]);
+    }
+
+    static Image LoadHeroImage(string name)
+    {
+        using(var stream=typeof(LauncherForm).Assembly.GetManifestResourceStream(name))
+        {
+            if(stream==null)return null;
+            using(var picture=Image.FromStream(stream))return new Bitmap(picture);
+        }
     }
 
     static Label HeroText(string text,string family,float size,int x,int y,Color color)

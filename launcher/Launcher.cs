@@ -17,13 +17,13 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Web.Script.Serialization;
 
-[assembly: AssemblyTitle("Aervyron Launcher")]
-[assembly: AssemblyProduct("Aervyron")]
-[assembly: AssemblyDescription("Aervyron oyun başlatıcısı")]
+[assembly: AssemblyTitle("Origins Launcher")]
+[assembly: AssemblyProduct("Origins")]
+[assembly: AssemblyDescription("Origins oyun başlatıcısı")]
 
 static class GameBrand
 {
-    public const string Name = "Aervyron";
+    public const string Name = "Origins";
 }
 
 sealed class GameBridge : IDisposable
@@ -162,9 +162,11 @@ sealed class LauncherForm : Form
         tray.MouseDoubleClick+=delegate(object sender, MouseEventArgs e) {
             if(e.Button==MouseButtons.Left)RestoreLauncher();
         };
-        var title=new Label {Text="AERVYRON",Font=new Font("Georgia",22,FontStyle.Bold),Location=new Point(59,14),AutoSize=true};
-        var emblem=new PictureBox { Image=Icon.ToBitmap(),SizeMode=PictureBoxSizeMode.CenterImage };
-        emblem.SetBounds(17,14,34,40);
+        var title=new PictureBox {Bounds=new Rectangle(17,5,148,49),BackColor=Color.Transparent,
+            SizeMode=PictureBoxSizeMode.Zoom,AccessibleName="Origins"};
+        using(var stream=typeof(LauncherForm).Assembly.GetManifestResourceStream("Origins.Wordmark"))
+            if(stream!=null)using(var picture=Image.FromStream(stream))title.Image=new Bitmap(picture);
+        title.Disposed+=delegate { if(title.Image!=null)title.Image.Dispose(); };
         status.SetBounds(19,59,392,39);status.Text="Oyun dosyaları kontrol ediliyor…";
         retry.SetBounds(19,102,113,31);retry.Text="Yeniden dene";retry.Visible=false;retry.Click+=async delegate { if (updateRetry) await CheckUpdates(); else await Start(); };
         settings.SetBounds(185,102,84,31);settings.Text="Ayarlar";settings.Enabled=false;settings.Click+=delegate { OpenSettings(); };
@@ -172,7 +174,7 @@ sealed class LauncherForm : Form
             if(updatePending) await CheckUpdates();
             else await Start();
         };
-        Controls.AddRange(new Control[]{emblem,title,status,retry,settings,play});
+        Controls.AddRange(new Control[]{title,status,retry,settings,play});
         AcceptButton=play;
         BuildSettingsDialog();
         updateTimer.Tick+=async delegate { await LookForUpdate(); };

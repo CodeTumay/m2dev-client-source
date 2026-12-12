@@ -140,6 +140,27 @@ def build_native(stage, output, studio, jobs):
         raise ValueError("The game EXE is missing an expected Golden Age integration")
 
 
+def build_locale_logo_pack(editing, destination, packer, candidate_pack):
+    for name in ("locale.index", "locale.data"):
+        shutil.copyfile(destination / name, editing / name)
+    run(packer, "--nolog", "-u", "locale", cwd=editing)
+    assets = origins / "runtime" / "locale"
+    for language in ("tr", "en"):
+        logo = Path("locale") / language / "ui" / "logo.tga"
+        shutil.copyfile(assets / logo, editing / "locale" / logo)
+    for name in ("locale.index", "locale.data"):
+        (editing / name).unlink()
+    run(packer, "--nolog", "-p", "locale", cwd=editing)
+    index = editing / "locale.index"
+    data = editing / "locale.data"
+    if not candidate_pack:
+        index = here / "locale-origins.index"
+        verify(index, lock["locale_logo_index_sha256"])
+        verify(data, lock["locale_logo_data_sha256"])
+    shutil.copyfile(index, destination / "locale.index")
+    shutil.copyfile(data, destination / "locale.data")
+
+
 def build_packs(stage, output, base_pack, candidate_pack):
     destination = output / "pack"
     destination.mkdir()
@@ -157,6 +178,11 @@ def build_packs(stage, output, base_pack, candidate_pack):
     packer = tools / "PackMakerLite.exe"
     run(packer, "--nolog", "-u", "root", cwd=editing)
     runpy.run_path(str(origins / "quest-tracking/patch-quest-tracking.py"))["update_v84"](editing / "root")
+    # Preserve the line endings of the two quest scripts in the verified v86 archive.
+    for name in ("questtracking.py", "questnavigation.py"):
+        script = editing / "root" / name
+        source = script.read_bytes().replace(b"\r\n", b"\n")
+        script.write_bytes(source.replace(b"\n", b"\r\n"))
     for name in roots:
         (editing / name).unlink()
     run(packer, "--nolog", "-p", "root", cwd=editing)
@@ -170,6 +196,7 @@ def build_packs(stage, output, base_pack, candidate_pack):
         verify(data, lock["root_data_sha256"])
     shutil.copyfile(index, destination / "root.index")
     shutil.copyfile(data, destination / data.name)
+    build_locale_logo_pack(editing, destination, packer, candidate_pack)
 
 
 def main():
@@ -180,7 +207,7 @@ def main():
     parser.add_argument("--vs", type=Path)
     parser.add_argument("--jobs", type=int, choices=range(1, 9), default=4, metavar="1-8")
     parser.add_argument("--candidate-pack", action="store_true",
-                        help="Generate a new index for testing an intentional root pack change")
+                        help="Generate new indices for testing intentional root or locale pack changes")
     args = parser.parse_args()
     studio = visual_studio(args.vs)
     compiler = studio / "VC/Tools/MSVC" / lock["msvc"] / "bin/Hostx64/x86"

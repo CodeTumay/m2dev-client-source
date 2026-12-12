@@ -26,5 +26,7 @@
     "origins_yari_insan.data": "ec10b08d320db900d94f9412f75064f9dc39fa1eaff74826f5cfea94b3335a8e"
   },
   "root_index_sha256": "5288608b141cbd0af5f26e3b15982b65c98d3f738d8e54e196b689ec4a3b8e94",
-  "root_data_sha256": "97a85880ec38887cd10cd49cb174b744918878fb02e4284c231fd52073d4b871"
+  "root_data_sha256": "97a85880ec38887cd10cd49cb174b744918878fb02e4284c231fd52073d4b871",
+  "locale_logo_index_sha256": "fc00d4c2c3f3acea5baef1219bae7025985d7b9bf09941de42923922ccafc60a",
+  "locale_logo_data_sha256": "34b3b8cc3dcb5a8f3d47d20089e56efa3ddfba438f46e9b08b16e0bd132db3c9"
 }

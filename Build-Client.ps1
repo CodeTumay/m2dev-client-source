@@ -44,6 +44,7 @@ function Build-Launcher {
     $options += @($references | ForEach-Object { "/reference:$_" })
     $options += @(
         ('/win32icon:' + (Join-Path $PSScriptRoot 'src/UserInterface/metin2.ico')),
+        ('/resource:' + (Join-Path $PSScriptRoot 'integrations/origins/origins-wordmark.png') + ',Origins.Wordmark'),
         ('/out:' + (Join-Path $runtime 'Launcher.exe')),
         (Join-Path $PSScriptRoot 'launcher/Launcher.cs'),
         (Join-Path $PSScriptRoot 'launcher/ClientUpdater.cs')
@@ -78,6 +79,12 @@ if ($checkedOut -ne $assetCommit) {
 
 $overlay = Join-Path $PSScriptRoot 'client-overlay'
 Copy-Item -Path (Join-Path $overlay 'assets/*') -Destination (Join-Path $runtime 'assets') -Recurse -Force
+foreach ($language in 'tr','en') {
+    $logoPath = "locale/locale/$language/ui/logo.tga"
+    $target = Join-Path $runtime "assets/$logoPath"
+    New-Item -ItemType Directory -Force (Split-Path -Parent $target) | Out-Null
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot "integrations/origins/runtime/$logoPath") -Destination $target -Force
+}
 $alchemyScripts = @(
     'assets/root/uidragonsoul.py',
     'assets/root/dragon_soul_refine_settings.py',

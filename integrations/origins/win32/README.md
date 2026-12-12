@@ -35,3 +35,7 @@ Root içeriği değiştiğinde `--candidate-pack` ile yeni indeks ve veriyi üre
 4. İlgili kaynak dosyalarını commit edin. Girdi arşivini, test kurulumunu ve derleme çıktılarını Git dışında saklayın.
 
 Geri dönüş için test klasörünü doğrulanmış önceki EXE ve pack ile yeniden hazırlayın. Oyuncu patcher yayını ayrı bir işlemdir.
+
+## Origins logosu
+
+Başlatıcı, Windows simgeleri ve iki dilin giriş ekranı `integrations/origins/origins-wordmark.png` kaynak görselini kullanır. Windows simgeleri ve TGA dosyaları Pillow ile çalışan `build-origins-icons.py` betiğiyle üretilir. Locale arşivine yalnızca iki TGA dosyası yazılır. Değişiklikten sonra `--candidate-pack` ile locale indeksini ve verisini üretin. Doğrulanan indeksi `locale-origins.index` olarak saklayın ve `inputs.json` içindeki locale indeks ve veri özetlerini güncelleyin.
