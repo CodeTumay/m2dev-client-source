@@ -2,6 +2,7 @@
 """Publish the Origins patch and its two website downloads together."""
 
 import argparse
+import os
 import json
 import re
 import shutil
@@ -266,6 +267,19 @@ def main():
     if args.dry_run:
         print(f'v{version} dry run verified; no assets uploaded.')
         return
+    # Verify the exact game and launcher binaries used to build the package.
+    thumbprint = os.getenv('ORIGINS_PUBLISHER_THUMBPRINT', '').strip()
+    if not re.fullmatch(r'[0-9A-Fa-f]{40}', thumbprint):
+        raise ValueError('Set ORIGINS_PUBLISHER_THUMBPRINT to the trusted release certificate thumbprint')
+    subprocess.run(['powershell.exe', '-NoProfile', '-NonInteractive', '-File',
+                    str(Path(__file__).with_name('Verify-ReleaseSignatures.ps1')),
+                    '-Launcher', str(launcher), '-Game', str(runtime[EXE_PATH]),
+                    '-PublisherThumbprint', thumbprint], check=True)
+    for entry in manifest['files']:
+        if sha256_of(runtime[entry['path']]) != entry['sha256']:
+            raise ValueError('Release file changed during verification: ' + entry['path'])
+    if sha256_of(launcher) != sha256_of(runtime[LAUNCHER_PATH]):
+        raise ValueError('Website launcher differs from patch launcher')
     publish(release, assets, candidates, uploads, version, output)
     release.gh('release', 'edit', TAG, '--repo', args.repo, '--title', f'Metin2 Origins · Golden Age · v{version}', json_output=False)
     print(f'Published Metin2 Origins v{version} and synchronized the website downloads.')

@@ -66,8 +66,14 @@ def item_name(vnum):
     return item.GetItemName() or "#%s"%vnum
 
 
+def tr_en(tr,en):
+    return en if app.GetLocalePath().rstrip("/").split("/")[-1].lower()=="en" else tr
+
+
+_SEARCH_MAP=str.maketrans("ışçğöü","iscgou")
+
 def normalize(value):
-    return value.replace("I","ı").replace("İ","i").casefold()
+    return value.replace("İ","i").casefold().translate(_SEARCH_MAP)
 
 
 class Window(ui.BoardWithTitleBar):
@@ -307,6 +313,12 @@ class Window(ui.BoardWithTitleBar):
         if self.wiki is None:
             import classic_wiki_data
             self.wiki=classic_wiki_data
+            if tr_en(False,True):
+                # Copy only translated rows. Do not mutate the shared data module.
+                self.wiki=type("LocalizedWiki",(),{k:v for k,v in vars(classic_wiki_data).items() if k.isupper()})()
+                self.wiki.MOBS={k:(nonplayer.GetMonsterName(k) or row[0],)+row[1:]
+                                for k,row in classic_wiki_data.MOBS.items()}
+                self.wiki.ITEMS={k:(item_name(k),)+row[1:] for k,row in classic_wiki_data.ITEMS.items()}
         return self.wiki
 
     def Wiki(self,page):
@@ -320,12 +332,14 @@ class Window(ui.BoardWithTitleBar):
         for vnum,details in catalog.items():
             if self.wikiType=="stones" and details[3]!=2 or self.wikiType=="mobs" and details[3]!=0:
                 continue
+            if self.wikiType=="bosses" and (details[3]!=0 or details[2]<4):
+                continue
             label=details[0]
             if query and query not in normalize(label) and query!=str(vnum):
                 continue
-            rows.append(("%s   #%s"%(label,vnum),lambda category=self.wikiType,value=vnum:self.SelectWiki(category,value),"İncele"))
+            rows.append(("%s   #%s"%(label,vnum),lambda category=self.wikiType,value=vnum:self.SelectWiki(category,value),tr_en('İncele','View')))
         offset=(page-1)*self.RESULTS
-        self.Render("Eşya, yaratık ve Metin rehberi",rows[offset:offset+self.RESULTS],page,len(rows))
+        self.Render(tr_en('Eşya, yaratık ve Metin rehberi','Items, monsters and Metin stones'),rows[offset:offset+self.RESULTS],page,len(rows))
 
     def SelectWiki(self,category,vnum):
         self.selected=(category,vnum)
@@ -334,29 +348,37 @@ class Window(ui.BoardWithTitleBar):
     def WikiDetail(self,page):
         data=self.Data()
         category,vnum=self.selected
-        entries=[("Arama sonuçları",lambda:self.BackWiki(),"Geri")]
+        entries=[(tr_en('Arama sonuçları','Search results'),lambda:self.BackWiki(),tr_en('Geri','Back'))]
         if category=="items":
             name,kind,sub,size,refine,upgrade=data.ITEMS[vnum]
             heading="%s  ·  #%d"%(name,vnum)
-            if upgrade:
+            if upgrade and upgrade in data.ITEMS:
                 recipe=data.REFINES.get(refine,())
                 if recipe:
                     chance,cost,*materials=recipe
-                    entries.append(("Yükseltme  %s  ·  %s Yang  ·  Taban başarı %%%d"%(item_name(upgrade),format(cost,','),chance),lambda:self.SelectWiki("items",upgrade),"İncele"))
+                    entries.append((tr_en('Yükseltme  %s  ·  %s Yang  ·  Taban başarı %%%d','Upgrade  %s  ·  %s Yang  ·  Success %d%%')%(item_name(upgrade),format(cost,','),chance),lambda:self.SelectWiki("items",upgrade),tr_en('İncele','View')))
                     for material,count in zip(materials[::2],materials[1::2]):
-                        if material and count:
-                            entries.append(("Gerekli   %dx %s"%(count,item_name(material)),lambda m=material:self.SelectWiki("items",m) if m in data.ITEMS else None,"İncele"))
+                        if material in data.ITEMS and count:
+                            entries.append((tr_en('Gerekli   %dx %s','Required   %dx %s')%(count,item_name(material)),lambda m=material:self.SelectWiki("items",m) if m in data.ITEMS else None,tr_en('İncele','View')))
             for mob in data.ITEM_DROPS.get(vnum,()):
-                entries.append(("Düşüren   %s"%data.MOBS[mob][0],lambda m=mob:self.SelectWiki("mobs",m),"İncele"))
+                if mob not in data.MOBS:
+                    continue
+                entries.append((tr_en('Düşüren   %s','Dropped by   %s')%data.MOBS[mob][0],lambda m=mob:self.SelectWiki("mobs",m),tr_en('İncele','View')))
             for rank,low,high in data.COMMON_BY_ITEM.get(vnum,()):
-                entries.append(("Genel ganimet   %s  ·  Oyuncu seviyesi %d–%d"%(RANKS[rank],low,high),None,""))
+                if not 0<=rank<len(RANKS):
+                    continue
+                entries.append((tr_en('Genel ganimet   %s  ·  Oyuncu seviyesi %d–%d','Common loot   %s  ·  Player level %d–%d')%(tr_en(RANKS[rank],("Pawn","Elite pawn","Knight","Elite knight","Boss","King")[rank]),low,high),None,""))
         else:
             name,level,rank,kind,exp,hp,_=data.MOBS[vnum]
-            heading="%s   Seviye %d  ·  HP %s  ·  Taban EXP %s"%(name,level,format(hp,','),format(exp,','))
+            heading=tr_en('%s   Seviye %d  ·  HP %s  ·  Taban EXP %s','%s   Level %d  ·  HP %s  ·  Base EXP %s')%(name,level,format(hp,','),format(exp,','))
             for drop in data.MOB_DROPS.get(vnum,()):
-                entries.append(("Ganimet   %s"%data.ITEMS[drop][0],lambda d=drop:self.SelectWiki("items",d),"İncele"))
+                if drop not in data.ITEMS:
+                    continue
+                entries.append((tr_en('Ganimet   %s','Loot   %s')%data.ITEMS[drop][0],lambda d=drop:self.SelectWiki("items",d),tr_en('İncele','View')))
             for drop,low,high in data.COMMON_BY_RANK.get(rank,()):
-                entries.append(("Genel   %s  ·  Oyuncu seviyesi %d–%d"%(data.ITEMS[drop][0],low,high),lambda d=drop:self.SelectWiki("items",d),"İncele"))
+                if drop not in data.ITEMS:
+                    continue
+                entries.append((tr_en('Genel   %s  ·  Oyuncu seviyesi %d–%d','Common   %s  ·  Player level %d–%d')%(data.ITEMS[drop][0],low,high),lambda d=drop:self.SelectWiki("items",d),tr_en('İncele','View')))
         offset=(page-1)*self.RESULTS
         self.Render(heading,entries[offset:offset+self.RESULTS],page,len(entries))
 
@@ -375,9 +397,9 @@ class Window(ui.BoardWithTitleBar):
             if query and query not in normalize(name) and query!=str(vnum):
                 continue
             count=player.GetItemCount(cell)
-            rows.append(("%02d   %s  ×%d"%(cell+1,name,count),lambda cell=cell:self.OpenInventoryCell(cell),"Konum"))
+            rows.append(("%02d   %s  ×%d"%(cell+1,name,count),lambda cell=cell:self.OpenInventoryCell(cell),tr_en('Konum','Locate')))
         offset=(page-1)*self.RESULTS
-        self.Render("Envanter arama",rows[offset:offset+self.RESULTS],page,len(rows))
+        self.Render(tr_en('Envanter arama','Inventory search'),rows[offset:offset+self.RESULTS],page,len(rows))
 
     def OpenInventoryCell(self,cell):
         if self.interface and self.interface.wndInventory:

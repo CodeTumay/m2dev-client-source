@@ -616,7 +616,8 @@ sealed class LauncherForm : Form
         settings.Enabled=false;
         retry.Visible=false;
         string root=AppDomain.CurrentDomain.BaseDirectory;
-        bool restart=false, recoverable=true;
+        bool restart=false;
+        installedManifest=null;
         var patch=new PatchWindow(SetStatus,SetPatchProgress);
         patchWindow=patch;
         cancelUpdate.Visible=cancelUpdate.Enabled=true;
@@ -636,13 +637,14 @@ sealed class LauncherForm : Form
         catch (Exception e)
         {
             try { ClientUpdater.Recover(root); }
-            catch { recoverable=false; }
+            catch { SetStatus("Geri yükleme tamamlanamadı."); }
             updateRetry=true;
             retry.Visible=true;
             retry.Text="Yeniden dene";
-            SetStatus(recoverable
-                ? (patch.Stop.IsCancellationRequested ? "Güncelleme iptal edildi." : "Güncelleme alınamadı. " + e.Message)
-                : "Oyun dosyaları geri yüklenemedi. Güncellemeyi yeniden dene.");
+            updatePending=true;
+            play.Text="Güncelle";
+            if (!ShowPolicyError(e))
+                SetStatus(patch.Stop.IsCancellationRequested ? "Güncelleme iptal edildi." : "Güncelleme alınamadı. " + e.Message);
         }
         finally
         {
@@ -652,12 +654,27 @@ sealed class LauncherForm : Form
             updating=false;
         }
         if (restart) { closing=true;Close();return; }
-        play.Enabled=updatePending || (recoverable && File.Exists(Path.Combine(root,"Metin2_Release.exe")));
+        play.Enabled=updatePending || installedManifest!=null;
         settings.Enabled=true;
         Show();
         Activate();
         play.Select();
     }
+    bool ShowPolicyError(Exception error)
+    {
+        var win=error as System.ComponentModel.Win32Exception;
+        if(win==null || !ClientUpdater.IsPolicyBlock(win.NativeErrorCode))return false;
+        ShowPolicyMessage(win.NativeErrorCode);
+        return true;
+    }
+
+    void ShowPolicyMessage(int code)
+    {
+        var text=ClientUpdater.PolicyMessage(code,SelectedGameLanguage()=="en");
+        SetStatus(text);
+        MessageBox.Show(this,text,GameBrand.Name,MessageBoxButtons.OK,MessageBoxIcon.Warning);
+    }
+
     async Task Start()
     {
         if(updating || starting || configuring || game!=null || updatePending)return;
@@ -668,7 +685,12 @@ sealed class LauncherForm : Form
         {
             bool transportOnly=Array.IndexOf(args,"--transport-only")>=0;
             string root=AppDomain.CurrentDomain.BaseDirectory;string exe=Path.Combine(root,"Metin2_Release.exe");
-            if(!transportOnly && !File.Exists(exe))throw new FileNotFoundException("Oyun dosyası bulunamadı.");
+            if(!transportOnly)
+            {
+                var current=installedManifest;
+                await Task.Run(() => ClientUpdater.VerifyLaunch(root,current));
+                if(closing || IsDisposed)return;
+            }
             bool dynamicPorts=transportOnly || await Task.Run(() => GameBridge.ClientSupportsDynamicPorts(exe));
             if(bridge!=null)bridge.Dispose();
             bridge=new GameBridge(SetStatus,dynamicPorts);
@@ -687,7 +709,15 @@ sealed class LauncherForm : Form
         {
             if(game!=null){game.Dispose();game=null;}
             if(bridge!=null){bridge.Dispose();bridge=null;}
-            SetStatus("Oyun başlatılamadı. "+ex.Message);retry.Visible=true;play.Enabled=true;settings.Enabled=true;
+            if(ex is InvalidDataException)
+            {
+                updateRetry=updatePending=true;
+                play.Text="Güncelle";
+                SetStatus((SelectedGameLanguage()=="en" ? "File verification failed. Update again. " : "Dosya doğrulanamadı. Tekrar güncelle. ")+ex.Message);
+            }
+            else if(!ShowPolicyError(ex))
+                SetStatus("Oyun başlatılamadı. "+ex.Message);
+            retry.Visible=true;play.Enabled=true;settings.Enabled=true;
         }
         finally { starting=false; }
     }
@@ -705,6 +735,7 @@ sealed class LauncherForm : Form
         settings.Enabled=true;
         retry.Visible=!updatePending && code!=0;
         play.Text=updatePending ? "Güncelle" : "Oyunu başlat";
+        if(!updatePending && ClientUpdater.IsPolicyBlock(code)){ShowPolicyMessage(code);return;}
         SetStatus(updatePending ? "Yeni güncelleme hazır." :
             (code==0 ? "Oyun hazır." : "Oyun kapandı. Windows çıkış kodu " + code + "."));
     }

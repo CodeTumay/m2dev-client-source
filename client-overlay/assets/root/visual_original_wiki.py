@@ -1,6 +1,6 @@
 import ui
 
-from classic_suite_ui import Window as DataView
+from classic_suite_ui import Window as DataView, tr_en
 from visual_original_dungeon import button, image, text
 
 
@@ -20,7 +20,7 @@ class Wiki(ui.BoardWithTitleBar):
     def __init__(self):
         super().__init__()
         self.SetSize(792,516)
-        self.SetTitleName('Oyun Wiki')
+        self.SetTitleName(tr_en('Oyun Wiki','Game Wiki'))
         self.SetCloseEvent(self.Close)
         self.SetCenterPosition()
         self.AddFlag('float')
@@ -44,7 +44,7 @@ class Wiki(ui.BoardWithTitleBar):
         self.decor.append(button(self,165,69,ART+'x_btn_',self.Clear,names=('default','hover','down')))
         self.decor.append(button(self,182,67,ART+'btn_search_',self.Search))
         self.categories=[]
-        for index,(name,kind) in enumerate((('Eşyalar','items'),('Canavarlar','mobs'),('Metin Taşları','stones'))):
+        for index,(name,kind) in enumerate(((tr_en('Eşyalar','Items'),'items'),(tr_en('Canavarlar','Monsters'),'mobs'),(tr_en('Metin Taşları','Metin stones'),'stones'),(tr_en('Patronlar','Bosses'),'bosses'))):
             selector=button(self,11,132+38*index,ART+'category/btn_',lambda value=kind:self.Change(value))
             self.decor.append(text(selector,17,13,name))
             self.categories.append(selector)
@@ -56,11 +56,11 @@ class Wiki(ui.BoardWithTitleBar):
             widget=ui.MakeButton(self,645,154+index*27,'',public,'large_button_01.sub','large_button_02.sub','large_button_03.sub')
             widget.SetEvent(self.ActOnRow,index)
             self.row_buttons.append(widget)
-        self.back=ui.MakeButton(self,244,446,'Önceki',public,'large_button_01.sub','large_button_02.sub','large_button_03.sub')
-        self.back.SetText('Önceki')
+        self.back=ui.MakeButton(self,244,446,tr_en('Önceki','Previous'),public,'large_button_01.sub','large_button_02.sub','large_button_03.sub')
+        self.back.SetText(tr_en('Önceki','Previous'))
         self.back.SetEvent(self.Goto,-1)
-        self.next=ui.MakeButton(self,353,446,'Sonraki',public,'large_button_01.sub','large_button_02.sub','large_button_03.sub')
-        self.next.SetText('Sonraki')
+        self.next=ui.MakeButton(self,353,446,tr_en('Sonraki','Next'),public,'large_button_01.sub','large_button_02.sub','large_button_03.sub')
+        self.next.SetText(tr_en('Sonraki','Next'))
         self.next.SetEvent(self.Goto,1)
         self.number=text(self,488,452,'',0xffe2d8c4)
 

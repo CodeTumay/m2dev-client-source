@@ -4,7 +4,7 @@ import player
 import ui
 import uiCommon
 
-from classic_suite_ui import normalize
+from classic_suite_ui import normalize, tr_en
 
 
 ART = 'd:/ymir work/ui/game/inventory/manage/'
@@ -27,6 +27,8 @@ class Controls:
         self.board=inventory.GetChild('board')
         self.closed_height=inventory.GetHeight()
         self.shown=False
+        self.hidden=set()
+        self.shift=0
         self.dialog=None
         self.moved=[]
         names=['Equipment_Base','ItemSlot','Money_Slot']
@@ -37,9 +39,9 @@ class Controls:
         inventory.GetChild('TitleBar').SetPosition(46,7)
         inventory.GetChild('TitleBar').SetWidth(inventory.GetWidth()-53)
         inventory.GetChild('TitleName').SetPosition((inventory.GetWidth()-53)//2,3)
-        self.settings=self.Button(8,7,'settings','Envanter seçenekleri',self.Toggle)
-        self.sort=self.Button(10,30,'sort','Envanteri sırala',lambda:self.Confirm('sort','Envanter sıralansın mı?'))
-        self.stack=self.Button(35,30,'stack','Yığınları birleştir',lambda:self.Confirm('merge','Yığınlar birleştirilsin mi?'))
+        self.settings=self.Button(8,7,'settings',tr_en('Envanter seçenekleri','Inventory options'),self.Toggle)
+        self.sort=self.Button(10,30,'sort',tr_en('Envanteri sırala','Sort inventory'),lambda:self.Confirm('sort',tr_en('Envanter sıralansın mı?','Sort your inventory?')))
+        self.stack=self.Button(35,30,'stack',tr_en('Yığınları birleştir','Merge stacks'),lambda:self.Confirm('merge',tr_en('Yığınlar birleştirilsin mi?','Merge identical stacks?')))
         self.background=ui.ExpandedImageBox()
         self.background.SetParent(self.board)
         self.background.LoadImage(ART+'input.png')
@@ -50,7 +52,8 @@ class Controls:
         self.search.SetPosition(5,4)
         self.search.SetSize(available-10,18)
         self.search.SetMax(55)
-        self.search.changed=self.Apply
+        self.search.changed=self.FindFirst
+        self.search.SetReturnEvent(self.FindFirst)
         self.search.SetEscapeEvent(self.Clear)
         self.search.Show()
         self.Display()
@@ -63,7 +66,9 @@ class Controls:
     def Toggle(self):
         self.shown=not self.shown
         x,y=self.inventory.GetLocalPosition()
-        self.inventory.SetPosition(x,max(0,y-self.OFFSET) if self.shown else y+self.OFFSET)
+        if self.shown:
+            self.shift=min(max(0,y),self.OFFSET)
+        self.inventory.SetPosition(x,y-self.shift if self.shown else y+self.shift)
         if not self.shown:
             self.Clear()
         self.Display()
@@ -97,6 +102,7 @@ class Controls:
         self.search.KillFocus()
         self.search.changed=None
         self.search.SetEscapeEvent(None)
+        self.search.SetReturnEvent(None)
         for button in (self.settings,self.sort,self.stack):
             button.SetEvent(None)
         self.moved.clear()
@@ -110,16 +116,43 @@ class Controls:
     def Clear(self):
         self.search.SetText('')
         self.search.KillFocus()
-        self.Apply()
+        self.hidden.clear()
+        self.inventory.RefreshBagSlotWindow()
+        return True
+
+    def Query(self):
+        return normalize(self.search.GetText().strip().lstrip('#'))
+
+    def Matches(self,vnum,query):
+        if query==str(vnum):
+            return True
+        item.SelectItem(vnum)
+        return query in normalize(item.GetItemName() or '')
+
+    def FindFirst(self):
+        query=self.Query()
+        if query:
+            size=player.INVENTORY_PAGE_SIZE
+            for cell in range(size*player.INVENTORY_PAGE_COUNT):
+                vnum=player.GetItemIndex(cell)
+                if vnum and self.Matches(vnum,query):
+                    self.inventory.SetInventoryPage(cell//size)
+                    return True
+        self.inventory.RefreshBagSlotWindow()
+        return True
 
     def Apply(self):
-        query=normalize(self.search.GetText().strip().lstrip('#'))
-        slot_window=self.inventory.wndItem
-        for index in range(player.INVENTORY_PAGE_SIZE):
-            vnum=player.GetItemIndex(self.inventory.inventoryPageIndex*player.INVENTORY_PAGE_SIZE+index)
-            matches=True
-            if query and vnum:
-                item.SelectItem(vnum)
-                matches=query==str(vnum) or query in normalize(item.GetItemName())
-            (slot_window.EnableSlot if matches else slot_window.DisableSlot)(index)
-        slot_window.RefreshSlot()
+        # Filter only the view. Preserve original cell numbers and block drops
+        # into all cells occupied by a filtered, multi-row item.
+        self.hidden.clear()
+        query=self.Query()
+        slots=self.inventory.wndItem
+        size=player.INVENTORY_PAGE_SIZE
+        if query:
+            for index in range(size):
+                vnum=player.GetItemIndex(self.inventory.inventoryPageIndex*size+index)
+                if vnum and not self.Matches(vnum,query):
+                    height=max(1,item.GetItemSize()[1])
+                    self.hidden.update(range(index,min(size,index+height*5),5))
+                    slots.ClearSlot(index)
+        slots.RefreshSlot()

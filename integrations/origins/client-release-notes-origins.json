@@ -1,5 +1,12 @@
 [
   {
+    "version": 88,
+    "titleTr": "Envanter araması ve hedef ganimeti",
+    "titleEn": "Inventory search and target drops",
+    "descriptionTr": "Arama tüm envanter sayfalarını tarar. Hedefin olası ganimetleri için F8, sıralama için F11 tuşuna bas. Başlatıcı oyun dosyalarını açılışta doğrular.",
+    "descriptionEn": "Search all inventory pages. Press F8 for possible target drops or F11 for rankings. The launcher checks game binaries before starting."
+  },
+  {
     "version": 87,
     "titleTr": "Ortak Origins logosu",
     "titleEn": "Unified Origins wordmark",
@@ -131,12 +138,5 @@
     "descriptionTr": "Ses, parlaklık, görüş mesafesi, yazı boyutu ve görev metni gecikmesi artık sürgüyle ayarlanır. Gölge, kenar yumuşatma ve diğer kademeli ayarların seçenekleri adlarıyla gösterilir.",
     "titleEn": "Sliders and named presets",
     "descriptionEn": "Use sliders for volume, brightness, draw distance, font size and quest text delay. Shadows, antialiasing and other preset settings now display named options."
-  },
-  {
-    "version": 68,
-    "titleTr": "800×600 kaldırıldı",
-    "descriptionTr": "800×600 seçeneği başlatıcıdan ve oyun içi ayarlardan kaldırıldı. Önceden 800×600 kaydeden oyuncular 1024×768 çözünürlükle açılır.",
-    "titleEn": "800×600 removed",
-    "descriptionEn": "The 800×600 option was removed from launcher and in-game settings. Clients previously set to 800×600 start at 1024×768."
   }
 ]

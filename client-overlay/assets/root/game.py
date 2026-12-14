@@ -339,6 +339,8 @@ class GameWindow(ui.ScriptWindow):
 		onPressKeyDict[app.DIK_F3]	= lambda: self.__PressQuickSlot(6)
 		onPressKeyDict[app.DIK_F4]	= lambda: self.__PressQuickSlot(7)
 		onPressKeyDict[app.DIK_F7]	= self.OpenClassicSuite
+		onPressKeyDict[app.DIK_F8]	= self.OpenTargetDrops
+		onPressKeyDict[app.DIK_F11]	= lambda: self.OpenClassicSection(7)
 
 		onPressKeyDict[app.DIK_LALT]		= lambda: self.ShowName()
 		onPressKeyDict[app.DIK_LCONTROL]	= lambda: self.ShowMouseImage()
@@ -661,7 +663,7 @@ class GameWindow(ui.ScriptWindow):
 			self.interface.classicWhisperEvent = ui.__mem_func__(self.RecordClassicWhisper)
 			import classic_suite_ui
 			classic_suite_ui.apply_notifications(classic_suite_ui.preferences())
-		if self.interface and self.interface.wndExpandedTaskBar and not getattr(self.interface.wndExpandedTaskBar, "classicControls", False):
+		if self.interface and self.interface.wndMiniMap and self.interface.wndExpandedTaskBar and not getattr(self.interface.wndExpandedTaskBar, "classicControls", False):
 			from visual_taskbar import attach
 			attach(self.interface.wndExpandedTaskBar, ui.__mem_func__(self.OpenClassicSection), self.interface.wndMiniMap.OpenAutoHunt)
 			self.interface.wndExpandedTaskBar.classicControls = True
@@ -2057,6 +2059,21 @@ class GameWindow(ui.ScriptWindow):
 		window = self.GetClassicSuite()
 		if window:
 			window.OpenGuide()
+
+	def OpenTargetDrops(self):
+		window = self.GetClassicSuite()
+		if not window:
+			return
+		vid = self.targetBoard.GetTargetVID() if self.targetBoard else 0
+		vnum = chr.GetVirtualNumber(vid) if vid else 0
+		window.OpenSection(0)
+		wiki = window.original_wiki
+		entry = wiki.Data().MOBS.get(vnum)
+		if entry and entry[3] in (0, 2):
+			wiki.SelectWiki('stones' if entry[3] == 2 else 'mobs', vnum)
+		else:
+			wiki.input.SetText('')
+			wiki.Change('mobs')
 
 	def OpenClassicSection(self, section):
 		window = self.GetClassicSuite()

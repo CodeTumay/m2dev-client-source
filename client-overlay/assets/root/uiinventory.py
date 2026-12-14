@@ -288,6 +288,7 @@ class InventoryWindow(ui.ScriptWindow):
 			self.OnCloseQuestionDialog()
 		if getattr(self, "originalManage", None):
 			self.originalManage.CloseDialog()
+			self.originalManage.search.KillFocus()
 		if None != self.tooltipItem:
 			self.tooltipItem.HideToolTip()
 
@@ -483,6 +484,8 @@ class InventoryWindow(ui.ScriptWindow):
 
 	## Slot Event
 	def SelectEmptySlot(self, selectedSlotPos):
+		if self.originalManage and selectedSlotPos in self.originalManage.hidden:
+			return
 		if constInfo.GET_ITEM_QUESTION_DIALOG_STATUS() == 1:
 			return
 
@@ -524,6 +527,8 @@ class InventoryWindow(ui.ScriptWindow):
 			mouseModule.mouseController.DeattachObject()
 
 	def SelectItemSlot(self, itemSlotIndex):
+		if self.originalManage and itemSlotIndex in self.originalManage.hidden:
+			return
 		if constInfo.GET_ITEM_QUESTION_DIALOG_STATUS() == 1:
 			return
 
@@ -759,6 +764,8 @@ class InventoryWindow(ui.ScriptWindow):
 			self.tooltipItem.HideToolTip()
 
 	def OverInItem(self, overSlotPos):
+		if self.originalManage and overSlotPos in self.originalManage.hidden:
+			return
 		overSlotPos = self.__InventoryLocalSlotPosToGlobalSlotPos(overSlotPos)
 		self.wndItem.SetUsableItem(False)
 
@@ -1007,10 +1014,14 @@ class InventoryWindow(ui.ScriptWindow):
 
 
 	def OnPressEscapeKey(self):
+		if self.originalManage and self.originalManage.shown and self.originalManage.Query():
+			return self.originalManage.Clear()
 		self.Close()
 		return True
 
 	def UseItemSlot(self, slotIndex):
+		if self.originalManage and slotIndex in self.originalManage.hidden:
+			return
 		curCursorNum = app.GetCursor()
 		if app.SELL == curCursorNum:
 			return

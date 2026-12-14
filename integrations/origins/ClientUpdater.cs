@@ -289,6 +289,36 @@ static class ClientUpdater
             return await FetchManifest(http, CancellationToken.None);
     }
 
+    public static void VerifyLaunch(string root, Manifest manifest)
+    {
+        if (manifest == null || manifest.files == null)
+            throw new InvalidDataException("Güncelleme doğrulanamadı.");
+        foreach (var file in manifest.files)
+        {
+            if (file.path == "Metin2_Release.exe" || file.path == "Launcher.exe" ||
+                file.path.EndsWith(".dll", StringComparison.OrdinalIgnoreCase))
+                if (!InstalledFileMatches(root, file))
+                    throw new InvalidDataException("SHA-256: " + file.path);
+        }
+        if (!manifest.files.Any(f => f.path == "Metin2_Release.exe"))
+            throw new InvalidDataException("Metin2_Release.exe");
+    }
+
+    public static bool IsPolicyBlock(int code)
+    {
+        // Windows policy or image trust failure. Never retry with elevated rights.
+        return code == 4551 || code == 1260 || code == 577 ||
+            code == unchecked((int)0xC0000428);
+    }
+
+    public static string PolicyMessage(int code, bool english)
+    {
+        return (english ? "Windows blocked a game file. Code " : "Windows bir oyun dosyasını engelledi. Kod ")
+            + code + (english
+            ? ". Check the official signed update. If blocked, send the file name and event time to support. Keep Windows protection enabled."
+            : ". Resmî imzalı güncellemeyi kontrol et. Engel sürerse dosya adını ve olay saatini desteğe ilet. Windows koruması açık kalsın.");
+    }
+
     public static bool RequiresUpdate(string root, Manifest installed, Manifest latest)
     {
         if (installed == null)
@@ -560,6 +590,11 @@ static class ClientUpdater
             try { Process.Start(new ProcessStartInfo(launcher) { WorkingDirectory = root, UseShellExecute = false }).Dispose(); }
             catch { File.Replace(backup, launcher, null); throw; }
         }
-        catch (Exception e) { MessageBox.Show(e.Message, GameBrand.Name + " Güncelleme"); }
+        catch (Exception e)
+        {
+            var win = e as System.ComponentModel.Win32Exception;
+            MessageBox.Show(win != null && IsPolicyBlock(win.NativeErrorCode)
+                ? PolicyMessage(win.NativeErrorCode, false) : e.Message, GameBrand.Name + " Güncelleme");
+        }
     }
 }
