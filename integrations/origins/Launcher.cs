@@ -643,7 +643,7 @@ sealed class LauncherForm : Form
             retry.Text="Yeniden dene";
             updatePending=true;
             play.Text="Güncelle";
-            if (!ShowPolicyError(e))
+            if (!ShowStartupError(e))
                 SetStatus(patch.Stop.IsCancellationRequested ? "Güncelleme iptal edildi." : "Güncelleme alınamadı. " + e.Message);
         }
         finally
@@ -660,19 +660,22 @@ sealed class LauncherForm : Form
         Activate();
         play.Select();
     }
-    bool ShowPolicyError(Exception error)
+    bool ShowStartupError(Exception error)
     {
         var win=error as System.ComponentModel.Win32Exception;
-        if(win==null || !ClientUpdater.IsPolicyBlock(win.NativeErrorCode))return false;
-        ShowPolicyMessage(win.NativeErrorCode);
-        return true;
+        if(win!=null)return ShowStartupMessage(win.NativeErrorCode);
+        if(error is IOException && (error.HResult==unchecked((int)0x80070020) || error.HResult==unchecked((int)0x80070021)))
+            return ShowStartupMessage(error.HResult & 0xffff);
+        return false;
     }
 
-    void ShowPolicyMessage(int code)
+    bool ShowStartupMessage(int code)
     {
-        var text=ClientUpdater.PolicyMessage(code,SelectedGameLanguage()=="en");
+        var text=ClientUpdater.StartupMessage(code,SelectedGameLanguage()=="en");
+        if(text==null)return false;
         SetStatus(text);
         MessageBox.Show(this,text,GameBrand.Name,MessageBoxButtons.OK,MessageBoxIcon.Warning);
+        return true;
     }
 
     async Task Start()
@@ -715,7 +718,7 @@ sealed class LauncherForm : Form
                 play.Text="Güncelle";
                 SetStatus((SelectedGameLanguage()=="en" ? "File verification failed. Update again. " : "Dosya doğrulanamadı. Tekrar güncelle. ")+ex.Message);
             }
-            else if(!ShowPolicyError(ex))
+            else if(!ShowStartupError(ex))
                 SetStatus("Oyun başlatılamadı. "+ex.Message);
             retry.Visible=true;play.Enabled=true;settings.Enabled=true;
         }
@@ -735,7 +738,7 @@ sealed class LauncherForm : Form
         settings.Enabled=true;
         retry.Visible=!updatePending && code!=0;
         play.Text=updatePending ? "Güncelle" : "Oyunu başlat";
-        if(!updatePending && ClientUpdater.IsPolicyBlock(code)){ShowPolicyMessage(code);return;}
+        if(!updatePending && (code<0 || ClientUpdater.IsPolicyBlock(code)) && ShowStartupMessage(code))return;
         SetStatus(updatePending ? "Yeni güncelleme hazır." :
             (code==0 ? "Oyun hazır." : "Oyun kapandı. Windows çıkış kodu " + code + "."));
     }

@@ -319,6 +319,31 @@ static class ClientUpdater
             : ". Resmî imzalı güncellemeyi kontrol et. Engel sürerse dosya adını ve olay saatini desteğe ilet. Windows koruması açık kalsın.");
     }
 
+    public static string StartupMessage(int code, bool english)
+    {
+        if (IsPolicyBlock(code)) return PolicyMessage(code, english);
+        string reason;
+        switch (code)
+        {
+            case 126:
+            case unchecked((int)0xC0000135):
+                reason = english ? "A required component is missing." : "Gerekli bir bileşen eksik.";
+                break;
+            case 193:
+            case unchecked((int)0xC000007B):
+                reason = english ? "A program or library is incompatible or damaged." : "Program veya bir kitaplık uyumsuz ya da bozuk.";
+                break;
+            case 32:
+            case 33:
+                return english ? "A file is locked. Close other game and launcher windows and retry."
+                    : "Dosya kullanımda. Diğer oyun ve başlatıcı pencerelerini kapatıp tekrar dene.";
+            default: return null;
+        }
+        return reason + " (0x" + code.ToString("X8") + ") " + (english
+            ? "Verify the official game installation. Do not download individual DLL files. If this persists, send this code to support."
+            : "Resmî oyun kurulumunu doğrula. Tek tek DLL indirme. Sorun sürerse bu kodu desteğe ilet.");
+    }
+
     public static bool RequiresUpdate(string root, Manifest installed, Manifest latest)
     {
         if (installed == null)

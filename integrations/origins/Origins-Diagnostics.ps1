@@ -24,14 +24,15 @@ foreach($name in $names){
 }
 $found=0
 try{
-    $events=Get-WinEvent -FilterHashtable ${LogName='Microsoft-Windows-CodeIntegrity/Operational';Id=3077;StartTime=(Get-Date).AddDays(-7)} -MaxEvents 500
+    $filter=@{LogName='Microsoft-Windows-CodeIntegrity/Operational';Id=3077;StartTime=(Get-Date).AddDays(-7)}
+    $events=Get-WinEvent -FilterHashtable $filter -MaxEvents 500 -ErrorAction Stop
     foreach($event in $events){
         $data=([xml]$event.ToXml()).Event.EventData.Data
-        $file=($data|Where-Object {$_.Name -eq 'FileName'}).'#text'
-        $process=($data|Where-Object {$_.Name -eq 'ProcessName'}).'#text'
+        $file=($data|Where-Object {$_.Name -in 'FileName','File Name'}).'#text'
+        $process=($data|Where-Object {$_.Name -in 'ProcessName','Process Name'}).'#text'
         if(!$file){continue}
         $leaf=[IO.Path]::GetFileName($file)
-        if(($leaf -notin $names -and $process -notmatch '\\(Metin2_Release|Metin2-Origins-Golden-Age-Launcher)\.exe$' -and $file -notmatch '\\\.origins-patch\\') -or $leaf -notmatch '^[\w .-]+\.(exe|dll)$'){continue}
+        if(($leaf -notin $names -and $process -notmatch '\\(Metin2_Release|Metin2-Origins-Golden-Age-Launcher|Launcher)\.exe$' -and $file -notmatch '\\\.origins-patch\\') -or $leaf -notmatch '^[\w .-]+\.(exe|dll)$'){continue}
         $found++
         Write-Output ("3077 | {0:s} | {1}" -f $event.TimeCreated,$leaf)
     }

@@ -25,7 +25,15 @@ static class LaunchChecks
             catch(InvalidDataException){blocked=true;}
             if(!blocked || !ClientUpdater.IsPolicyBlock(4551) || !ClientUpdater.IsPolicyBlock(1260) ||
                 ClientUpdater.IsPolicyBlock(2)) throw new Exception("Verification failed");
-            Console.WriteLine("Verified valid bytes, same-length corruption and policy errors");
+            foreach(int code in new[]{4551,1260,577,unchecked((int)0xc0000428),126,193,32,33,
+                unchecked((int)0xc0000135),unchecked((int)0xc000007b)})
+            {
+                string en=ClientUpdater.StartupMessage(code,true),tr=ClientUpdater.StartupMessage(code,false);
+                if(string.IsNullOrEmpty(en)||string.IsNullOrEmpty(tr)||en==tr)throw new Exception("Message "+code);
+            }
+            if(ClientUpdater.StartupMessage(0,true)!=null || ClientUpdater.StartupMessage(9876,false)!=null)
+                throw new Exception("Unexpected message");
+            Console.WriteLine("Verified game integrity and bilingual Windows startup errors");
         }
         finally { File.Delete(file); Directory.Delete(root); }
     }
