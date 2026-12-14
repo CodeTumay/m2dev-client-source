@@ -68,7 +68,7 @@ class Controls:
         x,y=self.inventory.GetLocalPosition()
         if self.shown:
             self.shift=min(max(0,y),self.OFFSET)
-        self.inventory.SetPosition(x,y-self.shift if self.shown else y+self.shift)
+        self.inventory.SetPosition(x,max(0,y-self.shift) if self.shown else y+self.shift)
         if not self.shown:
             self.Clear()
         self.Display()

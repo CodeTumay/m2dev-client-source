@@ -69,7 +69,7 @@ CHAT_TRADE_LIMIT	The commercial chat has a 30-second limit since the previous me
 CHAT_SHOUT	Call	
 CHAT_SHOUT_LIMIT	You can only call every 15 seconds.	
 CHAT_WHISPER	Whispering	
-COMB_ALREADY_APPEND	
+COMB_ALREADY_APPEND	This item has already been selected.
 COMB_CANT_APPEND_ITEM	You can't use this object.
 COMB_CANT_APPEND_SEALED_ITEM	You can't use a soul-bound object.
 COMB_COST	 Price: %s

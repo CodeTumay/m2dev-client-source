@@ -4,7 +4,7 @@ import dbg
 APP_GET_LOCALE_PATH					= app.GetLocalePath()
 APP_GET_LOCALE_PATH_COMMON			= app.GetLocalePathCommon()
 
-APP_TITLE = 'Aervyron'
+APP_TITLE = 'Metin2 Origins'
 
 BLEND_POTION_NO_TIME				= 'BLEND_POTION_NO_TIME'
 BLEND_POTION_NO_INFO				= 'BLEND_POTION_NO_INFO'
@@ -118,7 +118,7 @@ def LoadLocaleFile(srcFileName, localeDict):
 			continue
 
 		try:
-			tokens = line[:-1].split("\t")
+			tokens = line.rstrip("\r\n").split("\t")
 			if len(tokens) == 2:
 				localeDict[tokens[0]] = tokens[1]
 			elif len(tokens) >= 3:

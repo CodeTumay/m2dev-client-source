@@ -17,7 +17,7 @@ CLOSE	Kapat
 COMB_APPEARANCE	Alýcý
 COMB_ATTRIBUTE	Orijinal
 COMB_SKILLBOOK_TILE	Kitap takas et
-COMB_TITLE	
+COMB_TITLE	Bonus aktarýmý
 COSTUME_TITLE	Kostümler
 COSTUME_WINDOW_TITLE	Kostümler
 CREATE_ATT_GRADE	STR
@@ -300,7 +300,7 @@ REFINE_INFO	Baþarýlý bir geliþtirme olasýlýðý: %100
 REFINE_MONEY	Arýndýrma Ücreti
 REFINE_SELECT	Arýndýrma
 REFINE_TTILE	Yükseltme
-REPORT_VIOLENT_WHISPER	
+REPORT_VIOLENT_WHISPER	Bu mesajý bildir
 RESTART_HERE	Burada yeniden baþla
 RESTART_TOWN	Þehirde yeniden baþla
 SAFE_CHANGE_PASSWORD	Þifre Deðiþtir
@@ -347,7 +347,7 @@ TASKBAR_PREV_QUICKSLOT	Önceki Quickslot
 TASKBAR_SYSTEM	Seçenekler[ESC]
 WHISPER_BAN	Engelle
 WHISPER_NAME	Fýsýltý
-WHISPER_REPORT	
+WHISPER_REPORT	Bildir
 WHISPER_SEND	Gönder
 YES	Evet
 ZONE_MAP	Genel Görünüm Haritasý
